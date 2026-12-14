@@ -1,0 +1,813 @@
+{
+  "dataType": "spell",
+  "uid": "spell_The Iron Funeral|FftForbiddenTome",
+  "id": "The Iron Funeral|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "The Iron Funeral"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "The Iron Funeral",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a rusted iron nail and a pinch of grave soil"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        },
+        "concentration": true
+      }
+    ],
+    "savingThrow": [
+      "constitution",
+      "strength"
+    ],
+    "damageInflict": [
+      "acid"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "miscTags": [
+      "BO",
+      "OBJ",
+      "PRM",
+      "SCL",
+      "UBA"
+    ],
+    "entries": [
+      "{@i Every sword will one day crumble.}",
+      "{@i Every crown will eventually turn to dust.}",
+      "{@i You simply bring that inevitable day a little closer.}",
+      "You create a 30-foot-radius Sphere of supernatural corrosion centered on a point you can see within range. The area fills with drifting red dust, corroded metal fragments, and invisible transmutative forces. You can choose any number of creatures to be unaffected by the spell when you cast it and change those choices at any time without using an Action.",
+      {
+        "type": "entries",
+        "name": "Funeral of Steel",
+        "entries": [
+          "When the Sphere appears, and at the start of each of your turns thereafter, you can choose up to three nonmagical metal objects within it, each fitting inside a 10-foot Cube. Unattended objects are reduced to rust, powder, or brittle fragments, in whatever pattern you choose. The transformation is permanent. If an object is worn or carried by an unwilling creature, that creature must make a Constitution saving throw. On a failed save, the chosen object corrodes completely. On a successful save, the object remains unaffected by that instance of the spell. A metal weapon destroyed this way becomes unusable. Metal armor or a shield destroyed this way provides no AC benefit."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ironbound Agony",
+        "entries": [
+          "When a creature wearing or carrying metal equipment enters the Sphere for the first time on a turn or starts its turn there, you can force it to make a Strength saving throw. On a failed save, choose one of the following effects, lasting until the start of its next turn:",
+          {
+            "type": "list",
+            "items": [
+              "Iron Shackles. Its Speed becomes 0, and it cannot take Reactions.",
+              "Crushing Burden. It becomes {@condition Restrained|XPHB} as its metal equipment contracts around it.",
+              "Traitorous Steel. It has Disadvantage on attacks made with metal weapons, and its metal shield provides no AC bonus."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Construct's Ruin",
+        "entries": [
+          "A creature whose body is primarily metallic, including a metal Construct, makes a Constitution saving throw when it enters the Sphere for the first time on a turn or starts its turn there. On a failed save, it takes {@damage 8d8} Acid damage, and its Speed is halved until the start of its next turn. On a successful save, it takes half damage and suffers no Speed reduction. This damage ignores Resistance to Acid damage granted by the creature's metallic body."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Reforge the Fallen",
+        "entries": [
+          "As a Bonus Action, you can gather any amount of rust or destroyed metal produced by this spell within the Sphere and reshape it into one nonmagical metal object. The object must fit inside a 10-foot Cube and cannot contain more metal than was gathered. You can create weapons, armor, shields, tools, chains, cages, doors, machinery, or similarly complex objects whose structure you understand. The resulting object is real and permanent. It functions as an ordinary object of its kind and remains after the spell ends."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, its Sphere radius, number of objects affected by Funeral of Steel, and Construct's Ruin damage increase as shown below. From level 7 onward, Reforge the Fallen can create an object fitting inside a 15-foot Cube. All benefits are cumulative.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Sphere Radius",
+              "Objects per Turn",
+              "Construct Damage",
+              "Additional Benefit"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-5"
+            ],
+            "rows": [
+              [
+                "6th",
+                "30 ft.",
+                "3",
+                "8d8",
+                "Reforge metal objects fitting inside a 10-foot Cube."
+              ],
+              [
+                "7th",
+                "45 ft.",
+                "5",
+                "10d8",
+                "Reforge metal objects fitting inside a 15-foot Cube."
+              ],
+              [
+                "8th",
+                "60 ft.",
+                "8",
+                "12d8",
+                "All lower-level benefits; suppress magical metal objects for the spell's duration."
+              ],
+              [
+                "9th",
+                "90 ft.",
+                "12",
+                "16d8",
+                "All lower-level benefits; permanently corrode magical metal items of Very Rare rarity or lower."
+              ]
+            ]
+          },
+          "8th-Level Suppression. You can select magical metal objects with Funeral of Steel. An unattended magical object is suppressed automatically; a worn or carried object requires its bearer to fail the normal Constitution saving throw. The object's magical properties cease functioning for the spell's duration, but it isn't destroyed.",
+          "9th-Level Destruction. You can instead permanently destroy magical metal objects of Very Rare rarity or lower through Funeral of Steel. A Legendary item or Artifact cannot be destroyed by this spell. An item destroyed this way leaves behind ordinary metal fragments that can be used by Reforge the Fallen."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "85c2bf63f2c5e527",
+        "name": "The Iron Funeral",
+        "type": "utility",
+        "descriptionEntries": [
+          "You create a 30-foot-radius Sphere of supernatural corrosion centered on a point you can see within range. The area fills with drifting red dust, corroded metal fragments, and invisible transmutative forces. You can choose any number of creatures to be unaffected by the spell when you cast it and change those choices at any time without using an Action.",
+          "Use the other activities for corrosion, saves, and reforging. [[/item activity=a401085f3777597c]]{Funeral of Steel}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30 + 15 * min(1,max(0,@scaling.increase)) + 15 * min(1,max(0,@scaling.increase - 1)) + 30 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Create a 30-foot-radius zone of supernatural corrosion. Exempt chosen creatures and corrode eligible metal objects through the spell's recurring effects.",
+          "[[/item activity=a401085f3777597c]]{Funeral of Steel} [[/item activity=4946bbe03248e025]]{Ironbound Agony — Strength Save} [[/item activity=e4c7ec4d8eed6563]]{Construct's Ruin — Constitution Save} [[/item activity=2893e8c2fe554937]]{Reforge the Fallen}"
+        ]
+      },
+      {
+        "foundryId": "a401085f3777597c",
+        "name": "Funeral of Steel",
+        "type": "utility",
+        "descriptionEntries": [
+          "When the Sphere appears, and at the start of each of your turns thereafter, you can choose up to three nonmagical metal objects within it, each fitting inside a 10-foot Cube. Unattended objects are reduced to rust, powder, or brittle fragments, in whatever pattern you choose. The transformation is permanent. If an object is worn or carried by an unwilling creature, that creature must make a Constitution saving throw. On a failed save, the chosen object corrodes completely. On a successful save, the object remains unaffected by that instance of the spell. A metal weapon destroyed this way becomes unusable. Metal armor or a shield destroyed this way provides no AC benefit.",
+          "[[/item activity=73c634cfb5050946]]{Funeral of Steel — Constitution Save}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When the Sphere appears, and at the start of each of your turns thereafter, you can choose up to three nonmagical metal objects within it, each fitting inside a 10-foot Cube. Unattended objects are reduced to rust, powder, or brittle fragments, in whatever pattern you choose. If an object is worn or carried by an unwilling creature, that creature must make a Constitution saving throw. A metal weapon destroyed this way becomes unusable.",
+          "[[/item activity=73c634cfb5050946]]{Funeral of Steel — Constitution Save}"
+        ]
+      },
+      {
+        "foundryId": "73c634cfb5050946",
+        "name": "Funeral of Steel — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "An unwilling creature wearing or carrying a selected metal object makes a Constitution saving throw. On a failure, nonmagical metal corrodes permanently; on a success, the object is unaffected by this instance of Funeral of Steel.",
+          "With an 8th-level slot, eligible magical metal objects can instead have their properties suppressed for the spell's duration. With a 9th-level slot, magic metal objects of Very Rare rarity or lower can instead be permanently destroyed."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "With an 8th-level slot, eligible magical metal objects can instead have their properties suppressed for the spell's duration. With a 9th-level slot, magic metal objects of Very Rare rarity or lower can instead be permanently destroyed."
+        ]
+      },
+      {
+        "foundryId": "4946bbe03248e025",
+        "name": "Ironbound Agony — Strength Save",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature wearing or carrying metal equipment enters the Sphere for the first time on a turn or starts its turn there, you can force it to make a Strength saving throw. On a failed save, choose one of the following effects, lasting until the start of its next turn:",
+          {
+            "type": "list",
+            "items": [
+              "Iron Shackles. Its Speed becomes 0, and it cannot take Reactions.",
+              "Crushing Burden. It becomes {@condition Restrained|XPHB} as its metal equipment contracts around it.",
+              "Traitorous Steel. It has Disadvantage on attacks made with metal weapons, and its metal shield provides no AC bonus."
+            ]
+          },
+          "After the target fails this save, choose and apply one Ironbound Agony effect using its corresponding activity."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When a creature wearing or carrying metal equipment enters the Sphere for the first time on a turn or starts its turn there, you can force it to make a Strength saving throw. On a failed save, choose one of the following effects, lasting until the start of its next turn: Iron Shackles. Its Speed becomes 0, and it cannot take Reactions.",
+          "[[/item activity=ea59f06c7028e9fa]]{Ironbound Agony — Iron Shackles} [[/item activity=adf733fff4c7c5b1]]{Ironbound Agony — Crushing Burden} [[/item activity=220444dc09b8f6fd]]{Ironbound Agony — Traitorous Steel}"
+        ]
+      },
+      {
+        "foundryId": "ea59f06c7028e9fa",
+        "name": "Ironbound Agony — Iron Shackles",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Iron Shackles. Its Speed becomes 0, and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "86d7859c2c411700"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Iron Shackles. Its Speed becomes 0, and it cannot take Reactions until the start of its next turn."
+        ]
+      },
+      {
+        "foundryId": "adf733fff4c7c5b1",
+        "name": "Ironbound Agony — Crushing Burden",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Crushing Burden. It becomes {@condition Restrained|XPHB} until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "9cec99a261a1ea6e"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Crushing Burden. It becomes &Reference[condition=restrained] until the start of its next turn."
+        ]
+      },
+      {
+        "foundryId": "220444dc09b8f6fd",
+        "name": "Ironbound Agony — Traitorous Steel",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Traitorous Steel. Until the start of its next turn, the creature has Disadvantage on attacks made with metal weapons, and its metal shield grants no AC bonus."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "9cb2995d21a3a83d"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply only to a creature that has failed Ironbound Agony's Strength save and for which you choose Traitorous Steel. Until the start of its next turn, the creature has Disadvantage on attacks made with metal weapons, and its metal shield grants no AC bonus."
+        ]
+      },
+      {
+        "foundryId": "e4c7ec4d8eed6563",
+        "name": "Construct's Ruin — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "A creature whose body is primarily metallic, including a metal Construct, makes a Constitution saving throw when it enters the Sphere for the first time on a turn or starts its turn there. On a failed save, it takes {@damage 8d8} Acid damage, and its Speed is halved until the start of its next turn. On a successful save, it takes half damage and suffers no Speed reduction. This damage ignores Resistance to Acid damage granted by the creature's metallic body."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 2 * min(1,max(0,@scaling.increase)) + 2 * min(1,max(0,@scaling.increase - 1)) + 4 * min(1,max(0,@scaling.increase - 2)))d8"
+              },
+              "types": [
+                "acid"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "effects": [
+          {
+            "foundryId": "74b07b95c0de4008",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 8d8]] Acid damage, and its Speed is halved until the start of its next turn. On a successful save, it takes half damage and suffers no Speed reduction. This damage ignores Resistance to Acid damage granted by the creature's metallic body."
+        ]
+      },
+      {
+        "foundryId": "2893e8c2fe554937",
+        "name": "Reforge the Fallen",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, you can gather any amount of rust or destroyed metal produced by this spell within the Sphere and reshape it into one nonmagical metal object. The object must fit inside a 10-foot Cube and cannot contain more metal than was gathered. You can create weapons, armor, shields, tools, chains, cages, doors, machinery, or similarly complex objects whose structure you understand. The resulting object is real and permanent. It functions as an ordinary object of its kind and remains after the spell ends.",
+          "When you cast the spell using a spell slot of level 7 or higher, the finished object can instead fit inside a 15-foot Cube."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "10 + 5 * min(1,max(0,@scaling.increase))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As a Bonus Action, you can gather any amount of rust or destroyed metal produced by this spell within the Sphere and reshape it into one nonmagical metal object. The object must fit inside a 10-foot Cube and cannot contain more metal than was gathered. You can create weapons, armor, shields, tools, chains, cages, doors, machinery, or similarly complex objects whose structure you understand."
+        ]
+      },
+      {
+        "foundryId": "4bb19284742dd6c6",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "The Iron Funeral — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "8th-Level Suppression",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "8th-Level Suppression. You can select magical metal objects with Funeral of Steel. An unattended magical object is suppressed automatically; a worn or carried object requires its bearer to fail the normal Constitution saving throw. The object's magical properties cease functioning for the spell's duration, but it isn't destroyed.",
+                    "Use the Funeral of Steel saving throw for an unwilling bearer."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "9th-Level Destruction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "9th-Level Destruction. You can instead permanently destroy magical metal objects of Very Rare rarity or lower through Funeral of Steel. A Legendary item or Artifact cannot be destroyed by this spell. An item destroyed this way leaves behind ordinary metal fragments that can be used by Reforge the Fallen.",
+                    "Use the Funeral of Steel saving throw for an unwilling bearer."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from The Iron Funeral. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "86d7859c2c411700",
+        "name": "Iron Shackles — Speed 0",
+        "descriptionEntries": [
+          "Apply only after a failed Ironbound Agony Strength save when Iron Shackles is chosen. Speed becomes 0; target cannot take Reactions. Ends at the start of the target's next turn."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0"
+          }
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "9cec99a261a1ea6e",
+        "name": "Crushing Burden — Restrained",
+        "descriptionEntries": [
+          "Apply only after a failed Ironbound Agony Strength save when Crushing Burden is chosen. The creature is Restrained until the start of its next turn."
+        ],
+        "statuses": [
+          "restrained"
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "9cb2995d21a3a83d",
+        "name": "Traitorous Steel — Metal Equipment",
+        "descriptionEntries": [
+          "Apply only after a failed Ironbound Agony Strength save when Traitorous Steel is chosen. Disadvantage on attacks using metal weapons and no AC bonus from a metal shield until the start of the target's next turn. Equipment-specific adjustments require manual adjudication."
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "74b07b95c0de4008",
+        "name": "Construct's Ruin — Half Speed",
+        "descriptionEntries": [
+          "Apply only after the metallic creature fails its Constitution save against Construct's Ruin. Its Speed is halved until the start of its next turn."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 1,
+            "value": "0.5"
+          }
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Create a 30-foot-radius zone of supernatural corrosion. Exempt chosen creatures and corrode eligible metal objects through the spell's recurring effects."
+      }
+    },
+    "html": "{@i Every sword will one day crumble.}\n{@i Every crown will eventually turn to dust.}\n{@i You simply bring that inevitable day a little closer.}\nYou create a 30-foot-radius Sphere of supernatural corrosion centered on a point you can see within range. The area fills with drifting red dust, corroded metal fragments, and invisible transmutative forces. You can choose any number of creatures to be unaffected by the spell when you cast it and change those choices at any time without using an Action.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Funeral of Steel</div><div class=\"parser-entries-content\">When the Sphere appears, and at the start of each of your turns thereafter, you can choose up to three nonmagical metal objects within it, each fitting inside a 10-foot Cube. Unattended objects are reduced to rust, powder, or brittle fragments, in whatever pattern you choose. The transformation is permanent. If an object is worn or carried by an unwilling creature, that creature must make a Constitution saving throw. On a failed save, the chosen object corrodes completely. On a successful save, the object remains unaffected by that instance of the spell. A metal weapon destroyed this way becomes unusable. Metal armor or a shield destroyed this way provides no AC benefit.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ironbound Agony</div><div class=\"parser-entries-content\">When a creature wearing or carrying metal equipment enters the Sphere for the first time on a turn or starts its turn there, you can force it to make a Strength saving throw. On a failed save, choose one of the following effects, lasting until the start of its next turn:<ul class=\"parser-list parser-list-default\"><li>Iron Shackles. Its Speed becomes 0, and it cannot take Reactions.</li><li>Crushing Burden. It becomes {@condition Restrained|XPHB} as its metal equipment contracts around it.</li><li>Traitorous Steel. It has Disadvantage on attacks made with metal weapons, and its metal shield provides no AC bonus.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Construct's Ruin</div><div class=\"parser-entries-content\">A creature whose body is primarily metallic, including a metal Construct, makes a Constitution saving throw when it enters the Sphere for the first time on a turn or starts its turn there. On a failed save, it takes {@damage 8d8} Acid damage, and its Speed is halved until the start of its next turn. On a successful save, it takes half damage and suffers no Speed reduction. This damage ignores Resistance to Acid damage granted by the creature's metallic body.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reforge the Fallen</div><div class=\"parser-entries-content\">As a Bonus Action, you can gather any amount of rust or destroyed metal produced by this spell within the Sphere and reshape it into one nonmagical metal object. The object must fit inside a 10-foot Cube and cannot contain more metal than was gathered. You can create weapons, armor, shields, tools, chains, cages, doors, machinery, or similarly complex objects whose structure you understand. The resulting object is real and permanent. It functions as an ordinary object of its kind and remains after the spell ends.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

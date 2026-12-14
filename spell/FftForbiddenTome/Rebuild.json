@@ -1,0 +1,268 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Rebuild|FftForbiddenTome",
+  "id": "Rebuild|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Rebuild"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Rebuild",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "meta": {
+      "ritual": true
+    },
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i Broken stones remember where they once belonged.}",
+      "{@i Shattered walls rise, and fallen towers stand again.}",
+      "{@i What was lost is given shape once more.}",
+      "You restore one damaged or destroyed nonmagical structure within a 100-foot Cube centered on a point you can see within range.",
+      "The structure can be a building, bridge, road, tower, ship, or similar construction.",
+      {
+        "type": "entries",
+        "name": "Complete Reconstruction",
+        "entries": [
+          {
+            "type": "list",
+            "items": [
+              "Structural Restoration. Broken walls, floors, roofs, doors, and foundations are repaired and restored to full functionality.",
+              "Reassembly. Scattered materials fly back into place, automatically joining together without tools or additional labor.",
+              "Improved Design. You can rearrange rooms, doors, windows, and passages during reconstruction, provided the structure retains approximately the same size and uses its existing materials.",
+              "Permanent Result. The restored structure is physically real and remains intact after the spell ends."
+            ]
+          },
+          "The spell doesn't create missing materials, restore magic items, repair living creatures, or reproduce lost possessions. Required construction materials must be present within the affected area.",
+          "The spell cannot assemble solid material inside a creature's occupied space; those sections remain unfinished until repaired separately."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ritual Casting",
+        "entries": [
+          "You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Maximum Area",
+              "Structures"
+            ],
+            "rows": [
+              [
+                "6th",
+                "100-foot Cube",
+                "1"
+              ],
+              [
+                "7th",
+                "150-foot Cube",
+                "2"
+              ],
+              [
+                "8th",
+                "200-foot Cube",
+                "3"
+              ],
+              [
+                "9th",
+                "300-foot Cube",
+                "5"
+              ]
+            ]
+          },
+          "All selected structures must fit within the affected area. When cast as a Ritual, the spell uses its 6th-level effects."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Permanently reconstruct damaged buildings, bridges, roads, or ships using materials already present. You may rearrange their architecture within the stated limits. Missing materials must be supplied. Spell Slot | Maximum Area | Structures; 6th | 100-foot Cube | 1; 7th | 150-foot Cube | 2; 8th | 200-foot Cube | 3; 9th | 300-foot Cube | 5"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "9bc01800bb4c4e95",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Permanently reconstruct damaged buildings, bridges, roads, or ships using materials already present. You may rearrange their architecture within the stated limits. Missing materials must be supplied."
+        ],
+        "descriptionEntriesChat": [
+          "Permanently reconstruct damaged buildings, bridges, roads, or ships using materials already present. You may rearrange their architecture within the stated limits. Missing materials must be supplied."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "100+(50)*min(1,max(0,@scaling.increase-0))+(50)*min(1,max(0,@scaling.increase-1))+(100)*min(1,max(0,@scaling.increase-2))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "82220ef53c915cd4",
+        "name": "Cast as Ritual",
+        "type": "utility",
+        "descriptionEntries": [
+          "Permanently reconstruct damaged buildings, bridges, roads, or ships using materials already present. You may rearrange their architecture within the stated limits. Missing materials must be supplied."
+        ],
+        "descriptionEntriesChat": [
+          "Permanently reconstruct damaged buildings, bridges, roads, or ships using materials already present. You may rearrange their architecture within the stated limits. Missing materials must be supplied."
+        ],
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true,
+          "condition": "Normal casting time plus 10 minutes."
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "100",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true,
+          "concentration": false
+        }
+      }
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "html": "{@i Broken stones remember where they once belonged.}\n{@i Shattered walls rise, and fallen towers stand again.}\n{@i What was lost is given shape once more.}\nYou restore one damaged or destroyed nonmagical structure within a 100-foot Cube centered on a point you can see within range.\nThe structure can be a building, bridge, road, tower, ship, or similar construction.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Complete Reconstruction</div><div class=\"parser-entries-content\"><ul class=\"parser-list parser-list-default\"><li>Structural Restoration. Broken walls, floors, roofs, doors, and foundations are repaired and restored to full functionality.</li><li>Reassembly. Scattered materials fly back into place, automatically joining together without tools or additional labor.</li><li>Improved Design. You can rearrange rooms, doors, windows, and passages during reconstruction, provided the structure retains approximately the same size and uses its existing materials.</li><li>Permanent Result. The restored structure is physically real and remains intact after the spell ends.</li></ul>The spell doesn't create missing materials, restore magic items, repair living creatures, or reproduce lost possessions. Required construction materials must be present within the affected area.The spell cannot assemble solid material inside a creature's occupied space; those sections remain unfinished until repaired separately.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ritual Casting</div><div class=\"parser-entries-content\">You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "meta": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

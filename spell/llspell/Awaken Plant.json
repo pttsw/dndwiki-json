@@ -1,0 +1,339 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Awaken Plant|llspell",
+  "id": "Awaken Plant|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "T",
+  "displayName": {
+    "zh": "启蒙植物",
+    "en": "Awaken Plant"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Awaken Plant",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You infuse a Small or smaller plant you can see with magic, animating it under your control. For the duration, or until it is destroyed, this Awakened Plant uses the rules below:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The {@creature Awakened Plant (Tiny/Small)|llspell|Awakened Plant} uses the stat block below. It uses your Spell save DC, the slot spent on this spell (Spell Slot), your Spell Attack Modifier, and Proficiency Bonus (PB) in several places. The Plant is destroyed at 0 hit points.",
+          "If your concentration is broken before the end of the spell, the Plant reverts to its original state, taking root in its space."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "The Awakened Plant follows your commands to the best of its abilities. If it is not given a command it remains in its space and only acts to defend itself. In combat, it shares your initiative and it acts during your turn.",
+          "While the Plant is within 60 feet of you, you can use your bonus action to mentally issue it a command. You determine how it will act, or you can set a general course of action for it (\"defend that tree\"). This Plant follows your commands until they are completed or it is destroyed."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell with a slot of a higher level, you can animate larger plants, as shown on the table below. The damage dice for its Slam also increase:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Slot Level",
+              "Size",
+              "Damage"
+            ],
+            "colStyles": [
+              "col-4-2 text-center",
+              "col-4-2 text-center",
+              "col-3-6 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "Medium",
+                "{@damage 2d6}"
+              ],
+              [
+                "4th",
+                "Large",
+                "{@damage 2d10}"
+              ],
+              [
+                "5th",
+                "Huge",
+                "{@damage 2d12}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "bonuses": {
+          "ac": "@attributes.spell.dc",
+          "hp": "20 * @item.level"
+        },
+        "match": {
+          "attacks": true,
+          "disposition": true,
+          "proficiency": true
+        },
+        "profiles": [
+          {
+            "uuid": "@creature[Awakened Plant (Tiny/Small)|llspell]"
+          },
+          {
+            "uuid": "@creature[Awakened Plant (Medium)|llspell]",
+            "level": {
+              "min": 3
+            }
+          },
+          {
+            "uuid": "@creature[Awakened Plant (Large)|llspell]",
+            "level": {
+              "min": 4
+            }
+          },
+          {
+            "uuid": "@creature[Awakened Plant (Huge)|llspell]",
+            "level": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": 1,
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/magic/nature/plant-sproud-hands-dirt-green.webp",
+    "html": "You infuse a Small or smaller plant you can see with magic, animating it under your control. For the duration, or until it is destroyed, this Awakened Plant uses the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The {@creature Awakened Plant (Tiny/Small)|llspell|Awakened Plant} uses the stat block below. It uses your Spell save DC, the slot spent on this spell (Spell Slot), your Spell Attack Modifier, and Proficiency Bonus (PB) in several places. The Plant is destroyed at 0 hit points.If your concentration is broken before the end of the spell, the Plant reverts to its original state, taking root in its space.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">The Awakened Plant follows your commands to the best of its abilities. If it is not given a command it remains in its space and only acts to defend itself. In combat, it shares your initiative and it acts during your turn.While the Plant is within 60 feet of you, you can use your bonus action to mentally issue it a command. You determine how it will act, or you can set a general course of action for it (\"defend that tree\"). This Plant follows your commands until they are completed or it is destroyed.</div></div>"
+  },
+  "zh": {
+    "name": "启蒙植物",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你为一棵你能看见的小型或更小植物注入魔法，将其活化并受你控制。在法术持续时间内，或直至被摧毁，此启蒙植物遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "{@creature 启蒙植物（微型/小型）|llspell|启蒙植物}使用下方的数据卡。它在多处使用你的法术豁免 DC、为该法术投入的法术位（法术位）、你的法术攻击调整值和熟练加值（PB）。该植物在生命值降至 0 时被摧毁。",
+          "如果你在法术结束前失去专注，植物会恢复原状，在其空间中扎下根。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "启蒙植物会尽其所能遵循你的命令。如果没有被下达命令，它会留在原地，只进行防御动作。在战斗中，它与你共享先攻，并在你的回合行动。",
+          "当植物在你 60 尺范围内时，你可以用附赠动作在精神上向它下达命令。你决定它如何行动，或者为它设定一个总体行动方针（\"保护那棵树\"）。此植物会遵循你的命令，直至命令完成或它被摧毁。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用更高环阶的法术位施放此法术时，你可以活化更大的植物，如下表所示。其挥击的伤害骰也会增加：",
+          {
+            "type": "table",
+            "colLabels": [
+              "法术位环阶",
+              "体型",
+              "伤害"
+            ],
+            "colStyles": [
+              "col-4-2 text-center",
+              "col-4-2 text-center",
+              "col-3-6 text-center"
+            ],
+            "rows": [
+              [
+                "3 环",
+                "中型",
+                "{@damage 2d6}"
+              ],
+              [
+                "4 环",
+                "大型",
+                "{@damage 2d10}"
+              ],
+              [
+                "5 环",
+                "巨型",
+                "{@damage 2d12}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "bonuses": {
+          "ac": "@attributes.spell.dc",
+          "hp": "20 * @item.level"
+        },
+        "match": {
+          "attacks": true,
+          "disposition": true,
+          "proficiency": true
+        },
+        "profiles": [
+          {
+            "uuid": "@creature[启蒙植物（微型/小型）|llspell]"
+          },
+          {
+            "uuid": "@creature[启蒙植物（中型）|llspell]",
+            "level": {
+              "min": 3
+            }
+          },
+          {
+            "uuid": "@creature[启蒙植物（大型）|llspell]",
+            "level": {
+              "min": 4
+            }
+          },
+          {
+            "uuid": "@creature[启蒙植物（巨型）|llspell]",
+            "level": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": 1,
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/magic/nature/plant-sproud-hands-dirt-green.webp",
+    "ENG_name": "Awaken Plant",
+    "html": "你为一棵你能看见的小型或更小植物注入魔法，将其活化并受你控制。在法术持续时间内，或直至被摧毁，此启蒙植物遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">{@creature 启蒙植物（微型/小型）|llspell|启蒙植物}使用下方的数据卡。它在多处使用你的法术豁免 DC、为该法术投入的法术位（法术位）、你的法术攻击调整值和熟练加值（PB）。该植物在生命值降至 0 时被摧毁。如果你在法术结束前失去专注，植物会恢复原状，在其空间中扎下根。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">启蒙植物会尽其所能遵循你的命令。如果没有被下达命令，它会留在原地，只进行防御动作。在战斗中，它与你共享先攻，并在你的回合行动。当植物在你 60 尺范围内时，你可以用附赠动作在精神上向它下达命令。你决定它如何行动，或者为它设定一个总体行动方针（\"保护那棵树\"）。此植物会遵循你的命令，直至命令完成或它被摧毁。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

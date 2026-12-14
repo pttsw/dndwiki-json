@@ -1,0 +1,466 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Final Rupture|FftForbiddenTome",
+  "id": "Final Rupture|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Final Rupture"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Final Rupture",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You focus destructive magic into a single point within a creature's body or form, then tear that point apart from the inside. Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. This damage ignores Resistance to Force damage. If the target is immune to Force damage, it instead has Resistance to this damage.",
+      {
+        "type": "entries",
+        "name": "Internal Collapse",
+        "entries": [
+          "If the target fails the saving throw, the spell also ruptures its ability to recover until the end of your next turn:",
+          {
+            "type": "list",
+            "items": [
+              "it can't regain Hit Points;",
+              "Regeneration and similar traits don't restore Hit Points;",
+              "Temporary Hit Points can't be gained;",
+              "and any effect that would prevent it from dropping to 0 Hit Points or cause it to remain at 1 Hit Point instead is suppressed for this damage."
+            ]
+          },
+          "If this spell reduces the target to 0 Hit Points, any Regeneration or feature that would automatically restore it to life or consciousness before the end of your next turn doesn't function."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Catastrophic Failure",
+        "entries": [
+          "If the target fails its saving throw by 5 or more, it takes an additional {@damage 6d12} Force damage. If it fails by 10 or more, the additional damage becomes {@damage 12d12} instead."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The initial damage becomes {@damage 30d12} Force damage. Catastrophic Failure deals {@damage 10d12} on a failure by 5 or more, or {@damage 20d12} on a failure by 10 or more."
+              ],
+              [
+                "9th",
+                "The initial damage becomes {@damage 50d12} Force damage. On a failed saving throw, the target's Immunity to Force damage is ignored entirely. Catastrophic Failure deals {@damage 15d12} on a failure by 5 or more, or {@damage 30d12} on a failure by 10 or more. In addition, if the 9th-level version reduces the target to 0 Hit Points, effects of 8th level or lower can't restore that creature to life until 24 hours have passed."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "a37a8c26fdf29ac9",
+        "name": "Final Rupture",
+        "type": "utility",
+        "descriptionEntries": [
+          "You focus destructive magic into a single point within a creature's body or form, then tear that point apart from the inside. Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. This damage ignores Resistance to Force damage. If the target is immune to Force damage, it instead has Resistance to this damage.",
+          "[[/item activity=123c3154d6f0cddf]]{Constitution Save} · [[/item activity=7c2249ea1864e458]]{Force {@dice 20d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes [[/r 20d12]] Force damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=123c3154d6f0cddf]]{Constitution Save} · [[/item activity=7c2249ea1864e458]]{Force {@dice 20d12}}"
+        ]
+      },
+      {
+        "foundryId": "123c3154d6f0cddf",
+        "name": "Final Rupture — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You focus destructive magic into a single point within a creature's body or form, then tear that point apart from the inside. Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. This damage ignores Resistance to Force damage. If the target is immune to Force damage, it instead has Resistance to this damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(20 + 10 * min(1,max(0,@scaling.increase - 0)) + 20 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes [[/r 20d12]] Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "7c2249ea1864e458",
+        "name": "Final Rupture — Force 20d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 20d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(20 + 10 * min(1,max(0,@scaling.increase - 0)) + 20 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 20d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "190164e378546525",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Final Rupture — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Internal Collapse",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the target fails the saving throw, the spell also ruptures its ability to recover until the end of your next turn:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "it can't regain Hit Points;",
+                        "Regeneration and similar traits don't restore Hit Points;",
+                        "Temporary Hit Points can't be gained;",
+                        "and any effect that would prevent it from dropping to 0 Hit Points or cause it to remain at 1 Hit Point instead is suppressed for this damage."
+                      ]
+                    },
+                    "If this spell reduces the target to 0 Hit Points, any Regeneration or feature that would automatically restore it to life or consciousness before the end of your next turn doesn't function."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Catastrophic Failure",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the target fails its saving throw by 5 or more, it takes an additional {@damage 6d12} Force damage. If it fails by 10 or more, the additional damage becomes {@damage 12d12} instead.",
+                    "[[/item activity=fbed7889992a8917]]{Force {@dice 6d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Final Rupture. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "fbed7889992a8917",
+        "name": "Catastrophic Failure — Force 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If the target fails its saving throw by 5 or more, it takes an additional {@damage 6d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(6 + 4 * min(1,max(0,@scaling.increase - 0)) + 5 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If the target fails its saving throw by 5 or more, it takes an additional [[/r 6d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "4cfb624a3ca113fd",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The initial damage becomes {@damage 30d12} Force damage. Catastrophic Failure deals {@damage 10d12} on a failure by 5 or more, or {@damage 20d12} on a failure by 10 or more."
+                  ],
+                  [
+                    "9th",
+                    "The initial damage becomes {@damage 50d12} Force damage. On a failed saving throw, the target's Immunity to Force damage is ignored entirely. Catastrophic Failure deals {@damage 15d12} on a failure by 5 or more, or {@damage 30d12} on a failure by 10 or more. In addition, if the 9th-level version reduces the target to 0 Hit Points, effects of 8th level or lower can't restore that creature to life until 24 hours have passed."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The initial damage becomes 30d12 Force damage. Catastrophic Failure deals 10d12 on a failure by 5 or more, or 20d12 on a failure by 10 or more. | 9th; Benefit: The initial damage becomes 50d12 Force damage. On a failed saving throw, the target's Immunity to Force damage is ignored entirely."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes [[/r 20d12]] Force damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You focus destructive magic into a single point within a creature's body or form, then tear that point apart from the inside. Choose one creature you can see within range. The target must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. This damage ignores Resistance to Force damage. If the target is immune to Force damage, it instead has Resistance to this damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Internal Collapse</div><div class=\"parser-entries-content\">If the target fails the saving throw, the spell also ruptures its ability to recover until the end of your next turn:<ul class=\"parser-list parser-list-default\"><li>it can't regain Hit Points;</li><li>Regeneration and similar traits don't restore Hit Points;</li><li>Temporary Hit Points can't be gained;</li><li>and any effect that would prevent it from dropping to 0 Hit Points or cause it to remain at 1 Hit Point instead is suppressed for this damage.</li></ul>If this spell reduces the target to 0 Hit Points, any Regeneration or feature that would automatically restore it to life or consciousness before the end of your next turn doesn't function.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Catastrophic Failure</div><div class=\"parser-entries-content\">If the target fails its saving throw by 5 or more, it takes an additional {@damage 6d12} Force damage. If it fails by 10 or more, the additional damage becomes {@damage 12d12} instead.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

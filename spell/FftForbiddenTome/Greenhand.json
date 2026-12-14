@@ -1,0 +1,252 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Greenhand|FftForbiddenTome",
+  "id": "Greenhand|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Greenhand"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Greenhand",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "s": true,
+      "m": "a seed, leaf, or piece of a living plant"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "Roots, vines, and leaves grow into useful shapes at your direction.",
+      {
+        "type": "entries",
+        "name": "Shape Living Growth",
+        "entries": [
+          "Choose living plant matter within range and create one of the following forms: Vine, Ladder, Brace, Mat, Probe, Filter, Patch, Sprout, or Regrow.",
+          {
+            "type": "list",
+            "items": [
+              "{@b Vine.} Grow a flexible plant line that can be used as rope.",
+              "{@b Ladder.} Grow climbable stems and grips along a surface.",
+              "{@b Brace.} Reinforce or prop a small object or opening with roots and stems.",
+              "{@b Mat.} Create a woven surface of roots, moss, or leaves over an area.",
+              "{@b Probe.} Extend a thin root or vine into a narrow opening you can reach.",
+              "{@b Filter.} Grow a dense layer of plant matter able to strain ordinary debris from air or water.",
+              "{@b Patch.} Temporarily close a small tear, hole, or seam with living growth.",
+              "{@b Sprout.} Create a healthy young plant from suitable living plant material. This plant remains when the spell ends.",
+              "{@b Regrow.} As a Bonus Action, reshape one temporary growth created by this casting into another eligible form."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The maximum useful length or largest dimension of the temporary growth becomes 20 feet at level 5, 40 feet at level 11, and 80 feet at level 17."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "512c1f1b0dbfffa3",
+        "name": "Greenhand",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose living plant matter within range and create one of the following forms: Vine, Ladder, Brace, Mat, Probe, Filter, Patch, Sprout, or Regrow.",
+          {
+            "type": "list",
+            "items": [
+              "{@b Vine.} Grow a flexible plant line that can be used as rope.",
+              "{@b Ladder.} Grow climbable stems and grips along a surface.",
+              "{@b Brace.} Reinforce or prop a small object or opening with roots and stems.",
+              "{@b Mat.} Create a woven surface of roots, moss, or leaves over an area.",
+              "{@b Probe.} Extend a thin root or vine into a narrow opening you can reach.",
+              "{@b Filter.} Grow a dense layer of plant matter able to strain ordinary debris from air or water.",
+              "{@b Patch.} Temporarily close a small tear, hole, or seam with living growth.",
+              "{@b Sprout.} Create a healthy young plant from suitable living plant material. This plant remains when the spell ends.",
+              "{@b Regrow.} As a Bonus Action, reshape one temporary growth created by this casting into another eligible form."
+            ]
+          },
+          "[[/item activity=24d4615015135bf5]]{Probe}",
+          "[[/item activity=1d8e7e420c3110bf]]{Sprout}",
+          "[[/item activity=72784e47c8480cd3]]{Regrow}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Shape living plants into useful forms such as vines, ladders, braces, mats, probes, filters, or repair patches.",
+          "[[/item activity=24d4615015135bf5]]{Probe}",
+          "[[/item activity=1d8e7e420c3110bf]]{Sprout}",
+          "[[/item activity=72784e47c8480cd3]]{Regrow}"
+        ]
+      },
+      {
+        "foundryId": "24d4615015135bf5",
+        "name": "Shape Living Growth — Probe",
+        "type": "utility",
+        "descriptionEntries": [
+          "Extend a thin root or vine into a narrow opening you can reach."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Extend a thin root or vine into a narrow opening you can reach."
+        ]
+      },
+      {
+        "foundryId": "1d8e7e420c3110bf",
+        "name": "Shape Living Growth — Sprout",
+        "type": "utility",
+        "descriptionEntries": [
+          "Create a healthy young plant from suitable living plant material. This plant remains when the spell ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Create a healthy young plant from suitable living plant material."
+        ]
+      },
+      {
+        "foundryId": "72784e47c8480cd3",
+        "name": "Shape Living Growth — Regrow",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, reshape one temporary growth created by this casting into another eligible form."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "As a Bonus Action, reshape one temporary growth created by this casting into another eligible form."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Shape living plants into useful forms such as vines, ladders, braces, mats, probes, filters, or repair patches."
+      }
+    },
+    "html": "Roots, vines, and leaves grow into useful shapes at your direction.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shape Living Growth</div><div class=\"parser-entries-content\">Choose living plant matter within range and create one of the following forms: Vine, Ladder, Brace, Mat, Probe, Filter, Patch, Sprout, or Regrow.<ul class=\"parser-list parser-list-default\"><li>{@b Vine.} Grow a flexible plant line that can be used as rope.</li><li>{@b Ladder.} Grow climbable stems and grips along a surface.</li><li>{@b Brace.} Reinforce or prop a small object or opening with roots and stems.</li><li>{@b Mat.} Create a woven surface of roots, moss, or leaves over an area.</li><li>{@b Probe.} Extend a thin root or vine into a narrow opening you can reach.</li><li>{@b Filter.} Grow a dense layer of plant matter able to strain ordinary debris from air or water.</li><li>{@b Patch.} Temporarily close a small tear, hole, or seam with living growth.</li><li>{@b Sprout.} Create a healthy young plant from suitable living plant material. This plant remains when the spell ends.</li><li>{@b Regrow.} As a Bonus Action, reshape one temporary growth created by this casting into another eligible form.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The maximum useful length or largest dimension of the temporary growth becomes 20 feet at level 5, 40 feet at level 11, and 80 feet at level 17.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

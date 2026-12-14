@@ -1,0 +1,505 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Bloodforged Cataclysm|FftForbiddenTome",
+  "id": "Bloodforged Cataclysm|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Bloodforged Cataclysm"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Bloodforged Cataclysm",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "entries": [
+      "You convert your own vital force into raw destructive power and detonate it at a point you can see within range. Choose a point within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Necrotic damage. On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Blood Offering",
+        "entries": [
+          "When you cast the spell, before any saving throws are made, you can sacrifice any amount of your current Hit Points. This loss of Hit Points can't be reduced or prevented, ignores Temporary Hit Points, doesn't count as damage, and can't reduce you below 1 Hit Point. For every 10 Hit Points sacrificed, the spell deals an additional {@damage 2d12} Necrotic damage to every target. There is no maximum to the number of additional damage dice you can gain this way other than the Hit Points you are capable of sacrificing.",
+          "For example, sacrificing 50 Hit Points increases the spell from {@damage 18d12} to {@damage 28d12}."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Life Beyond Flesh",
+        "entries": [
+          "After sacrificing Hit Points, you can reduce your Hit Point Maximum by any multiple of 10. For every 10 Hit Points of Hit Point Maximum sacrificed this way, add another {@damage 3d12} Necrotic damage. This reduction lasts until you finish a Long Rest. Your Hit Point Maximum can't be reduced below 1 by this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Overflow",
+        "entries": [
+          "If the total damage dice of Bloodforged Cataclysm reaches {@damage 30d12}, the spell ignores Resistance to Necrotic damage. If the total damage dice reaches {@damage 40d12}, Necrotic Immunity instead functions as Resistance against this spell. If the total damage dice reaches {@damage 50d12}, the spell ignores both Resistance and Immunity to Necrotic damage. If the spell reaches {@damage 60d12} or more, a creature that fails its saving throw also can't regain Hit Points until the end of your next turn."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The base damage becomes {@damage 30d12} Necrotic damage, and the radius becomes 60 feet. Each 10 Hit Points sacrificed adds {@damage 3d12} instead of {@damage 2d12}. Each 10 Hit Points of Hit Point Maximum sacrificed adds {@damage 5d12} instead of {@damage 3d12}. At 9th level, there is no minimum damage threshold required to bypass defenses: the spell always ignores Resistance to Necrotic damage, and Necrotic Immunity functions as Resistance until the spell reaches {@damage 50d12}, at which point it is ignored entirely."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "f38b645c90667d81",
+        "name": "Bloodforged Cataclysm",
+        "type": "utility",
+        "descriptionEntries": [
+          "You convert your own vital force into raw destructive power and detonate it at a point you can see within range. Choose a point within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Necrotic damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=aa6c17c174be5953]]{Constitution Save} · [[/item activity=df92e29c145a56cf]]{Necrotic {@dice 18d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Convert your own vitality into an explosive magical attack against chosen creatures in a 40-foot-radius Sphere. Pay the selected cost and resolve their Constitution saves.",
+          "[[/item activity=aa6c17c174be5953]]{Constitution Save} · [[/item activity=df92e29c145a56cf]]{Necrotic {@dice 18d12}}"
+        ]
+      },
+      {
+        "foundryId": "aa6c17c174be5953",
+        "name": "Bloodforged Cataclysm — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You convert your own vital force into raw destructive power and detonate it at a point you can see within range. Choose a point within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Necrotic damage. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "You convert your own vital force into raw destructive power and detonate it at a point you can see within range. Choose a point within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 18d12]] Necrotic damage."
+        ]
+      },
+      {
+        "foundryId": "df92e29c145a56cf",
+        "name": "Bloodforged Cataclysm — Necrotic 18d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 18d12} Necrotic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 18d12]] Necrotic damage."
+        ]
+      },
+      {
+        "foundryId": "b21d85380b708228",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Bloodforged Cataclysm — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Blood Offering",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When you cast the spell, before any saving throws are made, you can sacrifice any amount of your current Hit Points. This loss of Hit Points can't be reduced or prevented, ignores Temporary Hit Points, doesn't count as damage, and can't reduce you below 1 Hit Point. For every 10 Hit Points sacrificed, the spell deals an additional {@damage 2d12} Necrotic damage to every target. There is no maximum to the number of additional damage dice you can gain this way other than the Hit Points you are capable of sacrificing.",
+                    "For example, sacrificing 50 Hit Points increases the spell from {@damage 18d12} to {@damage 28d12}.",
+                    "[[/item activity=69d61e3d7d30c721]]{Necrotic {@dice 2d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Life Beyond Flesh",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After sacrificing Hit Points, you can reduce your Hit Point Maximum by any multiple of 10. For every 10 Hit Points of Hit Point Maximum sacrificed this way, add another {@damage 3d12} Necrotic damage. This reduction lasts until you finish a Long Rest. Your Hit Point Maximum can't be reduced below 1 by this spell.",
+                    "[[/item activity=4e0d5f2663c74461]]{Necrotic {@dice 3d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Overflow",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the total damage dice of Bloodforged Cataclysm reaches {@damage 30d12}, the spell ignores Resistance to Necrotic damage. If the total damage dice reaches {@damage 40d12}, Necrotic Immunity instead functions as Resistance against this spell. If the total damage dice reaches {@damage 50d12}, the spell ignores both Resistance and Immunity to Necrotic damage. If the spell reaches {@damage 60d12} or more, a creature that fails its saving throw also can't regain Hit Points until the end of your next turn."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Bloodforged Cataclysm. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "69d61e3d7d30c721",
+        "name": "Blood Offering — Necrotic 2d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For every 10 Hit Points sacrificed, the spell deals an additional {@damage 2d12} Necrotic damage to every target."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d12"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For every 10 Hit Points sacrificed, the spell deals an additional [[/r 2d12]] Necrotic damage to every target."
+        ]
+      },
+      {
+        "foundryId": "4e0d5f2663c74461",
+        "name": "Life Beyond Flesh — Necrotic 3d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For every 10 Hit Points of Hit Point Maximum sacrificed this way, add another {@damage 3d12} Necrotic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d12"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For every 10 Hit Points of Hit Point Maximum sacrificed this way, add another [[/r 3d12]] Necrotic damage."
+        ]
+      },
+      {
+        "foundryId": "da0b3f27b53b0d4a",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The base damage becomes {@damage 30d12} Necrotic damage, and the radius becomes 60 feet. Each 10 Hit Points sacrificed adds {@damage 3d12} instead of {@damage 2d12}. Each 10 Hit Points of Hit Point Maximum sacrificed adds {@damage 5d12} instead of {@damage 3d12}. At 9th level, there is no minimum damage threshold required to bypass defenses: the spell always ignores Resistance to Necrotic damage, and Necrotic Immunity functions as Resistance until the spell reaches {@damage 50d12}, at which point it is ignored entirely."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The base damage becomes [[/r 30d12]] Necrotic damage, and the radius becomes 60 feet. Each 10 Hit Points sacrificed adds [[/r 3d12]] instead of [[/r 2d12]]. Each 10 Hit Points of Hit Point Maximum sacrificed adds [[/r 5d12]] instead of [[/r 3d12]]."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Convert your own vitality into an explosive magical attack against chosen creatures in a 40-foot-radius Sphere. Pay the selected cost and resolve their Constitution saves."
+      }
+    },
+    "html": "You convert your own vital force into raw destructive power and detonate it at a point you can see within range. Choose a point within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Necrotic damage. On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Blood Offering</div><div class=\"parser-entries-content\">When you cast the spell, before any saving throws are made, you can sacrifice any amount of your current Hit Points. This loss of Hit Points can't be reduced or prevented, ignores Temporary Hit Points, doesn't count as damage, and can't reduce you below 1 Hit Point. For every 10 Hit Points sacrificed, the spell deals an additional {@damage 2d12} Necrotic damage to every target. There is no maximum to the number of additional damage dice you can gain this way other than the Hit Points you are capable of sacrificing.For example, sacrificing 50 Hit Points increases the spell from {@damage 18d12} to {@damage 28d12}.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Life Beyond Flesh</div><div class=\"parser-entries-content\">After sacrificing Hit Points, you can reduce your Hit Point Maximum by any multiple of 10. For every 10 Hit Points of Hit Point Maximum sacrificed this way, add another {@damage 3d12} Necrotic damage. This reduction lasts until you finish a Long Rest. Your Hit Point Maximum can't be reduced below 1 by this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Overflow</div><div class=\"parser-entries-content\">If the total damage dice of Bloodforged Cataclysm reaches {@damage 30d12}, the spell ignores Resistance to Necrotic damage. If the total damage dice reaches {@damage 40d12}, Necrotic Immunity instead functions as Resistance against this spell. If the total damage dice reaches {@damage 50d12}, the spell ignores both Resistance and Immunity to Necrotic damage. If the spell reaches {@damage 60d12} or more, a creature that fails its saving throw also can't regain Hit Points until the end of your next turn.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,411 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Thousand Hands|FftForbiddenTome",
+  "id": "Thousand Hands|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Thousand Hands"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Thousand Hands",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "meta": {
+      "ritual": true
+    },
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i A hundred hands emerge from empty air.}",
+      "{@i Each moves with purpose, guided by a single will.}",
+      "{@i Together, they accomplish what no mortal could alone.}",
+      "You summon 100 tangible spectral hands within a 60-foot-radius Sphere centered on a point you can see within range.",
+      "The hands float freely, move independently, and obey your mental commands. They can perform physical tasks without requiring your constant attention.",
+      {
+        "type": "entries",
+        "name": "Spectral Workforce",
+        "entries": [
+          "The hands gain the following capabilities:",
+          {
+            "type": "list",
+            "items": [
+              "Physical Manipulation. Each hand can lift, carry, push, or manipulate up to 10 pounds. Multiple hands can combine their strength, supporting up to 1,000 pounds in total.",
+              "Independent Work. The hands can simultaneously perform up to 20 different simple tasks, such as cleaning, carrying supplies, opening doors, sorting objects, or assembling ordinary structures.",
+              "Fine Control. They can write, use mundane tools, tie knots, and perform other precise tasks that don't require special training.",
+              "Limitations. They cannot make attacks, cast spells, activate magic items, or independently perform tasks requiring complex judgment."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Direct the Hands",
+        "entries": [
+          "As a Bonus Action, you can issue new commands and move the center of the hands' area up to 30 feet, keeping it within 120 feet of you.",
+          "The hands continue their assigned tasks until completed or given new instructions."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Coordinated Grasp",
+        "entries": [
+          "As a Bonus Action, you can command at least 20 hands to seize one creature within their area.",
+          "The creature must make a Strength saving throw. On a failure, it has the {@condition restrained} condition until the start of your next turn.",
+          "You can restrain only one creature at a time with this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ritual Casting",
+        "entries": [
+          "You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot. Ritual casting uses the spell's 6th-level effects."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Hands",
+              "Maximum Weight",
+              "Radius",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "6th",
+                "100",
+                "1,000 lb.",
+                "60 feet",
+                "1 hour"
+              ],
+              [
+                "7th",
+                "150",
+                "1,500 lb.",
+                "90 feet",
+                "8 hours"
+              ],
+              [
+                "8th",
+                "200",
+                "2,000 lb.",
+                "120 feet",
+                "24 hours"
+              ],
+              [
+                "9th",
+                "250",
+                "2,500 lb.",
+                "150 feet",
+                "7 days"
+              ]
+            ]
+          },
+          "For every spell slot level above 6, the maximum number of simultaneous simple tasks increases by 10."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Summon spectral hands to carry materials, use mundane tools, and perform simple tasks. A Bonus Action redirects them or commands a group to Restrain one creature on a failed Strength save until your next turn. Spell Slot | Hands | Maximum Weight | Radius | Duration; 6th | 100 | 1,000 lb. | 60 feet | 1 hour; 7th | 150 | 1,500 lb. | 90 feet | 8 hours; 8th | 200 | 2,000 lb. | 120 feet | 24 hours; 9th | 250 | 2,500 lb. | 150 feet | 7 days"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "bf0b56babc646bdc",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Summon spectral hands to carry materials, use mundane tools, and perform simple tasks. A Bonus Action redirects them or commands a group to Restrain one creature on a failed Strength save until your next turn."
+        ],
+        "descriptionEntriesChat": [
+          "Summon spectral hands to carry materials, use mundane tools, and perform simple tasks. A Bonus Action redirects them or commands a group to Restrain one creature on a failed Strength save until your next turn."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60+(30)*min(1,max(0,@scaling.increase-0))+(30)*min(1,max(0,@scaling.increase-1))+(30)*min(1,max(0,@scaling.increase-2))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "3600+(25200)*min(1,max(0,@scaling.increase-0))+(57600)*min(1,max(0,@scaling.increase-1))+(518400)*min(1,max(0,@scaling.increase-2))",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "b5587f9879bac3ee",
+        "name": "Cast as Ritual",
+        "type": "utility",
+        "descriptionEntries": [
+          "Summon spectral hands to carry materials, use mundane tools, and perform simple tasks. A Bonus Action redirects them or commands a group to Restrain one creature on a failed Strength save until your next turn."
+        ],
+        "descriptionEntriesChat": [
+          "Summon spectral hands to carry materials, use mundane tools, and perform simple tasks. A Bonus Action redirects them or commands a group to Restrain one creature on a failed Strength save until your next turn."
+        ],
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true,
+          "condition": "Normal casting time plus 10 minutes."
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "657b52d695c1e66e",
+        "name": "Direct the Hands",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, you can issue new commands and move the center of the hands' area up to 30 feet, keeping it within 120 feet of you.",
+          "The hands continue their assigned tasks until completed or given new instructions."
+        ],
+        "descriptionEntriesChat": [
+          "As a Bonus Action, you can issue new commands and move the center of the hands' area up to 30 feet, keeping it within 120 feet of you.",
+          "The hands continue their assigned tasks until completed or given new instructions."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "586feffce936a5df",
+        "name": "Coordinated Grasp",
+        "type": "save",
+        "descriptionEntries": [
+          "As a Bonus Action, you can command at least 20 hands to seize one creature within their area.",
+          "The creature must make a Strength saving throw. On a failure, it has the {@condition restrained} condition until the start of your next turn.",
+          "You can restrain only one creature at a time with this spell."
+        ],
+        "descriptionEntriesChat": [
+          "As a Bonus Action, you can command at least 20 hands to seize one creature within their area.",
+          "The creature must make a Strength saving throw. On a failure, it has the {@condition restrained} condition until the start of your next turn.",
+          "You can restrain only one creature at a time with this spell."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "cdcdb39f5c1a0e64",
+            "onSave": false
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "cdcdb39f5c1a0e64",
+        "name": "Coordinated Grasp — Restrained",
+        "descriptionEntries": [
+          "{@condition restrained} until the start of the caster's next turn. Only one creature can be restrained by this spell at a time."
+        ],
+        "changes": [],
+        "statuses": [
+          "restrained"
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      }
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "html": "{@i A hundred hands emerge from empty air.}\n{@i Each moves with purpose, guided by a single will.}\n{@i Together, they accomplish what no mortal could alone.}\nYou summon 100 tangible spectral hands within a 60-foot-radius Sphere centered on a point you can see within range.\nThe hands float freely, move independently, and obey your mental commands. They can perform physical tasks without requiring your constant attention.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spectral Workforce</div><div class=\"parser-entries-content\">The hands gain the following capabilities:<ul class=\"parser-list parser-list-default\"><li>Physical Manipulation. Each hand can lift, carry, push, or manipulate up to 10 pounds. Multiple hands can combine their strength, supporting up to 1,000 pounds in total.</li><li>Independent Work. The hands can simultaneously perform up to 20 different simple tasks, such as cleaning, carrying supplies, opening doors, sorting objects, or assembling ordinary structures.</li><li>Fine Control. They can write, use mundane tools, tie knots, and perform other precise tasks that don't require special training.</li><li>Limitations. They cannot make attacks, cast spells, activate magic items, or independently perform tasks requiring complex judgment.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Direct the Hands</div><div class=\"parser-entries-content\">As a Bonus Action, you can issue new commands and move the center of the hands' area up to 30 feet, keeping it within 120 feet of you.The hands continue their assigned tasks until completed or given new instructions.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Coordinated Grasp</div><div class=\"parser-entries-content\">As a Bonus Action, you can command at least 20 hands to seize one creature within their area.The creature must make a Strength saving throw. On a failure, it has the {@condition restrained|PHB} condition until the start of your next turn.You can restrain only one creature at a time with this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ritual Casting</div><div class=\"parser-entries-content\">You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot. Ritual casting uses the spell's 6th-level effects.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "meta": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

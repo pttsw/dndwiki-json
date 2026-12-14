@@ -1,0 +1,697 @@
+{
+  "dataType": "class",
+  "uid": "class_Cursesmith|KibbleInventor",
+  "id": "Cursesmith|KibbleInventor",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": "诅咒匠师",
+    "en": "Cursesmith"
+  },
+  "mainSource": {
+    "source": "KibbleInventor",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "KibbleInventor",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "诅咒匠师",
+    "shortName": "诅咒匠师",
+    "className": "发明家",
+    "subclassFeatures": [
+      {
+        "ENG_name": "Cursesmith",
+        "name": "诅咒匠师",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "entries": [
+          "诅咒匠师的力量总是铭刻着他们做出的黑暗决定；有些人无视这挥之不去的黑暗，追求其鲁莽造物所能企及的力量巅峰。另一些人则将这些扭曲的副作用本身化为己用，相信世上没有错误，只有机遇。更黑暗的则是那些真正拥抱其扭曲造物之黑暗的人，他们自己也变成了扭曲的造物",
+          "诅咒匠师并不总是邪恶的，但他们行走在悬于邪恶之上的险途，很容易坠入其中。他们可能守序，但他们尊重的法律很少是那些可能阻碍其黑暗钻研的凡人社会的普通法律。"
+        ]
+      },
+      {
+        "ENG_name": "Cursesmith's Proficiency",
+        "name": "诅咒匠师熟练",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "当你在 1 级选择此专精时，你获得一门自选工匠工具的熟练项，并从{@language 炼狱语|PHB}、{@language 深渊语|PHB}、{@language 深潜语|PHB}或{@language 原初语|PHB}中自选学习一门语言。",
+          "此外，你在任何用于判定诅咒性质的检定上具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Forbidden Artifact",
+        "name": "禁忌造物",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "在 1 级时，你通过攫取他人不敢运用的力量，使自己与其他发明家区别开来。你参与一场黑暗仪式，将庞大的力量与你的一部分灵魂注入一件武器。该武器永久地与你绑定。你拥有此武器的熟练项。如果该武器丢失或被摧毁，你可以利用它与你的灵魂的联系将其召回。这是一场耗时 1 天的特殊仪式，若武器丢失则会将其召唤到你身边，若被摧毁则会将其重铸。",
+          "当你进行此仪式时，选择以下升级件中的两项：强化造物、憎恶生命、抓握形态、绞缠触及、死灵致伤或魔能喷发。你可以将更多属性作为升级件选择，但你的禁忌造物最多可拥有数量等于你熟练加值的此类升级件（也就是说，你最早能在 5 级时选择一个额外属性）。",
+          {
+            "ENG_name": "Abhorrent Life",
+            "type": "inset",
+            "name": "憎恶生命",
+            "entries": [
+              "你的禁忌造物获得自己的生命，在你的精神指引下自行蠕动抽打。在通常应用你的力量或敏捷调整值的地方，你可以将你的智力调整值应用于该武器的攻击与伤害掷骰。"
+            ]
+          },
+          {
+            "ENG_name": "Eldritch Eruption",
+            "type": "inset",
+            "name": "魔能喷发",
+            "entries": [
+              "你可以从武器中释放魔能爆发，造成等于该武器伤害骰的伤害。选择此升级件时，从寒冷、火焰、闪电或暗蚀中为其选择伤害类型。作为使用此武器进行一次攻击的替代，你可以将此能量作为一次远程法术攻击释放。该远程法术攻击的射程为 60 尺。你可以将你的智力调整值应用于此攻击造成的伤害。"
+            ]
+          },
+          {
+            "ENG_name": "Empowered Artifact",
+            "type": "inset",
+            "name": "强化造物",
+            "entries": [
+              "这件武器因强大的力量而嗡嗡作响。当你用此武器进行的攻击掷骰伤害时，你可以重掷该武器的一颗伤害骰。攻击物件或建筑物时，你可以改为将其伤害骰取最大值。"
+            ]
+          },
+          {
+            "ENG_name": "Grasping Form",
+            "type": "inset",
+            "name": "抓握形态",
+            "entries": [
+              "你的禁忌造物可以缠绕扭曲，束缚目标。当你用它命中一次攻击时，你可以用附赠动作尝试{@action 擒抱|PHB}该目标。如果你拥有憎恶生命属性，你可以进行一次智力（{@skill 运动|PHB}）检定来发起或维持擒抱。你无法在使用此武器擒抱一个生物的同时攻击其他生物。"
+            ]
+          },
+          {
+            "ENG_name": "Necrotic Rot",
+            "type": "inset",
+            "name": "死灵腐坏",
+            "entries": [
+              "这件武器被黑暗能量笼罩。每当你用它命中一个生物，它便在生物身上叠加一层死灵腐坏。在该生物的回合结束时，它受到其身上每层死灵腐坏各{@dice 1d4}的伤害，并进行一次对抗你法术豁免 DC 的体质豁免。豁免成功则所有层被移除。你在一个生物身上能叠加的最大层数等于你的熟练加值。",
+              {
+                "ENG_name": "Tracking Necrotic Rot",
+                "type": "inset",
+                "name": "追踪死灵腐坏",
+                "entries": [
+                  "我最喜欢的追踪方式，就是每次生物获得一层时往它旁边放一颗 d4，这能很好地营造大难临头的压迫感。如果你的 d4 收藏没有那么多，简单的计数标记也足够了。"
+                ]
+              }
+            ]
+          },
+          {
+            "ENG_name": "Twisting Reach",
+            "type": "inset",
+            "name": "绞缠触及",
+            "entries": [
+              "如果你的禁忌造物是一件近战武器，它会不自然地伸展弯曲以追寻目标。其触及范围增加 5 尺。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Soul Investiture",
+        "name": "灵魂注入",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "由于你与禁忌造物的独特羁绊，你可以用附赠动作将你的一部分灵魂喂给武器以强化它，使你衰弱而使它强大。以此方式衰弱时，你处于{@spell 灾祸术|PHB}法术的影响之下。被强化时，该武器命中时造成额外的{@dice 1d6}暗蚀伤害。",
+          "你可以用一个动作进行一次 DC 10 的魅力豁免以收回注入的灵魂，豁免成功则结束此注入。如果你在灵魂仍注入武器的情况下完成长休，你恢复的生命骰减半。",
+          {
+            "ENG_name": "Drawback of Investiture",
+            "type": "inset",
+            "name": "注入的代价",
+            "entries": [
+              "灵魂注入通常不是个好主意，它只占武器力量预算的一部分。在与各种升级件互动时，它可能相当强大，但这是一个高风险高代价的选项。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Cursed Path",
+        "name": "诅咒之路",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "从 3 级开始，你所选的道路开始侵蚀你的身体与灵魂：有人会称之为诅咒，也有人会称之为更进一步的机遇。从以下选项中选择一条道路。",
+          {
+            "ENG_name": "Curse Bearer",
+            "type": "inset",
+            "name": "诅咒承担者",
+            "entries": [
+              "你的灵魂能够承载重负。当你处于{@spell 灾祸术|PHB}的影响下时，你可以选择在一次掷骰中忽略该效应。一旦你选择忽略该效应，直到你的下一回合开始前，你不能再次这样做。",
+              "此外，当你受到本职业升级件给予的任何诅咒的效应时，你可以压制该效应，忽略其负面后果。你可以这样做的次数等于你的熟练加值，并在完成一次长休后恢复所有使用次数。如果该诅咒是持续效应，则它被压制到你的下一回合开始。",
+              {
+                "ENG_name": "Other Curses",
+                "type": "inset",
+                "name": "其他诅咒",
+                "entries": [
+                  "由你的 GM 裁量，你也可以使用此特性摆脱其他较轻诅咒的效应。"
+                ]
+              },
+              "当你选择此道路时，你将在以下等级学习以下法术。这些法术不计入你的已知法术，且对你而言是发明家法术。",
+              {
+                "type": "table",
+                "colLabels": [
+                  "发明家等级",
+                  "法术"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3 级",
+                    "{@spell 防护善恶|PHB}"
+                  ],
+                  [
+                    "5 级",
+                    "{@spell 守护之链|PHB}"
+                  ],
+                  [
+                    "9 级",
+                    "{@spell 防护能量|PHB}"
+                  ],
+                  [
+                    "13 级",
+                    "{@spell 防死结界|PHB}"
+                  ],
+                  [
+                    "17 级",
+                    "{@spell 驱逐善恶|PHB}"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "ENG_name": "Curse Bringer",
+            "type": "inset",
+            "name": "诅咒散布者",
+            "entries": [
+              "你可以将你灵魂的重负强加于他人。当你处于灾祸术的影响下进行一次攻击检定时，如果你在{@spell 灾祸术|PHB}的 d4 上掷出 3 或 4 后命中了该生物，目标就会受到{@spell 灾祸术|PHB}的效应，直到你的下一回合结束。如果目标仍受此影响时你再次用你的禁忌造物命中他们（无论{@spell 灾祸术|PHB}骰的结果如何），此效应便延长至你之后的下一个回合结束。",
+              "此外，当你受到本职业升级件给予的任何诅咒的效应时，作为反应，你可以强迫 30 尺内的另一个生物进行一次对抗你法术豁免 DC 的魅力豁免，豁免失败则受到相同的效应。你可以这样做的次数等于你的熟练加值，并在完成一次长休后恢复所有使用次数。",
+              "当你选择此道路时，你将在以下等级学习以下法术。这些法术不计入你的已知法术，且对你而言是发明家法术。",
+              {
+                "type": "table",
+                "colLabels": [
+                  "发明家等级",
+                  "法术"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3 级",
+                    "{@spell 灾祸术|PHB}"
+                  ],
+                  [
+                    "5 级",
+                    "{@spell 迷向术|KibblesTasty:CC}"
+                  ],
+                  [
+                    "9 级",
+                    "{@spell 降咒|PHB}"
+                  ],
+                  [
+                    "13 级",
+                    "{@spell 魅影杀手|PHB}"
+                  ],
+                  [
+                    "17 级",
+                    "{@spell 致命诅咒|KibblesTasty:CC}"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "ENG_name": "Curse Eater",
+            "type": "inset",
+            "name": "噬咒者",
+            "entries": [
+              "你吞噬你的禁忌造物，将其摧毁并使自己承受一个可怕的诅咒。你获得一件近战天然武器，作为此诅咒之力的显现。命中时，该武器造成{@dice 1d8}伤害，伤害类型为你在获得此特性时自选的钝击、穿刺或挥砍，外加{@dice d4}暗蚀伤害。所有适用于禁忌造物的效应都适用于此天然武器。你可以对此天然武器应用灵魂注入。",
+              "此外，你可以吸收你以此专精创造的任何物品，天生获得其效应与诅咒。在你的回合开始时，若你未{@condition 失能|PHB}，你获得等于 1+你以此能力吞噬的受诅咒物品数量的临时生命值。如果你处于灾祸术的影响下，则改为 1d4+你以此能力吞噬的受诅咒物品数量。",
+              "此外，当你从此特性获得临时生命值时，你可以改为恢复等于你本可获得的临时生命值的生命值。你可以以此方式恢复生命值的次数等于你的熟练加值，并在完成一次长休后恢复所有使用次数。",
+              "当你选择此道路时，你将在以下等级学习以下法术。这些法术不计入你的已知法术，且对你而言是发明家法术。",
+              {
+                "ENG_name": "Unnatural Natural Weapons",
+                "type": "inset",
+                "name": "非自然的天然武器",
+                "entries": [
+                  "你的天然武器的形态基本随心所欲。锋利的爪子、吸血的尖牙、挥舞的触须、突出的尖刺、融入躯体的武器，或任何你能想象的东西。只需选择最合适的伤害类型，并挑选适合你角色的主题元素。"
+                ]
+              },
+              {
+                "type": "table",
+                "colLabels": [
+                  "发明家等级",
+                  "法术"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3 级",
+                    "{@spell 致伤术|PHB}"
+                  ],
+                  [
+                    "5 级",
+                    "{@spell 黑暗术|PHB}"
+                  ],
+                  [
+                    "9 级",
+                    "{@spell 变异|KibblesTasty:CC}"
+                  ],
+                  [
+                    "13 级",
+                    "{@spell 黏液之血|KibblesTasty:BMS}"
+                  ],
+                  [
+                    "17 级",
+                    "{@spell 吞噬黑暗|KibblesTasty:CC}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Damned Affinity",
+        "name": "堕落亲和",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "此外，在 3 级时，此子职给予的需要同调的魔法物品若是受诅咒物品，便不计入你的同调总数。"
+        ]
+      },
+      {
+        "ENG_name": "Cursesmith Upgrades",
+        "name": "诅咒匠师升级件",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "在 3 级时，你获得一件自选升级件。可用选项的列表可以在{@filter 可选特性|optionalfeatures|Feature Type=IS:C}页面找到。当你达到特定发明家等级时，你获得更多自选升级件。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 5,
+        "header": 1,
+        "entries": [
+          "从 5 级开始，当你在你的回合采取攻击动作时，你可以攻击两次，而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Unlimited Power",
+        "name": "无限之力",
+        "source": "KibbleInventor",
+        "className": "发明家",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "诅咒匠师",
+        "subclassSource": "KibbleInventor",
+        "level": 14,
+        "header": 1,
+        "entries": [
+          "从 14 级开始，当你使用灵魂注入时，你可以将获得的额外伤害加倍，但在其激活期间，在你的每个回合结束时，你按其已激活的每个回合受到 1 点暗蚀伤害。此伤害无视免疫，且无法以任何方式抵抗。"
+        ]
+      }
+    ],
+    "ENG_name": "Cursesmith"
+  },
+  "en": {
+    "name": "Cursesmith",
+    "shortName": "Cursesmith",
+    "className": "Inventor",
+    "subclassFeatures": [
+      {
+        "name": "Cursesmith",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "entries": [
+          "A Cursesmith's power is invariably marked by the dark decisions they've made; some ignore this lingering darkness, pursuing the heights of power their reckless creation allows. Others leverage the twisted side effects themselves, believing there are no mistakes, only opportunities. Darker still are those that truly embrace the darkness of their twisted creations, becoming twisted creations themselves",
+          "A Cursesmith is not always evil, but they walk a path that dangles precariously over evil, making it an easy thing to fall into. They may be lawful, but the laws they respect are rarely those of normal mortal society that might get in the way of their dark delving."
+        ]
+      },
+      {
+        "name": "Cursesmith's Proficiency",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "When you choose this specialization at 1st level, you gain proficiency with one artisan's tool of your choice, and learn one language of your choice from {@language Infernal|PHB}, {@language Abyssal|PHB}, {@language Deep speech|PHB}, or {@language Primordial|PHB}.",
+          "Additionally, you have advantage on any check to determine the nature of a curse."
+        ]
+      },
+      {
+        "name": "Forbidden Artifact",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "At 1st level, you set yourself apart from other Inventors by seizing power that others dare not wield. You partake in a dark ritual investing enormous power and a part of your soul into a weapon. The weapon becomes permanently bound to you. You have proficiency with the weapon. If the weapon is lost or destroyed, you can reform it by drawing on its connection to your soul. This is a special ritual that takes 1 day, and summons the weapon to you if it was lost, or recreates it if it was destroyed.",
+          "When you perform the rite, select two of the following upgrades: Empowered Artifact, Abhorrent Life, Grasping Form, Twisting Reach, Necrotic Wounding, or Eldritch Eruption. You can select additional properties as Upgrades, but your Forbidden Artifact can have a maximum number of these Upgrades equal to your proficiency bonus (meaning the first time you can select an additional property is 5th level).",
+          {
+            "type": "inset",
+            "name": "Abhorrent Life",
+            "entries": [
+              "Your Forbidden Artifact takes a life of its own, writhing and lashing on its own at your mental direction. You can apply your Intelligence modifier to the attack and damage rolls of the weapon where you usually apply your Strength or Dexterity modifier."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Eldritch Eruption",
+            "entries": [
+              "You can release magical blasts of power from the weapon that deal damage equal to the weapon's damage dice. Select from cold, fire, lightning or necrotic for its damage type when you select this upgrade. In place of making an attack with this weapon, you can release this energy as a ranged spell attack. The ranged spell attack has a range of 60 feet. You can apply your Intelligence modifier to damage done with this attack."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Empowered Artifact",
+            "entries": [
+              "The weapon hums with great power. When you roll damage with an attack made with the weapon, you can reroll one of the weapon's damage dice. When attacking objects or structures, you can instead maximize its damage dice."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Grasping Form",
+            "entries": [
+              "You Forbidden Artifact can twist around, binding targets. When you hit an attack with it, you can attempt to {@action grapple|PHB} the target as a bonus action. If you have the Abhorrent Life property, you can make an Intelligence ({@skill Athletics|PHB}) check to initiate or sustain the grapple. You can't attack other creatures while grappling a creature with this weapon."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Necrotic Rot",
+            "entries": [
+              "The weapon is enshrouded in dark energy. Each time you hit a creature with it, it inflicts a stack of necrotic rot on the creature. At the end of that creature's turn it takes {@dice 1d4} damage per stack of necrotic rot on it and makes a Constitution saving throw against your spell save DC. On a success, all stacks are removed. You can have a maximum number of stacks on a creature equal to your proficiency modifier.",
+              {
+                "type": "inset",
+                "name": "Tracking Necrotic Rot",
+                "entries": [
+                  "My favorite way to track this is just place the d4 next to the creature each time it gets a stack as it gives a great feeling of impending doom. If you have a less absurd collection of d4s on hand, simple tic marks can suffice."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Twisting Reach",
+            "entries": [
+              "If your Forbidden Artifact is a melee weapon stretches and flexes unnaturally in seeking its targets. Its range increases by 5 feet."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Soul Investiture",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 1,
+        "header": 1,
+        "entries": [
+          "Due to your unique bond to your Forbidden Artifact, as a bonus action you can feed part of your soul into the weapon to empower it, weakening you and empowering it. While weakened in this way, you are under the effect of the {@spell bane|PHB} spell. While empowered, the weapon deals an extra {@dice 1d6} necrotic damage on hit.",
+          "You can make a DC 10 Charisma saving throw as an action to reclaim the invested soul, ending the investiture on success. If you finish a long rest while your soul is invested into the weapon, the number of Hit Dice you regain is halved.",
+          {
+            "type": "inset",
+            "name": "Drawback of Investiture",
+            "entries": [
+              "Soul Investiture is usually not a good idea, and forms only part of the power budget of the weapon. When interacting with various upgrades it can be quite powerful, but it is a risky and high-cost option."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cursed Path",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "Starting at 3rd level, the path you've chosen begins to claim your body and soul: some could call it a curse, some could call further opportunity. Select a path from the following.",
+          {
+            "type": "inset",
+            "name": "Curse Bearer",
+            "entries": [
+              "Your soul can carry great burdens. When you are under the effect of {@spell bane|PHB}, you can choose to ignore the effect for a roll. Once you choose to ignore the effect, you can't do so again until the start of your next turn.",
+              "Additionally, when you suffer the effect of any curse from one of the upgrades granted by this class, you can suppress the effect, ignoring its negative consequences. You can do this a number of times equal to your proficiency bonus, regaining all uses on a long rest. If the curse is an ongoing effect, it is suppressed until the start of your next turn.",
+              {
+                "type": "inset",
+                "name": "Other Curses",
+                "entries": [
+                  "At your GM's discretion, you may be able to use this feature to shrug off the effects of other lesser curses."
+                ]
+              },
+              "When you select this path, you learn the following spells at the following levels. These spells do not count against your spells known, and are Inventor spells for you.",
+              {
+                "type": "table",
+                "colLabels": [
+                  "Inventor Level",
+                  "Spell"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3rd",
+                    "{@spell protection from evil and good|PHB}"
+                  ],
+                  [
+                    "5th",
+                    "{@spell warding bond|PHB}"
+                  ],
+                  [
+                    "9th",
+                    "{@spell protection from energy|PHB}"
+                  ],
+                  [
+                    "13th",
+                    "{@spell death ward|PHB}"
+                  ],
+                  [
+                    "17th",
+                    "{@spell dispel evil and good|PHB}"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Curse Bringer",
+            "entries": [
+              "You can force your soul's burdens onto others. When you make an attack roll while under the effect of bane, if you hit the creature after rolling a 3 or 4 on the d4 from {@spell bane|PHB}, the target suffers the effect of {@spell bane|PHB} until the end of your next turn. This effect is extended to the end of your subsequent next turn if you hit them your Forbidden Artifact again while they are afflicted (regardless of the roll of the {@spell bane|PHB} die)",
+              "Additionally, when you suffer the effect of any curse of one of the upgrades granted by this class, as a reaction, you can force another creature within 30 feet to make a Charisma saving throw against your spell save DC or suffer the same effect. You can do this a number of times equal to your proficiency bonus, regaining all uses on a long rest.",
+              "When you select this path, you learn the following spells at the following levels. These spells do not count against your spells known, and are Inventor spells for you.",
+              {
+                "type": "table",
+                "colLabels": [
+                  "Inventor Level",
+                  "Spell"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3rd",
+                    "{@spell bane|PHB}"
+                  ],
+                  [
+                    "5th",
+                    "{@spell disorient|KibblesTasty:CC}"
+                  ],
+                  [
+                    "9th",
+                    "{@spell bestow curse|PHB}"
+                  ],
+                  [
+                    "13th",
+                    "{@spell phantasmal killer|PHB}"
+                  ],
+                  [
+                    "17th",
+                    "{@spell killing curse|KibblesTasty:CC}"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Curse Eater",
+            "entries": [
+              "You consume your Forbidden Artifact, destroying it and afflicting yourself with a terrible curse. You gain a melee natural weapon as the manifestation of this cursed power. On hit, this weapon deals {@dice 1d8} damage of your choice of bludgeoning, piercing, or slashing damage (selected when you gain this feature), and {@dice d4} necrotic damage. All effects that apply to a Forbidden Artifact apply to this natural weapon. You can apply Soul Investiture to this natural weapon.",
+              "Additionally, you can absorb any item you create with this specialization, innately gaining its effect and curse. At the start of your turn while you are not {@condition incapacitated|PHB} you gain temporary hit points equal to 1 + the number of cursed items you have consumed with this ability. If you are under the effect of bane, this becomes 1d4 + the number of cursed items you have consumed with this ability.",
+              "Additionally, when you gain temporary hit points from this feature, you can instead regain hit points equal to the temporary hit points you would have gained. You can regain hit points this way a number of times equal to your proficiency bonus, regaining all uses on a long rest.",
+              "When you select this path, you learn the following spells at the following levels. These spells do not count against your spells known, and are Inventor spells for you.",
+              {
+                "type": "inset",
+                "name": "Unnatural Natural Weapons",
+                "entries": [
+                  "The form of your natural weapon is largely whatever you want it to be. Slashing razor claws, chomping vampiric fangs, flailing tendrils, protruding spikes, integrated weapons, or anything you can imagine. Simply select the most appropriate damage type and pick a thematic element that suits your character."
+                ]
+              },
+              {
+                "type": "table",
+                "colLabels": [
+                  "Inventor Level",
+                  "Spell"
+                ],
+                "colStyles": [
+                  "col-6 text-center",
+                  "col-6 text-center"
+                ],
+                "rows": [
+                  [
+                    "3rd",
+                    "{@spell inflict wounds|PHB}"
+                  ],
+                  [
+                    "5th",
+                    "{@spell darkness|PHB}"
+                  ],
+                  [
+                    "9th",
+                    "{@spell mutate|KibblesTasty:CC}"
+                  ],
+                  [
+                    "13th",
+                    "{@spell ichorous blood|KibblesTasty:CC}"
+                  ],
+                  [
+                    "17th",
+                    "{@spell devouring darkness|KibblesTasty:CC}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Damned Affinity",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "Additionally at 3rd level, magical items granted by this subclass that require attunement do not count against your attunement total if that item is cursed."
+        ]
+      },
+      {
+        "name": "Cursesmith Upgrades",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "At 3rd level, you gain an upgrade of your choice. A list of the available options can be found on the {@filter Optional Features|optionalfeatures|Feature Type=IS:C} page. When you gain certain inventor levels, you gain additional upgrades of your choice."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 5,
+        "header": 1,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn."
+        ]
+      },
+      {
+        "name": "Unlimited Power",
+        "source": "KibbleInventor",
+        "className": "Inventor",
+        "classSource": "KibbleInventor",
+        "subclassShortName": "Cursesmith",
+        "subclassSource": "KibbleInventor",
+        "level": 14,
+        "header": 1,
+        "entries": [
+          "Starting at 14th level, when you use Soul Investiture, you can double the amount of bonus damage gained, but take 1 necrotic damage for each turn it has been active at the end of each of your turns while it is active. This damage bypasses immunity and can't be resisted in any way."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Inventor|KibbleInventor",
+    "fork": 1
+  }
+}

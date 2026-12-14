@@ -1,0 +1,247 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Steal Concentration|FftForbiddenTome",
+  "id": "Steal Concentration|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Steal Concentration"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Steal Concentration",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "special"
+      }
+    ],
+    "entries": [
+      "Choose one creature you can see within range that is concentrating on a spell of 5th level or lower. The creature must make a Charisma saving throw. On a failed save, it stops concentrating on that spell, but the spell doesn't end. You immediately begin concentrating on it instead.",
+      "While you maintain Concentration:",
+      {
+        "type": "list",
+        "items": [
+          "the spell continues for its remaining duration;",
+          "you make any choices the original caster could normally make while the spell is active;",
+          "you control any creatures, objects, areas, or movable effects the spell allows its caster to control;",
+          "the spell continues using the original caster's spell save DC and spell attack bonus."
+        ]
+      },
+      "You don't learn the stolen spell and can't cast it yourself. If your Concentration ends, the stolen spell ends normally."
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "The maximum level of spell you can steal increases by 1 for each slot level above 5th."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "b1c209a99e5a42da",
+        "name": "Steal Concentration",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one creature you can see within range that is concentrating on a spell of 5th level or lower. The creature must make a Charisma saving throw. On a failed save, it stops concentrating on that spell, but the spell doesn't end. You immediately begin concentrating on it instead.",
+          "While you maintain Concentration:",
+          {
+            "type": "list",
+            "items": [
+              "the spell continues for its remaining duration;",
+              "you make any choices the original caster could normally make while the spell is active;",
+              "you control any creatures, objects, areas, or movable effects the spell allows its caster to control;",
+              "the spell continues using the original caster's spell save DC and spell attack bonus."
+            ]
+          },
+          "You don't learn the stolen spell and can't cast it yourself. If your Concentration ends, the stolen spell ends normally.",
+          "[[/item activity=1ef956b51868e4f9]]{Charisma Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Attempt to take over a visible creature's Concentration on an eligible spell with a Charisma save. You control the stolen ongoing spell without learning how to cast it.",
+          "[[/item activity=1ef956b51868e4f9]]{Charisma Save}"
+        ]
+      },
+      {
+        "foundryId": "1ef956b51868e4f9",
+        "name": "Steal Concentration — Charisma Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one creature you can see within range that is concentrating on a spell of 5th level or lower. The creature must make a Charisma saving throw. On a failed save, it stops concentrating on that spell, but the spell doesn't end. You immediately begin concentrating on it instead.",
+          "While you maintain Concentration:",
+          {
+            "type": "list",
+            "items": [
+              "the spell continues for its remaining duration;",
+              "you make any choices the original caster could normally make while the spell is active;",
+              "you control any creatures, objects, areas, or movable effects the spell allows its caster to control;",
+              "the spell continues using the original caster's spell save DC and spell attack bonus."
+            ]
+          },
+          "You don't learn the stolen spell and can't cast it yourself. If your Concentration ends, the stolen spell ends normally."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range that is concentrating on a spell of 5th level or lower. The creature must make a Charisma saving throw. You don't learn the stolen spell and can't cast it yourself."
+        ]
+      },
+      {
+        "foundryId": "9f91847ff21a445a",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "The maximum level of spell you can steal increases by 1 for each slot level above 5th."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The maximum level of spell you can steal increases by 1 for each slot level above 5th."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Attempt to take over a visible creature's Concentration on an eligible spell with a Charisma save. You control the stolen ongoing spell without learning how to cast it."
+      }
+    },
+    "html": "Choose one creature you can see within range that is concentrating on a spell of 5th level or lower. The creature must make a Charisma saving throw. On a failed save, it stops concentrating on that spell, but the spell doesn't end. You immediately begin concentrating on it instead.\nWhile you maintain Concentration:\n<ul class=\"parser-list parser-list-default\"><li>the spell continues for its remaining duration;</li><li>you make any choices the original caster could normally make while the spell is active;</li><li>you control any creatures, objects, areas, or movable effects the spell allows its caster to control;</li><li>the spell continues using the original caster's spell save DC and spell attack bonus.</li></ul>\nYou don't learn the stolen spell and can't cast it yourself. If your Concentration ends, the stolen spell ends normally."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

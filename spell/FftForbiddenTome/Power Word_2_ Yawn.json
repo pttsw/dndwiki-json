@@ -1,0 +1,460 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Yawn|FftForbiddenTome",
+  "id": "Power Word: Yawn|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Yawn"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Yawn",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word makes exhaustion irresistible.}",
+      "{@i Thoughts grow sluggish, and eyelids grow heavy.}",
+      "{@i Soon, even those nearby cannot resist the urge.}",
+      "Choose one creature you can see within range. It must succeed on a Wisdom saving throw or become afflicted with Magical Yawning for the duration.",
+      "The effect is supernatural and doesn't require the creature to breathe, possess a mouth, or experience natural fatigue.",
+      {
+        "type": "entries",
+        "name": "Magical Yawning",
+        "entries": [
+          "An affected creature involuntarily yawns when the spell first affects it and at the start of each of its turns.",
+          "While affected:",
+          {
+            "type": "list",
+            "items": [
+              "Heavy Eyelids. Disadvantage on Wisdom (Perception) checks.",
+              "Sluggish Reactions. The creature cannot take Reactions.",
+              "Drowsy Movement. Its Speed is reduced by 10 feet.",
+              "Poor Focus. The first Attack Roll it makes on each of its turns has disadvantage."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Contagious Yawn",
+        "entries": [
+          "Whenever an affected creature yawns, you can force one other creature within 10 feet of it that can see or hear the yawn to make a Wisdom saving throw.",
+          "On a failure, that creature also becomes affected by Magical Yawning for the remaining duration.",
+          "Only one creature can become affected through Contagious Yawn per round, and a single casting can spread to no more than two additional creatures."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sudden Yawn",
+        "entries": [
+          "When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.",
+          "On a failed Wisdom save, the creature immediately yawns, and the triggering Attack Roll has disadvantage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Wake Up",
+        "entries": [
+          "An affected creature can repeat the Wisdom saving throw at the end of each of its turns during combat, ending the spell on itself on a success.",
+          "Outside combat, it can repeat the saving throw once every 10 minutes. It yawns once per minute while affected."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When cast using a spell slot above 2nd level, the initial number of targets and maximum additional creatures affected through Contagious Yawn each increase by one per spell slot level above 2.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Initial Targets",
+              "Additional Spread",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "2nd",
+                "1",
+                "2",
+                "10 minutes"
+              ],
+              [
+                "3rd",
+                "2",
+                "3",
+                "10 minutes"
+              ],
+              [
+                "4th",
+                "3",
+                "4",
+                "1 hour"
+              ],
+              [
+                "5th",
+                "4",
+                "5",
+                "1 hour"
+              ],
+              [
+                "6th",
+                "5",
+                "6",
+                "8 hours"
+              ],
+              [
+                "7th",
+                "6",
+                "7",
+                "8 hours"
+              ],
+              [
+                "8th",
+                "7",
+                "8",
+                "24 hours"
+              ],
+              [
+                "9th",
+                "8",
+                "9",
+                "24 hours"
+              ]
+            ]
+          },
+          "Each creature makes its own saving throws. When cast as a Reaction, the triggering creature must be among the initial targets."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "A failed Wisdom save causes yawning, slower movement, poor focus, and loss of Reactions. Yawns can spread to nearby creatures within the casting's limit. Repeat the save each turn in combat. Spell Slot | Initial Targets | Additional Spread | Duration; 2nd | 1 | 2 | 10 minutes; 3rd | 2 | 3 | 10 minutes; 4th | 3 | 4 | 1 hour; 5th | 4 | 5 | 1 hour; 6th | 5 | 6 | 8 hours; 7th | 6 | 7 | 8 hours; 8th | 7 | 8 | 24 hours; 9th | 8 | 9 | 24 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "916479807d8aa3ae",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "A failed Wisdom save causes yawning, slower movement, poor focus, and loss of Reactions. Yawns can spread to nearby creatures within the casting's limit. Repeat the save each turn in combat."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Wisdom save causes yawning, slower movement, poor focus, and loss of Reactions. Yawns can spread to nearby creatures within the casting's limit. Repeat the save each turn in combat."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "600+(3000)*min(1,max(0,@scaling.increase-1))+(25200)*min(1,max(0,@scaling.increase-3))+(57600)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "2ec79ecec7f91fd4",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "6a57345ff1dcc5aa",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.",
+          "A failed Wisdom save causes yawning, slower movement, poor focus, and loss of Reactions. Yawns can spread to nearby creatures within the casting's limit. Repeat the save each turn in combat."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "600+(3000)*min(1,max(0,@scaling.increase-1))+(25200)*min(1,max(0,@scaling.increase-3))+(57600)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "2ec79ecec7f91fd4",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "762f337bc2985ae5",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "An affected creature can repeat the Wisdom saving throw at the end of each of its turns during combat, ending the spell on itself on a success.",
+          "Outside combat, it can repeat the saving throw once every 10 minutes. It yawns once per minute while affected."
+        ],
+        "descriptionEntriesChat": [
+          "An affected creature can repeat the Wisdom saving throw at the end of each of its turns during combat, ending the spell on itself on a success.",
+          "Outside combat, it can repeat the saving throw once every 10 minutes. It yawns once per minute while affected."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "bcc406a8c6e79901",
+        "name": "Contagious Yawn",
+        "type": "save",
+        "descriptionEntries": [
+          "Whenever an affected creature yawns, you can force one other creature within 10 feet of it that can see or hear the yawn to make a Wisdom saving throw.",
+          "On a failure, that creature also becomes affected by Magical Yawning for the remaining duration.",
+          "Only one creature can become affected through Contagious Yawn per round, and a single casting can spread to no more than two additional creatures."
+        ],
+        "descriptionEntriesChat": [
+          "Whenever an affected creature yawns, you can force one other creature within 10 feet of it that can see or hear the yawn to make a Wisdom saving throw.",
+          "On a failure, that creature also becomes affected by Magical Yawning for the remaining duration.",
+          "Only one creature can become affected through Contagious Yawn per round, and a single casting can spread to no more than two additional creatures."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "2ec79ecec7f91fd4",
+        "name": "Magical Yawning",
+        "descriptionEntries": [
+          "A failed Wisdom save causes yawning, slower movement, poor focus, and loss of Reactions. Yawns can spread to nearby creatures within the casting's limit. Repeat the save each turn in combat."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 600,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word makes exhaustion irresistible.}\n{@i Thoughts grow sluggish, and eyelids grow heavy.}\n{@i Soon, even those nearby cannot resist the urge.}\nChoose one creature you can see within range. It must succeed on a Wisdom saving throw or become afflicted with Magical Yawning for the duration.\nThe effect is supernatural and doesn't require the creature to breathe, possess a mouth, or experience natural fatigue.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Magical Yawning</div><div class=\"parser-entries-content\">An affected creature involuntarily yawns when the spell first affects it and at the start of each of its turns.While affected:<ul class=\"parser-list parser-list-default\"><li>Heavy Eyelids. Disadvantage on Wisdom (Perception) checks.</li><li>Sluggish Reactions. The creature cannot take Reactions.</li><li>Drowsy Movement. Its Speed is reduced by 10 feet.</li><li>Poor Focus. The first Attack Roll it makes on each of its turns has disadvantage.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Contagious Yawn</div><div class=\"parser-entries-content\">Whenever an affected creature yawns, you can force one other creature within 10 feet of it that can see or hear the yawn to make a Wisdom saving throw.On a failure, that creature also becomes affected by Magical Yawning for the remaining duration.Only one creature can become affected through Contagious Yawn per round, and a single casting can spread to no more than two additional creatures.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sudden Yawn</div><div class=\"parser-entries-content\">When a creature you can see within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.On a failed Wisdom save, the creature immediately yawns, and the triggering Attack Roll has disadvantage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Wake Up</div><div class=\"parser-entries-content\">An affected creature can repeat the Wisdom saving throw at the end of each of its turns during combat, ending the spell on itself on a success.Outside combat, it can repeat the saving throw once every 10 minutes. It yawns once per minute while affected.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

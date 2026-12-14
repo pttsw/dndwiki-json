@@ -1,0 +1,424 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Create Undead (Alternate)|llspell",
+  "id": "Create Undead (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "N",
+  "displayName": {
+    "zh": "唤起死灵（变体）",
+    "en": "Create Undead (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 229
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Create Undead (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 229
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 10,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "the corpse of a creature slain within the last day, and blood from the spellcaster, both of which are consumed by the casting of this spell",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "This spell can only be cast at night. You spill your blood onto the corpse as part of a sinister ritual, reducing your maximum hit points by 2 and creating a {@creature Skeleton} or {@creature Zombie} under your control. Undead created by this spell use the rules below:",
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "Undead follow your commands without question. If not given a command, an Undead won't move and will only act to defend itself. In combat, any Undead you created share your initiative and act during your turn.",
+          "As a bonus action, you can mentally command any number of Undead you created with within 120 feet. You can issue an individual command to each, determining exactly how it will act, or setting a general course of action (\"defend this hall\"). So long as they remain under your control, your Undead will follow commands until completed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Spellcasting",
+        "entries": [
+          "If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Undead Bond",
+        "entries": [
+          "While an Undead is under your control, you cannot regain the maximum hit points you spent to create it. However, when you finish a long rest, you can release control over any Undead that you created to regain the maximum hit points you spent to create them. When freed, Undead become hostile to all living things, the spellcaster in particular."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "You can cast this spell with a spell slot of a higher level, and expend additional maximum hit points (Max. HP) to create more powerful Undead, as shown here:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Slot Level",
+              "Max. HP",
+              "Undead"
+            ],
+            "colStyles": [
+              "col-3-5 text-center",
+              "col-3-5 text-center",
+              "col-5 text-center"
+            ],
+            "rows": [
+              [
+                "5th",
+                3,
+                "{@creature Ghoul}"
+              ],
+              [
+                "6th",
+                6,
+                "{@creature Ghast}"
+              ],
+              [
+                "7th",
+                9,
+                "{@creature Mummy}, {@creature Wight}"
+              ],
+              [
+                "8th",
+                12,
+                "{@creature Flameskull}"
+              ],
+              [
+                "9th",
+                15,
+                "{@creature Revenant}, {@creature Vampire Spawn}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[Skeleton]"
+          },
+          {
+            "uuid": "@creature[Zombie]"
+          },
+          {
+            "uuid": "@creature[Ghoul]",
+            "level": {
+              "min": 5
+            }
+          },
+          {
+            "uuid": "@creature[Ghast]",
+            "level": {
+              "min": 6
+            }
+          },
+          {
+            "uuid": "@creature[Mummy]",
+            "level": {
+              "min": 7
+            }
+          },
+          {
+            "uuid": "@creature[Wight]",
+            "level": {
+              "min": 7
+            }
+          },
+          {
+            "uuid": "@creature[Flameskull]",
+            "level": {
+              "min": 8
+            }
+          },
+          {
+            "uuid": "@creature[Revenant]",
+            "level": {
+              "min": 9
+            }
+          },
+          {
+            "uuid": "@creature[Vampire Spawn]",
+            "level": {
+              "min": 9
+            }
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/death/undead-skeleton-rags-fire-green.webp",
+    "html": "This spell can only be cast at night. You spill your blood onto the corpse as part of a sinister ritual, reducing your maximum hit points by 2 and creating a {@creature Skeleton|MM} or {@creature Zombie|MM} under your control. Undead created by this spell use the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">Undead follow your commands without question. If not given a command, an Undead won't move and will only act to defend itself. In combat, any Undead you created share your initiative and act during your turn.As a bonus action, you can mentally command any number of Undead you created with within 120 feet. You can issue an individual command to each, determining exactly how it will act, or setting a general course of action (\"defend this hall\"). So long as they remain under your control, your Undead will follow commands until completed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spellcasting</div><div class=\"parser-entries-content\">If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Undead Bond</div><div class=\"parser-entries-content\">While an Undead is under your control, you cannot regain the maximum hit points you spent to create it. However, when you finish a long rest, you can release control over any Undead that you created to regain the maximum hit points you spent to create them. When freed, Undead become hostile to all living things, the spellcaster in particular.</div></div>"
+  },
+  "zh": {
+    "name": "唤起死灵（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 229
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Cleric",
+          "name": "牧师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 10,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一具在过去一天内被击杀的生物的尸体，以及施法者的血液，两者都会在施放此法术时被消耗",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "此法术仅能在夜晚施放。作为邪恶仪式的一部分，你将自己的鲜血洒在尸体上，使你的生命值上限减少 2 点，并创造一个受你控制的{@creature 骷髅}或{@creature 丧尸}。此法术创造的亡灵使用以下规则：",
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "亡灵会绝对服从你的命令。如果未收到命令，亡灵不会移动，只会进行自卫。在战斗中，你创造的任何亡灵与你共享先攻，并在你的回合内行动。",
+          "作为附赠动作，只要你创造的亡灵位于你 120 尺内，你就可以通过精神指令命令任意数量的亡灵。你可以向每个亡灵下达单独的命令，精确决定它将如何行动，或者设定一个通用的行动方针（\"守住这个大厅\"）。只要它们仍在你的控制之下，你的亡灵就会执行命令直到完成。"
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "type": "entries",
+        "name": "施法",
+        "entries": [
+          "如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。"
+        ]
+      },
+      {
+        "ENG_name": "Undead Bond",
+        "type": "entries",
+        "name": "亡灵联结",
+        "entries": [
+          "当亡灵处于你的控制之下时，你无法恢复为创造它而消耗的生命值上限。但是，当你完成一次长休时，你可以放弃对你所创造的任何亡灵的控制，以恢复为创造它们而消耗的生命值上限。被释放后，亡灵会对所有活物充满敌意，尤其是施法者。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "你可以使用更高法术位施放此法术，并额外消耗生命值上限来创造更强大的亡灵，如下所示：",
+          {
+            "type": "table",
+            "colLabels": [
+              "法术位环阶",
+              "生命值上限",
+              "亡灵"
+            ],
+            "colStyles": [
+              "col-3-5 text-center",
+              "col-3-5 text-center",
+              "col-5 text-center"
+            ],
+            "rows": [
+              [
+                "5 环",
+                3,
+                "{@creature 食尸鬼}"
+              ],
+              [
+                "6 环",
+                6,
+                "{@creature 妖鬼}"
+              ],
+              [
+                "7 环",
+                9,
+                "{@creature 木乃伊}, {@creature 尸妖}"
+              ],
+              [
+                "8 环",
+                12,
+                "{@creature 燃焰之颅}"
+              ],
+              [
+                "9 环",
+                15,
+                "{@creature 还魂鬼}, {@creature 初生吸血鬼}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[骷髅]"
+          },
+          {
+            "uuid": "@creature[丧尸]"
+          },
+          {
+            "uuid": "@creature[食尸鬼]",
+            "level": {
+              "min": 5
+            }
+          },
+          {
+            "uuid": "@creature[妖鬼]",
+            "level": {
+              "min": 6
+            }
+          },
+          {
+            "uuid": "@creature[木乃伊]",
+            "level": {
+              "min": 7
+            }
+          },
+          {
+            "uuid": "@creature[尸妖]",
+            "level": {
+              "min": 7
+            }
+          },
+          {
+            "uuid": "@creature[燃焰之颅]",
+            "level": {
+              "min": 8
+            }
+          },
+          {
+            "uuid": "@creature[还魂鬼]",
+            "level": {
+              "min": 9
+            }
+          },
+          {
+            "uuid": "@creature[初生吸血鬼]",
+            "level": {
+              "min": 9
+            }
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/death/undead-skeleton-rags-fire-green.webp",
+    "ENG_name": "Create Undead (Alternate)",
+    "html": "此法术仅能在夜晚施放。作为邪恶仪式的一部分，你将自己的鲜血洒在尸体上，使你的生命值上限减少 2 点，并创造一个受你控制的{@creature 骷髅|MM}或{@creature 丧尸|MM}。此法术创造的亡灵使用以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">亡灵会绝对服从你的命令。如果未收到命令，亡灵不会移动，只会进行自卫。在战斗中，你创造的任何亡灵与你共享先攻，并在你的回合内行动。作为附赠动作，只要你创造的亡灵位于你 120 尺内，你就可以通过精神指令命令任意数量的亡灵。你可以向每个亡灵下达单独的命令，精确决定它将如何行动，或者设定一个通用的行动方针（\"守住这个大厅\"）。只要它们仍在你的控制之下，你的亡灵就会执行命令直到完成。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">施法</div><div class=\"parser-entries-eng-name\">Spellcasting</div><div class=\"parser-entries-content\">如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">亡灵联结</div><div class=\"parser-entries-eng-name\">Undead Bond</div><div class=\"parser-entries-content\">当亡灵处于你的控制之下时，你无法恢复为创造它而消耗的生命值上限。但是，当你完成一次长休时，你可以放弃对你所创造的任何亡灵的控制，以恢复为创造它们而消耗的生命值上限。被释放后，亡灵会对所有活物充满敌意，尤其是施法者。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

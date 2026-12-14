@@ -1,0 +1,572 @@
+{
+  "dataType": "class",
+  "uid": "class_Order of Travelers|LLMC:E",
+  "id": "Order of Travelers|LLMC:E",
+  "Rules2024": false,
+  "foundryImg": "icons/magic/time/clock-analog-gray.webp",
+  "displayName": {
+    "zh": "旅者结社",
+    "en": "Order of Travelers"
+  },
+  "mainSource": {
+    "source": "LLMC:E",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "LLMC:E",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "旅者结社",
+    "shortName": "旅者",
+    "className": "魔战士",
+    "additionalSpells": [
+      {
+        "known": {
+          "3": [
+            "脚底抹油|PHB",
+            "羽落术|PHB"
+          ],
+          "5": [
+            "定身类人|PHB",
+            "朦胧术|PHB"
+          ],
+          "9": [
+            "加速术|PHB",
+            "缓慢术|PHB"
+          ],
+          "13": [
+            "放逐术|PHB",
+            "任意门|PHB"
+          ],
+          "17": [
+            "定身怪物|PHB",
+            "篡改记忆|PHB"
+          ]
+        },
+        "innate": {
+          "20": {
+            "daily": {
+              "1": [
+                "时间停止"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "subclassSpells": [
+      "脚底抹油",
+      "羽落术",
+      "定身类人",
+      "朦胧术",
+      "加速术",
+      "缓慢术",
+      "放逐术",
+      "任意门",
+      "定身怪物",
+      "篡改记忆"
+    ],
+    "subclassFeatures": [
+      {
+        "ENG_name": "Order of Travelers",
+        "name": "旅者结社",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "许多人心目中被禁止的第九学派的修习者——旅者结社的魔战士以时序魔法（即掌控时间的魔法）强化自己的技艺。随着对这些秘密魔法理解的加深，旅者逐渐脱离了自己在时间中的位置，转而成为守护时间之流的奇异漫游者。",
+          "传说中，有一些对时间魔法运用得出神入化的旅者，能召出未来的自己协助战斗，并提供来自未来的隐晦知识。你的旅者魔战士又将如何守护时间之流？",
+          {
+            "ENG_name": "Chronomancy: The Magic of Time",
+            "type": "inset",
+            "name": "时序魔法：掌控时间之法",
+            "entries": [
+              "将时间旅行引入任何故事——尤其是结局由掷骰决定的游戏——都可能带来风险。在扮演旅者魔战士之前，请与你的 DM 讨论这些特性的影响，尤其是 DM 将如何运作{@subclassFeature 召唤自我|魔战士|LLMC|旅者|LLMC:E|15}。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Traveler Spells",
+        "name": "旅者法术",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "你在下表所注的魔战士等级习得特定法术。这些法术不计入你的已知法术总数，且不能在获得等级时替换：",
+          {
+            "type": "table",
+            "colLabels": [
+              "魔战士等级",
+              "法术"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10 text- "
+            ],
+            "rows": [
+              [
+                "3 级",
+                "{@spell 脚底抹油|PHB}, {@spell 羽落术|PHB}"
+              ],
+              [
+                "5 级",
+                "{@spell 定身类人|PHB}, {@spell 朦胧术|PHB}"
+              ],
+              [
+                "9 级",
+                "{@spell 加速术|PHB}, {@spell 缓慢术|PHB}"
+              ],
+              [
+                "13 级",
+                "{@spell 放逐术|PHB}, {@spell 任意门|PHB}"
+              ],
+              [
+                "17 级",
+                "{@spell 定身怪物|PHB}, {@spell 篡改记忆|PHB}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/time/clock-stopwatch-white-blue.webp"
+      },
+      {
+        "ENG_name": "Temporal Shift",
+        "name": "时序偏移",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "你可以短暂地拨动时间，挽回小小的失误或差错。当你的攻击掷骰未命中，或属性检定、豁免检定失败时，你可以用你的反应重掷你的 d20。若你如此做，则必须使用新的掷骰结果。",
+          "你可以使用此反应的次数等于你的智力调整值（最低一次），并在完成一次长休后恢复所有使用次数。若没有剩余次数，你可以消耗一个法术位来再次使用此反应。"
+        ],
+        "foundrySystem": {
+          "uses.max": "max(1, @abilities.int.mod)"
+        },
+        "foundryImg": "icons/magic/time/arrows-circling-pink.webp"
+      },
+      {
+        "ENG_name": "Visions of the Past",
+        "name": "过去之视",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "choose": {
+              "from": [
+                "history",
+                "investigation"
+              ]
+            }
+          }
+        ],
+        "entries": [
+          "你学会了在当下看见过往事件的回响。你获得历史或调查其中之一的熟练项。",
+          "此外，若你在检定对象事件的发生地点进行历史或调查检定，则即使你原本不熟练也视为熟练。若你已熟练，则改为将双倍熟练加值加到你的属性检定结果上。"
+        ],
+        "foundryImg": "icons/magic/time/day-night-sun-moon.webp"
+      },
+      {
+        "ENG_name": "Adrift in Time",
+        "name": "时流漂泊",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "你已脱离了时间的流逝。你的年龄无法被法术或魔法改变，且每经过 10 年，你的肉身只衰老 1 岁。"
+        ],
+        "foundryImg": "icons/magic/time/hourglass-brown-orange.webp"
+      },
+      {
+        "ENG_name": "Greater Shift",
+        "name": "高等偏移",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "你对时序魔法的掌握使你能为周遭之人拨动时间。当 30 尺内一个你可见的生物攻击掷骰未命中，或属性检定、豁免检定失败时，你可以使用你的时序偏移反应。"
+        ],
+        "foundryImg": "icons/magic/time/arrows-circling-green.webp"
+      },
+      {
+        "ENG_name": "Conjure Self",
+        "name": "召唤自我",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "你可以用一个动作消耗一个 3 环或更高的法术位，召唤一个来自未来的自己来协助你。它在你身边期间遵循以下规则：",
+          {
+            "ENG_name": "Statistics",
+            "type": "entries",
+            "name": "数据",
+            "entries": [
+              "你的未来自我拥有与你相同的数据，包括属性值以及来自你的职业、种族或其他来源的特性。但你们共享你的法术位池。"
+            ]
+          },
+          {
+            "ENG_name": "Combat",
+            "type": "entries",
+            "name": "战斗",
+            "entries": [
+              "在战斗中，你的未来自我共享你的先攻，并在你的回合行动。不过，它独立于你行动，并将竭尽所能协助你。"
+            ]
+          },
+          {
+            "ENG_name": "Knowledge",
+            "type": "entries",
+            "name": "知识",
+            "entries": [
+              "你可以向你的未来自我提出一个关于未来的问题。它会依照通神术的准则作答。但其知识仅限于你在未来可能知晓之事，由 DM 裁定。"
+            ]
+          },
+          {
+            "ENG_name": "Duration",
+            "type": "entries",
+            "name": "持续时间",
+            "entries": [
+              "1 小时后，或当其生命值降至 0 时，你的未来自我返回属于它自己的时间。",
+              "你的当前时间中同时只能存在一个版本的你的未来自我。召唤第二个未来自我会使其他版本立即返回其所属时间。"
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/energy-stream-link-teal.webp"
+      },
+      {
+        "ENG_name": "Untethered Traveler",
+        "name": "无羁旅者",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "魔战士",
+        "classSource": "LLMC",
+        "subclassShortName": "旅者",
+        "subclassSource": "LLMC:E",
+        "level": 20,
+        "header": 2,
+        "entries": [
+          "你已掌握时序魔法的战斗应用。在每次长休之间一次，你可以施展{@spell 时间停止|PHB}而无须消耗法术位。若你的未来自我在射程内，它可以与你一同在法术效果期间行动。",
+          "当此特性没有剩余使用次数时，你可以消耗一个 5 环法术位来再次以此方式施展{@spell 时间停止|PHB}。"
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": null,
+            "type": null
+          },
+          "uses": {
+            "value": null,
+            "max": null,
+            "per": null
+          }
+        },
+        "foundryImg": "icons/magic/time/hourglass-yellow-green.webp"
+      }
+    ],
+    "ENG_name": "Order of Travelers"
+  },
+  "en": {
+    "name": "Order of Travelers",
+    "shortName": "Traveler",
+    "className": "Magus",
+    "additionalSpells": [
+      {
+        "known": {
+          "3": [
+            "expeditious retreat|PHB",
+            "feather fall|PHB"
+          ],
+          "5": [
+            "hold person|PHB",
+            "blur|PHB"
+          ],
+          "9": [
+            "haste|PHB",
+            "slow|PHB"
+          ],
+          "13": [
+            "banishment|PHB",
+            "dimension door|PHB"
+          ],
+          "17": [
+            "hold monster|PHB",
+            "modify memory|PHB"
+          ]
+        },
+        "innate": {
+          "20": {
+            "daily": {
+              "1": [
+                "time stop"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "subclassSpells": [
+      "expeditious retreat",
+      "feather fall",
+      "hold person",
+      "blur",
+      "haste",
+      "slow",
+      "banishment",
+      "dimension door",
+      "hold monster",
+      "modify memory"
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Order of Travelers",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "Practitioners of what many consider a forbidden ninth school of magic, Magi of the Order of Travelers augment their skills with Chronomancy magic, the magic of time. As they grow in their understanding of these secret magic, Travelers become increasingly detached from their place in time, and turning to become strange wanderers who safeguard the flow of time.",
+          "Legends speak of Travelers so skillful in their use of time magic who can conjure future versions of themselves to aid in combat and offer cryptic knowledge from the future. How will your Traveler Magus safeguard the flow of time?",
+          {
+            "type": "inset",
+            "name": "Chronomancy: The Magic of Time",
+            "entries": [
+              "Introducing time travel to any story, especially one in a game where outcomes are determined by dice rolls, can be risky. Before playing a Traveler Magus, talk with your DM about the implications of these features, especially how they will run {@subclassFeature Conjure Self|Magus|LLMC|Traveler|LLMC:E|15}."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Traveler Spells",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "You learn certain spells at the Magus levels noted in the table below. These spells do not count against your total number of Spells Known and cannot be switched upon gaining a level:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Magus Level",
+              "Spells"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10 text- "
+            ],
+            "rows": [
+              [
+                "3rd",
+                "{@spell expeditious retreat|PHB}, {@spell feather fall|PHB}"
+              ],
+              [
+                "5th",
+                "{@spell hold person|PHB}, {@spell blur|PHB}"
+              ],
+              [
+                "9th",
+                "{@spell haste|PHB}, {@spell slow|PHB}"
+              ],
+              [
+                "13th",
+                "{@spell banishment|PHB}, {@spell dimension door|PHB}"
+              ],
+              [
+                "17th",
+                "{@spell hold monster|PHB}, {@spell modify memory|PHB}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/time/clock-stopwatch-white-blue.webp"
+      },
+      {
+        "name": "Temporal Shift",
+        "source": "LLMC:E",
+        "page": 8,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "entries": [
+          "You can briefly shift time to undo small mistakes or misteps. When you miss with an attack roll, or fail an ability check or saving throw, you can use your reaction to reroll your d20. If you do so, you must use the new result of your roll.",
+          "You can use this reaction a number of times equal to your Intelligence modifier (minimum of once), and you regain all uses when you finish a long rest. If you have no uses left, you can expend a spell slot to use this reaction again."
+        ],
+        "foundrySystem": {
+          "uses.max": "max(1, @abilities.int.mod)"
+        },
+        "foundryImg": "icons/magic/time/arrows-circling-pink.webp"
+      },
+      {
+        "name": "Visions of the Past",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "choose": {
+              "from": [
+                "history",
+                "investigation"
+              ]
+            }
+          }
+        ],
+        "entries": [
+          "You have learned to see echoes of past events in the present. You gain proficiency in either History or Investigation.",
+          "Moreover, if you make a History or Investigation check in the location where the subject of your check took place, you are considered proficient if you were not already. If you are proficient, you instead add double your Proficiency Bonus to the result of your ability check."
+        ],
+        "foundryImg": "icons/magic/time/day-night-sun-moon.webp"
+      },
+      {
+        "name": "Adrift in Time",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "You have become detached from the passage of time. Your age can't be changed by spells or magic, and for every 10 years that pass, your physical body only ages 1 year."
+        ],
+        "foundryImg": "icons/magic/time/hourglass-brown-orange.webp"
+      },
+      {
+        "name": "Greater Shift",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "Your mastery of Chronomancy allows you to manipulate time for those near you. You can use your Temporal Shift reaction when a creature you can see within 30 feet misses an attack roll, or fails an ability check or saving throw."
+        ],
+        "foundryImg": "icons/magic/time/arrows-circling-green.webp"
+      },
+      {
+        "name": "Conjure Self",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          " As an action, you can spend a spell slot of 3rd-level or higher to conjure a version of yourself from the future to aid you. It uses the following rules while it remains with you:",
+          {
+            "type": "entries",
+            "name": "Statistics",
+            "entries": [
+              "Your Future Self has the same statistics as you, including ability scores and features from your class, race, or other sources. However, they share your pool of spell slots."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Combat",
+            "entries": [
+              "In Combat, your Future Self shares your initiative and acts during your turn. However, they act independently of you, and will aid you to the best of their abilities."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Knowledge",
+            "entries": [
+              "You can ask your Future Self a single question concerning the future. They will answer using the guidelines in the commune spell. However, their knowledge is limited to things you may know in the future, determined by the DM."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Duration",
+            "entries": [
+              "After 1 hour, or when they are reduced to 0 hit points, your Future Self returns to their own time.",
+              "There can only ever be one version of your Future Self in your current time at once. Conjuring a second Future Self causes any others to instantly return to their time."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/energy-stream-link-teal.webp"
+      },
+      {
+        "name": "Untethered Traveler",
+        "source": "LLMC:E",
+        "page": 9,
+        "className": "Magus",
+        "classSource": "LLMC",
+        "subclassShortName": "Traveler",
+        "subclassSource": "LLMC:E",
+        "level": 20,
+        "header": 2,
+        "entries": [
+          "You have mastered the combat applications of Chronomancy magic. Once in between every long rest, you can cast the {@spell time stop|PHB} spell without expending a spell slot. If your Future Self is within range, they can act during the spell with you.",
+          "When you have no uses of this feature left, you can expend a 5th-level spell slot to cast {@spell time stop|PHB} in this way again."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": null,
+            "type": null
+          },
+          "uses": {
+            "value": null,
+            "max": null,
+            "per": null
+          }
+        },
+        "foundryImg": "icons/magic/time/hourglass-yellow-green.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Magus|LLMC",
+    "fork": 1
+  }
+}

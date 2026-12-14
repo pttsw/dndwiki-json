@@ -1,0 +1,219 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Spiritual Sundering|llspell",
+  "id": "Spiritual Sundering|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "E",
+  "displayName": {
+    "zh": "灵魂裂解",
+    "en": "Spiritual Sundering"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Spiritual Sundering",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "Creatures in a 20-foot-radius sphere centered on a point of your choice within range have their soul rent, and must make a Charisma saving throw. On a failure, they take {@damage 8d6} necrotic damage, and for the next minute, they have a muddied sense of self and subtract {@dice 1d6} from any Intelligence, Wisdom, or Charisma saving throw they make. On a success, they take half damage and suffer no saving throw penalty.",
+      "Targets can make a Charisma saving throw at the end of each of their turns, ending the effect on a successful save."
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": "cha",
+        "damage.parts": [
+          {
+            "number": 8,
+            "denomination": 6,
+            "types": [
+              "necrotic"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Roll",
+        "type": "utility",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When an affected creature makes an Intelligence, Wisdom, or Charisma saving throw"
+        },
+        "consumption.spellSlot": false,
+        "target.override": true,
+        "roll": {
+          "name": "Saving Throw Penalty",
+          "formula": "1d6"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.type": "creature"
+    },
+    "foundryImg": "icons/magic/death/skull-flames-white-blue.webp",
+    "html": "Creatures in a 20-foot-radius sphere centered on a point of your choice within range have their soul rent, and must make a Charisma saving throw. On a failure, they take {@damage 8d6} necrotic damage, and for the next minute, they have a muddied sense of self and subtract {@dice 1d6} from any Intelligence, Wisdom, or Charisma saving throw they make. On a success, they take half damage and suffer no saving throw penalty.\nTargets can make a Charisma saving throw at the end of each of their turns, ending the effect on a successful save."
+  },
+  "zh": {
+    "name": "灵魂裂解",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Cleric",
+          "name": "牧师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "以射程内你选择的一点为中心，20 尺半径球状区域内的生物灵魂被撕裂，必须进行一次魅力豁免检定：失败者受到{@damage 8d6} 点暗蚀伤害，且在接下来的 1 分钟内，其自我意识变得混沌，进行的任何智力、感知或魅力豁免检定都要减去{@dice 1d6}；成功者只受一半伤害，且不承受豁免减值。",
+      "目标可以在其每回合结束时进行一次魅力豁免检定，豁免成功则此效应结束。"
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": "cha",
+        "damage.parts": [
+          {
+            "number": 8,
+            "denomination": 6,
+            "types": [
+              "necrotic"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Roll",
+        "name": "掷骰",
+        "type": "utility",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当受影响的生物进行智力、感知或魅力豁免检定时"
+        },
+        "consumption.spellSlot": false,
+        "target.override": true,
+        "roll": {
+          "ENG_name": "Saving Throw Penalty",
+          "name": "豁免检定减值",
+          "formula": "1d6"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.type": "creature"
+    },
+    "foundryImg": "icons/magic/death/skull-flames-white-blue.webp",
+    "ENG_name": "Spiritual Sundering",
+    "html": "以射程内你选择的一点为中心，20 尺半径球状区域内的生物灵魂被撕裂，必须进行一次魅力豁免检定：失败者受到{@damage 8d6} 点暗蚀伤害，且在接下来的 1 分钟内，其自我意识变得混沌，进行的任何智力、感知或魅力豁免检定都要减去{@dice 1d6}；成功者只受一半伤害，且不承受豁免减值。\n目标可以在其每回合结束时进行一次魅力豁免检定，豁免成功则此效应结束。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

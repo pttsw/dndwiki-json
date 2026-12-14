@@ -1,0 +1,1843 @@
+{
+  "dataType": "class",
+  "uid": "class_Sorcerer|GCC",
+  "id": "Sorcerer|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 6
+  },
+  "proficiency": [
+    "con",
+    "cha"
+  ],
+  "displayName": {
+    "zh": "术士",
+    "en": "Sorcerer"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "术士",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "deception",
+              "insight",
+              "intimidation",
+              "persuasion",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "{@item 匕首|phb|匕首}",
+        "{@item 飞镖|phb|飞镖}",
+        "{@item 投石索|phb|投石索}",
+        "{@item 长棍|phb|长棍}",
+        "{@item 轻弩|phb|轻弩}"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）一把{@item 轻弩|phb}和{@item 弩矢(20)|phb|20支弩箭}，或（b）一件{@filter 简易武器|items|source=phb|category=基础|type=简易武器}",
+        "（a）一个{@item 地城套组|phb}，或（b）一个{@item 探索套组|phb}。",
+        "两把{@item 匕首|phb|匕首}。"
+      ],
+      "goldAlternative": "{@dice 3d4×10|3d4 × 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            "轻弩|phb",
+            "弩矢(20)|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "a": [
+            "地城套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        },
+        {
+          "_": [
+            {
+              "item": "匕首|phb",
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "cha": 13
+      },
+      "entries": [
+        "{@b 超魔法：}在你成为 3 级术士之前，你无法使用任何已掌握的超魔法选项。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "术法点数",
+          "{@filter 已知戏法|spells|level=0|class=魔契师}",
+          "{@filter 已知法术|spells|class=魔契师}",
+          "最高法术环阶",
+          "{@filter 已知超魔法|optionalfeatures|source=gcc|feature type=mm}"
+        ],
+        "rows": [
+          [
+            4,
+            4,
+            2,
+            "1 环",
+            2
+          ],
+          [
+            8,
+            4,
+            3,
+            "1 环",
+            2
+          ],
+          [
+            17,
+            4,
+            4,
+            "2 环",
+            3
+          ],
+          [
+            21,
+            5,
+            5,
+            "2 环",
+            3
+          ],
+          [
+            32,
+            5,
+            6,
+            "3 环",
+            3
+          ],
+          [
+            38,
+            5,
+            7,
+            "3 环",
+            4
+          ],
+          [
+            45,
+            5,
+            8,
+            "4 环",
+            4
+          ],
+          [
+            52,
+            5,
+            9,
+            "4 环",
+            4
+          ],
+          [
+            66,
+            5,
+            10,
+            "5 环",
+            4
+          ],
+          [
+            74,
+            6,
+            11,
+            "5 环",
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Sorcery",
+        "name": "术法",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你通过引导体内燃烧的狂野术法之力，获得了施展术士法术的能力。",
+          {
+            "ENG_name": "Cantrips",
+            "name": "戏法",
+            "entries": [
+              "在 1 级时，你从术士法术列表中知晓四个自选戏法。你在更高等级会学到更多自选戏法，如\"术士职业特性\"表中{@i 已知戏法}一列所示。",
+              {
+                "ENG_name": "Replacing Known Cantrips:",
+                "name": "替换已知戏法：",
+                "entries": [
+                  "当你获得一个术士等级时，你可以选择一个你知晓的术士戏法，并用术士法术列表中的另一个戏法替换它。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Sorcery Points",
+            "name": "术法点数",
+            "entries": [
+              "你拥有一个术法点数池，其数量如\"术士职业特性\"表中{@i 术法点数}一列所示。要施展一个 1 环或更高环阶的术士法术，你必须消耗下方\"{@i 术法施法}\"表中所示数量的术法点数。",
+              "当你完成一次长休时，你恢复所有已耗用的术法点数。",
+              {
+                "ENG_name": "Socrerous Spellcasting",
+                "type": "inset",
+                "name": "术法施法",
+                "entries": [
+                  {
+                    "type": "table",
+                    "colLabels": [
+                      "法术环阶",
+                      "术法点数"
+                    ],
+                    "colStyles": [
+                      "col-2 text-center",
+                      "col-10"
+                    ],
+                    "rows": [
+                      [
+                        "1 环",
+                        "2"
+                      ],
+                      [
+                        "2 环",
+                        "3"
+                      ],
+                      [
+                        "3 环",
+                        "5"
+                      ],
+                      [
+                        "4 环",
+                        "6"
+                      ],
+                      [
+                        "5 环",
+                        "7"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spells Known of 1st-level and Higher",
+            "name": "1 环及更高环阶的已知法术",
+            "entries": [
+              "在 1 级时，你从术士法术列表中知晓两个自选的 1 环法术。你在更高等级会学到更多自选法术，如\"术士职业特性\"表中{@i 已知法术}一列所示。你学到的任何法术都必须不高于你的{@i 最高法术环阶}。",
+              {
+                "ENG_name": "Replacing Known Spells:",
+                "name": "替换已知法术：",
+                "entries": [
+                  "当你获得一个术士等级时，你可以选择一个你知晓的术士法术，并用术士法术列表中的另一个法术替换它。新法术的环阶可以是不高于你{@i 最高法术环阶}的任意环阶。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Upcasting Spells:",
+                "name": "升环施法：",
+                "entries": [
+                  "以更高环阶施展术士法术时，你不能超过你的{@i 最高法术环阶}——即使你的术法点数充足也一样。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Ability",
+            "name": "施法属性",
+            "entries": [
+              "魅力是你术士法术的施法属性。你施展术士法术时，使用你的魅力来决定其豁免 DC 或攻击调整值。",
+              {
+                "ENG_name": "Spellcasting Ability",
+                "type": "inset",
+                "name": "施法属性",
+                "entries": [
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityDc",
+                    "name": "法术",
+                    "attributes": [
+                      "cha"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityAttackMod",
+                    "name": "法术",
+                    "attributes": [
+                      "cha"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Focus",
+            "name": "法器",
+            "entries": [
+              "你施展术法不需要奥术法器——你自己就是你术士法术的施法法器。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Sorcerous Versatility",
+            "name": "术法变通",
+            "entries": [
+              "当你完成一次长休时，你可以用术士法术列表中的另一个法术，替换一个你知晓的术士法术（包括戏法）。新法术必须与你替换的法术环阶相同。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Metamagic",
+        "name": "超魔法",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "魔法规则任你摆弄——你扭转、塑造法术，使之成为你专属的术法造物。",
+          "你掌握两项自选的{@filter 超魔法|optionalfeatures|Source=GCC|Feature Type=MM}。当你施展法术时，你可以声明要对其应用哪些超魔法（如有的话）——除非另有说明，你对正在施展的法术只能应用一项超魔法。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Mastering New Metamagics:",
+                "name": "掌握新的超魔法：",
+                "entries": [
+                  "随着术士等级提升，你会掌握更多超魔法，如\"术士职业特性\"表中{@i 已知超魔法}一列所示。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Replacing a Mastered Metamagic:",
+                "name": "替换已掌握的超魔法：",
+                "entries": [
+                  "每当你获得一个术士等级，你可以将你已掌握的超魔法中的任意数量（或全部）替换为不同的选择。",
+                  "此外，你可以使用{@i 术法变通}职业特性来更改一项已掌握的超魔法，而非更改一项已知法术。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Sorcerous Origin",
+        "name": "术法起源",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "不同的术士对其天赋魔法力量有着不同的起源。有些人生来便有奥术力量在体内奔涌，自出生起就被打上狂野术法之源的烙印。另一些人则通过一场骤然改变命运的事件获得术法，被迫背负起强大的力量——以及重大的责任。",
+          "无论你有着怎样的经历，本章为你提供了多种起源以供选择。界定你的术法血脉，驾驭你的奥术魔法。",
+          "选择一个术法起源。你在 1 级、3 级、6 级和 10 级时从你的术法起源处获得特性。",
+          {
+            "ENG_name": "Origin Spells",
+            "name": "起源法术",
+            "entries": [
+              "你的术法起源赋予你一份独特的法术列表——它的{@i 起源}法术。在 1 级、3 级、5 级、7 级和 9 级时，你可以从对应环阶中选择一个法术，并将其作为{@i 额外}法术加入你的已知术士法术列表。",
+              "如果你拥有一个通常不在术士法术列表上的起源法术，该法术对你而言仍视为术士法术。",
+              {
+                "ENG_name": "Permanent Choice:",
+                "name": "永久选择：",
+                "entries": [
+                  "一旦你选定了起源法术，该选择即为永久——你之后无法使用{@i 术法变通}来更改它。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Origin Metamagics",
+            "name": "起源超魔法",
+            "entries": [
+              "你从你的术法起源处获得四项独特的{@filter 超魔法|optionalfeatures|Source=GCC|Feature Type=MM}。将这些加入你的超魔法选项列表。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "术法起源|术士|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Sorcerous Recovery",
+        "name": "术法恢复",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "你的术法之躯以魔法为食，将世间的原初能量化为强大的术法。",
+          "当你受到另一个生物或物体所施展法术的伤害时，你可以消耗你的反应，恢复数量等于该伤害你的法术环阶的已耗用术法点数。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Greater Sorcerous Recovery:",
+                "name": "高等术法恢复：",
+                "entries": [
+                  "从 5 级起，你可以使用此特性两次。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Sorcerous Recovery:",
+                "name": "超级术法恢复：",
+                "entries": [
+                  "从 9 级起，你可以使用此特性三次。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Sorcerous Origin Feature",
+        "name": "术法起源特性",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的术法起源处获得一个特性。"
+        ],
+        "classFeature": "术法起源特性|术士|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Sorcerous Origin Feature",
+        "name": "术法起源特性",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你从你的术法起源处获得一个特性。"
+        ],
+        "classFeature": "术法起源特性|术士|GCC|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Greater Ability Score Improvement",
+        "name": "高等属性值提升",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Metamorphosis",
+        "name": "蜕变",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "你将术法注入自己的肉身，暂时把自己变身为术法的化身。",
+          "你获得由你的术法起源决定的两种{@i 蜕变形态}。你可以消耗一个动作施展{@i 蜕变}并变身为其中一种形态——每次施展该法术时你都可以选择要使用的形态。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Innate Power:",
+                "name": "天赋之力：",
+                "entries": [
+                  "作为术士，你可以施展蜕变而不消耗任何术法点数。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Interrupts:",
+                "name": "可被打断：",
+                "entries": [
+                  "蜕变是一个法术，可以被常规手段打断（例如{@spell 法术反制}）。在这些情况下，蜕变视为一个 6 环法术。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Metamorphosis",
+            "type": "inset",
+            "name": "蜕变",
+            "entries": [
+              {
+                "type": "list",
+                "style": "list-no-bullets",
+                "items": [
+                  "{@b 施法时间：}1 个动作",
+                  "{@b 射程：}自身",
+                  "{@b 成分：}言语、姿势",
+                  "{@b 持续时间：}至多 1 分钟"
+                ]
+              },
+              "你将自己的肉身转化为狂野的术法之力。选择一个你的术法起源所允许的蜕变形态——在该法术结束前，你获得该形态的所有特性。",
+              "你的蜕变持续到以下任一情况为止：（a）1 分钟过去；（b）你以附赠动作结束它；（c）你陷入昏迷；或（d）你被其他效应变为另一种形态。"
+            ]
+          },
+          {
+            "ENG_name": "Acid",
+            "name": "酸蚀",
+            "entries": [
+              "你的血肉化作凝胶状的腐蚀软泥。",
+              {
+                "ENG_name": "Corrosive Blood:",
+                "name": "腐蚀之血：",
+                "entries": [
+                  "你免疫酸蚀伤害，并且对挥砍伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Amorphous:",
+                "name": "无定形：",
+                "entries": [
+                  "你可以穿过窄至 1 寸宽的空间而无需挤过（不过你携带的物品可能放不进去）。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Acid Rain:",
+                "name": "酸雨：",
+                "entries": [
+                  "你可以消耗一个动作，以你自身为中心创造一片 10 尺半径的酸雨球状区域。该区域内的每个生物（你除外）必须进行一次体质豁免。豁免失败的生物受到{@damage 4d8}酸蚀伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Bludgeoning",
+            "name": "钝击",
+            "entries": [
+              "强劲不息的狂风环绕着你。",
+              {
+                "ENG_name": "Wind Shield:",
+                "name": "风之护盾：",
+                "entries": [
+                  "你对来自非魔法攻击的钝击、穿刺和挥砍伤害具有抗性。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Moon Step:",
+                "name": "月步：",
+                "entries": [
+                  "你获得等于你移动速度的飞行速度。如果该法术结束时你仍在飞行，你将坠落，除非你能设法避免。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Gust:",
+                "name": "狂风：",
+                "entries": [
+                  "你可以消耗一个动作，以你自身为中心创造一处 10 尺半径的旋风球状区域。该区域内的每个生物（你除外）必须进行一次体质豁免。豁免失败的生物受到{@damage 2d10}钝击伤害，豁免成功则伤害减半。如果大型或更小的生物豁免失败，该生物被推离球心至多 10 尺。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Cold",
+            "name": "寒冷",
+            "entries": [
+              "你的身体覆盖着闪亮的冰晶。",
+              {
+                "ENG_name": "Cold-blooded:",
+                "name": "冷血：",
+                "entries": [
+                  "你免疫寒冷伤害，并且对火焰伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "White Walker:",
+                "name": "白行者：",
+                "entries": [
+                  "你可以在水面上行走，如同走在实地一般。此外，你可以穿越由冰雪形成的困难地形而不消耗额外移动力。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Ice Age:",
+                "name": "冰河世纪：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向创造一片从你延伸而出的 15 尺锥形冰雪。范围内的每个生物必须进行一次体质豁免。豁免失败的生物受到{@damage 4d6}寒冷伤害，豁免成功则伤害减半。豁免失败的生物速度减半，直到你的下回合开始。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Fire",
+            "name": "火焰",
+            "entries": [
+              "灼热力量的炽红脉络遍布你的全身。",
+              {
+                "ENG_name": "Hot-blooded:",
+                "name": "热血：",
+                "entries": [
+                  "你免疫火焰伤害，并且对寒冷伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Living Torch:",
+                "name": "活体火炬：",
+                "entries": [
+                  "你发出 30 尺半径的明亮光照，以及再延伸 30 尺的微光光照。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Scorched Partizan:",
+                "name": "灼热长矛：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向创造一条从你延伸而出、长 15 尺宽 5 尺的火焰线。线内的每个生物必须进行一次敏捷豁免。豁免失败的生物受到{@damage 4d8}火焰伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Force",
+            "name": "力场",
+            "entries": [
+              "你的身体闪烁着跃动的奥术力场。",
+              {
+                "ENG_name": "Arcane Flesh:",
+                "name": "奥术血肉：",
+                "entries": [
+                  "你免疫力场伤害，并且对心灵伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Unstoppable:",
+                "name": "势不可挡：",
+                "entries": [
+                  "你可以穿过并驻留于敌对生物的空间。如果你在敌对生物的空间中结束你的回合，该生物被推至最近的未被占据空间（该生物可选择哪个空间）。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Force Push:",
+                "name": "力场推击：",
+                "entries": [
+                  "你可以消耗一个动作，以你自身为中心创造一处 10 尺半径的奥术力场球状区域。该区域内的每个生物（你除外）必须进行一次体质豁免。豁免失败的生物受到{@damage 2d10}力场伤害，豁免成功则伤害减半。如果大型或更小的生物豁免失败，该生物被推离你至多 10 尺。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Lightning",
+            "name": "闪电",
+            "entries": [
+              "你的身体噼啪作响，迸发着奥术闪电的火花。",
+              {
+                "ENG_name": "Sparkster:",
+                "name": "电花飞溅：",
+                "entries": [
+                  "你免疫闪电伤害，并且对寒冷伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Static Charge:",
+                "name": "静电充能：",
+                "entries": [
+                  "你可以攀爬并附着于险峻表面（包括倒挂在天花板上），无需进行属性检定。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Lightning Lance:",
+                "name": "闪电长枪：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向创造一条从你延伸而出、长 15 尺宽 5 尺的闪电线。线内的每个生物必须进行一次敏捷豁免。豁免失败的生物受到{@damage 4d8}闪电伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Necrotic",
+            "name": "黯蚀",
+            "entries": [
+              "黑色搏动的衰朽脉络遍布你的全身。",
+              {
+                "ENG_name": "Shadowheart:",
+                "name": "暗影之心：",
+                "entries": [
+                  "你免疫黯蚀伤害，并且对光耀伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Dark Aura:",
+                "name": "黑暗灵光：",
+                "entries": [
+                  "你周围 10 尺半径的区域（a）处于微光光照，且（b）对你以外的生物是困难地形。该半径随你移动。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Decay:",
+                "name": "衰朽：",
+                "entries": [
+                  "你可以消耗一个动作，触碰一个距你 5 尺以内的生物。该生物必须进行一次体质豁免。豁免失败者受到{@damage 2d10}黯蚀伤害，豁免成功则伤害减半。豁免失败的生物陷入中毒状态，直到你的下回合开始。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Piercing",
+            "name": "穿刺",
+            "entries": [
+              "锋利的土石尖刺覆盖你的全身。",
+              {
+                "ENG_name": "Quill Armor:",
+                "name": "尖刺护体：",
+                "entries": [
+                  "你对来自非魔法攻击的钝击、穿刺和挥砍伤害具有抗性。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Stonestepper:",
+                "name": "踏石者：",
+                "entries": [
+                  "你可以穿越由泥土或岩石构成的困难地形而不消耗额外移动力。你可以在实心泥土或岩石中穿行，如同其中是空气一般，且不会使其失稳，但你不能在其中结束移动。如果你这样做，你被排出至最近的未被占据空间，你的蜕变结束，并且你陷入震慑状态，直到你的下回合结束。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Obsidian Spear:",
+                "name": "黑曜石之矛：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向掷出穿刺尖刺，形成一条从你延伸而出、长 15 尺宽 5 尺的直线。线内的每个生物必须进行一次敏捷豁免。豁免失败的生物受到{@damage 4d8}穿刺伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Poison",
+            "name": "毒素",
+            "entries": [
+              "你长出尖利的獠牙、锐利的爪子，以及一条带倒钩的毒尾。",
+              {
+                "ENG_name": "Toxic Blood:",
+                "name": "毒血：",
+                "entries": [
+                  "你免疫毒素伤害，并且对火焰伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Spider Climb:",
+                "name": "蛛行：",
+                "entries": [
+                  "你可以攀爬并附着于险峻表面（包括倒挂在天花板上），无需进行属性检定。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Scorpion Sting:",
+                "name": "蝎螫：",
+                "entries": [
+                  "你可以消耗一个动作，噬咬或螫刺一个距你 5 尺以内的生物。该生物必须进行一次体质豁免。豁免失败者受到{@damage 2d10}毒素伤害，豁免成功则伤害减半。豁免失败的生物陷入中毒状态，直到你的下回合开始。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Psychic",
+            "name": "心灵",
+            "entries": [
+              "你的双眼转为纯白，额头上睁开第三只发光的眼睛。",
+              {
+                "ENG_name": "Iron Mind:",
+                "name": "钢铁心智：",
+                "entries": [
+                  "你免疫心灵伤害，并且对力场伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Maddening Whispers:",
+                "name": "疯狂低语：",
+                "entries": [
+                  "任何在你 10 尺以内进行专注检定的生物，该次掷骰具有劣势。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Psychic Scream:",
+                "name": "心灵尖啸：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向创造一片从你延伸而出的 15 尺锥形心灵能量。范围内的每个生物必须进行一次感知豁免。豁免失败的生物受到{@damage 4d6}心灵伤害，豁免成功则伤害减半。豁免失败的生物倒地。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Radiant",
+            "name": "光耀",
+            "entries": [
+              "你的皮肤散发闪烁的黄白色光辉。",
+              {
+                "ENG_name": "Blessed Body:",
+                "name": "祝圣之躯：",
+                "entries": [
+                  "你免疫光耀伤害，并且对黯蚀伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Light Incarnate:",
+                "name": "光耀化身：",
+                "entries": [
+                  "你发出 30 尺半径的明亮光照，以及再延伸 30 尺的微光光照。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Solar Flare:",
+                "name": "日焰：",
+                "entries": [
+                  "你可以消耗一个动作，朝你选择的方向创造一片从你延伸而出的 15 尺锥形光耀。范围内的每个生物必须进行一次体质豁免。豁免失败的生物受到{@damage 4d6}光耀伤害，豁免成功则伤害减半。豁免失败的生物陷入{@condition 目盲}状态，直到你的下回合开始。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Slashing",
+            "name": "挥砍",
+            "entries": [
+              "锋利的金属刀刃覆盖你的全身。",
+              {
+                "ENG_name": "Sparking Daisy:",
+                "name": "火花雏菊：",
+                "entries": [
+                  "你对来自非魔法攻击的钝击、穿刺和挥砍伤害具有抗性。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Knifeblade:",
+                "name": "刀刃攀行：",
+                "entries": [
+                  "你可以攀爬并附着于险峻表面（包括倒挂在天花板上），无需进行属性检定。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Spiral Hollow:",
+                "name": "螺旋旋刃：",
+                "entries": [
+                  "你可以消耗一个动作，化身刀刃旋风旋转。距你 10 尺以内的每个生物必须进行一次敏捷豁免。豁免失败的生物受到{@damage 4d8}挥砍伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Thunder",
+            "name": "雷鸣",
+            "entries": [
+              "你的声音如雷轰鸣，周围的声响严重失真。",
+              {
+                "ENG_name": "Bass Blood:",
+                "name": "低音之血：",
+                "entries": [
+                  "你免疫雷鸣伤害，并且对力场伤害具有易伤。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Deafening Aura:",
+                "name": "震聋灵光：",
+                "entries": [
+                  "任何在你 10 尺以内结束回合的生物陷入{@condition 耳聋}状态，直到其下回合结束。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Sonic Boom:",
+                "name": "音爆：",
+                "entries": [
+                  "你可以消耗一个动作，以你自身为中心创造一处 10 尺半径的声浪球状区域。该区域内的每个生物（你除外）必须进行一次体质豁免。豁免失败的生物受到{@damage 4d8}雷鸣伤害，豁免成功则伤害减半。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Sorcerous Origin Feature",
+        "name": "术法起源特性",
+        "source": "GCC",
+        "className": "术士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，你从你的术法起源处获得一个特性。"
+        ],
+        "classFeature": "术法起源特性|术士|GCC|10",
+        "gainSubclassFeature": true
+      }
+    ],
+    "subclassTitle": "术法起源",
+    "ENG_name": "Sorcerer"
+  },
+  "en": {
+    "name": "Sorcerer",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "deception",
+              "insight",
+              "intimidation",
+              "persuasion",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "{@item dagger|phb|daggers}",
+        "{@item dart|phb|darts}",
+        "{@item sling|phb|slings}",
+        "{@item quarterstaff|phb|quarterstaffs}",
+        "{@item light crossbow|phb|light crossbows}"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item light crossbow|phb} and {@item crossbow bolts (20)|phb|20 bolts} or (b) a {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}.",
+        "Two {@item dagger|phb|daggers}."
+      ],
+      "goldAlternative": "{@dice 3d4×10|3d4 × 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            "light crossbow|phb",
+            "crossbow bolts (20)|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        },
+        {
+          "_": [
+            {
+              "item": "dagger|phb",
+              "quantity": 2
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "cha": 13
+      },
+      "entries": [
+        "{@b Metamagic:} You can't use any mastered metamagics until you are a 3rd-level sorcerer."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Sorcery Points",
+          "{@filter Cantrips Known|spells|level=0|class=Warlock}",
+          "{@filter Spells Known|spells|class=Warlock}",
+          "Max. Spell Level",
+          "{@filter Metamagics Known|optionalfeatures|source=gcc|feature type=mm}"
+        ],
+        "rows": [
+          [
+            4,
+            4,
+            2,
+            "1st",
+            2
+          ],
+          [
+            8,
+            4,
+            3,
+            "1st",
+            2
+          ],
+          [
+            17,
+            4,
+            4,
+            "2nd",
+            3
+          ],
+          [
+            21,
+            5,
+            5,
+            "2nd",
+            3
+          ],
+          [
+            32,
+            5,
+            6,
+            "3rd",
+            3
+          ],
+          [
+            38,
+            5,
+            7,
+            "3rd",
+            4
+          ],
+          [
+            45,
+            5,
+            8,
+            "4th",
+            4
+          ],
+          [
+            52,
+            5,
+            9,
+            "4th",
+            4
+          ],
+          [
+            66,
+            5,
+            10,
+            "5th",
+            4
+          ],
+          [
+            74,
+            6,
+            11,
+            "5th",
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Sorcery",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You gain the ability to cast sorcerer spells by channeling the raw, sorcerous power that burns within you.",
+          {
+            "name": "Cantrips",
+            "entries": [
+              "At 1st-level, you know four cantrips of your choice from the sorcerer spell list. You learn additional cantrips of your choice from the sorcerer spell list at higher levels, as shown in the {@i Cantrips Known} column of the Class Features (Sorcerer) table.",
+              {
+                "name": "Replacing Known Cantrips:",
+                "entries": [
+                  "When you gain a sorcerer level, you may choose one of the sorcerer cantrips you know and replace it with another cantrip from the sorcerer spell list."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Sorcery Points",
+            "entries": [
+              "You have a pool of sorcery points as shown in the {@i Sorcery Points} column of the Class Features (Sorcerer) table. To cast a sorcerer spell of 1st-level or higher, you must spend a number of sorcery points as shown in the {@i Sorcerous Spellcasting} table below.",
+              "You recover all expended sorcery points when you finish a long rest.",
+              {
+                "type": "inset",
+                "name": "Socrerous Spellcasting",
+                "entries": [
+                  {
+                    "type": "table",
+                    "colLabels": [
+                      "Spell Level",
+                      "Sorcery Points"
+                    ],
+                    "colStyles": [
+                      "col-2 text-center",
+                      "col-10"
+                    ],
+                    "rows": [
+                      [
+                        "1st",
+                        "2"
+                      ],
+                      [
+                        "2nd",
+                        "3"
+                      ],
+                      [
+                        "3rd",
+                        "5"
+                      ],
+                      [
+                        "4th",
+                        "6"
+                      ],
+                      [
+                        "5th",
+                        "7"
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spells Known of 1st-level and Higher",
+            "entries": [
+              "At 1st-level, you know two 1st-level spells of your choice from the sorcerer spell list. You learn additional spells of your choice from the sorcerer spell list at higher levels, as shown in the {@i Spells Known} column of the Class Features (Sorcerer) table. Any spell that you learn must be of a level lower than or equal to your {@i Maximum Spell Level}.",
+              {
+                "name": "Replacing Known Spells:",
+                "entries": [
+                  "When you gain a sorcerer level, you may choose one of the sorcerer spells you know and replace it with another spell from the sorcerer spell list. The new spell can be of any level that is lower than or equal to your {@i Maximum Spell Level}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Upcasting Spells:",
+                "entries": [
+                  "When casting a sorcerer spell at a higher spell level, you can't exceed your {@i Maximum Spell Level}—even if you have enough sorcery points."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Ability",
+            "entries": [
+              "Charisma is your spellcasting ability for your sorcerer spells. Use your Charisma to determine the saving throw DC or attack modifier for a sorcerer spell you cast.",
+              {
+                "type": "inset",
+                "name": "Spellcasting Ability",
+                "entries": [
+                  {
+                    "type": "abilityDc",
+                    "name": "Spell",
+                    "attributes": [
+                      "cha"
+                    ]
+                  },
+                  {
+                    "type": "abilityAttackMod",
+                    "name": "Spell",
+                    "attributes": [
+                      "cha"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Focus",
+            "entries": [
+              "You don't need an arcane focus to cast sorcery—you are your own spellcasting focus for your sorcerer spells."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Sorcerous Versatility",
+            "entries": [
+              "When you finish a long rest, you may replace one of your known sorcerer spells (including cantrips) with another spell from the sorcerer spell list. The new spell must be of the same spell level as the spell you replace."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Metamagic",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "The rules of magic are your plaything as you twist and shape spells into your own sorcerous design.",
+          "You master two {@filter metamagics|optionalfeatures|Source=GCC|Feature Type=MM} of your choice. When you cast a spell, you may declare which metamagics (if any) you are applying to it—you can apply only one metamagic to a spell that you are casting, unless otherwise noted.",
+          {
+            "entries": [
+              {
+                "name": "Mastering New Metamagics:",
+                "entries": [
+                  "You master additional metamagics as you gain more sorcerer levels, as shown in the {@i Metamagics Known} column of the Class Features (Sorcerer) table."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Replacing a Mastered Metamagic:",
+                "entries": [
+                  "Each time you gain a sorcerer level, you may replace any or all of your mastered metamagics with a different choice.",
+                  "In addition, you may use your {@i Sorcerous Versatility} class feature to change one mastered metamagic instead of a known spell selection."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Sorcerous Origin",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Different sorcerers claim different origins for their innate magical power. Some are born with arcane power surging through them, marked from birth as wild fonts of sorcery. Others gain their sorcery through a sudden, life-changing event that forces great power—and great responsibility—upon them.",
+          "Whatever your background, this chapter introduces a variety of origins for you to choose from. Define your sorcerous heritage and harness your arcane magic.",
+          "Choose a Sorcerous Origin. You gain features from your Sorcerous Origin at 1st, 3rd, 6th, and 10th-level.",
+          {
+            "name": "Origin Spells",
+            "entries": [
+              "Your Sorcerous Origin grants you a unique list of spells—its {@i origin} spells. At 1st, 3rd, 5th, 7th, and 9th-level, you may choose one spell from that respective tier and add it to your list of known sorcerer spells as an {@i extra} spell.",
+              "If you have an origin spell that doesn't normally appear on the sorcerer spell list, that spell is nonetheless a sorcerer spell for you.",
+              {
+                "name": "Permanent Choice:",
+                "entries": [
+                  "Once you choose an origin spell, that selection is permanent—you can't change it later using your {@i Sorcerous Versatility}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Origin Metamagics",
+            "entries": [
+              "You gain access to four unique {@filter metamagics|optionalfeatures|Source=GCC|Feature Type=MM} from your Sorcerous Origin. Add these to your list of metamagic options."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Sorcerous Origin|Sorcerer|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sorcerous Origin"
+      },
+      {
+        "name": "Sorcerous Recovery",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "Your sorcerous body feeds on magic, turning the raw energies of the world into powerful sorcery.",
+          "When you take damage from a spell cast by another creature or object, you can spend your reaction to regain a number of expended sorcery points equal to the level of the spell that hurt you.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest.",
+          {
+            "entries": [
+              {
+                "name": "Greater Sorcerous Recovery:",
+                "entries": [
+                  "Starting at 5th-level, you can use this feature twice."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Sorcerous Recovery:",
+                "entries": [
+                  "Starting at 9th-level, you can use this feature three times."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Sorcerous Origin Feature",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Sorcerous Origin."
+        ],
+        "classFeature": "Sorcerous Origin Feature|Sorcerer|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sorcerous Origin Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Sorcerous Origin Feature",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature from your Sorcerous Origin."
+        ],
+        "classFeature": "Sorcerous Origin Feature|Sorcerer|GCC|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sorcerous Origin Feature"
+      },
+      {
+        "name": "Greater Ability Score Improvement",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "At 8th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Metamorphosis",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "You infuse your physical form with sorcery, transforming yourself—temporarily—into a sorcerous avatar of magic.",
+          "You gain two {@i metamorphosis forms} as determined by your sorcerous origin. You may spend an action to cast {@i Metamorphosis} and transform into one of these forms—you may choose which form each time you cast the spell.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest.",
+          {
+            "entries": [
+              {
+                "name": "Innate Power:",
+                "entries": [
+                  "As a sorcerer, you can cast Metamorphosis without spending any sorcery points."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Interrupts:",
+                "entries": [
+                  "As a spell, Metamorphosis can be interrupted by normal means (such as {@spell Counterspell}). In these cases, Metamorphosis counts as a 6th-level spell."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "inset",
+            "name": "Metamorphosis",
+            "entries": [
+              {
+                "type": "list",
+                "style": "list-no-bullets",
+                "items": [
+                  "{@b Casting Time:} 1 action",
+                  "{@b Range:} Self",
+                  "{@b Components:} V, S",
+                  "{@b Duration:} Up to 1 minute"
+                ]
+              },
+              "You transmute your physical form into raw, sorcerous power. Choose a metamorphosis form as permitted by your sorcerous origin—until the spell ends, you gain all the features of that form.",
+              "Your metamorphosis lasts until either (a) 1 minute has passed, (b) you end it as a bonus action, (c) you fall unconscious, or (d) you are shapeshifted into another form by some other effect."
+            ]
+          },
+          {
+            "name": "Acid",
+            "entries": [
+              "Your flesh transforms into gelatinous, corrosive ooze.",
+              {
+                "name": "Corrosive Blood:",
+                "entries": [
+                  "You are immune to acid damage and have vulnerability to slashing damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Amorphous:",
+                "entries": [
+                  "You can move through a space as narrow as 1 inch wide without squeezing (items you are carrying might not fit, however)."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Acid Rain:",
+                "entries": [
+                  "You can spend your action to create a 10 ft radius sphere of acid rain centered on yourself. Each creature in that area (excluding yourself) must make a Constitution saving throw. A creature takes {@damage 4d8} acid damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Bludgeoning",
+            "entries": [
+              "You are surrounded by a powerful, ceaseless wind.",
+              {
+                "name": "Wind Shield:",
+                "entries": [
+                  "You gain resistance to bludgeoning, piercing, and slashing damage from non-magical attacks."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Moon Step:",
+                "entries": [
+                  "You gain a flying speed equal to your movement speed. If you are still flying when the spell ends, you fall unless you can somehow prevent it."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Gust:",
+                "entries": [
+                  "You can spend your action to create a 10 ft radius sphere of swirling wind centered on yourself. Each creature in that area (excluding yourself) must make a Constitution saving throw. A creature takes {@damage 2d10} bludgeoning damage on a failed save, or half as much damage on a successful one. If a large or smaller creature fails the save, that creature is pushed up to 10 ft away from the center of the sphere."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Cold",
+            "entries": [
+              "Your body is covered with glistening ice crystals.",
+              {
+                "name": "Cold-blooded:",
+                "entries": [
+                  "You are immune to cold damage and have vulnerability to fire damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "White Walker:",
+                "entries": [
+                  "You can walk across water as if it were solid ground. In addition, you can move across difficult terrain created by ice or snow without spending extra movement."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Ice Age:",
+                "entries": [
+                  "You can spend your action to create a 15 ft cone of ice extending from you in a direction of your choice. Each creature in range must make a Constitution saving throw. A creature takes {@damage 4d6} cold damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect has its speed halved until the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Fire",
+            "entries": [
+              "Glowing red veins of searing power cover your body.",
+              {
+                "name": "Hot-blooded:",
+                "entries": [
+                  "You are immune to fire damage and have vulnerability to cold damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Living Torch:",
+                "entries": [
+                  "You emit bright light in a 30 ft radius and dim light for an additional 30 ft."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Scorched Partizan:",
+                "entries": [
+                  "You can spend your action to create a line of fire 15 feet long and 5 feet wide extending from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes {@damage 4d8} fire damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Force",
+            "entries": [
+              "Your body glimmers with sparkling, arcane force.",
+              {
+                "name": "Arcane Flesh:",
+                "entries": [
+                  "You are immune to force damage and have vulnerability to psychic damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Unstoppable:",
+                "entries": [
+                  "You can move through and occupy a hostile creature's space. If you end your turn in a hostile creature's space, that creature is pushed to the nearest unoccupied space (the creature may choose which space)."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Force Push:",
+                "entries": [
+                  "You can spend your action to create a 10 ft radius sphere of arcane force centered on yourself. Each creature in that area (excluding yourself) must make a Constitution saving throw. A creature takes {@damage 2d10} force damage on a failed save, or half as much damage on a successful one. If a large or smaller creature fails the save, that creature is pushed up to 10 ft away from you."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Lightning",
+            "entries": [
+              "Your body crackles with sparks of arcane lightning.",
+              {
+                "name": "Sparkster:",
+                "entries": [
+                  "You are immune to lightning damage and have vulnerability to cold damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Static Charge:",
+                "entries": [
+                  "You can climb and cling to difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Lightning Lance:",
+                "entries": [
+                  "You can spend your action to create a line of lightning 15 feet long and 5 feet wide extending from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes {@damage 4d8} lightning damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Necrotic",
+            "entries": [
+              "Black, pulsating veins of decay cover your body.",
+              {
+                "name": "Shadowheart:",
+                "entries": [
+                  "You are immune to necrotic damage and have vulnerability to radiant damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Dark Aura:",
+                "entries": [
+                  "The area in a 10 ft radius around you is (a) in dim light and (b) is difficult terrain for creatures other than you. The radius moves with you."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Decay:",
+                "entries": [
+                  "You can spend your action to touch a creature within 5 ft of you. That creature must make a Constitution saving throw. It takes {@damage 2d10} necrotic damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect is Poisoned until the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Piercing",
+            "entries": [
+              "Sharp spikes of earth and rock cover your body.",
+              {
+                "name": "Quill Armor:",
+                "entries": [
+                  "You gain resistance to bludgeoning, piercing, and slashing damage from non-magical attacks."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Stonestepper:",
+                "entries": [
+                  "You can move across difficult terrain made of earth or stone without spending extra movement. You can move through solid earth or stone as if it was air and without destabilizing it, but you can't end your movement there. If you do so, you are ejected to the nearest unoccupied space, your metamorphosis ends, and you are stunned until the end of your next turn."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Obsidian Spear:",
+                "entries": [
+                  "You can spend your action to fling piercing spikes in a line 15 feet long and 5 feet wide extending from you in a direction you choose. Each creature in the line must make a Dexterity saving throw. A creature takes {@damage 4d8} piercing damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Poison",
+            "entries": [
+              "You grow pointed fangs, sharp claws, and a poisonous, barbed tail.",
+              {
+                "name": "Toxic Blood:",
+                "entries": [
+                  "You are immune to poison damage and have vulnerability to fire damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Spider Climb:",
+                "entries": [
+                  "You can climb and cling to difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Scorpion Sting:",
+                "entries": [
+                  "You can spend your action to bite or sting a creature within 5 ft of you. That creature must make a Constitution saving throw. It takes {@damage 2d10} poison damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect is Poisoned until the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Psychic",
+            "entries": [
+              "Your eyes turn white as a third, glowing eye opens on your forehead.",
+              {
+                "name": "Iron Mind:",
+                "entries": [
+                  "You are immune to psychic damage and have vulnerability to force damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Maddening Whispers:",
+                "entries": [
+                  "Any creature that makes a concentration check within 10 ft of you has disadvantage on the roll."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Psychic Scream:",
+                "entries": [
+                  "You can spend your action to create a 15 ft cone of psychic energy extending from you in a direction of your choice. Each creature in range must make a Wisdom saving throw. A creature takes {@damage 4d6} psychic damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect falls prone."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Radiant",
+            "entries": [
+              "Your skin glows with a shimmering, yellow-white light.",
+              {
+                "name": "Blessed Body:",
+                "entries": [
+                  "You are immune to radiant damage and have vulnerability to necrotic damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Light Incarnate:",
+                "entries": [
+                  "You emit bright light in a 30 ft radius and dim light for an additional 30 ft."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Solar Flare:",
+                "entries": [
+                  "You can spend your action to create a 15 ft cone of radiant light extending from you in a direction you choose. Each creature in range must make a Constitution saving throw. A creature takes {@damage 4d6} radiant damage on a failed save, or half as much damage on a successful one. A creature that fails its save against this effect is {@condition Blinded} until the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Slashing",
+            "entries": [
+              "Sharp, metallic blades cover your body.",
+              {
+                "name": "Sparking Daisy:",
+                "entries": [
+                  "You gain resistance to bludgeoning, piercing, and slashing damage from non-magical attacks."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Knifeblade:",
+                "entries": [
+                  "You can climb and cling to difficult surfaces, including upside down on ceilings, without needing to make an ability check."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Spiral Hollow:",
+                "entries": [
+                  "You can spend your action to spin in a whirlwind of blades. Each creature within 10 ft of you must make a Dexterity saving throw. A creature takes {@damage 4d8} slashing damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Thunder",
+            "entries": [
+              "Your voice is booming and sound becomes heavily distorted around you.",
+              {
+                "name": "Bass Blood:",
+                "entries": [
+                  "You are immune to thunder damage and have vulnerability to force damage."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Deafening Aura:",
+                "entries": [
+                  "Any creature that ends its turn within 10 ft of you is {@condition Deafened} until the end of its next turn."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Sonic Boom:",
+                "entries": [
+                  "You can spend your action to create a 10 ft radius sphere of sound centered on yourself. Each creature in that area (excluding yourself) must make a Constitution saving throw. A creature takes {@damage 4d8} thunder damage on a failed save, or half as much damage on a successful one."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Sorcerous Origin Feature",
+        "source": "GCC",
+        "className": "Sorcerer",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature from your Sorcerous Origin."
+        ],
+        "classFeature": "Sorcerous Origin Feature|Sorcerer|GCC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sorcerous Origin Feature"
+      }
+    ],
+    "subclassTitle": "Sorcerous Origin"
+  },
+  "classes": [
+    "Chaos Blooded|AACC",
+    "Draconic Bloodline|GCC"
+  ]
+}

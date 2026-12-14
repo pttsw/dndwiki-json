@@ -1,0 +1,340 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Witch Bolt (Alternate)|llspell",
+  "id": "Witch Bolt (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "C",
+  "displayName": {
+    "zh": "巫术箭（变体）",
+    "en": "Witch Bolt (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 289
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Witch Bolt (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 289
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a piece of wood struck by lightning"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "A beam of crackling energy lances out toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against that creature. On a hit, the target takes {@damage 1d12} lightning damage, and neither you nor the target can move more than 30 feet away from each other while this spell lasts.",
+      "You can use an action on each subsequent turn to deal an additional {@damage 1d12} lighting damage to the creature. A creature can attempt to move beyond the range of the spell by using its action to make a Strength check against your Spell save DC. If another creature attempts to move the target of this spell beyond the range of this spell it can use its action to make a Strength check against your Spell save DC. Any attempts by the target or another creature (magical or mundane) to move the target beyond this range automatically fail.",
+      "The spell immediately ends if you are forced to move more than 30 feet away from the target of this spell."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd level or higher, both the initial and subsequent damage increases by {@scaledamage 1d12|1-9|1d12} for each slot level above 1st."
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "name": "Damage",
+        "type": "damage",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "name": "Check",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "touch"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/lightning/bolt-strike-sparks-purple.webp",
+    "html": "A beam of crackling energy lances out toward a creature within range, forming a sustained arc of lightning between you and the target. Make a ranged spell attack against that creature. On a hit, the target takes {@damage 1d12} lightning damage, and neither you nor the target can move more than 30 feet away from each other while this spell lasts.\nYou can use an action on each subsequent turn to deal an additional {@damage 1d12} lighting damage to the creature. A creature can attempt to move beyond the range of the spell by using its action to make a Strength check against your Spell save DC. If another creature attempts to move the target of this spell beyond the range of this spell it can use its action to make a Strength check against your Spell save DC. Any attempts by the target or another creature (magical or mundane) to move the target beyond this range automatically fail.\nThe spell immediately ends if you are forced to move more than 30 feet away from the target of this spell."
+  },
+  "zh": {
+    "name": "巫术箭（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 289
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一块被闪电击中的木头"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "一道噼啪作响的能量束射向范围内的一名生物，在你与目标之间形成一道持续的闪电弧。对该生物进行一次远程法术攻击。命中时，目标受到{@damage 1d12} 点闪电伤害，并且在法术持续期间，你和目标彼此之间的距离不能超过 30 尺。",
+      "你可以在此后的每个回合中使用一个动作，对该生物造成额外的{@damage 1d12} 点闪电伤害。生物可以尝试通过使用一个动作对抗你的法术豁免 DC 进行一次力量检定，来移出法术的范围。如果有另一个生物尝试将此法术的目标移出法术的范围，该生物可以使用其动作对抗你的法术豁免 DC 进行一次力量检定。任何由目标或其他生物（无论是否为魔法手段）试图将目标移出此范围的尝试均自动失败。",
+      "如果你被迫移动至距此法术目标超过 30 尺的地方，法术立即结束。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高环阶的法术位施放此法术时，初始及后续伤害每比一环高一环就增加{@scaledamage 1d12|1-9|1d12}。"
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Damage",
+        "name": "伤害",
+        "type": "damage",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Check",
+        "name": "检定",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "touch"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/lightning/bolt-strike-sparks-purple.webp",
+    "ENG_name": "Witch Bolt (Alternate)",
+    "html": "一道噼啪作响的能量束射向范围内的一名生物，在你与目标之间形成一道持续的闪电弧。对该生物进行一次远程法术攻击。命中时，目标受到{@damage 1d12} 点闪电伤害，并且在法术持续期间，你和目标彼此之间的距离不能超过 30 尺。\n你可以在此后的每个回合中使用一个动作，对该生物造成额外的{@damage 1d12} 点闪电伤害。生物可以尝试通过使用一个动作对抗你的法术豁免 DC 进行一次力量检定，来移出法术的范围。如果有另一个生物尝试将此法术的目标移出法术的范围，该生物可以使用其动作对抗你的法术豁免 DC 进行一次力量检定。任何由目标或其他生物（无论是否为魔法手段）试图将目标移出此范围的尝试均自动失败。\n如果你被迫移动至距此法术目标超过 30 尺的地方，法术立即结束。"
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [
+    "strength"
+  ],
+  "damageInflict": [
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

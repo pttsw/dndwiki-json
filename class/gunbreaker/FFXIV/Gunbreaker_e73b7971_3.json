@@ -1,0 +1,537 @@
+{
+  "dataType": "class",
+  "uid": "class_Gunbreaker|FFXIV",
+  "id": "Gunbreaker|FFXIV",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Gunbreaker"
+  },
+  "mainSource": {
+    "source": "FFXIV",
+    "page": 66
+  },
+  "allSources": [
+    {
+      "source": "FFXIV",
+      "page": 66
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Gunbreaker",
+    "hd": {
+      "number": 1,
+      "faces": 10
+    },
+    "proficiency": [
+      "str",
+      "dex"
+    ],
+    "startingProficiencies": {
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "weapons": [
+        "simple",
+        "martial",
+        "{@item pistol|DMG|pistols}",
+        "{@item musket|DMG|muskets}"
+      ],
+      "tools": [
+        "Smith's Tools"
+      ],
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "acrobatics",
+              "history",
+              "investigation",
+              "intimidation",
+              "persuasion",
+              "stealth",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item scale mail|phb} or (b) {@item leather armor|PHB}",
+        "a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} which has already been converted to a gun blade.",
+        "(a) a {@item shield|phb} or (b) a {@item pistol|DMG} and 20 {@item Renaissance Bullet|DMG|bullets}",
+        "(a) an {@item explorer's pack|phb} or (b) a {@item dungeoneer's pack|PHB}",
+        "{@item Smith's tools|PHB}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "scale mail|phb"
+          ],
+          "b": [
+            "leather armor|PHB"
+          ]
+        },
+        {
+          "_": [
+            {
+              "equipmentType": "weaponMartial"
+            }
+          ]
+        },
+        {
+          "a": [
+            "shield|phb"
+          ],
+          "b": [
+            "pistol|DMG",
+            {
+              "item": "Renaissance Bullet|DMG",
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "a": [
+            "explorer's pack|phb"
+          ],
+          "b": [
+            "dungeoneer's pack|PHB"
+          ]
+        },
+        {
+          "_": [
+            "Smith's tools|PHB"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13
+      },
+      "proficienciesGained": {
+        "armor": [
+          "light",
+          "medium"
+        ],
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "skills": [
+          {
+            "choose": {
+              "from": [
+                "athletics",
+                "acrobatics",
+                "history",
+                "investigation",
+                "intimidation",
+                "persuasion",
+                "stealth",
+                "survival"
+              ],
+              "count": 1
+            }
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "name": "Trigger System",
+        "source": "FFXIV",
+        "page": 69,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 1,
+        "entries": [
+          "Beginning at the 1st level, you have learned how to modify weaponry to incorporate the trigger system into their function. You spend 1 day of time working on your weapon to complete the conversion process. To ensure proper functioning of the trigger system you may only wield one weapon with the trigger system at a time.",
+          {
+            "name": "Gun Weapons",
+            "type": "inset",
+            "entries": [
+              "Trigger System is used to convert a weapon into a gun weapon such that it works with your abilities. The most common and obvious is to use a longsword or greatsword for this sort of thing but if your DM approves, you could turn any kind of weapon into a gunweapon. Magic weapons may also require extra time to convert or assistance to complete the modifications at your DM's discretion.",
+              "All weapons that have undergone this process will be referred to as Gunblades in this document."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Munitions",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 1,
+        "entries": [
+          "Beginning at 1st level, you've learned how to create cells which you charge using the energy of your body. You can keep a number of munitions charged equal to your Gunbreaker level.",
+          "You recharge half of your expended munitions cells (rounded up) when you complete a short rest and all expended munitions when you complete a long rest.",
+          "When using abilities triggered through using your Munitions that require the enemy to make a saving throw, the saving throw is calculated as follows.",
+          {
+            "type": "abilityDc",
+            "name": "Gunbreaker",
+            "attributes": [
+              "str"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burst Strike",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 1,
+        "entries": [
+          "Starting at 1st level, when you hit a creature with a melee weapon attack using a weapon fitted with a trigger system, you can expend one munition to deal {@dice 2d8} thunder damage to the target, in addition to the weapon's damage.",
+          "Additionally, starting at 9th level, you can spend 2 munitions to deal {@dice 4d8} thunder damage and at 17th level you can spend 3 munitions to deal {@dice 6d8} thunder damage."
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 2,
+        "entries": [
+          "Beginning at the 2nd level, you adopt a particular style of fighting as your specialty, Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Defense"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Dueling"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Great Weapon Fighting"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Protection"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Two-Weapon Fighting"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lightning Blade",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 2,
+        "entries": [
+          "Beginning at the 2nd level you are able to use your munitions for a ranged strike of lightning energy. As an action you may spend one munition to make a weapon attack roll with your gunblade against a creature within 30ft. of you, on a hit dealing lightning damage equal to the weapon's damage.",
+          "When you have the extra attack action, you make two ranged attacks with lightning blade when you use this feature."
+        ]
+      },
+      {
+        "name": "Breaker Style",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you select select your Gunbreaker style. The Vanguard style is used by gunbreakers who are focused on providing a strong frontline to protect their allies in battle. The Leonhart style uses munitions to break through their foes defenses with their munitions. Finally the Infiltrator style uses their skills to perform highly sensitive missions."
+        ],
+        "classFeature": "Breaker Style|Gunbreaker|FFXIV|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Breaker Style"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Breaker Style Feature",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 6,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Breaker Style."
+        ],
+        "classFeature": "Breaker Style Feature|Gunbreaker|FFXIV|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Breaker Style Feature"
+      },
+      {
+        "name": "Draw and Junction",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 7,
+        "entries": [
+          "Beginning at 7th level, you've learned new ways to make use of your munitions:",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Fated Circle",
+                "entries": [
+                  "As an action, you may spend up to 3 munitions creating a 10ft. circular explosion centered on you. All creatures in the effected must make a Dexterity saving throw against your Gunbreaker Save DC. taking 2d8 thunder damage for each munition spent on a failure, and half the damage on a success.",
+                  "This may also be used in place of your burst strike feature."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Gnashing Fang",
+                "entries": [
+                  "When you use your burst strike you may spend an additional munition to attempt to rattle the creature. The creature must make a Constitution saving throw against your Gunbreaker save DC, becoming stunned on a failed save."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Hear tof Stone",
+                "entries": [
+                  "when you or an ally within 30ft. of you takes damage you can use your reaction to expend a munition to reinforce the creature's body until the start of your next turn. The creature gains resistance to slashing, piercing and bludgeoning damage."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Savage Claw",
+                "entries": [
+                  " When you use your burst strike, you may choose to force the creature to make a Strength saving throw. On a failure they are pushed back 10ft. or knocked prone, your choice."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Diplomatic Enforcer",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 9,
+        "entries": [
+          "Beginning at 9th level, while you are within 10ft. of an ally and visible to the target creature, they double their proficiency bonus when making Persuasion, Deception and Intimidate checks.",
+          "If a medium or smaller creature is missing hit points, you gain advantage on Intimidation checks against that creature."
+        ]
+      },
+      {
+        "name": "Breaker Style Feature",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 10,
+        "entries": [
+          "At 11th level, you gain a feature granted by your Breaker Style."
+        ],
+        "classFeature": "Breaker Style Feature|Gunbreaker|FFXIV|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Breaker Style Feature"
+      },
+      {
+        "name": "Rough Divide",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 11,
+        "entries": [
+          "Beginning at 11th level, as a bonus action you may expend one munition to move as though you are under the effects of the Jump or Longstrider spell (your choice) until the start of your next turn. Additionally, your attacks while under the effect of Rough Divide land a critical hit on a die result 18 or 20."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Unyielding Heart",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 13,
+        "entries": [
+          "Beginning at 13th level, you have advantage on saving throws against being Charmed and Frightened. You gain proficiency in the Intimidation skill, if you already have this skill you gain expertise in it."
+        ]
+      },
+      {
+        "name": "Breaker Style Feature",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 14,
+        "entries": [
+          "At 17th level, you gain a feature granted by your Breaker Style."
+        ],
+        "classFeature": "Breaker Style Feature|Gunbreaker|FFXIV|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Breaker Style Feature"
+      },
+      {
+        "name": "Bloodfest",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 15,
+        "entries": [
+          "Beginning at 15th level, when you land a critical hit, you recover 1 munition."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Bow Shock",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 17,
+        "entries": [
+          "Beginning at 17th level, you have learned to release an electrical storm from your Gunblade. You may spend any number of munition to release a blast of lightning centered on you. For each charge spent the radius of the spherical area affected by bowshock increases by 10ft. and deals an additional 2d8 lightning damage.",
+          "Creatures in the affected area must make a Constitution saving throw against your Gunbreaker Save DC, taking the full damage and becoming paralyzed for 1 minute on a failure, and taking half the damage and resist becoming paralyzed on a success. A paralyzed creature repeats the saving throw at the end of their turn."
+        ]
+      },
+      {
+        "name": "Superbolide",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 18,
+        "entries": [
+          "Beginning at 18th level, When an attack would reduce you to 0 hit points, as a reaction you can instead drop to 1 hit point by expending a munition. When you do so you become invulnerable until the end of your next turn. You may use this feature once. Use of this feature recovers when you complete a long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "FFXIV",
+        "page": 70,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Reserve Cache",
+        "source": "FFXIV",
+        "page": 71,
+        "className": "Gunbreaker",
+        "classSource": "FFXIV",
+        "level": 20,
+        "entries": [
+          "Beginning at 20th level, when you roll initiative you gain 3 munitions."
+        ]
+      }
+    ],
+    "subclassTitle": "Breaker Style",
+    "hasFluff": true
+  },
+  "classes": [
+    "Guardian|FFXIV",
+    "Infiltrator|FFXIV",
+    "Lionheart|FFXIV"
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Void Needle|FftForbiddenTome",
+  "id": "Void Needle|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Void Needle"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Void Needle",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "A hair-thin flaw in space punctures the target, leaving a scar that cuts once more when disturbed.",
+      {
+        "type": "entries",
+        "name": "Needle and Scar",
+        "entries": [
+          "Make a ranged spell attack against one creature in range. On a hit, the target takes {@damage 1d12} Force damage. A spatial scar remains in the target's space until the start of your next turn. The first creature other than the original target that enters that space or starts its turn there takes {@damage 1d6} Force damage, and the scar disappears."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The initial damage increases by one {@damage 1d12} at levels 5 (2d12), 11 (3d12), and 17 (4d12). The scar damage increases by one {@damage 1d6} at the same levels (2d6, 3d6, and 4d6)."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "c3bbc34cc6b53a02",
+        "name": "Void Needle",
+        "type": "utility",
+        "descriptionEntries": [
+          "A hair-thin flaw in space punctures the target, leaving a scar that cuts once more when disturbed."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "A hair-thin flaw in space punctures the target, leaving a scar that cuts once more when disturbed."
+        ]
+      },
+      {
+        "foundryId": "626f55471e982c0d",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Void Needle — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Needle and Scar",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Make a ranged spell attack against one creature in range. On a hit, the target takes {@damage 1d12} Force damage. A spatial scar remains in the target's space until the start of your next turn. The first creature other than the original target that enters that space or starts its turn there takes {@damage 1d6} Force damage, and the scar disappears.",
+                    "[[/item activity=65dbe7b9a847ecd1]]{Attack} · [[/item activity=0b95f421d5739926]]{Force {@dice 1d12}} · [[/item activity=f459049c9b81ca99]]{Force {@dice 1d6}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Cantrip Upgrade",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The initial damage increases by one {@damage 1d12} at levels 5 ({@dice 2d12}), 11 ({@dice 3d12}), and 17 ({@dice 4d12}). The scar damage increases by one {@damage 1d6} at the same levels ({@dice 2d6}, {@dice 3d6}, and {@dice 4d6})."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Void Needle. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "65dbe7b9a847ecd1",
+        "name": "Needle and Scar — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "Make a ranged spell attack against one creature in range. On a hit, the target takes {@damage 1d12} Force damage. A spatial scar remains in the target's space until the start of your next turn. The first creature other than the original target that enters that space or starts its turn there takes {@damage 1d6} Force damage, and the scar disappears."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature in range. On a hit, the target takes [[/r 1d12]] Force damage. The first creature other than the original target that enters that space or starts its turn there takes [[/r 1d6]] Force damage, and the scar disappears."
+        ]
+      },
+      {
+        "foundryId": "0b95f421d5739926",
+        "name": "Needle and Scar — Force 1d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, the target takes {@damage 1d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, the target takes [[/r 1d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "f459049c9b81ca99",
+        "name": "Needle and Scar — Force 1d6",
+        "type": "damage",
+        "descriptionEntries": [
+          "The first creature other than the original target that enters that space or starts its turn there takes {@damage 1d6} Force damage, and the scar disappears."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d6"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first creature other than the original target that enters that space or starts its turn there takes [[/r 1d6]] Force damage, and the scar disappears."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a ranged spell attack against one creature in range. On a hit, the target takes [[/r 1d12]] Force damage. The first creature other than the original target that enters that space or starts its turn there takes [[/r 1d6]] Force damage, and the scar disappears. The initial damage increases by one [[/r 1d12]] at levels 5 (2d12), 11 (3d12), and 17 (4d12)."
+      }
+    },
+    "html": "A hair-thin flaw in space punctures the target, leaving a scar that cuts once more when disturbed.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Needle and Scar</div><div class=\"parser-entries-content\">Make a ranged spell attack against one creature in range. On a hit, the target takes {@damage 1d12} Force damage. A spatial scar remains in the target's space until the start of your next turn. The first creature other than the original target that enters that space or starts its turn there takes {@damage 1d6} Force damage, and the scar disappears.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The initial damage increases by one {@damage 1d12} at levels 5 (2d12), 11 (3d12), and 17 (4d12). The scar damage increases by one {@damage 1d6} at the same levels (2d6, 3d6, and 4d6).</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

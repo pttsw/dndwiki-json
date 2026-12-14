@@ -1,0 +1,309 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ambush Prey|HumblewoodCampaignSetting",
+  "id": "Ambush Prey|HumblewoodCampaignSetting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "I",
+  "hasFluffImages": true,
+  "foundrySystem": {
+    "uses": {
+      "spent": 9,
+      "max": 9,
+      "recovery": [
+        {
+          "period": "sr",
+          "type": "loseAll"
+        }
+      ]
+    }
+  },
+  "displayName": {
+    "zh": "伏击猎物",
+    "en": "Ambush Prey"
+  },
+  "mainSource": {
+    "source": "HumblewoodCampaignSetting",
+    "page": 49
+  },
+  "allSources": [
+    {
+      "source": "HumblewoodCampaignSetting",
+      "page": 49
+    },
+    {
+      "source": "HumblewoodTales",
+      "page": 250
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ambush Prey",
+    "source": "HumblewoodCampaignSetting",
+    "page": 49,
+    "otherSources": [
+      {
+        "source": "HumblewoodTales",
+        "page": 250
+      }
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a broken twig"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You channel primal predatory energies to perfectly conceal your presence in order to surprise your target. You become {@condition invisible} for the spell's duration, granting advantage on all Dexterity ({@skill Stealth}) checks to remain hidden. The invisibility will last for the duration of the spell, however, moving 5 feet or more from your position when you cast the spell will end the effect.",
+      "As long as you remain invisible, the first attack you make against any target who is unaware of your presence deals an additional {@damage 1d6} points of damage. This attack ends the spell."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot above 2nd level, the damage of your first attack increases by {@scaledamage 1d6|2-9|1d6} for every slot level above 2nd."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Ranger",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "invisible"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility",
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": -2,
+              "scaling.formula": -1
+            }
+          ]
+        }
+      },
+      {
+        "name": "Attack Extra Damage",
+        "type": "damage",
+        "activation": {
+          "type": null,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "@item.uses.value"
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "count": 1,
+            "type": "any",
+            "special": "Any target who is unaware of your presence"
+          },
+          "override": true
+        },
+        "range": {
+          "units": "any",
+          "override": true
+        },
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(@item.uses.value - 1)d6"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "html": "You channel primal predatory energies to perfectly conceal your presence in order to surprise your target. You become {@condition invisible|PHB} for the spell's duration, granting advantage on all Dexterity ({@skill Stealth|PHB}) checks to remain hidden. The invisibility will last for the duration of the spell, however, moving 5 feet or more from your position when you cast the spell will end the effect.\nAs long as you remain invisible, the first attack you make against any target who is unaware of your presence deals an additional {@damage 1d6} points of damage. This attack ends the spell."
+  },
+  "zh": {
+    "name": "伏击猎物",
+    "source": "HumblewoodCampaignSetting",
+    "page": 49,
+    "otherSources": [
+      {
+        "source": "HumblewoodTales",
+        "page": 250
+      }
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "一根折断的树枝"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "你引导原始的掠食能量，完美隐匿自己的身形，以便突袭目标。在法术持续时间内你处于{@condition 隐形}状态，这使你为保持隐藏而进行的所有敏捷（{@skill 隐匿}）检定具有优势。隐形将持续整个法术时长；但只要从施法时的位置移动5尺或更远，效果便会终止。",
+      "只要你保持隐形，你对任何未察觉你存在的目标发动的第一次攻击额外造成{@damage 1d6}点伤害。此次攻击会终结此法术。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "name": "升环施法",
+        "type": "entries",
+        "entries": [
+          "使用2环以上的法术位施展此法术时，你第一次攻击的伤害每比2环高一环便增加{@scaledamage 1d6|2-9|1d6}。"
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Ranger",
+          "name": "游侠",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "invisible"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施法",
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": -2,
+              "scaling.formula": -1
+            }
+          ]
+        },
+        "type": "utility"
+      },
+      {
+        "ENG_name": "Attack Extra Damage",
+        "name": "攻击额外伤害",
+        "activation": {
+          "type": null,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "itemUses",
+              "value": "@item.uses.value"
+            }
+          ]
+        },
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(@item.uses.value - 1)d6"
+              }
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "range": {
+          "units": "any",
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "count": 1,
+            "type": "any",
+            "special": "任何未察觉你存在的目标"
+          },
+          "override": true
+        },
+        "type": "damage"
+      }
+    ],
+    "ENG_name": "Ambush Prey",
+    "html": "你引导原始的掠食能量，完美隐匿自己的身形，以便突袭目标。在法术持续时间内你处于{@condition 隐形|PHB}状态，这使你为保持隐藏而进行的所有敏捷（{@skill 隐匿|PHB}）检定具有优势。隐形将持续整个法术时长；但只要从施法时的位置移动5尺或更远，效果便会终止。\n只要你保持隐形，你对任何未察觉你存在的目标发动的第一次攻击额外造成{@damage 1d6}点伤害。此次攻击会终结此法术。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "invisible"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

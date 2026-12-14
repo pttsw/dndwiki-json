@@ -1,0 +1,552 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Hellstar|FftForbiddenTome",
+  "id": "Hellstar|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Hellstar"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Hellstar",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "fire",
+      "force"
+    ],
+    "entries": [
+      "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. The spell requires no Concentration. Once created, the Hellstar persists for the full duration unless you cause it to collapse early. When the star appears, each creature in the affected area must make a Constitution saving throw, taking {@damage 10d12} Fire damage on a failed save or half as much on a successful one.",
+      "A creature that enters the area for the first time on a turn or starts its turn there must make the saving throw again.",
+      {
+        "type": "entries",
+        "name": "Escalating Heat",
+        "entries": [
+          "After the creation round, each damage instance permanently increases the star's damage by {@damage 2d12} for the remaining duration, without limit. Its progression is {@damage 10d12}, {@damage 12d12}, {@damage 14d12}, {@damage 16d12}, and so on."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Stellar Collapse",
+        "entries": [
+          "At any time, collapse the star without an action. Every creature within 60 feet makes a Constitution save, taking Force damage equal to its current Fire damage dice, or half on success. For example, {@damage 18d12} Fire becomes {@damage 18d12} Force.",
+          "After the collapse, the spell ends. If the spell reaches the end of its duration without being collapsed early, it undergoes Stellar Collapse automatically before ending."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Event Horizon",
+        "entries": [
+          "A creature within 20 feet of the star treats the area as Difficult Terrain. Whenever a creature within that distance attempts to move farther away from the star, it must first succeed on a Strength saving throw. On a failed save, that movement costs twice as much movement. The star itself can't be moved after it is created."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The initial damage becomes {@damage 14d12}, the affected area becomes a 60-foot-radius sphere, and Escalating Heat increases the damage by {@damage 3d12} each round."
+              ],
+              [
+                "9th",
+                "The initial damage becomes {@damage 20d12}, the affected area becomes a 100-foot-radius sphere, and Escalating Heat increases the damage by {@damage 5d12} each round. The spell ignores Resistance to Fire damage, and creatures immune to Fire damage instead have Resistance to it. When the 9th-level star undergoes Stellar Collapse, the collapse deals twice the star's current number of damage dice as Force damage."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "7f70055b030d241e",
+        "name": "Hellstar",
+        "type": "utility",
+        "descriptionEntries": [
+          "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. The spell requires no Concentration. Once created, the Hellstar persists for the full duration unless you cause it to collapse early. When the star appears, each creature in the affected area must make a Constitution saving throw, taking {@damage 10d12} Fire damage on a failed save or half as much on a successful one.",
+          "A creature that enters the area for the first time on a turn or starts its turn there must make the saving throw again.",
+          "[[/item activity=22d99e0e29a1e2cc]]{Constitution Save} · [[/item activity=5c4448106720d507]]{Fire {@dice 10d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. When the star appears, each creature in the affected area must make a Constitution saving throw, taking [[/r 10d12]] Fire damage on a failed save or half as much on a successful one.",
+          "[[/item activity=22d99e0e29a1e2cc]]{Constitution Save} · [[/item activity=5c4448106720d507]]{Fire {@dice 10d12}}"
+        ]
+      },
+      {
+        "foundryId": "22d99e0e29a1e2cc",
+        "name": "Hellstar — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. The spell requires no Concentration. Once created, the Hellstar persists for the full duration unless you cause it to collapse early. When the star appears, each creature in the affected area must make a Constitution saving throw, taking {@damage 10d12} Fire damage on a failed save or half as much on a successful one.",
+          "A creature that enters the area for the first time on a turn or starts its turn there must make the saving throw again."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. When the star appears, each creature in the affected area must make a Constitution saving throw, taking [[/r 10d12]] Fire damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "5c4448106720d507",
+        "name": "Hellstar — Fire 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "When the star appears, each creature in the affected area must make a Constitution saving throw, taking {@damage 10d12} Fire damage on a failed save or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "When the star appears, each creature in the affected area must make a Constitution saving throw, taking [[/r 10d12]] Fire damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "b461a4a00522885d",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Hellstar — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Escalating Heat",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After the creation round, each damage instance permanently increases the star's damage by {@damage 2d12} for the remaining duration, without limit. Its progression is {@damage 10d12}, {@damage 12d12}, {@damage 14d12}, {@damage 16d12}, and so on."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Stellar Collapse",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "At any time, collapse the star without an action. Every creature within 60 feet makes a Constitution save, taking Force damage equal to its current Fire damage dice, or half on success. For example, {@damage 18d12} Fire becomes {@damage 18d12} Force.",
+                    "After the collapse, the spell ends. If the spell reaches the end of its duration without being collapsed early, it undergoes Stellar Collapse automatically before ending.",
+                    "[[/item activity=6798470c77772ebb]]{Constitution Save} · [[/item activity=123d9e1c89dd2556]]{Fire {@dice 18d12}} · [[/item activity=1263dd472dabf49c]]{Force {@dice 18d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Event Horizon",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "A creature within 20 feet of the star treats the area as Difficult Terrain. Whenever a creature within that distance attempts to move farther away from the star, it must first succeed on a Strength saving throw. On a failed save, that movement costs twice as much movement. The star itself can't be moved after it is created."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Hellstar. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "6798470c77772ebb",
+        "name": "Stellar Collapse — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At any time, collapse the star without an action. Every creature within 60 feet makes a Constitution save, taking Force damage equal to its current Fire damage dice, or half on success. For example, {@damage 18d12} Fire becomes {@damage 18d12} Force.",
+          "After the collapse, the spell ends. If the spell reaches the end of its duration without being collapsed early, it undergoes Stellar Collapse automatically before ending."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Every creature within 60 feet makes a Constitution save, taking Force damage equal to its current Fire damage dice, or half on success."
+        ]
+      },
+      {
+        "foundryId": "123d9e1c89dd2556",
+        "name": "Stellar Collapse — Fire 18d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For example, {@damage 18d12} Fire becomes {@damage 18d12} Force."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For example, [[/r 18d12]] Fire becomes [[/r 18d12]] Force."
+        ]
+      },
+      {
+        "foundryId": "1263dd472dabf49c",
+        "name": "Stellar Collapse — Force 18d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For example, {@damage 18d12} Fire becomes {@damage 18d12} Force."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For example, [[/r 18d12]] Fire becomes [[/r 18d12]] Force."
+        ]
+      },
+      {
+        "foundryId": "a1e851411b31b5d6",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The initial damage becomes {@damage 14d12}, the affected area becomes a 60-foot-radius sphere, and Escalating Heat increases the damage by {@damage 3d12} each round."
+                  ],
+                  [
+                    "9th",
+                    "The initial damage becomes {@damage 20d12}, the affected area becomes a 100-foot-radius sphere, and Escalating Heat increases the damage by {@damage 5d12} each round. The spell ignores Resistance to Fire damage, and creatures immune to Fire damage instead have Resistance to it. When the 9th-level star undergoes Stellar Collapse, the collapse deals twice the star's current number of damage dice as Force damage."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The initial damage becomes 14d12, the affected area becomes a 60-foot-radius sphere, and Escalating Heat increases the damage by 3d12 each round. | 9th; Benefit: The initial damage becomes 20d12, the affected area becomes a 100-foot-radius sphere, and Escalating Heat increases the damage by 5d12 each round. The spell ignores Resistance to Fire damage, and creatures immune to Fire damage instead have Resistance to it."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. When the star appears, each creature in the affected area must make a Constitution saving throw, taking [[/r 10d12]] Fire damage on a failed save or half as much on a successful one."
+      }
+    },
+    "html": "You create a miniature star of violent magical fire at a point you can see within range. The star occupies a 5-foot-radius sphere and radiates annihilating heat through a 40-foot-radius sphere around itself. The spell requires no Concentration. Once created, the Hellstar persists for the full duration unless you cause it to collapse early. When the star appears, each creature in the affected area must make a Constitution saving throw, taking {@damage 10d12} Fire damage on a failed save or half as much on a successful one.\nA creature that enters the area for the first time on a turn or starts its turn there must make the saving throw again.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Escalating Heat</div><div class=\"parser-entries-content\">After the creation round, each damage instance permanently increases the star's damage by {@damage 2d12} for the remaining duration, without limit. Its progression is {@damage 10d12}, {@damage 12d12}, {@damage 14d12}, {@damage 16d12}, and so on.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Stellar Collapse</div><div class=\"parser-entries-content\">At any time, collapse the star without an action. Every creature within 60 feet makes a Constitution save, taking Force damage equal to its current Fire damage dice, or half on success. For example, {@damage 18d12} Fire becomes {@damage 18d12} Force.After the collapse, the spell ends. If the spell reaches the end of its duration without being collapsed early, it undergoes Stellar Collapse automatically before ending.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Event Horizon</div><div class=\"parser-entries-content\">A creature within 20 feet of the star treats the area as Difficult Terrain. Whenever a creature within that distance attempts to move farther away from the star, it must first succeed on a Strength saving throw. On a failed save, that movement costs twice as much movement. The star itself can't be moved after it is created.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "fire",
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

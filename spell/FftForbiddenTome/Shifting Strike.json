@@ -1,0 +1,241 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Shifting Strike|FftForbiddenTome",
+  "id": "Shifting Strike|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Shifting Strike"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Shifting Strike",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": "a weapon with which you have proficiency and that is worth 1+ CP"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You channel volatile magic through a weapon and strike with an element of your choosing. As part of casting this spell, make one attack with the weapon used in the spell's casting. You use your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack hits, choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. The attack's damage becomes the chosen type instead of its normal damage type.",
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The attack deals an extra {@damage 1d6} damage of the chosen type when you reach level 5, {@damage 2d6} at level 11, and {@damage 3d6} at level 17. You choose the damage type each time you cast the spell."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "psychic",
+      "thunder"
+    ],
+    "spellAttack": [
+      "M"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "b9c46484d7a13770",
+        "name": "Shifting Strike",
+        "type": "utility",
+        "descriptionEntries": [
+          "You channel volatile magic through a weapon and strike with an element of your choosing. As part of casting this spell, make one attack with the weapon used in the spell's casting. You use your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack hits, choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. The attack's damage becomes the chosen type instead of its normal damage type."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "As part of casting this spell, make one attack with the weapon used in the spell's casting. If the attack hits, choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. The attack's damage becomes the chosen type instead of its normal damage type."
+        ]
+      },
+      {
+        "foundryId": "457e31afb602a556",
+        "name": "Cantrip Upgrade",
+        "type": "utility",
+        "descriptionEntries": [
+          "The attack deals an extra {@damage 1d6} damage of the chosen type when you reach level 5, {@damage 2d6} at level 11, and {@damage 3d6} at level 17. You choose the damage type each time you cast the spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The attack deals an extra [[/r 1d6]] damage of the chosen type when you reach level 5, [[/r 2d6]] at level 11, and [[/r 3d6]] at level 17. You choose the damage type each time you cast the spell."
+        ]
+      },
+      {
+        "foundryId": "529a30b402530ede",
+        "name": "Additional Weapon Damage",
+        "type": "damage",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Cantrip Upgrade",
+            "entries": [
+              "The attack deals an extra {@damage 1d6} damage of the chosen type when you reach level 5, {@damage 2d6} at level 11, and {@damage 3d6} at level 17. You choose the damage type each time you cast the spell."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "visibility": {
+          "level": {
+            "min": 5
+          },
+          "identifier": ""
+        },
+        "damage": {
+          "critical": {
+            "allow": true
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(floor((@details.level + 1) / 6))d6"
+              },
+              "types": [
+                "acid",
+                "cold",
+                "fire",
+                "lightning",
+                "poison",
+                "psychic",
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The attack deals an extra [[/r 1d6]] damage of the chosen type when you reach level 5, [[/r 2d6]] at level 11, and [[/r 3d6]] at level 17. You choose the damage type each time you cast the spell."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "As part of casting this spell, make one attack with the weapon used in the spell's casting. If the attack hits, choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. The attack's damage becomes the chosen type instead of its normal damage type. The attack deals an extra [[/r 1d6]] damage of the chosen type when you reach level 5, [[/r 2d6]] at level 11, and [[/r 3d6]] at level 17."
+      }
+    },
+    "html": "You channel volatile magic through a weapon and strike with an element of your choosing. As part of casting this spell, make one attack with the weapon used in the spell's casting. You use your spellcasting ability for the attack and damage rolls instead of using Strength or Dexterity. If the attack hits, choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison, Psychic, or Thunder. The attack's damage becomes the chosen type instead of its normal damage type.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The attack deals an extra {@damage 1d6} damage of the chosen type when you reach level 5, {@damage 2d6} at level 11, and {@damage 3d6} at level 17. You choose the damage type each time you cast the spell.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "spellAttack": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "M"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison",
+    "psychic",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

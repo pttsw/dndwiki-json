@@ -1,0 +1,186 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Iron Golem|MMMxArtificer",
+  "id": "Iron Golem|MMMxArtificer",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "In",
+  "displayName": {
+    "zh": null,
+    "en": "Iron Golem"
+  },
+  "mainSource": {
+    "source": "MMMxArtificer",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MMMxArtificer",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Iron Golem",
+    "source": "MMMxArtificer",
+    "subschools": [
+      "I:Aut"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "month"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": false,
+      "s": false,
+      "m": {
+        "text": "One time 1,500gp and 200lbs of Iron/Iron Scrap, thereafter 500gp each time, [Reusable]",
+        "cost": 150000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "day",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "{@b SCHEMA:} Animate Object",
+      "{@b CRAFTING TIME:} 1 month [1 hour]",
+      "The Iron Golem is a large construct.",
+      {
+        "type": "inset",
+        "name": "{@creature Animated Armor|MMMxArtificer}",
+        "entries": [
+          "AC: 15 + (Artificer proficiency bonus)",
+          "Hit Points: (8 x your Level)",
+          "SPEED:  30 feet (flight - hover no more than 5ft off the ground)",
+          {
+            "type": "table",
+            "colLabels": [
+              "STR",
+              "DEX",
+              "CON",
+              "INT",
+              "WIS",
+              "CHR"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "18* (base +4)",
+                "10 (+0)",
+                "15* (base +2)",
+                "1 (-5)",
+                "10 (+0)",
+                "1 (-5)"
+              ]
+            ]
+          },
+          "SAVING THROWS: Strength*, Constitution*",
+          "TRAITS:",
+          {
+            "type": "list",
+            "items": [
+              "Immutable Form: spells or effect that transform its form automatically fail.",
+              "FALSE APPEARANCE while the armor remains motionless, it is indistinguishable from a normal suit of armor."
+            ]
+          },
+          "ACTIONS:",
+          {
+            "type": "list",
+            "items": [
+              "MULTIATTACK: the golem makes two melee attacks per attack action",
+              "SLAM Melee weapon attack: +(Your  Spell Attack Bonus) to hit. Reach 5ft, one target Hit: 8+(Strength Ability Bonus) ( 2d8+(Strength Ability Bonus)) Bludgeoning damage.",
+              "SWORD (option) Melee Weapon Attack: + (5 + Strength Ability Bonus), Reach 10ft, one target. Hit  (2d8+(Strength Ability Bonus)) Slashing Damage",
+              "POISON BREATH (recharge 6) The Iron Golem breathes a 15-foot cone of poison gas. Each creature in the area must succeed on a Constitution saving throw or take 4d8 poison damage and poisoned for 1 round."
+            ]
+          }
+        ]
+      },
+      "*Add your Proficiency Bonus to each element.",
+      "",
+      {
+        "type": "inset",
+        "name": "NOTE",
+        "entries": [
+          "This is a poorly mapped structure done under 5eTool's structure",
+          "{@b Level}: represents the actual Infusion point cost",
+          "{@b Schema}: are the spell structures the {@class Artificer|MMMxArtificer} must know in order to use the infusion.",
+          "{@b Crafting Time}: crafting time can have different values; the time required for the initial work and then an additional value for if its being re-infused from a previous use.",
+          "",
+          "For more information - see {@book Artificer details|MMMxArtificer} for more information and description of the new mechanics for the class."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "MMMxArtificer"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Artificer",
+            "source": "MMMxArtificer"
+          },
+          "subclass": {
+            "name": "Clockwork Engineer",
+            "source": "MMMxArtificer",
+            "shortName": "Clockwork Engineer"
+          }
+        }
+      ]
+    },
+    "miscTags": [
+      "MAC"
+    ],
+    "html": "{@b SCHEMA:} Animate Object\n{@b CRAFTING TIME:} 1 month [1 hour]\nThe Iron Golem is a large construct.\n<div class=\"parser-inset\"><div class=parser-inset-name>{@creature Animated Armor|MMMxArtificer}</div><div class=parser-inset-entries><div class=\"parser-inset-page\">Page: N/A</div><div class=\"parser-inset-content\">AC: 15 + (Artificer proficiency bonus)Hit Points: (8 x your Level)SPEED:  30 feet (flight - hover no more than 5ft off the ground)<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">STR</th><th class=\"parser-col-2 text-center\">DEX</th><th class=\"parser-col-2 text-center\">CON</th><th class=\"parser-col-2 text-center\">INT</th><th class=\"parser-col-2 text-center\">WIS</th><th class=\"parser-col-2 text-center\">CHR</th></tr><tr><td class=\"parser-col-2 text-center\">18* (base +4)</td><td class=\"parser-col-2 text-center\">10 (+0)</td><td class=\"parser-col-2 text-center\">15* (base +2)</td><td class=\"parser-col-2 text-center\">1 (-5)</td><td class=\"parser-col-2 text-center\">10 (+0)</td><td class=\"parser-col-2 text-center\">1 (-5)</td></tr></table>SAVING THROWS: Strength*, Constitution*TRAITS:<ul class=\"parser-list parser-list-default\"><li>Immutable Form: spells or effect that transform its form automatically fail.</li><li>FALSE APPEARANCE while the armor remains motionless, it is indistinguishable from a normal suit of armor.</li></ul>ACTIONS:<ul class=\"parser-list parser-list-default\"><li>MULTIATTACK: the golem makes two melee attacks per attack action</li><li>SLAM Melee weapon attack: +(Your  Spell Attack Bonus) to hit. Reach 5ft, one target Hit: 8+(Strength Ability Bonus) ( 2d8+(Strength Ability Bonus)) Bludgeoning damage.</li><li>SWORD (option) Melee Weapon Attack: + (5 + Strength Ability Bonus), Reach 10ft, one target. Hit  (2d8+(Strength Ability Bonus)) Slashing Damage</li><li>POISON BREATH (recharge 6) The Iron Golem breathes a 15-foot cone of poison gas. Each creature in the area must succeed on a Constitution saving throw or take 4d8 poison damage and poisoned for 1 round.</li></ul></div></div></div>\n*Add your Proficiency Bonus to each element.\n\n<div class=\"parser-inset\"><div class=parser-inset-name>NOTE</div><div class=parser-inset-entries><div class=\"parser-inset-page\">Page: N/A</div><div class=\"parser-inset-content\">This is a poorly mapped structure done under 5eTool's structure{@b Level}: represents the actual Infusion point cost{@b Schema}: are the spell structures the {@class Artificer|MMMxArtificer} must know in order to use the infusion.{@b Crafting Time}: crafting time can have different values; the time required for the initial work and then an additional value for if its being re-infused from a previous use.For more information - see {@book Artificer details|MMMxArtificer} for more information and description of the new mechanics for the class.</div></div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "subschools": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

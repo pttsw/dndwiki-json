@@ -1,0 +1,681 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Doomspear|FftForbiddenTome",
+  "id": "Doomspear|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Doomspear"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Doomspear",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 600
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "radiant",
+      "force"
+    ],
+    "entries": [
+      "You forge a spear of compressed radiance and destructive force and hurl it across the battlefield with overwhelming precision. Make a ranged spell attack against one creature or object you can see within range. On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage. This attack ignores Half Cover and Three-Quarters Cover. Objects and structures take maximum damage from this spell on a hit.",
+      {
+        "type": "entries",
+        "name": "Perfect Strike",
+        "entries": [
+          "If your attack roll exceeds the target's AC by 5 or more, the target takes an additional {@damage 8d12} Force damage. If your attack roll exceeds its AC by 10 or more, this additional damage becomes {@damage 16d12} Force damage instead. These bonuses don't stack."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Doom Critical",
+        "entries": [
+          "Doomspear scores a Critical Hit on a roll of 19 or 20. When you score a Critical Hit with this spell, roll all of the spell's damage dice twice, including any damage from Perfect Strike. In addition, the target is knocked Prone, can't regain Hit Points until the end of your next turn, and loses Resistance to Radiant and Force damage until the end of your next turn. If the target is immune to either damage type, that Immunity instead functions as Resistance during that time."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unerring Destruction",
+        "entries": [
+          "If the attack misses, the spear explodes at the target's location. The target still takes {@damage 8d12} Radiant damage plus {@damage 8d12} Force damage. This damage doesn't count as a hit and can't trigger Perfect Strike or Doom Critical."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The damage on a hit becomes {@damage 24d12} Radiant damage plus {@damage 24d12} Force damage. Perfect Strike adds {@damage 12d12} Force damage when you exceed the target's AC by 5 or more, or {@damage 24d12} Force damage when you exceed it by 10 or more. Doomspear scores a Critical Hit on a roll of 18, 19, or 20. The miss damage becomes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. At 9th level, damage from this spell ignores Resistance to Radiant and Force damage, and Immunity to either damage type instead functions as Resistance."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "68fe4fef091fcf96",
+        "name": "Doomspear",
+        "type": "utility",
+        "descriptionEntries": [
+          "You forge a spear of compressed radiance and destructive force and hurl it across the battlefield with overwhelming precision. Make a ranged spell attack against one creature or object you can see within range. On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage. This attack ignores Half Cover and Three-Quarters Cover. Objects and structures take maximum damage from this spell on a hit.",
+          "[[/item activity=bfb5731ca0ec24db]]{Attack} · [[/item activity=a35cc6f8a9181525]]{Radiant {@dice 16d12}} · [[/item activity=e135c94c424910ff]]{Force {@dice 16d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack within 600 feet, ignoring Half and Three-Quarters Cover. Deal Radiant and Force damage, with bonus damage for exceeding AC and extra effects on a critical hit. A miss still deals reduced damage; objects take maximum hit damage.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Slot",
+              "Hit",
+              "Miss",
+              "Critical"
+            ],
+            "rows": [
+              [
+                "8th",
+                "16d12 Radiant + 16d12 Force",
+                "8d12 + 8d12",
+                "19–20"
+              ],
+              [
+                "9th",
+                "24d12 Radiant + 24d12 Force",
+                "12d12 + 12d12",
+                "18–20"
+              ]
+            ]
+          },
+          "[[/item activity=bfb5731ca0ec24db]]{Attack} · [[/item activity=a35cc6f8a9181525]]{Radiant {@dice 16d12}} · [[/item activity=e135c94c424910ff]]{Force {@dice 16d12}}"
+        ]
+      },
+      {
+        "foundryId": "bfb5731ca0ec24db",
+        "name": "Doomspear — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "You forge a spear of compressed radiance and destructive force and hurl it across the battlefield with overwhelming precision. Make a ranged spell attack against one creature or object you can see within range. On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage. This attack ignores Half Cover and Three-Quarters Cover. Objects and structures take maximum damage from this spell on a hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature or object you can see within range. On a hit, the target takes [[/r 16d12]] Radiant damage plus [[/r 16d12]] Force damage. Objects and structures take maximum damage from this spell on a hit."
+        ]
+      },
+      {
+        "foundryId": "a35cc6f8a9181525",
+        "name": "Doomspear — Radiant 16d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, the target takes [[/r 16d12]] Radiant damage plus [[/r 16d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "e135c94c424910ff",
+        "name": "Doomspear — Force 16d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, the target takes [[/r 16d12]] Radiant damage plus [[/r 16d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "1379615963ca0c7c",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Doomspear — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Perfect Strike",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If your attack roll exceeds the target's AC by 5 or more, the target takes an additional {@damage 8d12} Force damage. If your attack roll exceeds its AC by 10 or more, this additional damage becomes {@damage 16d12} Force damage instead. These bonuses don't stack.",
+                    "[[/item activity=3f5e84c10120f1a7]]{Force {@dice 8d12}} · [[/item activity=eb712e497ca69394]]{Force {@dice 16d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Doom Critical",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Doomspear scores a Critical Hit on a roll of 19 or 20. When you score a Critical Hit with this spell, roll all of the spell's damage dice twice, including any damage from Perfect Strike. In addition, the target is knocked Prone, can't regain Hit Points until the end of your next turn, and loses Resistance to Radiant and Force damage until the end of your next turn. If the target is immune to either damage type, that Immunity instead functions as Resistance during that time."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Unerring Destruction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the attack misses, the spear explodes at the target's location. The target still takes {@damage 8d12} Radiant damage plus {@damage 8d12} Force damage. This damage doesn't count as a hit and can't trigger Perfect Strike or Doom Critical.",
+                    "[[/item activity=df741becf8a6c7f9]]{Radiant {@dice 8d12}} · [[/item activity=064b31a5e4c61fce]]{Force {@dice 8d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Doomspear. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "3f5e84c10120f1a7",
+        "name": "Perfect Strike — Force 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If your attack roll exceeds the target's AC by 5 or more, the target takes an additional {@damage 8d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If your attack roll exceeds the target's AC by 5 or more, the target takes an additional [[/r 8d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "eb712e497ca69394",
+        "name": "Perfect Strike — Force 16d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If your attack roll exceeds its AC by 10 or more, this additional damage becomes {@damage 16d12} Force damage instead."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If your attack roll exceeds its AC by 10 or more, this additional damage becomes [[/r 16d12]] Force damage instead."
+        ]
+      },
+      {
+        "foundryId": "df741becf8a6c7f9",
+        "name": "Unerring Destruction — Radiant 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "The target still takes {@damage 8d12} Radiant damage plus {@damage 8d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The target still takes [[/r 8d12]] Radiant damage plus [[/r 8d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "064b31a5e4c61fce",
+        "name": "Unerring Destruction — Force 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "The target still takes {@damage 8d12} Radiant damage plus {@damage 8d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The target still takes [[/r 8d12]] Radiant damage plus [[/r 8d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "02a7af0250f6c485",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The damage on a hit becomes {@damage 24d12} Radiant damage plus {@damage 24d12} Force damage. Perfect Strike adds {@damage 12d12} Force damage when you exceed the target's AC by 5 or more, or {@damage 24d12} Force damage when you exceed it by 10 or more. Doomspear scores a Critical Hit on a roll of 18, 19, or 20. The miss damage becomes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. At 9th level, damage from this spell ignores Resistance to Radiant and Force damage, and Immunity to either damage type instead functions as Resistance."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The damage on a hit becomes [[/r 24d12]] Radiant damage plus [[/r 24d12]] Force damage. Perfect Strike adds [[/r 12d12]] Force damage when you exceed the target's AC by 5 or more, or [[/r 24d12]] Force damage when you exceed it by 10 or more. Doomspear scores a Critical Hit on a roll of 18, 19, or 20."
+        ]
+      },
+      {
+        "foundryId": "87abb9e4786b7a2b",
+        "name": "Critical Hit — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply Prone only when Doomspear scores a Critical Hit."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "4452aa7e84984300"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply Prone only when Doomspear scores a Critical Hit."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "4452aa7e84984300",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "Apply Prone only when Doomspear scores a Critical Hit."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a ranged spell attack within 600 feet, ignoring Half and Three-Quarters Cover. Deal Radiant and Force damage, with bonus damage for exceeding AC and extra effects on a critical hit. A miss still deals reduced damage; objects take maximum hit damage. Slot | Hit | Miss | Critical; 8th | 16d12 Radiant + 16d12 Force | 8d12 + 8d12 | 19–20; 9th | 24d12 Radiant + 24d12 Force | 12d12 + 12d12 | 18–20"
+      }
+    },
+    "html": "You forge a spear of compressed radiance and destructive force and hurl it across the battlefield with overwhelming precision. Make a ranged spell attack against one creature or object you can see within range. On a hit, the target takes {@damage 16d12} Radiant damage plus {@damage 16d12} Force damage. This attack ignores Half Cover and Three-Quarters Cover. Objects and structures take maximum damage from this spell on a hit.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Perfect Strike</div><div class=\"parser-entries-content\">If your attack roll exceeds the target's AC by 5 or more, the target takes an additional {@damage 8d12} Force damage. If your attack roll exceeds its AC by 10 or more, this additional damage becomes {@damage 16d12} Force damage instead. These bonuses don't stack.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Doom Critical</div><div class=\"parser-entries-content\">Doomspear scores a Critical Hit on a roll of 19 or 20. When you score a Critical Hit with this spell, roll all of the spell's damage dice twice, including any damage from Perfect Strike. In addition, the target is knocked Prone, can't regain Hit Points until the end of your next turn, and loses Resistance to Radiant and Force damage until the end of your next turn. If the target is immune to either damage type, that Immunity instead functions as Resistance during that time.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unerring Destruction</div><div class=\"parser-entries-content\">If the attack misses, the spear explodes at the target's location. The target still takes {@damage 8d12} Radiant damage plus {@damage 8d12} Force damage. This damage doesn't count as a hit and can't trigger Perfect Strike or Doom Critical.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "spellAttack": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant",
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,341 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mold Earth (Alternate)|llspell",
+  "id": "Mold Earth (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "T",
+  "level": 0,
+  "displayName": {
+    "zh": "塑土术（变体）",
+    "en": "Mold Earth (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "XGE",
+      "page": 162
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mold Earth (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 162
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You can manipulate the earth and use it to assault your foes. When you cast this spell choose one of the following effects:",
+      {
+        "type": "entries",
+        "name": "Manipulate Earth",
+        "entries": [
+          "You manipulate loose earth and stone in a 5-foot cube within range, harmlessly excavating, moving, and depositing it up to 5 feet away, changing it into {@quickref difficult terrain||3}, or changing difficult terrain into normal terrain."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Hurl Stone",
+        "entries": [
+          "You create a small ball of loose stone and dirt in your hand and hurl it at a target you can see within range, making a ranged spell attack against it. On hit, it takes your choice of either {@damage 1d6} bludgeoning or piercing damage, and if the target is Small or smaller it is knocked {@condition prone}."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage of this Cantrip and the size of targets that it knocks prone increases by {@dice 1d6} at 5th ({@damage 2d6}, Medium), 11th ({@damage 3d6}, Large), and 17th level ({@damage 4d6}, Huge)."
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "bludgeoning",
+      "piercing"
+    ],
+    "scalingLevelDice": {
+      "label": "damage",
+      "scaling": {
+        "1": "1d6",
+        "5": "2d6",
+        "11": "3d6",
+        "17": "4d6"
+      }
+    },
+    "conditionInflict": [
+      "prone"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Manipulate Earth",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "name": "Hurl Stone",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "bludgeoning",
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "html": "You can manipulate the earth and use it to assault your foes. When you cast this spell choose one of the following effects:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Manipulate Earth</div><div class=\"parser-entries-content\">You manipulate loose earth and stone in a 5-foot cube within range, harmlessly excavating, moving, and depositing it up to 5 feet away, changing it into {@quickref difficult terrain|PHB|3}, or changing difficult terrain into normal terrain.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Hurl Stone</div><div class=\"parser-entries-content\">You create a small ball of loose stone and dirt in your hand and hurl it at a target you can see within range, making a ranged spell attack against it. On hit, it takes your choice of either {@damage 1d6} bludgeoning or piercing damage, and if the target is Small or smaller it is knocked {@condition prone|PHB}.</div></div>"
+  },
+  "zh": {
+    "name": "塑土术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 162
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你可以操控土石并用其攻击敌人。施放此法术时，选择下列效应之一：",
+      {
+        "ENG_name": "Manipulate Earth",
+        "type": "entries",
+        "name": "操控土",
+        "entries": [
+          "你操控范围内一个 5 尺立方体内的松散土石，将其无害地挖掘、移动并堆积到 5 尺外，将其变为{@quickref 困难地形||3}，或将困难地形变为正常地形。"
+        ]
+      },
+      {
+        "ENG_name": "Hurl Stone",
+        "type": "entries",
+        "name": "猛投岩石",
+        "entries": [
+          "你在手中创造一个小石土球，并将其投向范围内你能看见的一个目标，对其发动远程法术攻击。命中时，造成你选择的{@damage 1d6} 点钝击或穿刺伤害，且如果目标为小型或更小体型，它会被击倒{@condition 倒地}。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此戏法的伤害以及被其击倒的生物体型，在 5 级（{@damage 2d6}，中型）、11 级（{@damage 3d6}，大型）和 17 级（{@damage 4d6}，巨型）时各增加{@dice 1d6}。"
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "bludgeoning",
+      "piercing"
+    ],
+    "scalingLevelDice": {
+      "label": "伤害",
+      "scaling": {
+        "1": "1d6",
+        "5": "2d6",
+        "11": "3d6",
+        "17": "4d6"
+      }
+    },
+    "conditionInflict": [
+      "prone"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Manipulate Earth",
+        "name": "操控土",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "ENG_name": "Hurl Stone",
+        "name": "猛投岩石",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "bludgeoning",
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/earth/barrier-stone-brown-green.webp",
+    "ENG_name": "Mold Earth (Alternate)",
+    "html": "你可以操控土石并用其攻击敌人。施放此法术时，选择下列效应之一：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">操控土</div><div class=\"parser-entries-eng-name\">Manipulate Earth</div><div class=\"parser-entries-content\">你操控范围内一个 5 尺立方体内的松散土石，将其无害地挖掘、移动并堆积到 5 尺外，将其变为{@quickref 困难地形|PHB|3}，或将困难地形变为正常地形。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">猛投岩石</div><div class=\"parser-entries-eng-name\">Hurl Stone</div><div class=\"parser-entries-content\">你在手中创造一个小石土球，并将其投向范围内你能看见的一个目标，对其发动远程法术攻击。命中时，造成你选择的{@damage 1d6} 点钝击或穿刺伤害，且如果目标为小型或更小体型，它会被击倒{@condition 倒地|PHB}。</div></div>"
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "bludgeoning",
+    "piercing"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

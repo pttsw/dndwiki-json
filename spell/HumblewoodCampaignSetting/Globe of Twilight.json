@@ -1,0 +1,324 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Globe of Twilight|HumblewoodCampaignSetting",
+  "id": "Globe of Twilight|HumblewoodCampaignSetting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "C",
+  "hasFluffImages": true,
+  "foundrySystem": {
+    "target.affects.choice": true
+  },
+  "displayName": {
+    "zh": "暮光法球",
+    "en": "Globe of Twilight"
+  },
+  "mainSource": {
+    "source": "HumblewoodCampaignSetting",
+    "page": 50
+  },
+  "allSources": [
+    {
+      "source": "HumblewoodCampaignSetting",
+      "page": 50
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Globe of Twilight",
+    "source": "HumblewoodCampaignSetting",
+    "page": 50,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "sphere",
+      "distance": {
+        "type": "feet",
+        "amount": 15
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a dab of pitch and a bag of glittering sand"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You shroud the area surrounding you in a sphere of night sky, dotted with miniature stars. The twilight conceals your allies, but clearly illuminates your enemies.",
+      "The area affected by this spell is lightly obscured by magical shadow, within which small constellations softly twinkle. Aside from these stars, only light produced by a spell of 3rd level or higher can properly illuminate any area inside the sphere. Nonmagical light does not function inside the sphere, and all other forms of magical radiance can only produce dim light in a 5-foot space.",
+      "When you cast this spell you may designate any number of creatures you can see to be concealed by the supernatural shadows while in the sphere. A concealed creature has advantage on Dexterity ({@skill Stealth}) checks when inside the sphere and may attempt to hide at any time. Because the area of the spell is lightly obscured, creatures within the spell's area have disadvantage on Wisdom ({@skill Perception}) checks made to see those outside of it.",
+      "All other creatures in the area are dazzled by the light of the miniature stars, causing them to have disadvantage on all perception checks inside the sphere. When such a creature enters the spell's area for the first time, or starts its turn there, it must make a Wisdom saving throw or be {@condition blinded} until the end of its turn."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "blinded"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "ADV",
+      "OBS"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility",
+        "effects": [
+          {
+            "foundryId": "HWCSGoTSel"
+          },
+          {
+            "foundryId": "HWCSGoTNon"
+          }
+        ]
+      },
+      {
+        "consumption.spellSlot": false,
+        "save.ability": [
+          "wis"
+        ],
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "condition": "When an unobscured creature enters the spell's area for the first time, or starts its turn there",
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          },
+          "override": true
+        },
+        "range": {
+          "value": 15,
+          "units": "ft",
+          "override": true
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "HWCSGoTSel",
+        "name": "Obscured",
+        "changes": [
+          {
+            "key": "flags.midi-qol.advantage.skill.ste",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "foundryId": "HWCSGoTNon",
+        "name": "Dazzled",
+        "changes": [
+          {
+            "key": "flags.midi-qol.disadvantage.skill.prc",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "html": "You shroud the area surrounding you in a sphere of night sky, dotted with miniature stars. The twilight conceals your allies, but clearly illuminates your enemies.\nThe area affected by this spell is lightly obscured by magical shadow, within which small constellations softly twinkle. Aside from these stars, only light produced by a spell of 3rd level or higher can properly illuminate any area inside the sphere. Nonmagical light does not function inside the sphere, and all other forms of magical radiance can only produce dim light in a 5-foot space.\nWhen you cast this spell you may designate any number of creatures you can see to be concealed by the supernatural shadows while in the sphere. A concealed creature has advantage on Dexterity ({@skill Stealth|PHB}) checks when inside the sphere and may attempt to hide at any time. Because the area of the spell is lightly obscured, creatures within the spell's area have disadvantage on Wisdom ({@skill Perception|PHB}) checks made to see those outside of it.\nAll other creatures in the area are dazzled by the light of the miniature stars, causing them to have disadvantage on all perception checks inside the sphere. When such a creature enters the spell's area for the first time, or starts its turn there, it must make a Wisdom saving throw or be {@condition blinded|PHB} until the end of its turn."
+  },
+  "zh": {
+    "name": "暮光法球",
+    "source": "HumblewoodCampaignSetting",
+    "page": 50,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "sphere",
+      "distance": {
+        "type": "feet",
+        "amount": 15
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一点沥青和一袋闪亮的沙子"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "你以夜空之球笼罩周身区域，其中缀满微缩的星辰。暮光遮蔽你的盟友，却清晰照亮你的敌人。",
+      "此法术影响的区域被魔法阴影轻度遮蔽，其间有小型星座微微闪烁。除这些星辰外，只有3环或更高环阶法术产生的光才能正常照亮球内的任何区域。非魔法光在球体内不起作用，其他一切魔法光辉只能在5尺空间内产生微光。",
+      "施放此法术时，你可以指定任意数量你能看见的生物在球体内受超自然阴影遮蔽。受遮蔽的生物在球体内进行敏捷（{@skill 隐匿}）检定具有优势，并且可以随时尝试躲藏。由于法术区域被轻度遮蔽，区域内的生物对区域外的目标进行感知（{@skill 察觉}）检定具有劣势。",
+      "区域内所有其他生物都被微缩星辰的光芒照得目眩，在球体内进行所有察觉检定具有劣势。此类生物首次进入法术区域、或在其中开始其回合时，必须进行一次感知豁免，豁免失败则{@condition 目盲}直到其回合结束。"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Ranger",
+          "name": "游侠",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "blinded"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "ADV",
+      "OBS"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施法",
+        "effects": [
+          {
+            "foundryId": "HWCSGoTSel"
+          },
+          {
+            "foundryId": "HWCSGoTNon"
+          }
+        ],
+        "type": "utility"
+      },
+      {
+        "activation": {
+          "type": "special",
+          "condition": "当一个未受遮蔽的生物首次进入法术区域，或在其中开始其回合时",
+          "override": true
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "range": {
+          "value": 15,
+          "units": "ft",
+          "override": true
+        },
+        "save.ability": [
+          "wis"
+        ],
+        "target": {
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          },
+          "override": true
+        },
+        "type": "save"
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Obscured",
+        "name": "受遮蔽",
+        "foundryId": "HWCSGoTSel",
+        "changes": [
+          {
+            "key": "flags.midi-qol.advantage.skill.ste",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "ENG_name": "Dazzled",
+        "name": "目眩",
+        "foundryId": "HWCSGoTNon",
+        "changes": [
+          {
+            "key": "flags.midi-qol.disadvantage.skill.prc",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Globe of Twilight",
+    "html": "你以夜空之球笼罩周身区域，其中缀满微缩的星辰。暮光遮蔽你的盟友，却清晰照亮你的敌人。\n此法术影响的区域被魔法阴影轻度遮蔽，其间有小型星座微微闪烁。除这些星辰外，只有3环或更高环阶法术产生的光才能正常照亮球内的任何区域。非魔法光在球体内不起作用，其他一切魔法光辉只能在5尺空间内产生微光。\n施放此法术时，你可以指定任意数量你能看见的生物在球体内受超自然阴影遮蔽。受遮蔽的生物在球体内进行敏捷（{@skill 隐匿|PHB}）检定具有优势，并且可以随时尝试躲藏。由于法术区域被轻度遮蔽，区域内的生物对区域外的目标进行感知（{@skill 察觉|PHB}）检定具有劣势。\n区域内所有其他生物都被微缩星辰的光芒照得目眩，在球体内进行所有察觉检定具有劣势。此类生物首次进入法术区域、或在其中开始其回合时，必须进行一次感知豁免，豁免失败则{@condition 目盲|PHB}直到其回合结束。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "blinded"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

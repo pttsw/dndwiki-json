@@ -1,0 +1,379 @@
+{
+  "dataType": "spell",
+  "uid": "spell_False Floor|FftForbiddenTome",
+  "id": "False Floor|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "I",
+  "displayName": {
+    "zh": null,
+    "en": "False Floor"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "False Floor",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i The safest path may lead to an endless fall.}",
+      "{@i The deepest pit may be nothing but solid ground.}",
+      "{@i Trust your eyes, and the ground may betray you.}",
+      "You create a highly convincing illusion across a 20-foot square of ground you can see within range. The illusion reproduces realistic textures, shadows, depth, and environmental details.",
+      "Choose one of the following effects.",
+      "Hidden Pit. You conceal an existing hole, pit, gap, or other ground-level hazard beneath an illusory surface. The false ground appears completely solid and blends seamlessly with the surrounding terrain. Creatures unaware of the illusion can fall through it normally.",
+      "False Pit. You make solid ground appear to be a deep, dangerous pit. When a creature attempts to willingly enter the affected area for the first time, it must make a Wisdom saving throw. On a failure, its movement immediately stops, and its Speed becomes 0 for the remainder of that turn. On a success, it recognizes the illusion and can move through it normally.",
+      {
+        "type": "entries",
+        "name": "Shifting Terrain",
+        "entries": [
+          "As a Bonus Action, you can relocate one illusory area to another location you can see within 60 feet.",
+          "You can also change its effect between Hidden Pit and False Pit whenever you relocate it.",
+          "The previous illusion disappears immediately."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Revealing the Illusion",
+        "entries": [
+          "A creature can use its Action to examine an illusion, making an Intelligence (Investigation) check against your Spell Save DC.",
+          "On a success, the illusion becomes translucent to that creature.",
+          "Physical interaction reveals the illusion to the creature interacting with it.",
+          "The spell cannot create actual surfaces, conceal creatures, prevent forced movement, or physically support any weight."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 2 or higher, you can create one additional 20-foot square of illusory terrain for each spell slot level above 1.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Areas",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "1st",
+                "1",
+                "1 hour"
+              ],
+              [
+                "2nd",
+                "2",
+                "1 hour"
+              ],
+              [
+                "3rd",
+                "3",
+                "1 hour"
+              ],
+              [
+                "4th",
+                "4",
+                "1 hour"
+              ],
+              [
+                "5th",
+                "5",
+                "8 hours"
+              ],
+              [
+                "6th",
+                "6",
+                "8 hours"
+              ],
+              [
+                "7th",
+                "7",
+                "24 hours"
+              ],
+              [
+                "8th",
+                "8",
+                "24 hours"
+              ],
+              [
+                "9th",
+                "9",
+                "24 hours"
+              ]
+            ]
+          },
+          "Each area can use a different effect. You can relocate only one area per Bonus Action."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Hide a real pit or make safe ground appear dangerous across a 20-foot square. False pits can stop voluntary movement on a failed Wisdom save. Relocate or switch an illusion as a Bonus Action. Spell Slot | Areas | Duration; 1st | 1 | 1 hour; 2nd | 2 | 1 hour; 3rd | 3 | 1 hour; 4th | 4 | 1 hour; 5th | 5 | 8 hours; 6th | 6 | 8 hours; 7th | 7 | 24 hours; 8th | 8 | 24 hours; 9th | 9 | 24 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "d8fd112c63bf6d47",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Hide a real pit or make safe ground appear dangerous across a 20-foot square. False pits can stop voluntary movement on a failed Wisdom save. Relocate or switch an illusion as a Bonus Action."
+        ],
+        "descriptionEntriesChat": [
+          "Hide a real pit or make safe ground appear dangerous across a 20-foot square. False pits can stop voluntary movement on a failed Wisdom save. Relocate or switch an illusion as a Bonus Action."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "square",
+            "size": "20",
+            "units": "ft",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))+(1)*min(1,max(0,@scaling.increase-7))"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "3600+(25200)*min(1,max(0,@scaling.increase-3))+(57600)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "83fc7df69556cd85",
+        "name": "Shifting Terrain",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, you can relocate one illusory area to another location you can see within 60 feet.",
+          "You can also change its effect between Hidden Pit and False Pit whenever you relocate it.",
+          "The previous illusion disappears immediately."
+        ],
+        "descriptionEntriesChat": [
+          "As a Bonus Action, you can relocate one illusory area to another location you can see within 60 feet.",
+          "You can also change its effect between Hidden Pit and False Pit whenever you relocate it.",
+          "The previous illusion disappears immediately."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "1bf0af3107aa6861",
+        "name": "False Pit",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature willingly enters a False Pit for the first time, it makes a Wisdom saving throw. Failure: movement stops and Speed is 0 for the remainder of that turn. Success: it recognizes the illusion."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature willingly enters a False Pit for the first time, it makes a Wisdom saving throw. Failure: movement stops and Speed is 0 for the remainder of that turn. Success: it recognizes the illusion."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "c1d0fb2230fd27f5",
+        "name": "False Pit — Speed 0",
+        "descriptionEntries": [
+          "False Pit — Speed 0. Applies only when this option succeeds or is chosen; ends at the turn specified by the feature."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "html": "{@i The safest path may lead to an endless fall.}\n{@i The deepest pit may be nothing but solid ground.}\n{@i Trust your eyes, and the ground may betray you.}\nYou create a highly convincing illusion across a 20-foot square of ground you can see within range. The illusion reproduces realistic textures, shadows, depth, and environmental details.\nChoose one of the following effects.\nHidden Pit. You conceal an existing hole, pit, gap, or other ground-level hazard beneath an illusory surface. The false ground appears completely solid and blends seamlessly with the surrounding terrain. Creatures unaware of the illusion can fall through it normally.\nFalse Pit. You make solid ground appear to be a deep, dangerous pit. When a creature attempts to willingly enter the affected area for the first time, it must make a Wisdom saving throw. On a failure, its movement immediately stops, and its Speed becomes 0 for the remainder of that turn. On a success, it recognizes the illusion and can move through it normally.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shifting Terrain</div><div class=\"parser-entries-content\">As a Bonus Action, you can relocate one illusory area to another location you can see within 60 feet.You can also change its effect between Hidden Pit and False Pit whenever you relocate it.The previous illusion disappears immediately.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Revealing the Illusion</div><div class=\"parser-entries-content\">A creature can use its Action to examine an illusion, making an Intelligence (Investigation) check against your Spell Save DC.On a success, the illusion becomes translucent to that creature.Physical interaction reveals the illusion to the creature interacting with it.The spell cannot create actual surfaces, conceal creatures, prevent forced movement, or physically support any weight.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "areaTags": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

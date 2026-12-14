@@ -1,0 +1,331 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Pillars of Earth|llspell",
+  "id": "Pillars of Earth|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "T",
+  "displayName": {
+    "zh": "大地之柱",
+    "en": "Pillars of Earth"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Pillars of Earth",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You cause up to two pillars of stone to burst forth from places on the ground that you can see within range. Both pillars are cylinders with a diameter of 5 feet and a height up to 30 feet.",
+      "The ground where a pillar appears must be wide enough for its diameter, and you can target ground under a creature if that creature is Medium or smaller. Each pillar has an Armor Class of 5 and 30 hit points. If reduced to 0 hit points, a pillar crumbles into rubble, creating an area of {@quickref difficult terrain||3} with a 10-foot radius. This rubble lasts until cleared.",
+      "If a pillar is created under a creature, that creature must succeed on a Dexterity saving throw or be lifted by the pillar. A creature can choose to fail the save.",
+      "If a pillar is prevented from reaching its full height because of a ceiling or other obstacle, any creature on the pillar takes {@damage 6d6} bludgeoning damage and is {@condition Restrained}, pinched between the pillar and the obstacle. A Restrained creature can use its action to make either a Strength or Dexterity check against your Spell save DC. On a success, it is no longer Restrained and must either move off the pillar or fall off it."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell with a spell slot of 5th level or higher, you create two additional pillars for each slot level above 4th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "bludgeoning"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength",
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCT",
+      "SGT"
+    ],
+    "areaTags": [
+      "MT"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ]
+      },
+      {
+        "name": "Damage",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects.type": "creature"
+        },
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 6,
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Strength Check",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "str",
+          "calculation.dc": "spellcasting"
+        }
+      },
+      {
+        "name": "Dexterity Check",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "dex",
+          "calculation.dc": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "count": "2 * @item.level - 6",
+        "size": 2.5,
+        "height": 30,
+        "units": "ft",
+        "type": "cylinder"
+      }
+    },
+    "foundryImg": "icons/magic/earth/projectile-boulder-dust.webp",
+    "html": "You cause up to two pillars of stone to burst forth from places on the ground that you can see within range. Both pillars are cylinders with a diameter of 5 feet and a height up to 30 feet.\nThe ground where a pillar appears must be wide enough for its diameter, and you can target ground under a creature if that creature is Medium or smaller. Each pillar has an Armor Class of 5 and 30 hit points. If reduced to 0 hit points, a pillar crumbles into rubble, creating an area of {@quickref difficult terrain|PHB|3} with a 10-foot radius. This rubble lasts until cleared.\nIf a pillar is created under a creature, that creature must succeed on a Dexterity saving throw or be lifted by the pillar. A creature can choose to fail the save.\nIf a pillar is prevented from reaching its full height because of a ceiling or other obstacle, any creature on the pillar takes {@damage 6d6} bludgeoning damage and is {@condition Restrained|PHB}, pinched between the pillar and the obstacle. A Restrained creature can use its action to make either a Strength or Dexterity check against your Spell save DC. On a success, it is no longer Restrained and must either move off the pillar or fall off it."
+  },
+  "zh": {
+    "name": "大地之柱",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你使至多两根石柱从射程内你可见的地面各处破土而出。两根石柱均为直径 5 尺、高度至多 30 尺的圆柱体。",
+      "石柱出现处的地面必须足够宽阔以容纳其直径；如果生物为中型或更小，你也可以以其脚下的地面为目标。每根石柱的护甲等级为 5，生命值为 30。生命值降至 0 时，石柱崩塌成瓦砾，形成一片半径 10 尺的{@quickref 困难地形||3}。这些瓦砾会留存至被清理为止。",
+      "如果石柱在生物脚下成形，该生物必须通过一次敏捷豁免检定，否则会被石柱顶起。生物可以选择在此豁免中失败。",
+      "如果石柱因天花板或其他障碍物而无法达到完整高度，石柱上的任何生物都会受到{@damage 6d6} 点钝击伤害，并被挤压在石柱与障碍物之间而{@condition 束缚}。被束缚的生物可以使用其动作进行一次力量或敏捷检定（自选），对抗你的法术豁免 DC。检定成功后，它不再被束缚，且必须从石柱上移开或坠落。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "如果你使用五环或更高的法术位施放此法术，每比四环高一环，就可以多创造两根石柱。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "bludgeoning"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength",
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCT",
+      "SGT"
+    ],
+    "areaTags": [
+      "MT"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ]
+      },
+      {
+        "ENG_name": "Damage",
+        "name": "伤害",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects.type": "creature"
+        },
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 6,
+            "types": [
+              "bludgeoning"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Strength Check",
+        "name": "力量检定",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "str",
+          "calculation.dc": "spellcasting"
+        }
+      },
+      {
+        "ENG_name": "Dexterity Check",
+        "name": "敏捷检定",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "dex",
+          "calculation.dc": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "count": "2 * @item.level - 6",
+        "size": 2.5,
+        "height": 30,
+        "units": "ft",
+        "type": "cylinder"
+      }
+    },
+    "foundryImg": "icons/magic/earth/projectile-boulder-dust.webp",
+    "ENG_name": "Pillars of Earth",
+    "html": "你使至多两根石柱从射程内你可见的地面各处破土而出。两根石柱均为直径 5 尺、高度至多 30 尺的圆柱体。\n石柱出现处的地面必须足够宽阔以容纳其直径；如果生物为中型或更小，你也可以以其脚下的地面为目标。每根石柱的护甲等级为 5，生命值为 30。生命值降至 0 时，石柱崩塌成瓦砾，形成一片半径 10 尺的{@quickref 困难地形|PHB|3}。这些瓦砾会留存至被清理为止。\n如果石柱在生物脚下成形，该生物必须通过一次敏捷豁免检定，否则会被石柱顶起。生物可以选择在此豁免中失败。\n如果石柱因天花板或其他障碍物而无法达到完整高度，石柱上的任何生物都会受到{@damage 6d6} 点钝击伤害，并被挤压在石柱与障碍物之间而{@condition 束缚|PHB}。被束缚的生物可以使用其动作进行一次力量或敏捷检定（自选），对抗你的法术豁免 DC。检定成功后，它不再被束缚，且必须从石柱上移开或坠落。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "strength",
+    "dexterity"
+  ],
+  "damageInflict": [
+    "bludgeoning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

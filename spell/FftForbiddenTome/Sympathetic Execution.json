@@ -1,0 +1,770 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Sympathetic Execution|FftForbiddenTome",
+  "id": "Sympathetic Execution|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Sympathetic Execution"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Sympathetic Execution",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 10,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "an effigy worth at least 50 GP and a physical fragment or personal possession of the intended target"
+    },
+    "duration": [
+      {
+        "type": "permanent",
+        "ends": [
+          "dispel"
+        ]
+      }
+    ],
+    "entries": [
+      "You bind a creature's physical identity to an effigy, creating a weapon that can reach it regardless of distance. Choose one creature represented by the material component. The spell succeeds only if the component genuinely belonged to, came from, or was part of that creature. The prepared effigy remains linked until the spell ends.",
+      {
+        "type": "entries",
+        "name": "Execute",
+        "entries": [
+          "While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane. The target must make a Constitution saving throw. On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage. On a successful save, it takes half as much damage. The effigy is destroyed whether the target succeeds or fails."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Intimate Connection",
+        "entries": [
+          "The strength of the sympathetic link depends on the material used. If the component is merely a possession frequently carried by the target, the saving throw is made normally. If the component is a piece of the target's body—such as blood, hair, scales, a tooth, or similar tissue—the target makes the saving throw with Disadvantage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Choose the Wound",
+        "entries": [
+          "When you perform Execute, you can choose one of the following additional effects. It applies only if the target fails its saving throw.",
+          {
+            "type": "list",
+            "items": [
+              "{@b Break.} The target has the {@condition Prone|XPHB} condition, and its Speed becomes 0 until the end of its next turn.",
+              "{@b Bleed.} The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn.",
+              "{@b Silence.} The target can't speak or provide Verbal components until the end of its next turn.",
+              "{@b Blind.} The target has the {@condition Blinded|XPHB} condition until the end of its next turn."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Death Knows the Name",
+        "entries": [
+          "Changing appearance, transforming, becoming Invisible, assuming another form, or being polymorphed doesn't break the sympathetic link. If the target dies before the effigy is activated, the effigy becomes inert."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Sympathetic Execution Progression",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "5th",
+                "The damage becomes {@damage 10d10} Necrotic plus {@damage 5d6} Psychic."
+              ],
+              [
+                "6th",
+                "The damage becomes {@damage 12d10} Necrotic plus {@damage 6d6} Psychic, and you choose two Wound effects."
+              ],
+              [
+                "7th",
+                "The damage becomes {@damage 14d10} Necrotic plus {@damage 8d6} Psychic, and the spell can reach the target on another plane if you know which plane it occupies."
+              ],
+              [
+                "8th",
+                "The damage becomes {@damage 16d10} Necrotic plus {@damage 10d6} Psychic, and you choose three Wound effects."
+              ],
+              [
+                "9th",
+                "The damage becomes {@damage 20d10} Necrotic plus {@damage 12d6} Psychic, and you can choose all four Wound effects."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "damageInflict": [
+      "necrotic",
+      "psychic"
+    ],
+    "conditionInflict": [
+      "prone",
+      "blinded"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "366ee86974e79456",
+        "name": "Sympathetic Execution",
+        "type": "utility",
+        "descriptionEntries": [
+          "You bind a creature's physical identity to an effigy, creating a weapon that can reach it regardless of distance. Choose one creature represented by the material component. The spell succeeds only if the component genuinely belonged to, came from, or was part of that creature. The prepared effigy remains linked until the spell ends."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "You bind a creature's physical identity to an effigy, creating a weapon that can reach it regardless of distance. Choose one creature represented by the material component."
+        ]
+      },
+      {
+        "foundryId": "10eba71af1a3e23e",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Sympathetic Execution — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Execute",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane. The target must make a Constitution saving throw. On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage. On a successful save, it takes half as much damage. The effigy is destroyed whether the target succeeds or fails.",
+                    "[[/item activity=7d2c3e28ff967faf]]{Constitution Save} · [[/item activity=43675e485339be4c]]{Necrotic {@dice 8d10}} · [[/item activity=e14270cc8e846be4]]{Psychic {@dice 4d6}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Intimate Connection",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The strength of the sympathetic link depends on the material used. If the component is merely a possession frequently carried by the target, the saving throw is made normally. If the component is a piece of the target's body—such as blood, hair, scales, a tooth, or similar tissue—the target makes the saving throw with Disadvantage."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Choose the Wound",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When you perform Execute, you can choose one of the following additional effects. It applies only if the target fails its saving throw.",
+                    {
+                      "type": "list",
+                      "items": [
+                        "{@b Break.} The target has the {@condition Prone|XPHB} condition, and its Speed becomes 0 until the end of its next turn.",
+                        "{@b Bleed.} The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn.",
+                        "{@b Silence.} The target can't speak or provide Verbal components until the end of its next turn.",
+                        "{@b Blind.} The target has the {@condition Blinded|XPHB} condition until the end of its next turn."
+                      ]
+                    },
+                    "[[/item activity=3fcffe803bc2c16f]]{Necrotic {@dice 3d10}}",
+                    "[[/item activity=e733c100d821dcf7]]{Bleed}",
+                    "[[/item activity=4a109f24d12f7946]]{Prone}",
+                    "[[/item activity=e3298013c5182316]]{Blinded}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Sympathetic Execution. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "7d2c3e28ff967faf",
+        "name": "Execute — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane. The target must make a Constitution saving throw. On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage. On a successful save, it takes half as much damage. The effigy is destroyed whether the target succeeds or fails."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane. The target must make a Constitution saving throw. On a failed save, it takes [[/r 8d10]] Necrotic damage plus [[/r 4d6]] Psychic damage."
+        ]
+      },
+      {
+        "foundryId": "43675e485339be4c",
+        "name": "Execute — Necrotic 8d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 2 * min(1,max(0,@scaling.increase - 0)) + 2 * min(1,max(0,@scaling.increase - 1)) + 2 * min(1,max(0,@scaling.increase - 2)) + 2 * min(1,max(0,@scaling.increase - 3)) + 4 * min(1,max(0,@scaling.increase - 4)))d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 8d10]] Necrotic damage plus [[/r 4d6]] Psychic damage."
+        ]
+      },
+      {
+        "foundryId": "e14270cc8e846be4",
+        "name": "Execute — Psychic 4d6",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(4 + 1 * min(1,max(0,@scaling.increase - 0)) + 1 * min(1,max(0,@scaling.increase - 1)) + 2 * min(1,max(0,@scaling.increase - 2)) + 2 * min(1,max(0,@scaling.increase - 3)) + 2 * min(1,max(0,@scaling.increase - 4)))d6"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 8d10]] Necrotic damage plus [[/r 4d6]] Psychic damage."
+        ]
+      },
+      {
+        "foundryId": "3fcffe803bc2c16f",
+        "name": "Choose the Wound — Necrotic 3d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "{@b Bleed.} The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The target takes an additional [[/r 3d10]] Necrotic damage at the start of its next turn."
+        ]
+      },
+      {
+        "foundryId": "e733c100d821dcf7",
+        "name": "Choose the Wound — Bleed",
+        "type": "utility",
+        "descriptionEntries": [
+          "The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn.",
+          "[[/item activity=2f11f60640e23a6a]]{Necrotic {@dice 3d10}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The target takes an additional [[/r 3d10]] Necrotic damage at the start of its next turn.",
+          "[[/item activity=2f11f60640e23a6a]]{Necrotic {@dice 3d10}}"
+        ]
+      },
+      {
+        "foundryId": "2f11f60640e23a6a",
+        "name": "Choose the Wound — Bleed — Necrotic 3d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The target takes an additional [[/r 3d10]] Necrotic damage at the start of its next turn."
+        ]
+      },
+      {
+        "foundryId": "8ef9f5e46e078dad",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Sympathetic Execution Progression",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "5th",
+                    "The damage becomes {@damage 10d10} Necrotic plus {@damage 5d6} Psychic."
+                  ],
+                  [
+                    "6th",
+                    "The damage becomes {@damage 12d10} Necrotic plus {@damage 6d6} Psychic, and you choose two Wound effects."
+                  ],
+                  [
+                    "7th",
+                    "The damage becomes {@damage 14d10} Necrotic plus {@damage 8d6} Psychic, and the spell can reach the target on another plane if you know which plane it occupies."
+                  ],
+                  [
+                    "8th",
+                    "The damage becomes {@damage 16d10} Necrotic plus {@damage 10d6} Psychic, and you choose three Wound effects."
+                  ],
+                  [
+                    "9th",
+                    "The damage becomes {@damage 20d10} Necrotic plus {@damage 12d6} Psychic, and you can choose all four Wound effects."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "5th; Benefit: The damage becomes 10d10 Necrotic plus 5d6 Psychic. | 6th; Benefit: The damage becomes 12d10 Necrotic plus 6d6 Psychic, and you choose two Wound effects. | 7th; Benefit: The damage becomes 14d10 Necrotic plus 8d6 Psychic, and the spell can reach the target on another plane if you know which plane it occupies."
+        ]
+      },
+      {
+        "foundryId": "4a109f24d12f7946",
+        "name": "Choose the Wound — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "{@b Break.} The target has the {@condition Prone|XPHB} condition, and its Speed becomes 0 until the end of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [
+          {
+            "foundryId": "03dd0da351b0f69f"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "The target has the &Reference[condition=prone] condition, and its Speed becomes 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "e3298013c5182316",
+        "name": "Choose the Wound — Blinded",
+        "type": "utility",
+        "descriptionEntries": [
+          "{@b Blind.} The target has the {@condition Blinded|XPHB} condition until the end of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [
+          {
+            "foundryId": "7eb1e09cd527077e"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "The target has the &Reference[condition=blinded] condition until the end of its next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "03dd0da351b0f69f",
+        "name": "Prone",
+        "descriptionEntries": [
+          "{@b Break.} The target has the {@condition Prone|XPHB} condition, and its Speed becomes 0 until the end of its next turn."
+        ],
+        "statuses": [
+          "prone"
+        ]
+      },
+      {
+        "foundryId": "7eb1e09cd527077e",
+        "name": "Blinded",
+        "descriptionEntries": [
+          "{@b Blind.} The target has the {@condition Blinded|XPHB} condition until the end of its next turn."
+        ],
+        "statuses": [
+          "blinded"
+        ]
+      },
+      {
+        "foundryId": "34b47f39cded5cbd",
+        "name": "Break — Speed 0",
+        "descriptionEntries": [
+          "Break — Speed 0. Only on the qualifying result; ends at the time stated in the feature."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You bind a creature's physical identity to an effigy, creating a weapon that can reach it regardless of distance. Choose one creature represented by the material component. While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane."
+      }
+    },
+    "html": "You bind a creature's physical identity to an effigy, creating a weapon that can reach it regardless of distance. Choose one creature represented by the material component. The spell succeeds only if the component genuinely belonged to, came from, or was part of that creature. The prepared effigy remains linked until the spell ends.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Execute</div><div class=\"parser-entries-content\">While holding the effigy, you can use an Action to destroy it and release the stored curse. The target is affected even if you can't see it, regardless of distance, provided it is on the same plane. The target must make a Constitution saving throw. On a failed save, it takes {@damage 8d10} Necrotic damage plus {@damage 4d6} Psychic damage. On a successful save, it takes half as much damage. The effigy is destroyed whether the target succeeds or fails.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Intimate Connection</div><div class=\"parser-entries-content\">The strength of the sympathetic link depends on the material used. If the component is merely a possession frequently carried by the target, the saving throw is made normally. If the component is a piece of the target's body—such as blood, hair, scales, a tooth, or similar tissue—the target makes the saving throw with Disadvantage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Choose the Wound</div><div class=\"parser-entries-content\">When you perform Execute, you can choose one of the following additional effects. It applies only if the target fails its saving throw.<ul class=\"parser-list parser-list-default\"><li>{@b Break.} The target has the {@condition Prone|XPHB} condition, and its Speed becomes 0 until the end of its next turn.</li><li>{@b Bleed.} The target takes an additional {@damage 3d10} Necrotic damage at the start of its next turn.</li><li>{@b Silence.} The target can't speak or provide Verbal components until the end of its next turn.</li><li>{@b Blind.} The target has the {@condition Blinded|XPHB} condition until the end of its next turn.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Death Knows the Name</div><div class=\"parser-entries-content\">Changing appearance, transforming, becoming Invisible, assuming another form, or being polymorphed doesn't break the sympathetic link. If the target dies before the effigy is activated, the effigy becomes inert.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic",
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone",
+    "blinded"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": true
+}

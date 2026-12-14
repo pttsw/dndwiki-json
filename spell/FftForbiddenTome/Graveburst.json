@@ -1,0 +1,714 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Graveburst|FftForbiddenTome",
+  "id": "Graveburst|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Graveburst"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Graveburst",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "necrotic",
+      "piercing"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "miscTags": [
+      "SCL",
+      "OBJ"
+    ],
+    "entries": [
+      "{@i Death is not always the end of a battle.}",
+      "{@i The fallen still have one final purpose.}",
+      "{@i And the grave has never been known for mercy.}",
+      "You violently detonate the remains of up to three dead creatures you can see within range. Each corpse must be Small or larger and have enough physical remains to be recognizable as a body.",
+      "Each corpse explodes in a 15-foot-radius Sphere, releasing a devastating burst of bone fragments and necrotic energy. Every creature of your choice within each Sphere must make a Dexterity saving throw, taking {@damage 6d8} Necrotic damage plus {@damage 2d8} Piercing damage on a failed save or half as much on a successful one.",
+      "{@b Overlapping Explosions.} A creature caught in multiple explosions must make a separate saving throw against each one and takes damage from each explosion independently. All explosions occur simultaneously.",
+      "Any creature reduced to 0 Hit Points by this spell can immediately be chosen as the center of an additional explosion, using the same damage and radius. This additional explosion can trigger further explosions if it reduces other creatures to 0 Hit Points.",
+      "A corpse can explode only once during a single casting of this spell. The remains used as an explosion's center are destroyed, leaving only scattered ash and fragments.",
+      "You can exclude any number of creatures from the explosions, and the spell doesn't damage objects or structures you choose to protect."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, the number of initial corpses, damage, and explosion radius increase.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Initial Corpses",
+              "Necrotic Damage",
+              "Piercing Damage",
+              "Explosion Radius"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "4th",
+                "3",
+                "6d8",
+                "2d8",
+                "15 ft."
+              ],
+              [
+                "5th",
+                "4",
+                "7d8",
+                "3d8",
+                "20 ft."
+              ],
+              [
+                "6th",
+                "5",
+                "8d8",
+                "4d8",
+                "20 ft."
+              ],
+              [
+                "7th",
+                "6",
+                "10d8",
+                "5d8",
+                "25 ft."
+              ],
+              [
+                "8th",
+                "8",
+                "12d8",
+                "6d8",
+                "30 ft."
+              ],
+              [
+                "9th",
+                "10",
+                "16d8",
+                "8d8",
+                "40 ft."
+              ]
+            ]
+          },
+          "The increased damage and radius apply to both initial explosions and explosions triggered by creatures being reduced to 0 Hit Points."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "1118758f649e43b9",
+        "name": "Graveburst — Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "As an Action, choose up to three dead creatures you can see within 120 feet (4/5/6/8/10 corpses with 5th/6th/7th/8th/9th-level spell slots). Each corpse must be Small or larger and recognizable as a body.",
+          "Each selected corpse is the center of its own explosion. Use the Graveburst — Explosion activity corresponding to the spell slot used, once per corpse and once for each eligible chain-reaction corpse. Resolve overlapping blasts separately. All blast activities cost no additional spell slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose up to three dead creatures you can see within 120 feet (4/5/6/8/10 corpses with 5th/6th/7th/8th/9th-level spell slots). Each corpse must be Small or larger and recognizable as a body."
+        ]
+      },
+      {
+        "foundryId": "a518cbf28dc64c3f",
+        "name": "Graveburst — Explosion (4th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 4th-level spell slot. Place a 15-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 6d8 Necrotic plus 2d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "15",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 4th-level spell slot. Place a 15-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 6d8 Necrotic plus 2d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      },
+      {
+        "foundryId": "8734b9482451481e",
+        "name": "Graveburst — Explosion (5th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 5th-level spell slot. Place a 20-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 7d8 Necrotic plus 3d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 5th-level spell slot. Place a 20-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 7d8 Necrotic plus 3d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      },
+      {
+        "foundryId": "4c95c0b5b88b4969",
+        "name": "Graveburst — Explosion (6th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 6th-level spell slot. Place a 20-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 8d8 Necrotic plus 4d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 6th-level spell slot. Place a 20-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 8d8 Necrotic plus 4d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      },
+      {
+        "foundryId": "41655c3702c44648",
+        "name": "Graveburst — Explosion (7th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 7th-level spell slot. Place a 25-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 10d8 Necrotic plus 5d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 7th-level spell slot. Place a 25-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 10d8 Necrotic plus 5d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      },
+      {
+        "foundryId": "57f3b3c50d474941",
+        "name": "Graveburst — Explosion (8th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 8th-level spell slot. Place a 30-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 12d8 Necrotic plus 6d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 8th-level spell slot. Place a 30-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 12d8 Necrotic plus 6d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      },
+      {
+        "foundryId": "54b20088c1bb4da2",
+        "name": "Graveburst — Explosion (9th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "This activity represents one explosion from Graveburst cast with a 9th-level spell slot. Place a 40-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 16d8 Necrotic plus 8d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each. All initial explosions occur simultaneously.",
+          "If this spell reduces a creature to 0 Hit Points, that body can immediately become the center of another explosion of the same radius and damage; repeat as long as further creatures reach 0 Hit Points. A corpse can explode only once per casting; its remains are destroyed. You may exclude any number of creatures and protect chosen objects or structures. Reuse this activity for each explosion, without expending another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "This activity represents one explosion from Graveburst cast with a 9th-level spell slot. Place a 40-foot-radius Sphere centered on one eligible corpse, not the caster. Each creature you choose within that Sphere makes a Dexterity saving throw, taking 16d8 Necrotic plus 8d8 Piercing damage on a failure or half as much on a success. A creature within overlapping explosions makes a separate save and takes damage from each."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You violently detonate the remains of up to three dead creatures you can see within range. Each corpse must be Small or larger and have enough physical remains to be recognizable as a body. Each corpse explodes in a 15-foot-radius Sphere, releasing a devastating burst of bone fragments and necrotic energy. A creature caught in multiple explosions must make a separate saving throw against each one and takes damage from each explosion independently."
+      }
+    },
+    "html": "{@i Death is not always the end of a battle.}\n{@i The fallen still have one final purpose.}\n{@i And the grave has never been known for mercy.}\nYou violently detonate the remains of up to three dead creatures you can see within range. Each corpse must be Small or larger and have enough physical remains to be recognizable as a body.\nEach corpse explodes in a 15-foot-radius Sphere, releasing a devastating burst of bone fragments and necrotic energy. Every creature of your choice within each Sphere must make a Dexterity saving throw, taking {@damage 6d8} Necrotic damage plus {@damage 2d8} Piercing damage on a failed save or half as much on a successful one.\n{@b Overlapping Explosions.} A creature caught in multiple explosions must make a separate saving throw against each one and takes damage from each explosion independently. All explosions occur simultaneously.\nAny creature reduced to 0 Hit Points by this spell can immediately be chosen as the center of an additional explosion, using the same damage and radius. This additional explosion can trigger further explosions if it reduces other creatures to 0 Hit Points.\nA corpse can explode only once during a single casting of this spell. The remains used as an explosion's center are destroyed, leaving only scattered ash and fragments.\nYou can exclude any number of creatures from the explosions, and the spell doesn't damage objects or structures you choose to protect."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic",
+    "piercing"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

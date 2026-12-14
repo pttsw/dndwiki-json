@@ -1,0 +1,345 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Rise|FftForbiddenTome",
+  "id": "Power Word: Rise|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Rise"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Rise",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves. When cast as a Reaction, the triggering creature must be among the targets, but additional targets need not be at 0 Hit Points or dead."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word calls the fallen back to their feet.}",
+      "{@i Pain, fear, and despair lose their hold.}",
+      "{@i Not even death can silence the command to rise.}",
+      "You speak a word of overwhelming encouragement, restoring the strength of one creature you can see within range. The target regains {@dice 3d8} + your spellcasting ability modifier Hit Points (minimum 1).",
+      "You can also target the corpse of a creature eligible for Return to Life.",
+      {
+        "type": "entries",
+        "name": "Forced Recovery",
+        "entries": [
+          "A creature healed or returned to life by this spell also gains the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "Restored Will. End one effect on the target causing the {@condition charmed} or {@condition frightened} condition or magical sleep.",
+              "Rise Again. The target can immediately stand up from {@condition prone} without spending movement.",
+              "Second Wind. The target can immediately move up to half its Speed without provoking Opportunity Attacks. This movement requires no Action or Reaction."
+            ]
+          },
+          "These benefits occur after the target regains Hit Points."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Return to Life",
+        "entries": [
+          "You can target the corpse of a creature that has died within the past 1 minute. If its soul is willing and able to return, the creature returns permanently to life with Hit Points equal to the healing provided by this spell.",
+          "The spell closes mortal wounds, repairs fatal injuries, and restores damaged vital organs sufficiently for the creature to survive. Enough of the original body must remain to identify the creature. The spell cannot recreate an entirely destroyed body or restore a creature that died of old age.",
+          "A creature returned to life by this spell also receives all applicable benefits of Forced Recovery.",
+          "Returning to life does not restore expended spell slots, Hit Dice, limited-use abilities, or other resources."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Defy Defeat",
+        "entries": [
+          "When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves.",
+          "The triggering creature must be among the spell's targets.",
+          {
+            "type": "list",
+            "items": [
+              "If the creature is alive at 0 Hit Points, it immediately receives the spell's healing and the benefits of Forced Recovery.",
+              "If the creature has died, it can instead be returned to life through Return to Life, provided it meets that feature's requirements."
+            ]
+          },
+          "This spell does not prevent the triggering damage or death, but it can immediately restore the creature afterward. It cannot return a creature whose body or soul fails to meet the requirements of Return to Life."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, the healing increases by {@dice 2d8} and the maximum number of targets increases by one for each spell slot level above 3.",
+          "Higher-level slots also extend the maximum time a creature can have been dead to benefit from Return to Life.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Healing per Target",
+              "Death Limit"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "1",
+                "{@dice 3d8} + Mod",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "2",
+                "{@dice 5d8} + Mod",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "3",
+                "{@dice 7d8} + Mod",
+                "10 minutes"
+              ],
+              [
+                "6th",
+                "4",
+                "{@dice 9d8} + Mod",
+                "10 minutes"
+              ],
+              [
+                "7th",
+                "5",
+                "{@dice 11d8} + Mod",
+                "1 hour"
+              ],
+              [
+                "8th",
+                "6",
+                "{@dice 13d8} + Mod",
+                "1 hour"
+              ],
+              [
+                "9th",
+                "7",
+                "{@dice 15d8} + Mod",
+                "24 hours"
+              ]
+            ]
+          },
+          "Each target receives the full healing and all applicable benefits independently. You can target living and dead creatures with the same casting.",
+          "When cast as a Reaction, the triggering creature must be among the targets, but additional targets need not be at 0 Hit Points or dead."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Restore [[/r 3d8]] + your spellcasting modifier HP or resurrect a willing creature that died within 1 minute. End one applicable affliction; the target can stand and move half its Speed. Also usable as a Reaction to falling to 0 HP or dying. Spell Slot | Targets | Healing per Target | Death Limit; 3rd | 1 | {@dice 3d8} + Mod | 1 minute; 4th | 2 | {@dice 5d8} + Mod | 1 minute; 5th | 3 | {@dice 7d8} + Mod | 10 minutes; 6th | 4 | {@dice 9d8} + Mod | 10 minutes; 7th | 5 | {@dice 11d8} + Mod | 1 hour; 8th | 6 | {@dice 13d8} + Mod | 1 hour; 9th | 7 | {@dice 15d8} + Mod | 24 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "a64136f54860ffd3",
+        "name": "Cast",
+        "type": "heal",
+        "descriptionEntries": [
+          "Restore {@dice 3d8} + your spellcasting modifier HP or resurrect a willing creature that died within 1 minute. End one applicable affliction; the target can stand and move half its Speed. Also usable as a Reaction to falling to 0 HP or dying."
+        ],
+        "descriptionEntriesChat": [
+          "Restore {@dice 3d8} + your spellcasting modifier HP or resurrect a willing creature that died within 1 minute. End one applicable affliction; the target can stand and move half its Speed. Also usable as a Reaction to falling to 0 HP or dying."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true,
+          "concentration": false
+        },
+        "healing": {
+          "number": 3,
+          "denomination": 8,
+          "bonus": "@mod",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": 2
+          }
+        }
+      },
+      {
+        "foundryId": "1dd83e0f24701fc4",
+        "name": "Cast as Reaction",
+        "type": "heal",
+        "descriptionEntries": [
+          "When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves. When cast as a Reaction, the triggering creature must be among the targets, but additional targets need not be at 0 Hit Points or dead.",
+          "Restore {@dice 3d8} + your spellcasting modifier HP or resurrect a willing creature that died within 1 minute. End one applicable affliction; the target can stand and move half its Speed. Also usable as a Reaction to falling to 0 HP or dying."
+        ],
+        "descriptionEntriesChat": [
+          "When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves. When cast as a Reaction, the triggering creature must be among the targets, but additional targets need not be at 0 Hit Points or dead."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves. When cast as a Reaction, the triggering creature must be among the targets, but additional targets need not be at 0 Hit Points or dead."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true,
+          "concentration": false
+        },
+        "healing": {
+          "number": 3,
+          "denomination": 8,
+          "bonus": "@mod",
+          "types": [
+            "healing"
+          ],
+          "custom": {
+            "enabled": false,
+            "formula": ""
+          },
+          "scaling": {
+            "mode": "whole",
+            "number": 2
+          }
+        }
+      }
+    ],
+    "html": "{@i One word calls the fallen back to their feet.}\n{@i Pain, fear, and despair lose their hold.}\n{@i Not even death can silence the command to rise.}\nYou speak a word of overwhelming encouragement, restoring the strength of one creature you can see within range. The target regains {@dice 3d8} + your spellcasting ability modifier Hit Points (minimum 1).\nYou can also target the corpse of a creature eligible for Return to Life.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Forced Recovery</div><div class=\"parser-entries-content\">A creature healed or returned to life by this spell also gains the following benefits:<ul class=\"parser-list parser-list-default\"><li>Restored Will. End one effect on the target causing the {@condition charmed|PHB} or {@condition frightened|PHB} condition or magical sleep.</li><li>Rise Again. The target can immediately stand up from {@condition prone|PHB} without spending movement.</li><li>Second Wind. The target can immediately move up to half its Speed without provoking Opportunity Attacks. This movement requires no Action or Reaction.</li></ul>These benefits occur after the target regains Hit Points.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Return to Life</div><div class=\"parser-entries-content\">You can target the corpse of a creature that has died within the past 1 minute. If its soul is willing and able to return, the creature returns permanently to life with Hit Points equal to the healing provided by this spell.The spell closes mortal wounds, repairs fatal injuries, and restores damaged vital organs sufficiently for the creature to survive. Enough of the original body must remain to identify the creature. The spell cannot recreate an entirely destroyed body or restore a creature that died of old age.A creature returned to life by this spell also receives all applicable benefits of Forced Recovery.Returning to life does not restore expended spell slots, Hit Dice, limited-use abilities, or other resources.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Defy Defeat</div><div class=\"parser-entries-content\">When you or a creature you can see within range is reduced to 0 Hit Points by damage or dies, you can cast this spell as a Reaction immediately after the triggering event resolves.The triggering creature must be among the spell's targets.<ul class=\"parser-list parser-list-default\"><li>If the creature is alive at 0 Hit Points, it immediately receives the spell's healing and the benefits of Forced Recovery.</li><li>If the creature has died, it can instead be returned to life through Return to Life, provided it meets that feature's requirements.</li></ul>This spell does not prevent the triggering damage or death, but it can immediately restore the creature afterward. It cannot return a creature whose body or soul fails to meet the requirements of Return to Life.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

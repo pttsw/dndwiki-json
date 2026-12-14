@@ -1,0 +1,2581 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Snapback|FftForbiddenTome",
+  "id": "Snapback|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Snapback"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Snapback",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take immediately after a creature you can see within range moves at least 10 feet using one or more of its Speeds"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "{@i Every step carries momentum.}",
+      "{@i Every movement leaves a path.}",
+      "{@i And every path can be traveled backward.}",
+      "You violently reverse a creature's momentum, forcing it backward along the exact path it traveled during its current turn.",
+      "The target must make a Strength saving throw.",
+      "{@b Failed Save.} The creature is forcibly moved backward along its previous path, up to a maximum of 60 feet, and its Speed becomes 0 until the end of the current turn. It takes {@damage 6d8} Force damage plus {@damage 2d8} Force damage for every 10 feet it is moved backward.",
+      "{@b Successful Save.} The creature remains in its current position and takes half the damage it would have taken if the movement had succeeded.",
+      "This forced movement doesn't provoke Opportunity Attacks. It cannot pass through solid obstacles and ends early if the path becomes blocked. Only the distance actually traveled backward contributes additional damage.",
+      "Roll all damage dice together as one instance of Force damage."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, the maximum reversal distance and damage increase.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Base Damage",
+              "Additional Damage per 10 ft.",
+              "Maximum Reversal Distance"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-4 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "6th",
+                "6d8",
+                "+2d8",
+                "60 ft."
+              ],
+              [
+                "7th",
+                "8d8",
+                "+2d8",
+                "80 ft."
+              ],
+              [
+                "8th",
+                "10d8",
+                "+3d8",
+                "100 ft."
+              ],
+              [
+                "9th",
+                "12d8",
+                "+4d8",
+                "120 ft."
+              ]
+            ]
+          },
+          "The maximum reversal distance is the maximum amount of the creature's previously traveled path that the spell can reverse, not additional movement granted to the creature."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "2f1b282a6b9f44d3",
+        "name": "Snapback — Cast (Reaction; STR Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Reaction, immediately after a visible creature within 120 feet moves at least 10 feet using one or more of its Speeds. The target makes a Strength saving throw.",
+          "Failure: reverse its movement along the exact path traveled earlier in its current turn, up to 60/80/100/120 feet for slots 6th/7th/8th/9th. Movement does not provoke Opportunity Attacks and stops at solid obstructions. Its Speed becomes 0 until the current turn ends.",
+          "Calculate the total Force damage as base dice plus additional dice for each full 10 feet actually traveled backward: 6th (6d8 + 2d8 per 10 ft.), 7th (8d8 + 2d8 per 10 ft.), 8th (10d8 + 3d8 per 10 ft.), 9th (12d8 + 4d8 per 10 ft.).",
+          "Success: the creature is not moved and takes half the Force damage it would have taken if the movement had succeeded.",
+          "After this saving throw, use the matching damage activity for the slot used and the reverse distance. If the save succeeds, use the distance that would have been reversed and apply half the rolled damage. Roll all dice together and apply ONE instance of Force damage. Supporting damage activities require no further spell slot or Reaction."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Reaction, immediately after a visible creature within 120 feet moves at least 10 feet using one or more of its Speeds. Failure: reverse its movement along the exact path traveled earlier in its current turn, up to 60/80/100/120 feet for slots 6th/7th/8th/9th. Its Speed becomes 0 until the current turn ends. Success: the creature is not moved and takes half the Force damage it would have taken if the movement had succeeded."
+        ]
+      },
+      {
+        "foundryId": "3f5224f24a1d4b3f",
+        "name": "Snapback — 6th Slot — 0–9 ft. Reversed (6d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 6d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. Roll [[/r 6d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "4f4f762497bb40c5",
+        "name": "Snapback — 6th Slot — 10–19 ft. Reversed (8d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 8d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. Roll [[/r 8d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "f8f3f8fd61a34746",
+        "name": "Snapback — 6th Slot — 20–29 ft. Reversed (10d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 10d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. Roll [[/r 10d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "a40e46e2ffef4ab2",
+        "name": "Snapback — 6th Slot — 30–39 ft. Reversed (12d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 12d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. Roll [[/r 12d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "436dccd0e3134993",
+        "name": "Snapback — 6th Slot — 40–49 ft. Reversed (14d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 14d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. Roll [[/r 14d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "8df7a0ec8eeb4988",
+        "name": "Snapback — 6th Slot — 50–59 ft. Reversed (16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 16d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. Roll [[/r 16d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "74625b197f7e42c6",
+        "name": "Snapback — 6th Slot — 60 ft. Reversed (18d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 18d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 6th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60 ft. Roll [[/r 18d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "70830692dac14633",
+        "name": "Snapback — 7th Slot — 0–9 ft. Reversed (8d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 8d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. Roll [[/r 8d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "5c34c13222da4985",
+        "name": "Snapback — 7th Slot — 10–19 ft. Reversed (10d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 10d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. Roll [[/r 10d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "de4226658368458d",
+        "name": "Snapback — 7th Slot — 20–29 ft. Reversed (12d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 12d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. Roll [[/r 12d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "d0d72fe82b7e49ab",
+        "name": "Snapback — 7th Slot — 30–39 ft. Reversed (14d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 14d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. Roll [[/r 14d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "eaff697fadb2420a",
+        "name": "Snapback — 7th Slot — 40–49 ft. Reversed (16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 16d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. Roll [[/r 16d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "7c38ae99291f48a6",
+        "name": "Snapback — 7th Slot — 50–59 ft. Reversed (18d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 18d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. Roll [[/r 18d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "1808f68011614c46",
+        "name": "Snapback — 7th Slot — 60–69 ft. Reversed (20d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 20d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. Roll [[/r 20d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "b47f271823e840d3",
+        "name": "Snapback — 7th Slot — 70–79 ft. Reversed (22d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 22d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. Roll [[/r 22d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "9f99d04f8cde4057",
+        "name": "Snapback — 7th Slot — 80 ft. Reversed (24d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 24d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 7th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80 ft. Roll [[/r 24d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "744330dd07694193",
+        "name": "Snapback — 8th Slot — 0–9 ft. Reversed (10d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 10d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. Roll [[/r 10d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "fdfa2f6b72bb4e0c",
+        "name": "Snapback — 8th Slot — 10–19 ft. Reversed (13d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 13d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "13d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. Roll [[/r 13d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "0b42d6ac854e4b05",
+        "name": "Snapback — 8th Slot — 20–29 ft. Reversed (16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 16d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. Roll [[/r 16d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "d17df33ebd214044",
+        "name": "Snapback — 8th Slot — 30–39 ft. Reversed (19d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 19d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "19d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. Roll [[/r 19d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "ed6e39867270423c",
+        "name": "Snapback — 8th Slot — 40–49 ft. Reversed (22d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 22d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. Roll [[/r 22d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "906a92ceab5f47a1",
+        "name": "Snapback — 8th Slot — 50–59 ft. Reversed (25d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 25d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "25d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. Roll [[/r 25d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "24d88ab3db8940e8",
+        "name": "Snapback — 8th Slot — 60–69 ft. Reversed (28d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 28d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "28d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. Roll [[/r 28d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "d7d09143de874e0b",
+        "name": "Snapback — 8th Slot — 70–79 ft. Reversed (31d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 31d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "31d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. Roll [[/r 31d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "c86884d923d4483d",
+        "name": "Snapback — 8th Slot — 80–89 ft. Reversed (34d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80–89 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 34d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "34d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80–89 ft. Roll [[/r 34d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "a210e462a4954724",
+        "name": "Snapback — 8th Slot — 90–99 ft. Reversed (37d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 90–99 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 37d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "37d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 90–99 ft. Roll [[/r 37d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "1da30241f5384648",
+        "name": "Snapback — 8th Slot — 100 ft. Reversed (40d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 100 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 40d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "40d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 8th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 100 ft. Roll [[/r 40d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "480947ab74964e31",
+        "name": "Snapback — 9th Slot — 0–9 ft. Reversed (12d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 12d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 0–9 ft. Roll [[/r 12d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "2a581edefbaf4814",
+        "name": "Snapback — 9th Slot — 10–19 ft. Reversed (16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 16d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 10–19 ft. Roll [[/r 16d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "f15ffe27b1254b7e",
+        "name": "Snapback — 9th Slot — 20–29 ft. Reversed (20d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 20d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 20–29 ft. Roll [[/r 20d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "836e71cbd1dd4307",
+        "name": "Snapback — 9th Slot — 30–39 ft. Reversed (24d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 24d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 30–39 ft. Roll [[/r 24d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "13f8f2eafeba4c8a",
+        "name": "Snapback — 9th Slot — 40–49 ft. Reversed (28d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 28d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "28d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 40–49 ft. Roll [[/r 28d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "542f9c826af64e5e",
+        "name": "Snapback — 9th Slot — 50–59 ft. Reversed (32d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 32d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "32d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 50–59 ft. Roll [[/r 32d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "3c899bd8752842f2",
+        "name": "Snapback — 9th Slot — 60–69 ft. Reversed (36d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 36d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "36d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 60–69 ft. Roll [[/r 36d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "287cc33733744b33",
+        "name": "Snapback — 9th Slot — 70–79 ft. Reversed (40d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 40d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "40d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 70–79 ft. Roll [[/r 40d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "740bcf772ba1497f",
+        "name": "Snapback — 9th Slot — 80–89 ft. Reversed (44d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80–89 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 44d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "44d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 80–89 ft. Roll [[/r 44d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "7b8a36dcdd22400b",
+        "name": "Snapback — 9th Slot — 90–99 ft. Reversed (48d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 90–99 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 48d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "48d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 90–99 ft. Roll [[/r 48d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "e9dc632799b2464e",
+        "name": "Snapback — 9th Slot — 100–109 ft. Reversed (52d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 100–109 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 52d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "52d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 100–109 ft. Roll [[/r 52d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "810e31cfbd0e424a",
+        "name": "Snapback — 9th Slot — 110–119 ft. Reversed (56d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 110–119 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 56d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "56d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 110–119 ft. Roll [[/r 56d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      },
+      {
+        "foundryId": "1ad74e18a04b4bde",
+        "name": "Snapback — 9th Slot — 120 ft. Reversed (60d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 120 ft. backward on a failed save, or would travel that distance if it had failed.",
+          "Roll {@damage 60d8} Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually).",
+          "Only the distance actually reversed counts for additional damage; this activity never uses another Reaction or spell slot. On a failed save the target's Speed becomes 0 until the current turn ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "60d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Snapback with a 9th-level spell slot and resolving the Strength saving throw, use this damage roll if the creature actually travels 120 ft. Roll [[/r 60d8]] Force damage as ONE combined damage instance. On a failed save apply the full amount; on a successful save the creature does not move and takes HALF of the total rolled (apply the half manually)."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Force a moving target to make a Strength save. On a failure, pull it back along its path, stop its movement for the turn, and deal Force damage that increases with the distance reversed."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "ae07eb5947c7d136",
+        "name": "Failed Save — Speed 0",
+        "descriptionEntries": [
+          "Failed Save — Speed 0. Applies only when this option succeeds or is chosen; ends at the turn specified by the feature."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "html": "{@i Every step carries momentum.}\n{@i Every movement leaves a path.}\n{@i And every path can be traveled backward.}\nYou violently reverse a creature's momentum, forcing it backward along the exact path it traveled during its current turn.\nThe target must make a Strength saving throw.\n{@b Failed Save.} The creature is forcibly moved backward along its previous path, up to a maximum of 60 feet, and its Speed becomes 0 until the end of the current turn. It takes {@damage 6d8} Force damage plus {@damage 2d8} Force damage for every 10 feet it is moved backward.\n{@b Successful Save.} The creature remains in its current position and takes half the damage it would have taken if the movement had succeeded.\nThis forced movement doesn't provoke Opportunity Attacks. It cannot pass through solid obstacles and ends early if the path becomes blocked. Only the distance actually traveled backward contributes additional damage.\nRoll all damage dice together as one instance of Force damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

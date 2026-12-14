@@ -1,0 +1,212 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Gravity Tilt|FftForbiddenTome",
+  "id": "Gravity Tilt|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Gravity Tilt"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Gravity Tilt",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You persuade gravity that another direction is down, turning open air into a fall.",
+      {
+        "type": "entries",
+        "name": "Personal Down",
+        "entries": [
+          "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall. A collision can cause falling damage as normal, treating the distance traveled before the collision as the fall distance. At the end of each of its turns, the target repeats the saving throw, ending the spell on itself on a success."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "The maximum distance the target falls at the start of each turn increases by 10 feet for each slot level above 2."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "bc485d62ae371976",
+        "name": "Gravity Tilt",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall. A collision can cause falling damage as normal, treating the distance traveled before the collision as the fall distance. At the end of each of its turns, the target repeats the saving throw, ending the spell on itself on a success.",
+          "[[/item activity=60e82989637df74c]]{Strength Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall.",
+          "[[/item activity=60e82989637df74c]]{Strength Save}"
+        ]
+      },
+      {
+        "foundryId": "60e82989637df74c",
+        "name": "Personal Down — Strength Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall. A collision can cause falling damage as normal, treating the distance traveled before the collision as the fall distance. At the end of each of its turns, the target repeats the saving throw, ending the spell on itself on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall."
+        ]
+      },
+      {
+        "foundryId": "c7c11b7715724a9f",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "The maximum distance the target falls at the start of each turn increases by 10 feet for each slot level above 2."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The maximum distance the target falls at the start of each turn increases by 10 feet for each slot level above 2."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall."
+      }
+    },
+    "html": "You persuade gravity that another direction is down, turning open air into a fall.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Personal Down</div><div class=\"parser-entries-content\">Choose one creature you can see within range and one direction. The creature must make a Strength saving throw. On a failed save, that direction becomes down for the target for the duration. At the start of each of the target's turns, it falls up to 20 feet in that direction unless something stops the fall. A collision can cause falling damage as normal, treating the distance traveled before the collision as the fall distance. At the end of each of its turns, the target repeats the saving throw, ending the spell on itself on a success.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

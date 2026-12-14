@@ -1,0 +1,198 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Booster Shot|KPDM",
+  "id": "Booster Shot|KPDM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Booster Shot"
+  },
+  "mainSource": {
+    "source": "KPDM",
+    "page": 46
+  },
+  "allSources": [
+    {
+      "source": "KPDM",
+      "page": 46
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Booster Shot",
+    "source": "KPDM",
+    "page": 46,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You imbue a {@filter two-handed ranged weapon|items|type=ranged weapon|property=two-handed} (typically a {@item shortbow|PHB}, {@item longbow|PHB}, {@item light crossbow|PHB}, or {@item heavy crossbow|PHB}) that you touch with a random magical benefit. While the spell lasts, a projectile fired from the weapon has an effect that occurs on a hit in addition to its normal damage. Roll a {@dice d6} to determine the additional effect for each casting of this spell.",
+      {
+        "type": "table",
+        "caption": "Booster Shot Additional Effect",
+        "colLabels": [
+          "{@dice d6}",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "{@damage 2d10} acid damage to all creatures within 10 feet of the target"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "{@damage 2d10} lightning damage to the target and {@damage 1d10} lightning damage to all creatures in a 5-foot wide line between the weapon and the target"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "{@damage 2d10} necrotic damage to the target, and the target has disadvantage on its first attack roll before the start of the weapon user's next turn"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "{@damage 2d10} cold damage to the target and {@damage 1d10} cold damage to all other creatures in a 60-foot cone in front of the weapon"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "{@damage 2d10} force damage to the target, and the target is pushed 20 feet"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "{@damage 2d10} psychic damage to the target, and the target is {@condition stunned} until the start of the weapon user's next turn"
+          ]
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 4th level or higher, all damage increases by {@dice 1d10} for each slot level above 3rd."
+        ],
+        "type": "entries"
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Ranger",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "cold",
+      "force",
+      "lightning",
+      "necrotic",
+      "psychic"
+    ],
+    "conditionInflict": [
+      "stunned"
+    ],
+    "html": "You imbue a {@filter two-handed ranged weapon|items|type=ranged weapon|property=two-handed} (typically a {@item shortbow|PHB}, {@item longbow|PHB}, {@item light crossbow|PHB}, or {@item heavy crossbow|PHB}) that you touch with a random magical benefit. While the spell lasts, a projectile fired from the weapon has an effect that occurs on a hit in addition to its normal damage. Roll a {@dice d6} to determine the additional effect for each casting of this spell.\n<table class=\"wiki-table\"><caption>Booster Shot Additional Effect</caption><tr><th class=\"parser-col-1 text-center\">{@dice d6}</th><th class=\"parser-col-11\">Effect</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-11\">{@damage 2d10} acid damage to all creatures within 10 feet of the target</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-11\">{@damage 2d10} lightning damage to the target and {@damage 1d10} lightning damage to all creatures in a 5-foot wide line between the weapon and the target</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-11\">{@damage 2d10} necrotic damage to the target, and the target has disadvantage on its first attack roll before the start of the weapon user's next turn</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-11\">{@damage 2d10} cold damage to the target and {@damage 1d10} cold damage to all other creatures in a 60-foot cone in front of the weapon</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-11\">{@damage 2d10} force damage to the target, and the target is pushed 20 feet</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-11\">{@damage 2d10} psychic damage to the target, and the target is {@condition stunned|PHB} until the start of the weapon user's next turn</td></tr></table>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "force",
+    "lightning",
+    "necrotic",
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "stunned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

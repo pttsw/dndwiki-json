@@ -1,0 +1,399 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Gravitic Implosion|FftForbiddenTome",
+  "id": "Gravitic Implosion|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Gravitic Implosion"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Gravitic Implosion",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "strength",
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You collapse gravity around a point you can see within range, dragging everything nearby inward before crushing the gathered mass under impossible pressure. Each creature in a 40-foot-radius sphere centered on that point must make a Strength saving throw. On a failed save, a creature takes {@damage 14d12} Force damage, is pulled up to 40 feet directly toward the center, and is knocked Prone. On a successful save, it takes half as much damage and isn't pulled or knocked Prone. Objects and structures in the area automatically fail this saving throw.",
+      {
+        "type": "entries",
+        "name": "Crushing Convergence",
+        "entries": [
+          "After all creatures and objects have been pulled, every creature within 10 feet of the center suffers a second gravitational collapse. Each such creature must make a Constitution saving throw, taking {@damage 8d12} Force damage on a failed save or half as much on a successful one. For every other creature of Medium size or larger within 10 feet of the center, this secondary damage increases by {@damage 1d12}, to a maximum increase of {@damage 10d12}."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Compression",
+        "entries": [
+          "A creature that fails both saving throws is Restrained until the end of its next turn as gravitational pressure pins it in place. A Huge or smaller unattended object caught within 10 feet of the center is crushed, folded, or compacted as appropriate. Structures take maximum damage from both instances of this spell."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The initial damage becomes {@damage 20d12}, the secondary collapse becomes {@damage 12d12}, and the sphere's radius becomes 60 feet. The maximum bonus damage from Crushing Convergence becomes {@damage 15d12}."
+              ],
+              [
+                "9th",
+                "The initial damage becomes {@damage 32d12}, the secondary collapse becomes {@damage 20d12}, and the sphere's radius becomes 100 feet. There is no maximum to the bonus damage from Crushing Convergence; each additional Medium or larger creature pulled into the central 10 feet adds another {@damage 1d12} Force damage to the secondary collapse. A creature that fails both saving throws is Stunned until the end of its next turn instead of Restrained."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "c9d0a73abc8477f8",
+        "name": "Gravitic Implosion",
+        "type": "save",
+        "descriptionEntries": [
+          "You collapse gravity around a point you can see within range, dragging everything nearby inward before crushing the gathered mass under impossible pressure. Each creature in a 40-foot-radius sphere centered on that point must make a Strength saving throw. On a failed save, a creature takes {@damage 14d12} Force damage, is pulled up to 40 feet directly toward the center, and is knocked Prone. On a successful save, it takes half as much damage and isn't pulled or knocked Prone. Objects and structures in the area automatically fail this saving throw."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(14 + 6 * min(1,max(0,@scaling.increase - 0)) + 12 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40 + 20 * min(1,max(0,@scaling.increase - 0)) + 40 * min(1,max(0,@scaling.increase - 1))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "360446f1e5fdd0a0",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "You collapse gravity around a point you can see within range, dragging everything nearby inward before crushing the gathered mass under impossible pressure. Each creature in a 40-foot-radius sphere centered on that point must make a Strength saving throw. On a failed save, a creature takes [[/r 14d12]] Force damage, is pulled up to 40 feet directly toward the center, and is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "2726c9b0e63318f7",
+        "name": "Crushing Convergence",
+        "type": "save",
+        "descriptionEntries": [
+          "After all creatures and objects have been pulled, every creature within 10 feet of the center suffers a second gravitational collapse. Each such creature must make a Constitution saving throw, taking {@damage 8d12} Force damage on a failed save or half as much on a successful one. For every other creature of Medium size or larger within 10 feet of the center, this secondary damage increases by {@damage 1d12}, to a maximum increase of {@damage 10d12}."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 4 * min(1,max(0,@scaling.increase - 0)) + 8 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "After all creatures and objects have been pulled, every creature within 10 feet of the center suffers a second gravitational collapse. Each such creature must make a Constitution saving throw, taking [[/r 8d12]] Force damage on a failed save or half as much on a successful one. For every other creature of Medium size or larger within 10 feet of the center, this secondary damage increases by [[/r 1d12]], to a maximum increase of [[/r 10d12]]."
+        ]
+      },
+      {
+        "foundryId": "ad466b0c3b6df9bd",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The initial damage becomes {@damage 20d12}, the secondary collapse becomes {@damage 12d12}, and the sphere's radius becomes 60 feet. The maximum bonus damage from Crushing Convergence becomes {@damage 15d12}."
+                  ],
+                  [
+                    "9th",
+                    "The initial damage becomes {@damage 32d12}, the secondary collapse becomes {@damage 20d12}, and the sphere's radius becomes 100 feet. There is no maximum to the bonus damage from Crushing Convergence; each additional Medium or larger creature pulled into the central 10 feet adds another {@damage 1d12} Force damage to the secondary collapse. A creature that fails both saving throws is Stunned until the end of its next turn instead of Restrained."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The initial damage becomes 20d12, the secondary collapse becomes 12d12, and the sphere's radius becomes 60 feet. The maximum bonus damage from Crushing Convergence becomes 15d12. | 9th; Benefit: The initial damage becomes 32d12, the secondary collapse becomes 20d12, and the sphere's radius becomes 100 feet. There is no maximum to the bonus damage from Crushing Convergence; each additional Medium or larger creature pulled into the central 10 feet adds another 1d12 Force damage to the secondary collapse."
+        ]
+      },
+      {
+        "foundryId": "b49864803a2037cb",
+        "name": "Both Saves Failed — Restrained",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply Restrained only if the creature fails both saving throws. It lasts until the end of its next turn."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "cf01f85e9f8fbd4a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "It lasts until the end of its next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "360446f1e5fdd0a0",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "On a failed initial Strength save, the creature is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "cf01f85e9f8fbd4a",
+        "name": "Restrained",
+        "statuses": [
+          "restrained"
+        ],
+        "descriptionEntries": [
+          "Apply Restrained only if the creature fails both saving throws. It lasts until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "67755b19e960814d",
+        "name": "Stunned",
+        "descriptionEntries": [
+          "Apply only when the corresponding option imposes this condition and its requirements are met. A creature that fails both saving throws is Stunned until the end of its next turn instead of Restrained."
+        ],
+        "statuses": [
+          "stunned"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You collapse gravity around a point you can see within range, dragging everything nearby inward before crushing the gathered mass under impossible pressure. Each creature in a 40-foot-radius sphere centered on that point must make a Strength saving throw. On a failed save, a creature takes [[/r 14d12]] Force damage, is pulled up to 40 feet directly toward the center, and is knocked Prone."
+      }
+    },
+    "html": "You collapse gravity around a point you can see within range, dragging everything nearby inward before crushing the gathered mass under impossible pressure. Each creature in a 40-foot-radius sphere centered on that point must make a Strength saving throw. On a failed save, a creature takes {@damage 14d12} Force damage, is pulled up to 40 feet directly toward the center, and is knocked Prone. On a successful save, it takes half as much damage and isn't pulled or knocked Prone. Objects and structures in the area automatically fail this saving throw.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Crushing Convergence</div><div class=\"parser-entries-content\">After all creatures and objects have been pulled, every creature within 10 feet of the center suffers a second gravitational collapse. Each such creature must make a Constitution saving throw, taking {@damage 8d12} Force damage on a failed save or half as much on a successful one. For every other creature of Medium size or larger within 10 feet of the center, this secondary damage increases by {@damage 1d12}, to a maximum increase of {@damage 10d12}.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Compression</div><div class=\"parser-entries-content\">A creature that fails both saving throws is Restrained until the end of its next turn as gravitational pressure pins it in place. A Huge or smaller unattended object caught within 10 feet of the center is crushed, folded, or compacted as appropriate. Structures take maximum damage from both instances of this spell.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength",
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

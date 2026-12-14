@@ -1,0 +1,291 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Astral Blade|llspell",
+  "id": "Astral Blade|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "C",
+  "displayName": {
+    "zh": "星界之刃",
+    "en": "Astral Blade"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Astral Blade",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You conjure a 3-foot blade of pure astral energy. It appears in a space you can see within range, and you instantly make two melee spell attacks with it against targets within 5 feet. Astral Blade attacks score a critical hit on a roll of 18-20 on the d20. On hit, they deal {@damage 4d6} force damage. On a critical hit, its target must succeed on a Charisma saving throw or be banished to a harmless Demiplane until the start of your next turn.",
+      "On subsequent turns, you can use a bonus action to move your Astral Blade up to 60 feet and make two attacks with it.",
+      "Your Astral Blade can harmlessly pass through any barrier created with magic, like those of a {@spell wall of force (alternate)|llspell|wall of force} spell."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell using a spell slot of 7th-level or higher, the force damage dealt by the Astral Blade increases by {@scaledamage 4d6|6-9|2d6} for each spell slot level above 6th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "SCL",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility"
+      },
+      {
+        "name": "Attack",
+        "type": "attack",
+        "attack": {
+          "type.value": "melee",
+          "critical.threshold": 18
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        },
+        "damage.parts": [
+          {
+            "number": 4,
+            "denomination": 6,
+            "types": [
+              "force"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Save",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "On a critical hit"
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range.override": true,
+        "save.ability": [
+          "cha"
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-winged-pink.webp",
+    "html": "You conjure a 3-foot blade of pure astral energy. It appears in a space you can see within range, and you instantly make two melee spell attacks with it against targets within 5 feet. Astral Blade attacks score a critical hit on a roll of 18-20 on the d20. On hit, they deal {@damage 4d6} force damage. On a critical hit, its target must succeed on a Charisma saving throw or be banished to a harmless Demiplane until the start of your next turn.\nOn subsequent turns, you can use a bonus action to move your Astral Blade up to 60 feet and make two attacks with it.\nYour Astral Blade can harmlessly pass through any barrier created with magic, like those of a {@spell wall of force (alternate)|llspell|wall of force} spell."
+  },
+  "zh": {
+    "name": "星界之刃",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你咒唤一柄 3 尺长、由纯粹星界能量构成的刃。它出现在射程内你可见的一个空间中，你立即以它对 5 尺内的目标进行两次近战法术攻击。星界之刃的攻击在 d20 掷出 18-20 时即为重击。命中时，它造成{@damage 4d6} 点力场伤害。重击时，目标必须通过一次魅力豁免检定，否则被放逐到一个无害的半位面，直到你的下一回合开始。",
+      "在后续回合中，你可以用一个附赠动作将你的星界之刃移动至多 60 尺，并以它进行两次攻击。",
+      "你的星界之刃可以无害地穿过任何以魔法创造的屏障，例如{@spell 力场墙（变体）|llspell|力场墙}法术创造的屏障。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "如果你使用七环或更高环阶的法术位施放此法术，每比六环高一环，星界之刃造成的力场伤害增加{@scaledamage 4d6|6-9|2d6}。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "SCL",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "utility"
+      },
+      {
+        "ENG_name": "Attack",
+        "name": "攻击",
+        "type": "attack",
+        "attack": {
+          "type.value": "melee",
+          "critical.threshold": 18
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        },
+        "damage.parts": [
+          {
+            "number": 4,
+            "denomination": 6,
+            "types": [
+              "force"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "ENG_name": "Save",
+        "name": "豁免",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "在重击时"
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range.override": true,
+        "save.ability": [
+          "cha"
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-winged-pink.webp",
+    "ENG_name": "Astral Blade",
+    "html": "你咒唤一柄 3 尺长、由纯粹星界能量构成的刃。它出现在射程内你可见的一个空间中，你立即以它对 5 尺内的目标进行两次近战法术攻击。星界之刃的攻击在 d20 掷出 18-20 时即为重击。命中时，它造成{@damage 4d6} 点力场伤害。重击时，目标必须通过一次魅力豁免检定，否则被放逐到一个无害的半位面，直到你的下一回合开始。\n在后续回合中，你可以用一个附赠动作将你的星界之刃移动至多 60 尺，并以它进行两次攻击。\n你的星界之刃可以无害地穿过任何以魔法创造的屏障，例如{@spell 力场墙（变体）|llspell|力场墙}法术创造的屏障。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,1496 @@
+{
+  "dataType": "class",
+  "uid": "class_Barbarian|GCC",
+  "id": "Barbarian|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 12
+  },
+  "proficiency": [
+    "str",
+    "con"
+  ],
+  "displayName": {
+    "zh": "野蛮人",
+    "en": "Barbarian"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "野蛮人",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "athletics",
+              "intimidation",
+              "nature",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）一把{@item 巨斧|phb}，或（b）任意一件{@filter 军用近战武器|items|source=phb|category=基础|type=军用武器;近战武器=sand}。",
+        "（a）两把{@item 手斧|phb|手斧}，或（b）任意一件{@filter 简易武器|items|source=phb|category=基础|type=简易武器}。",
+        "一个{@item 探索套组|phb}。",
+        "四支{@item 标枪|phb|标枪}。"
+      ],
+      "goldAlternative": "{@dice 2d4*10|2d4 x 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            "巨斧|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartialMelee"
+            }
+          ]
+        },
+        {
+          "a": [
+            {
+              "item": "手斧|phb",
+              "quantity": 2
+            }
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "_": [
+            "探索套组|phb",
+            {
+              "item": "标枪|phb",
+              "quantity": 4
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "军用"
+        ],
+        "armor": [
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b 残暴技：}在你成为 3 级野蛮人之前，你无法使用任何已掌握的残暴技。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "狂暴次数",
+          "狂暴伤害",
+          "残暴点数",
+          "已掌握残暴技"
+        ],
+        "rows": [
+          [
+            2,
+            "+2",
+            3,
+            2
+          ],
+          [
+            2,
+            "+2",
+            4,
+            2
+          ],
+          [
+            3,
+            "+2",
+            5,
+            3
+          ],
+          [
+            3,
+            "+2",
+            6,
+            3
+          ],
+          [
+            3,
+            "+2",
+            7,
+            3
+          ],
+          [
+            4,
+            "+2",
+            8,
+            4
+          ],
+          [
+            4,
+            "+2",
+            9,
+            4
+          ],
+          [
+            4,
+            "+2",
+            10,
+            4
+          ],
+          [
+            4,
+            "+3",
+            11,
+            4
+          ],
+          [
+            4,
+            "+3",
+            12,
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Rage",
+        "name": "狂暴",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你能够进入一种突破自身力量常规极限的狂暴状态。",
+          "你可以消耗一个附赠动作进入狂暴，狂暴至多持续 1 分钟。狂暴期间，如果你未穿着重甲，你获得以下收益：",
+          {
+            "type": "list",
+            "items": [
+              "{@b 残暴之力：}你在力量检定和力量豁免上具有优势。",
+              "{@b 狂暴伤害：}当你使用力量进行近战武器攻击时，你的伤害掷骰获得加值，加值如\"野蛮人职业特性\"表中{@i 狂暴伤害}一列所示。",
+              "{@b 厚实皮肤：}你对来自魔法与非魔法来源的钝击、穿刺和挥砍伤害具有抗性。"
+            ]
+          },
+          "你可以有限次使用此特性，次数如\"野蛮人职业特性\"表中{@i 狂暴次数}一列所示。当你完成一次长休后，你恢复所有已耗用的次数。",
+          {
+            "ENG_name": "Spellcasting",
+            "name": "施法",
+            "entries": [
+              "狂暴期间，你无法施法或专注魔法。如果你在进入狂暴时正专注于某个法术，该专注立即结束。",
+              {
+                "ENG_name": "Magic Items:",
+                "name": "魔法物品：",
+                "entries": [
+                  "某些物品允许你触发魔法效应——卷轴、魔杖等。除非明确说明你在施法，否则你可以激活这些物品。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Ending a Rage",
+            "name": "结束狂暴",
+            "entries": [
+              "你的狂暴持续 1 分钟。若出现以下任一情况，狂暴提前结束：",
+              {
+                "type": "list",
+                "items": [
+                  "{@b 不省人事：}你陷入昏迷。",
+                  "{@b 消极被动：}你的回合结束时，（a）你自上回合结束以来未攻击任何敌对生物，或（b）你未受到任何伤害。",
+                  "{@b 即刻平静：}你在自己的回合消耗一个附赠动作结束狂暴。"
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Unarmed Attacks",
+            "name": "徒手攻击",
+            "entries": [
+              "徒手攻击（如拳击、脚踢、头锤等）视为近战武器攻击——它可获得你的狂暴伤害收益。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Unarmored Defense",
+        "name": "无甲防御",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "当你未穿着任何护甲时，你的护甲等级等于 10＋你的体质调整值＋（a）你的敏捷调整值或（b）你的智力调整值——你可以选择使用哪一项。你可以使用盾牌并仍然获得此收益。",
+          {
+            "type": "inset",
+            "entries": [
+              {
+                "ENG_name": "Unarmored AC",
+                "type": "abilityGeneric",
+                "name": "无甲 AC",
+                "text": "10＋你的体质调整值＋你的",
+                "attributes": [
+                  "dex",
+                  "int"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Brutality",
+        "name": "残暴",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你拥有一定数量的残暴点，如\"野蛮人职业特性\"表中{@i 残暴点数}一列所示。你可以消耗残暴点以残暴技压制敌人——你还可能从你的原初道途学到其他用法。",
+          "当你完成一次长休后，你恢复所有已消耗的残暴点。"
+        ]
+      },
+      {
+        "ENG_name": "Brutalities",
+        "name": "残暴技",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "在 1 级时，你已掌握两项自选的残暴技。随着野蛮人等级提升，你会掌握更多残暴技，如\"野蛮人职业特性\"表中{@i 已知残暴技}一列所示。",
+          "每回合一次，你可以消耗一点残暴点来使用一项你掌握的残暴技。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Replacing a Brutality:",
+                "name": "替换残暴技：",
+                "entries": [
+                  "每当你完成一次长休，你可以用另一项残暴技替换你掌握的一项残暴技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Saving Throws:",
+                "name": "豁免：",
+                "entries": [
+                  "使用你的力量调整值来决定你残暴技的豁免 DC。",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "ENG_name": "Brutality",
+                        "type": "abilityDc",
+                        "name": "残暴",
+                        "attributes": [
+                          "str"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Cleave",
+            "name": "顺劈",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以尝试伤及附近的另一个生物。选择一个（a）距原目标 5 尺以内且（b）在你触及范围内的生物。如果原攻击检定可以命中第二个生物，该生物受到{@damage 1d6}伤害。该伤害类型与原攻击相同，且不能超过原攻击造成的总伤害。",
+              {
+                "ENG_name": "Greater Cleave:",
+                "name": "高等顺劈：",
+                "entries": [
+                  "（5 级）伤害从{@damage 1d6}增加到{@damage 2d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Cleave:",
+                "name": "超级顺劈：",
+                "entries": [
+                  "（9 级）伤害从{@damage 2d8}增加到{@damage 3d10}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Grab",
+            "name": "擒抓",
+            "entries": [
+              "当你以借机攻击命中一个相邻生物且你至少有一只手空闲时，你可以尝试抓住该生物。如果该生物为大型或更小，它必须进行一次力量或敏捷豁免——目标可自行选择其一。豁免失败时，该生物被你{@condition 受擒}。",
+              {
+                "ENG_name": "Greater Grab:",
+                "name": "高等擒抓：",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Grab:",
+                "name": "超级擒抓：",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Headbutt",
+            "name": "头锤",
+            "entries": [
+              "当你以近战武器攻击命中一个相邻生物时，你可以用附赠动作尝试将该生物击倒。如果目标为大型或更小，它必须进行一次力量豁免。豁免失败时，你将目标击倒至{@condition 倒地}状态。",
+              {
+                "ENG_name": "Greater Headbutt:",
+                "name": "高等头锤：",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Headbutt:",
+                "name": "超级头锤：",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Kick",
+            "name": "踢击",
+            "entries": [
+              "当你以近战武器攻击命中一个相邻生物时，你可以尝试将它踢离你。如果目标为大型或更小，它必须进行一次力量豁免。豁免失败时，你将该生物击退至多 10 尺。",
+              {
+                "ENG_name": "Greater Kick:",
+                "name": "高等踢击：",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Kick:",
+                "name": "超级踢击：",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此残暴技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Roar",
+            "name": "怒吼",
+            "entries": [
+              "当你以近战武器攻击命中一个相邻生物时，你可以尝试威吓该生物。该生物必须进行一次感知豁免。豁免失败时，它对你{@condition 恐慌}，直到你的下回合结束。",
+              {
+                "ENG_name": "Greater Roar:",
+                "name": "高等怒吼：",
+                "entries": [
+                  "（5 级）你可以额外指定一个距你 5 尺以内的生物作为目标。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Roar:",
+                "name": "超级怒吼：",
+                "entries": [
+                  "（9 级）你可以额外指定一个距你 10 尺以内的生物作为目标。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Smash",
+            "name": "破防",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以短暂削弱其防御。直到你的下回合开始，由你以外的攻击者对该生物进行的下一次攻击检定具有优势。",
+              {
+                "ENG_name": "Greater Smash:",
+                "name": "高等破防：",
+                "entries": [
+                  "（5 级）在你下回合开始前，对该生物接下来的两次攻击检定具有优势。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Smash:",
+                "name": "超级破防：",
+                "entries": [
+                  "（9 级）在你下回合开始前，对该生物接下来的三次攻击检定具有优势。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Primal Path",
+        "name": "原初道途",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "一股狂野的怒火在你内心深处燃烧——一团白热的烈焰，能将你推升超越凡人的极限。但若失去控制，你最强大的力量也可能变成你最大的弱点。",
+          "为了帮助你掌控自己的狂怒——无论结果好坏——你必须选择一条{@i 原初道途}。行走于此道途之上，去发现你独有的力量及其驾驭之法。",
+          "你在 1 级、3 级、6 级和 10 级时获得来自原初道途的特性。",
+          {
+            "ENG_name": "Primal Brutalities",
+            "name": "原初残暴技",
+            "entries": [
+              "你可以从你的原初道途获得四项独特的残暴技。将它们加入你的残暴技选项列表。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "原初道途|野蛮人|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Survival Instincts",
+        "name": "求生本能",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "从以下选项中选择一项。",
+          {
+            "ENG_name": "Danger Sense",
+            "name": "危机感应",
+            "entries": [
+              "对你能看见的效应——如陷阱、法术和攻击——进行的敏捷豁免，你具有优势。若要获得此收益，你不能处于{@condition 目盲}、{@condition 耳聋}或{@condition 失能}状态。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Primal Knowledge",
+            "name": "原初学识",
+            "entries": [
+              "你从以下技能中自选两项获得熟练项：{@skill 驯兽}、{@skill 医药}、{@skill 自然}、{@skill 察觉}或{@skill 求生}。你使用其中任一技能进行的属性检定，熟练加值翻倍。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Reckless Attack",
+        "name": "鲁莽攻击",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "在你的回合进行第一次攻击之前，你可以选择鲁莽攻击。直到你的回合结束，你使用力量进行的所有近战武器攻击检定具有优势。但作为代价，直到你的下回合开始，对你进行的所有攻击检定也具有优势。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Reckless Brutalities:",
+                "name": "鲁莽残暴：",
+                "entries": [
+                  "当你处于鲁莽状态时，你无法使用已掌握的残暴技，除非该残暴技另有说明。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Primal Path Feature",
+        "name": "原初道途特性",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你获得一项来自原初道途的特性。"
+        ],
+        "classFeature": "原初道途特性|野蛮人|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "当你在自己的回合采取攻击动作时，你可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Feral Movement",
+        "name": "野性移动",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "从以下选项中选择一项。",
+          {
+            "ENG_name": "Fast Mover",
+            "name": "快速移动者",
+            "entries": [
+              "当你未穿着重甲时，你的固有速度提升 10 尺。如果你拥有多种天生的移动方式——如攀爬、飞行、游泳等——每种移动速度都提升 10 尺。",
+              {
+                "ENG_name": "Unnatural Movement:",
+                "name": "非天生移动：",
+                "entries": [
+                  "如果你通过外部效应——如物品、特性或法术——获得移动速度，该速度不会因本特性而提升。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Leap",
+            "name": "跃进",
+            "entries": [
+              "当一个生物在距你 15 尺以内结束其回合时，你可以消耗你的反应，移动至多你速度的一半，到达一个更接近该生物的位置。此移动不会引发借机攻击。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Greater Brutalities",
+        "name": "高等残暴技",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "在 5 级时，你掌握的残暴技变得更为有效。"
+        ]
+      },
+      {
+        "ENG_name": "Primal Path Feature",
+        "name": "原初道途特性",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你获得一项来自原初道途的特性。"
+        ],
+        "classFeature": "原初道途特性|野蛮人|GCC|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Feral Instinct",
+        "name": "野性直觉",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "你的先攻掷骰具有优势。如果你在战斗开始时处于措手不及状态且未失能，你可以在你的第一个回合正常行动——但前提是你在此回合做任何其他事之前先进入狂暴。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Ability Score Improvement",
+        "name": "高等属性值提升",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Brutal Critical",
+        "name": "凶蛮重击",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "当你以近战攻击造成重击时，你在计算额外伤害时可以多掷一个武器伤害骰。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Brutality:",
+                "name": "残暴：",
+                "entries": [
+                  "每当你以近战攻击的重击将一个生物的生命值降至 0，你恢复 1 点已消耗的残暴点。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Superior Brutalities",
+        "name": "超级残暴技",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "在 9 级时，你已将所掌握残暴技的潜能发挥至极致。"
+        ]
+      },
+      {
+        "ENG_name": "Mastered Rage",
+        "name": "掌控狂暴",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "当你进入狂暴时，你可以选择掌控它。每次如此做时，从以下选项中选择一项——你在狂暴能力赋予的其他收益之外额外获得它。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。",
+          {
+            "ENG_name": "Fast",
+            "name": "迅捷",
+            "entries": [
+              "在你掌控狂暴的持续期间，你的固有速度提升 10 尺。如果你拥有多种天生的移动方式——如攀爬、飞行、游泳等——每种移动速度都提升 10 尺。",
+              {
+                "ENG_name": "Fast Mover:",
+                "name": "快速移动者：",
+                "entries": [
+                  "如果你拥有{@i 快速移动者}特性，此收益可以叠加。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Fierce",
+            "name": "凶猛",
+            "entries": [
+              "在你掌控狂暴的持续期间，你的{@i 狂暴伤害}提供的伤害加值翻倍。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Focused",
+            "name": "专注",
+            "entries": [
+              "在你掌控狂暴的持续期间，你可以如常施法并专注于法术。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Frightening",
+            "name": "骇人",
+            "entries": [
+              "在你掌控狂暴的持续期间，你使用{@skill 威吓}或{@skill 运动}进行的属性检定，熟练加值翻倍。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Primal Path Feature",
+        "name": "原初道途特性",
+        "source": "GCC",
+        "className": "野蛮人",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，你获得一项来自原初道途的特性。"
+        ],
+        "classFeature": "原初道途特性|野蛮人|GCC|10",
+        "gainSubclassFeature": true
+      }
+    ],
+    "subclassTitle": "原初道途",
+    "ENG_name": "Barbarian"
+  },
+  "en": {
+    "name": "Barbarian",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "athletics",
+              "intimidation",
+              "nature",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item greataxe|phb} or (b) any {@filter martial melee weapon|items|source=phb|category=basic|type=martial weapon;melee weapon=sand}.",
+        "(a) two {@item handaxe|phb|handaxes} or (b) any {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}.",
+        "An {@item explorer's pack|phb}.",
+        "Four {@item javelin|phb|javelins}."
+      ],
+      "goldAlternative": "{@dice 2d4*10|2d4 x 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            "greataxe|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartialMelee"
+            }
+          ]
+        },
+        {
+          "a": [
+            {
+              "item": "handaxe|phb",
+              "quantity": 2
+            }
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "_": [
+            "explorer's pack|phb",
+            {
+              "item": "javelin|phb",
+              "quantity": 4
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b Brutalities:} You can't use any mastered brutalities until you are a 3rd-level barbarian."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Rages",
+          "Rage Damage",
+          "Brutality Points",
+          "Brutalities Mastered"
+        ],
+        "rows": [
+          [
+            2,
+            "+2",
+            3,
+            2
+          ],
+          [
+            2,
+            "+2",
+            4,
+            2
+          ],
+          [
+            3,
+            "+2",
+            5,
+            3
+          ],
+          [
+            3,
+            "+2",
+            6,
+            3
+          ],
+          [
+            3,
+            "+2",
+            7,
+            3
+          ],
+          [
+            4,
+            "+2",
+            8,
+            4
+          ],
+          [
+            4,
+            "+2",
+            9,
+            4
+          ],
+          [
+            4,
+            "+2",
+            10,
+            4
+          ],
+          [
+            4,
+            "+3",
+            11,
+            4
+          ],
+          [
+            4,
+            "+3",
+            12,
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Rage",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You are able to enter a rage that pushes your physical strength beyond its normal limits.",
+          "You can spend a bonus action to enter a rage that lasts for up to 1 minute. While raging, you gain the following benefits if you are not wearing heavy armor:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Brutal Strength:} You have advantage on Strength checks and Strength saving throws.",
+              "{@b Rage Damage:} When you make a melee weapon attack using Strength, you gain a bonus to the damage roll as shown in the {@i Rage Damage} column of the Class Features (Barbarian) table.",
+              "{@b Thick Skin:} You have resistance to bludgeoning, piercing, and slashing damage from both magical and non-magical sources."
+            ]
+          },
+          "You can use this feature a limited number of times, as shown in the {@i Rages} column of the Class Features (Barbarian) table. You recover all expended uses when you finish a long rest.",
+          {
+            "name": "Spellcasting",
+            "entries": [
+              "During a rage, you can't cast spells or concentrate on magic. If you are concentrating on a spell when you enter a rage, that concentration ends immediately.",
+              {
+                "name": "Magic Items:",
+                "entries": [
+                  "Some items allow you to trigger magic effects—scrolls, wands, etc. You can activate these items unless it is specified that you are casting a spell."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Ending a Rage",
+            "entries": [
+              "Your rage lasts for 1 minute. It ends early if any of the following situations apply:",
+              {
+                "type": "list",
+                "items": [
+                  "{@b Blackout:} You are knocked unconscious.",
+                  "{@b Passive Aggression:} Your turn ends and either (a) you haven't attacked a hostile creature or (b) you haven't taken any damage since the end of your previous turn.",
+                  "{@b Serenity Now:} You spend a bonus action on your turn to end your rage."
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Unarmed Attacks",
+            "entries": [
+              "An unarmed attack (such as a punch, kick, headbutt, etc) counts as a melee weapon attack—it gains the benefit of your rage damage."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Unarmored Defense",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "While you are not wearing any armor, your armor class equals 10 + your Constitution modifier + either (a) your Dexterity modifier or (b) your Intelligence modifier—you may choose which modifier to use. You can use a shield and still gain this benefit.",
+          {
+            "type": "inset",
+            "entries": [
+              {
+                "type": "abilityGeneric",
+                "name": "Unarmored AC",
+                "attributes": [
+                  "dex",
+                  "int"
+                ],
+                "entry": "10 + your Constitution modifier + your"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brutality",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You have a number of brutality points, as shown in the {@i Brutality Points} column of the Class Features (Barbarian) table. You can spend brutality to overwhelm your enemies with brutalities—and you may learn other applications from your Primal Path.",
+          "You recover all expended brutality points when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Brutalities",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "At 1st-level, you have mastered two brutalities of your choice. You master additional brutalities as you gain more barbarian levels, as show in the {@i Brutalities Known} column of the Class Features (Barbarian) table.",
+          "Once per turn, you may spend one brutality point to use one of your mastered brutalities.",
+          {
+            "entries": [
+              {
+                "name": "Replacing a Brutality:",
+                "entries": [
+                  "Whenever you finish a long rest, you may replace one of your mastered brutalities with another brutality."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Saving Throws:",
+                "entries": [
+                  "Use your Strength modifier to determine the saving throw DC for your brutalities.",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "type": "abilityDc",
+                        "name": "Brutality",
+                        "attributes": [
+                          "str"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Cleave",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can attempt to damage another nearby creature. Choose a creature that is (a) within 5 ft of the original target and (b) within your reach. If the original attack roll would hit the second creature, that creature takes {@damage 1d6} damage. The damage is of the same type dealt by the original attack, and can't exceed the total damage dealt by the original attack.",
+              {
+                "name": "Greater Cleave:",
+                "entries": [
+                  "(5th-level) The damage increases from {@damage 1d6} to {@damage 2d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Cleave:",
+                "entries": [
+                  "(9th-level) The damage increases from {@damage 2d8} to {@damage 3d10}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Grab",
+            "entries": [
+              "When you hit an adjacent creature with an opportunity attack and you have at least one hand free, you can attempt to grab hold of the creature. If the creature is Large or smaller, it must make a Strength or Dexterity saving throw—the target may choose which. On a failed save, the creature is {@condition grappled} by you.",
+              {
+                "name": "Greater Grab:",
+                "entries": [
+                  "(5th-level) You can use this brutality against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Grab:",
+                "entries": [
+                  "(9th-level) You can use this brutality against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Headbutt",
+            "entries": [
+              "When you hit an adjacent creature with a melee weapon attack, you can use a bonus action to attempt to knock the creature down. If the target is Large or smaller, it must make a Strength saving throw. On a failed save, you knock the target {@condition prone}.",
+              {
+                "name": "Greater Headbutt:",
+                "entries": [
+                  "(5th-level) You can use this brutality against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Headbutt:",
+                "entries": [
+                  "(9th-level) You can use this brutality against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Kick",
+            "entries": [
+              "When you hit an adjacent creature with a melee weapon attack, you can try to kick it away from you. If the target is Large or smaller, it must make a Strength saving throw. On a failed save, you knock the creature back up to 10 ft.",
+              {
+                "name": "Greater Kick:",
+                "entries": [
+                  "(5th-level) You can use this brutality against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Kick:",
+                "entries": [
+                  "(9th-level) You can use this brutality against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Roar",
+            "entries": [
+              "When you hit an adjacent creature with a melee weapon attack, you can attempt to frighten the creature. The creature must make a Wisdom saving throw. On a failed save, it is {@condition frightened} of you until the end of your next turn.",
+              {
+                "name": "Greater Roar:",
+                "entries": [
+                  "(5th-level) You can target one additional creature that is within 5 ft of you."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Roar:",
+                "entries": [
+                  "(9th-level) You can target one additional creature that is within 10 ft of you."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Smash",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can momentarily weaken its defenses. Until the start of your next turn, the next attack roll made against the creature by an attacker other than you has advantage.",
+              {
+                "name": "Greater Smash:",
+                "entries": [
+                  "(5th-level) The creature grants advantage to the next two attack rolls made against it before the start of your next turn."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Smash:",
+                "entries": [
+                  "(9th-level) The creature grants advantage to the next three attack rolls made against it before the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Primal Path",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "A fierce rage burns deep in your heart—a white-hot fire that can push you above and beyond your mortal limitations. But without control, your greatest strength can become your greatest weakness.",
+          "To help you master your rage—for good or ill—you must choose a {@i Primal Path}. Walk this path to discover your own unique strength and how to wield it.",
+          "You gain features from your Primal Path at 1st, 3rd, 6th, and 10th-level.",
+          {
+            "name": "Primal Brutalities",
+            "entries": [
+              "You gain access to four unique brutalities from your Primal Path. Add these to your list of brutality options."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Primal Path|Barbarian|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Primal Path"
+      },
+      {
+        "name": "Survival Instincts",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "Choose one of the following options.",
+          {
+            "name": "Danger Sense",
+            "entries": [
+              "You have advantage on Dexterity saving throws against effects that you can see—such as traps, spells, and attacks. To gain this benefit, you can't be {@condition blinded}, {@condition deafened}, or {@condition incapacitated}."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Primal Knowledge",
+            "entries": [
+              "You become proficient in your choice of two of the following skills: {@skill Animal Handling}, {@skill Medicine}, {@skill Nature}, {@skill Perception}, or {@skill Survival}. Your proficiency bonus is doubled for any ability check you make that uses either of those skills."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Reckless Attack",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "Before you make your first attack on your turn, you can choose to attack recklessly. You have advantage on all melee weapon attack rolls using Strength until the end of your turn. But in return, all attack rolls made against you have advantage until the start of your next turn.",
+          {
+            "entries": [
+              {
+                "name": "Reckless Brutalities:",
+                "entries": [
+                  "While you are being reckless, you can't use a mastered brutality unless that brutality specifies otherwise."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Primal Path Feature",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Primal Path."
+        ],
+        "classFeature": "Primal Path Feature|Barbarian|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Primal Path Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "You can attack twice, instead of once, whenever you take the Attack action on your turn."
+        ]
+      },
+      {
+        "name": "Feral Movement",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "Choose one of the following options.",
+          {
+            "name": "Fast Mover",
+            "entries": [
+              "Your natural speed increases by 10 ft while you're not wearing heavy armor. If you have multiple forms of innate movement—such as climbing, flying, swimming, etc—each movement speed increases by 10 ft.",
+              {
+                "name": "Unnatural Movement:",
+                "entries": [
+                  "If you gain a movement speed through an external effect—such as an item, feature, or spell—that speed doesn't increase with this feature."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Leap",
+            "entries": [
+              "When a creature ends its turn within 15 ft of you, you can spend your reaction to move up to half your speed to a space closer to the creature. This movement doesn't provoke opportunity attacks."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Greater Brutalities",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "At 5th level, your mastered brutalities become more effective."
+        ]
+      },
+      {
+        "name": "Primal Path Feature",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature from your Primal Path."
+        ],
+        "classFeature": "Primal Path Feature|Barbarian|GCC|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Primal Path Feature"
+      },
+      {
+        "name": "Feral Instinct",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "You have advantage on your initiative rolls. If you are surprised at the beginning of combat and aren't incapacitated, you can act normally on your first turn—but only if you enter your rage before doing anything else on that turn."
+        ]
+      },
+      {
+        "name": "Greater Ability Score Improvement",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "At 8th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Brutal Critical",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "You can roll one additional weapon damage die when determining the extra damage for a critical hit with a melee attack.",
+          {
+            "entries": [
+              {
+                "name": "Brutality:",
+                "entries": [
+                  "Whenever you reduce a creature to 0 hit points with a critical hit from a melee attack, you regain 1 expended brutality point."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Superior Brutalities",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "At 9th level, you have reached the full potential of your mastered brutalities."
+        ]
+      },
+      {
+        "name": "Mastered Rage",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "When you enter a rage, you may choose to master it. Each time you do so, pick one of the following options—you gain this in addition to the other features granted by your rage ability.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest.",
+          {
+            "name": "Fast",
+            "entries": [
+              "For the duration of your mastered rage, your natural speed increases by 10 ft. If you have multiple forms of innate movement—such as climbing, flying, swimming, etc—each movement speed increases by 10 ft.",
+              {
+                "name": "Fast Mover:",
+                "entries": [
+                  "If you have the {@i Fast Mover} trait, this benefit stacks."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Fierce",
+            "entries": [
+              "For the duration of your mastered rage, double the damage bonus granted by your {@i Rage Damage}."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Focused",
+            "entries": [
+              "For the duration of your mastered rage, you may cast and concentrate on spells as normal."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Frightening",
+            "entries": [
+              "For the duration of your mastered rage, your proficiency bonus is doubled for any ability check you make that uses {@skill Intimidation} or {@skill Athletics}."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Primal Path Feature",
+        "source": "GCC",
+        "className": "Barbarian",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature from your Primal Path."
+        ],
+        "classFeature": "Primal Path Feature|Barbarian|GCC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Primal Path Feature"
+      }
+    ],
+    "subclassTitle": "Primal Path"
+  },
+  "classes": [
+    "Path of the Berserker|GCC",
+    "Path of the Brawler|AACC",
+    "Path of the Conqueror|GCC",
+    "Path of the Fanatic|GCC"
+  ]
+}

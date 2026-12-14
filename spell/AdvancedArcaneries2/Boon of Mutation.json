@@ -1,0 +1,610 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Boon of Mutation|AdvancedArcaneries2",
+  "id": "Boon of Mutation|AdvancedArcaneries2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Boon of Mutation"
+  },
+  "mainSource": {
+    "source": "AdvancedArcaneries2",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "AdvancedArcaneries2",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Boon of Mutation",
+    "source": "AdvancedArcaneries2",
+    "time": [
+      {
+        "number": 1,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 8
+        }
+      }
+    ],
+    "entries": [
+      "{@i You lay your hand upon an ally, channeling the power of raw untamed magic into them until their flesh wrenches and flows.}",
+      "A willing creature you touch has their body mutated. The creature makes a Constitution saving throw, taking {@damage 4d8} necrotic damage, which can't be reduced in any way, on a failed save. If the creature still has at least 1 hit point it then rolls on the following table and gains the corresponding effect until the spell ends, unless otherwise stated.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice (1d6*10)+1d6| d66 }",
+          "Result"
+        ],
+        "colStyles": [
+          "col-1 text-center no-wrap",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 11,
+                "max": 16
+              }
+            },
+            {
+              "type": "entries",
+              "name": "No Discernible Change",
+              "entries": [
+                "{@i Although the creature's body shifts for a moment, no noticeable change appears.}",
+                "No effect occurs and the spell ends for the target."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 21,
+                "max": 22
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Spawnhood",
+              "entries": [
+                "{@i The unstable magic roils inside the creature before bursting forth in several violent and horrifying changes.}",
+                "The target is permanently transformed into a {@creature Mutated Spawn|FoxfiresRandomIdeas} and the spell then ends.",
+                "The target's game statistics, including mental ability scores, are replaced by the statistics of the new form. The target assumes the hit points of its new form, and is limited in the actions it can perform by the nature of its new form. The target's gear falls to the ground.",
+                "This change can only be reverted by a {@spell Wish|PHB} spell."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 23
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Frenzy",
+              "entries": [
+                "{@i The creature is consumed with anger.}",
+                "The target may use its bonus action to make an attack whenever it takes the Attack action."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 24
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Fragment of Immortality",
+              "entries": [
+                "{@i The creature becomes able to cheat death.}",
+                "The first time the target is reduced to 0 hit points but not killed outright, it drops to 1 hit point instead.",
+                "Additionally if the target takes damage that is greater than half its hit point maximum, the target instead takes half its hit point maximum in damage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 25
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Strength of the Berserker",
+              "entries": [
+                "{@i Power flows into the creature.}",
+                "The target gains a +3 bonus to their Strength score.  This may raise its score above 20 but not above 30."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 26
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Arcane Occulum",
+              "entries": [
+                "{@i A blood-shot eye pushes through the creature's flesh.}",
+                "The target gains advantage on their ranged attack rolls."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 31
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Cerebral Acceleration",
+              "entries": [
+                "{@i The creature's mind races with stimuli.}",
+                "The target gains a +5 bonus to their Initiative rolls."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 32
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Bloated",
+              "entries": [
+                "{@i The creature's flesh bulges out in clammy rolls.}",
+                "If the target is missing hit points, it regains all lost hit points; otherwise its hit point maximum increases by {@dice 4d4}."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 33
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Crystalline Body",
+              "entries": [
+                "{@i The creature's flesh changes to become like diamond.}",
+                "The target gains a +3 bonus to their Constitution score. This may raise its score above 20 but not above 30. The increase to its Constitution also increases its maximum hit points, the amount it increases by is also added to its current hit points."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 34
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Shield of Force",
+              "entries": [
+                "{@i The creature is surrounded by a haze of magical energy.}",
+                "The target is considered to be in half cover against ranged attacks, even if it is in the open. If the target is in cover, it is considered to be one degree more protective; for example if they are in half cover, it is considered to be three-quarters cover."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 35
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Mechanoid",
+              "entries": [
+                "{@i The creature's flesh bonds with its armour.}",
+                "If the target is wearing armour, it gains a +2 bonus to its AC but is unable to doff its armour."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 36
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Blade of Magic",
+              "entries": [
+                "{@i The creature's held weapons are infused with raw magic power.}",
+                "The target may choose a melee weapon it is holding or a natural weapon it has; they may roll the damage dice for attacks made with that weapon twice and choose the higher result.",
+                "This effect ends early if the target is no longer holding the weapon."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 41
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Witch-eater",
+              "entries": [
+                "{@i Arcane powers and their practitioners have no dominion over this creature.}",
+                "When the target succeeds a saving throw against a spell, the caster takes {@damage 4d4} psychic damage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 42
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Cosmic Fate",
+              "entries": [
+                "{@i The creature has a touch of destiny upon them.}",
+                "Once per turn, the target may choose to make a saving throw with advantage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 43
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Venomous",
+              "entries": [
+                "{@i The creature's very touch is toxic.}",
+                "A creature hit by a melee attack from the target must succeed a DC 13 Constitution saving throw or become {@condition poisoned} for 1 minute; the {@condition poisoned} creature may repeat the saving throw at the end of each of its turns, ending the {@condition poisoned} condition on a success."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 44
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Membranous Wings",
+              "entries": [
+                "{@i Leathery wings sprout from the creature's back.}",
+                "The target gains a flying speed of 45ft; clothing and armour not made to accommodate its wings might be destroyed when they manifest."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 45
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Meteoric Charge",
+              "entries": [
+                "{@i The creature charges like a steel ball.}",
+                "If the target moves at least 15 feet straight toward a target and then hits it with a melee attack on the same turn, the target takes an extra {@damage 2d8} damage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 46
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Icy Aura",
+              "entries": [
+                "{@i The creature's body exudes a deathly chill.}",
+                "A creature that ends its turn within 5 feet of the target must succeed a DC 13 Constitution saving throw or take {@damage 2d6} cold damage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 51
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Mind of Metal",
+              "entries": [
+                "{@i The creature's resolve is absolute.}",
+                "The target has advantage on Intelligence, Wisdom and Charisma saving throws and against any effect that would lower their ability scores."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 52
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Gun Morph",
+              "entries": [
+                "{@i The creature's arm forms a flesh-metal gun.}",
+                "One of the target's arms becomes a {@item +1 pistol|DMG} with infinite ammunition. The target is proficient with this weapon."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 53
+              }
+            },
+            {
+              "type": "entries",
+              "name": "All-consuming Hatred",
+              "entries": [
+                "{@i The creature's ire seethes within.}",
+                "The target gains advantage on the first melee attack they make on each of their turns."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 54
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Unnatural Claws",
+              "entries": [
+                "{@i The creature's claws can cut through reality.}",
+                "The target's hands become claws; their unarmed strikes deal an additional {@damage 1d6} slashing damage on a hit, and ignore both resistance & immunity to slashing damage."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 55
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Lifetaker",
+              "entries": [
+                "{@i The creature's aura ages their foes.}",
+                "When the target's melee attacks hit a creature with 25 hit points or less, the creature must succeed a DC 15 Constitution saving throw or die instantly."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 56
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Living Blade",
+              "entries": [
+                "{@i The creature's arm warps into a sharpened edge.}",
+                "One of the target's forearms becomes a +1 one-handed {@filter melee weapon|items|type=melee weapon|source=phb} of their choice. The target is proficient with this weapon."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 61
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Unflinching",
+              "entries": [
+                "{@i The creature feels fear no longer.}",
+                "The target becomes immune to the {@condition frightened} condition."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 62
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Temporal Distortion",
+              "entries": [
+                "{@i Time is slightly altered around the creature.}",
+                "The target gains an extra 15 feet of movement speed and advantage on dexterity checks and saving throws."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 63
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Masochism",
+              "entries": [
+                "{@i The creature has acquired a taste for agony.}",
+                "Each time the target takes damage, it gains temporary hit points equal to the damage taken."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 64
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Multiple Boons",
+              "entries": [
+                "{@i The creature develops several distinct mutations.}",
+                "Roll another {@dice d3 + 1} times on this table, re-rolling {@i Spawnhood} and {@i Dark Apotheosis} results."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 65,
+                "max": 66
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Dark Apotheosis",
+              "entries": [
+                "{@i The creature is reborn anew, its appearance a twisted caricature of its former self.}",
+                "The target's creature type becomes monstrosity, it can see normally in darkness, both magical and nonmagical, and dim light to a distance of 120 feet; and its Strength, Dexterity and Constitution scores increase by 2, as do its maximums for those scores.",
+                "The target also gains three mutations of its choice from this table, other than {@i Spawnhood}, {@i Multiple Boons} and {@i Dark Apotheosis}.",
+                "All of the above changes are permanent and can only be reverted by a {@spell Wish|PHB} spell."
+              ]
+            }
+          ]
+        ]
+      },
+      "Unless the effect is permanent, when the spell ends the creature makes a Constitution saving throw, taking {@damage 4d8} necrotic damage, which can't be reduced in any way, on a failed save."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "necrotic"
+    ],
+    "conditionInflict": [
+      "poisoned"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "MAC",
+      "PRM"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "html": "{@i You lay your hand upon an ally, channeling the power of raw untamed magic into them until their flesh wrenches and flows.}\nA willing creature you touch has their body mutated. The creature makes a Constitution saving throw, taking {@damage 4d8} necrotic damage, which can't be reduced in any way, on a failed save. If the creature still has at least 1 hit point it then rolls on the following table and gains the corresponding effect until the spell ends, unless otherwise stated.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center no-wrap\">{@dice (1d6*10)+1d6| d66 }</th><th class=\"parser-col-11\">Result</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"23\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"24\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"25\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"26\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"31\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"32\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"33\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"34\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"35\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"36\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"41\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"42\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"43\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"44\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"45\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"46\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"51\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"52\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"53\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"54\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"55\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"56\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"61\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"62\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"63\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"64\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table>\nUnless the effect is permanent, when the spell ends the creature makes a Constitution saving throw, taking {@damage 4d8} necrotic damage, which can't be reduced in any way, on a failed save."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "poisoned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

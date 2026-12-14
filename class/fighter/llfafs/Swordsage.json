@@ -1,0 +1,245 @@
+{
+  "dataType": "class",
+  "uid": "class_Swordsage|llfafs",
+  "id": "Swordsage|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Swordsage"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "optionalfeatureProgression": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": ""
+  },
+  "en": {
+    "name": "Swordsage",
+    "shortName": "Swordsage",
+    "className": "Fighter",
+    "optionalfeatureProgression": [
+      {
+        "name": "Student of the Blade",
+        "featureType": [
+          "MV:B"
+        ],
+        "progression": {
+          "3": 3,
+          "7": 4,
+          "10": 5,
+          "15": 6
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Swordsage",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "Swordsage, blade master, sword saints; expert warriors who dedicate their lives to the art of battle have had many names throughout history. Only drawing their weapon when they are prepared to kill, a Swordsage will only slay another creature when necessary. A master Swordsage will only ever take one apprentice, teaching everything they know to a single warrior.",
+          {
+            "type": "insetReadaloud",
+            "name": "Superiority, Maneuvers, & Exploits",
+            "entries": [
+              "The Swordsage Archetype presented here grants a Fighter some Maneuvers from the Battle Master. If you think the entire Fighter class should be able to use such martial combat techniques, check out the Alternate Fighter Class and its Martial Exploits!"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Student of the Blade",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "choose": {
+              "count": 1,
+              "from": [
+                "acrobatics",
+                "insight",
+                "intimidation",
+                "performance"
+              ]
+            }
+          }
+        ],
+        "resources": [
+          {
+            "name": "Superiority Die",
+            "type": "dicePool",
+            "count": "floor((<$level$> + 30) / 8)",
+            "number": 1,
+            "faces": 6,
+            "recharge": "restShort"
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "In your study of the sword you have mastered other skills adjacent to swordplay. You gain proficiency in your choice of {@skill Acrobatics|PHB}, {@skill Insight|PHB}, {@skill Intimidation|PHB}, or {@skill Performance|PHB}.",
+          "You also learn to utilize special Maneuvers to enhance your martial skill in battle. You gain the following features:",
+          {
+            "type": "list",
+            "style": "list-hang",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Maneuvers",
+                "entries": [
+                  "You learn three {@filter Maneuvers|optionalfeatures|feature type=mv:b} of your choice from those available to the Battle Master. You can use only one Maneuver per attack. You learn another Maneuver of your choice at 7th, 10th, and 15th level in this class."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Superiority Dice",
+                "entries": [
+                  "You have four Superiority Dice, which are {@dice d6}s for you. To use one of the Maneuvers you know, you must expend a Superiority Die as part of your attack. You regain all expended Superiority Dice when you finish a short or long rest. You gain a fifth Superiority Die at 10th level and a final sixth Superiority Die 18th level."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Saving Throws",
+                "entries": [
+                  "Some Maneuvers require your target to make a saving throw to resist the Maneuver's effects. Your Maneuver saving throw DC is calculated as follows:",
+                  {
+                    "type": "abilityDc",
+                    "name": "Maneuver",
+                    "attributes": [
+                      "str",
+                      "dex"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battle Trance",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "So long as you are not wearing heavy armor or a shield, you can use a bonus action to enter a Battle Trance. Your Battle Trance grants you the benefits below for 1 minute:",
+          {
+            "type": "list",
+            "items": [
+              "You can take the {@action Dash|PHB} action as a bonus action",
+              "You gain a +1 bonus to your Armor Class.",
+              "You have advantage on Dexterity ({@skill Acrobatics|PHB}) checks.",
+              "Once per turn when you use a Maneuver, you can roll your Superiority Die twice and use the result of your choice."
+            ]
+          },
+          "Your Battle Trance ends early if you are {@condition incapacitated|PHB}, or you don a shield or heavy armor. Once you enter a Battle Trance you must finish a short or long rest before you can do so again. If you have no uses left, you can expend one of your Superiority Die to enter a Battle Trance again."
+        ]
+      },
+      {
+        "name": "Heightened Reflexes",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "savingThrowProficiencies": [
+          {
+            "dex": true
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You have honed your reflexes to a point in pursuit of martial perfection. You gain proficiency in Dexterity saving throws, and you add your proficiency bonus to your initiative rolls."
+        ]
+      },
+      {
+        "name": "Masterful Trance",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You have mastered the Battle Trance of the Swordsage. When you roll initiative, so long as you are not surprised, you can enter a {@subclassFeature Battle Trance|Fighter||Swordsage|llfafs|3} without expending any resources.",
+          "Moreover, while you are in your Battle Trance, the bonus to your Armor Class increases by 1, for a total bonus of +2."
+        ]
+      },
+      {
+        "name": "Legendary Swordsage",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "You become a whirlwind of deadly steel while in your Battle Trance. Once per turn while you are in a Battle Trance, you can use any Maneuver that you know, rolling a {@dice d6} in place of expending one of your Superiority Dice."
+        ]
+      },
+      {
+        "name": "Legendary Swordsage (d8)",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Swordsage",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "When you reach 18th level in this class the once per turn {@dice d6} from the {@subclassFeature Legendary Swordsage|Fighter||Swordsage|llfafs|15} feature becomes a {@dice d8}."
+        ]
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Battle Trance",
+        "configuration": {
+          "identifier": "battle-trance-ac",
+          "type": "number",
+          "scale": {
+            "3": {
+              "value": 1
+            },
+            "10": {
+              "value": 2
+            }
+          }
+        }
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

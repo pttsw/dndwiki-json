@@ -1,0 +1,223 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Prismatic Bolt|SpellsThatDontSuck",
+  "id": "Prismatic Bolt|SpellsThatDontSuck",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Prismatic Bolt"
+  },
+  "mainSource": {
+    "source": "SpellsThatDontSuck",
+    "page": 34
+  },
+  "allSources": [
+    {
+      "source": "SpellsThatDontSuck",
+      "page": 34
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Prismatic Bolt",
+    "source": "SpellsThatDontSuck",
+    "page": 34,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "{@b Replaces:} {@spell Chaos Bolt|XGE}",
+      "You send a blast of chaotically shifting energy at one creature within range. Make a ranged spell attack. On a hit, the bolt deals {@damage 1d8} damage. The number rolled on the die determines the damage type, additional damage, and additional effects. If you roll more than {@dice 1d8} (for instance, by a critical hit or casting at a higher level), you may select which {@dice d8} determines the table result.",
+      {
+        "type": "table",
+        "page": 28,
+        "colLabels": [
+          "{@dice 1d8}",
+          "Damage Type",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-1 text-center",
+          "col-10 text-left"
+        ],
+        "rows": [
+          [
+            "1",
+            "Acid",
+            "The target takes {@damage 2d4} acid damage immediately, and {@damage 3d4} acid damage at the end of its next turn."
+          ],
+          [
+            "2",
+            "Cold",
+            "The target takes {@damage 2d8} cold damage and has its speed halved until the end of its next turn."
+          ],
+          [
+            "3",
+            "Fire",
+            "The target takes {@damage 3d6} fire damage."
+          ],
+          [
+            "4",
+            "Force",
+            "The target takes {@damage 3d4} force damage and is knocked {@condition prone} if it is Large or smaller."
+          ],
+          [
+            "5",
+            "Lightning",
+            "The target takes {@damage 1d12} lightning damage and can't take reactions until the start of its next turn."
+          ],
+          [
+            "6",
+            "Poison",
+            "The target takes {@damage 1d12} poison damage and is {@condition poisoned} until the end of its next turn."
+          ],
+          [
+            "7",
+            "Psychic",
+            "The target takes {@damage 2d8} psychic damage and is {@condition charmed} by you until the end of its next turn."
+          ],
+          [
+            "8",
+            "Thunder",
+            "The target takes {@damage 2d8} thunder damage and is {@condition deafened} until the end of its next turn."
+          ]
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd level or higher, the initial damage roll increases by {@scaledamage 1d8|1-9|1d8} for each slot level above 1st."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "backgrounds": [
+      {
+        "name": "Izzet Engineer",
+        "source": "GGR"
+      }
+    ],
+    "feats": [
+      {
+        "name": "Aberrant Dragonmark",
+        "source": "ERLW"
+      },
+      {
+        "name": "Magic Initiate",
+        "source": "PHB"
+      },
+      {
+        "name": "Strixhaven Initiate",
+        "source": "SCC"
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "force",
+      "lightning",
+      "poison",
+      "psychic",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "charmed",
+      "deafened",
+      "poisoned",
+      "prone"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryImg": "icons/magic/light/beam-explosion-pink-purple.webp",
+    "html": "{@b Replaces:} {@spell Chaos Bolt|XGE}\nYou send a blast of chaotically shifting energy at one creature within range. Make a ranged spell attack. On a hit, the bolt deals {@damage 1d8} damage. The number rolled on the die determines the damage type, additional damage, and additional effects. If you roll more than {@dice 1d8} (for instance, by a critical hit or casting at a higher level), you may select which {@dice d8} determines the table result.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">{@dice 1d8}</th><th class=\"parser-col-1 text-center\">Damage Type</th><th class=\"parser-col-10 text-left\">Effect</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-1 text-center\">Acid</td><td class=\"parser-col-10 text-left\">The target takes {@damage 2d4} acid damage immediately, and {@damage 3d4} acid damage at the end of its next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-1 text-center\">Cold</td><td class=\"parser-col-10 text-left\">The target takes {@damage 2d8} cold damage and has its speed halved until the end of its next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-1 text-center\">Fire</td><td class=\"parser-col-10 text-left\">The target takes {@damage 3d6} fire damage.</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-1 text-center\">Force</td><td class=\"parser-col-10 text-left\">The target takes {@damage 3d4} force damage and is knocked {@condition prone|PHB} if it is Large or smaller.</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-1 text-center\">Lightning</td><td class=\"parser-col-10 text-left\">The target takes {@damage 1d12} lightning damage and can't take reactions until the start of its next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-1 text-center\">Poison</td><td class=\"parser-col-10 text-left\">The target takes {@damage 1d12} poison damage and is {@condition poisoned|PHB} until the end of its next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-1 text-center\">Psychic</td><td class=\"parser-col-10 text-left\">The target takes {@damage 2d8} psychic damage and is {@condition charmed|PHB} by you until the end of its next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-1 text-center\">Thunder</td><td class=\"parser-col-10 text-left\">The target takes {@damage 2d8} thunder damage and is {@condition deafened|PHB} until the end of its next turn.</td></tr></table>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "backgrounds": "",
+    "feats": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "spellAttack": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "force",
+    "lightning",
+    "poison",
+    "psychic",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "charmed",
+    "deafened",
+    "poisoned",
+    "prone"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

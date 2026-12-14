@@ -1,0 +1,535 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Stolen Mercy|FftForbiddenTome",
+  "id": "Stolen Mercy|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Stolen Mercy"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Stolen Mercy",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when a creature you can see within range would regain Hit Points"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Mercy is not always given to those who deserve it.}",
+      "{@i The warmth of healing turns cold beneath your hand.}",
+      "{@i What was meant to save one life shall restore another.}",
+      "You intercept healing intended for one creature you can see within range and redirect it to another creature of your choice within range, including yourself.",
+      "The original recipient makes a Wisdom saving throw against your spell save DC. A willing creature can choose to fail.",
+      "{@b Failed Save.} The original recipient regains no Hit Points from the triggering healing. Instead, the creature you chose regains the same number of Hit Points.",
+      "{@b Successful Save.} The original recipient receives its healing normally, and the spell has no effect.",
+      "This spell can intercept healing from spells, potions, class features, regeneration, and other magical or nonmagical sources. It redirects only the Hit Points restored, not any additional effects of the healing source."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, the creature receiving the stolen healing regains additional Hit Points.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Healing Redirected",
+              "Additional Healing"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-4 text-center",
+              "col-5 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "All",
+                "—"
+              ],
+              [
+                "4th",
+                "All",
+                "{@dice 2d8}"
+              ],
+              [
+                "5th",
+                "All",
+                "{@dice 4d8}"
+              ],
+              [
+                "6th",
+                "All",
+                "{@dice 6d8}"
+              ],
+              [
+                "7th",
+                "All",
+                "{@dice 8d8}"
+              ],
+              [
+                "8th",
+                "All",
+                "{@dice 10d8}"
+              ],
+              [
+                "9th",
+                "All",
+                "{@dice 12d8}"
+              ]
+            ]
+          },
+          "The additional healing applies only if the original recipient fails its saving throw."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "635e341a25c09f47",
+        "name": "Stolen Mercy — Cast (Reaction; WIS Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Reaction when a creature you can see within 120 feet would regain Hit Points. Choose another creature within 120 feet, which can be you, to receive that healing instead.",
+          "The original recipient makes a Wisdom saving throw against your spell save DC. A willing creature can choose to fail.",
+          "On a failed save, the original recipient regains no Hit Points from the triggering healing. The chosen recipient regains the same number of Hit Points. Transfer the actual healing amount manually; this activity cannot infer another ability's healing roll.",
+          "On a successful save, the original recipient regains its healing normally, and Stolen Mercy has no effect.",
+          "Only the Hit Points are redirected: any other effects of the triggering source apply to their original recipient.",
+          "For a failed save after an upcast, apply the bonus healing separately with the matching slot-level activity: 4th ([[/item activity=f0f6517238e966be]]), 5th ([[/item activity=4fdf19cdc826bec6]]), 6th ([[/item activity=86dd5968ff12bd03]]), 7th ([[/item activity=e061a748188876e4]]), 8th ([[/item activity=baa8505659cce80b]]), 9th ([[/item activity=c5de56f7289d5a08]])."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Reaction when a creature you can see within 120 feet would regain Hit Points. Choose another creature within 120 feet, which can be you, to receive that healing instead. The original recipient makes a Wisdom saving throw against your spell save DC. A willing creature can choose to fail."
+        ]
+      },
+      {
+        "foundryId": "f0f6517238e966be",
+        "name": "Stolen Mercy — 4th-Level Additional Healing (2d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 4th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 2d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "2d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 4th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 2d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      },
+      {
+        "foundryId": "4fdf19cdc826bec6",
+        "name": "Stolen Mercy — 5th-Level Additional Healing (4d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 5th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 4d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "4d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 5th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 4d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      },
+      {
+        "foundryId": "86dd5968ff12bd03",
+        "name": "Stolen Mercy — 6th-Level Additional Healing (6d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 6th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 6d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "6d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 6th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 6d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      },
+      {
+        "foundryId": "e061a748188876e4",
+        "name": "Stolen Mercy — 7th-Level Additional Healing (8d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 7th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 8d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "8d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 7th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 8d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      },
+      {
+        "foundryId": "baa8505659cce80b",
+        "name": "Stolen Mercy — 8th-Level Additional Healing (10d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 8th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 10d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "10d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 8th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 10d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      },
+      {
+        "foundryId": "c5de56f7289d5a08",
+        "name": "Stolen Mercy — 9th-Level Additional Healing (12d8)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Use this activity only after you cast Stolen Mercy with a 9th-level spell slot and the original recipient failed its Wisdom saving throw.",
+          "The creature receiving the redirected healing also regains an additional {@dice 12d8} Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing.",
+          "This is part of the same Reaction and does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "12d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after you cast Stolen Mercy with a 9th-level spell slot and the original recipient failed its Wisdom saving throw. The creature receiving the redirected healing also regains an additional [[/r 12d8]] Hit Points. This is in addition to the original redirected amount, which must be applied separately using the actual value of the intercepted healing."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You intercept healing intended for one creature you can see within range and redirect it to another creature of your choice within range, including yourself. The original recipient makes a Wisdom saving throw against your spell save DC. A willing creature can choose to fail. The original recipient regains no Hit Points from the triggering healing."
+      }
+    },
+    "html": "{@i Mercy is not always given to those who deserve it.}\n{@i The warmth of healing turns cold beneath your hand.}\n{@i What was meant to save one life shall restore another.}\nYou intercept healing intended for one creature you can see within range and redirect it to another creature of your choice within range, including yourself.\nThe original recipient makes a Wisdom saving throw against your spell save DC. A willing creature can choose to fail.\n{@b Failed Save.} The original recipient regains no Hit Points from the triggering healing. Instead, the creature you chose regains the same number of Hit Points.\n{@b Successful Save.} The original recipient receives its healing normally, and the spell has no effect.\nThis spell can intercept healing from spells, potions, class features, regeneration, and other magical or nonmagical sources. It redirects only the Hit Points restored, not any additional effects of the healing source."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

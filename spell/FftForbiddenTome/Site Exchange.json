@@ -1,0 +1,527 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Site Exchange|FftForbiddenTome",
+  "id": "Site Exchange|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Site Exchange"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Site Exchange",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "miscTags": [
+      "SCL",
+      "TP",
+      "OBJ"
+    ],
+    "entries": [
+      "{@i Distance means nothing when two places become one.}",
+      "{@i The earth, the walls, and everything between them exchange their rightful positions.}",
+      "{@i What stood here now stands there.}",
+      "You exchange the physical contents of distant locations, allowing entire sections of the world to trade places.",
+      "Choose two nonoverlapping 20-foot Cubes that you can see within range. Both areas must be on the same plane of existence. The contents of the Cubes instantly exchange positions, with everything appearing at the corresponding location within the other Cube. The exchanged contents retain their original orientation.",
+      {
+        "type": "entries",
+        "name": "Exchange Modes",
+        "entries": [
+          "When you cast the spell, choose one of the following modes:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Full Exchange.} Exchange everything within the Cubes, including terrain, structures, creatures, objects, liquids, and air.",
+              "{@b Contents Only.} Exchange creatures and movable objects within the Cubes, including everything worn or carried by those creatures. Terrain, structures, and environmental features remain in their original locations.",
+              "{@b Terrain Only.} Exchange terrain, structures, liquids, and air within the Cubes. Creatures and movable objects remain at their original locations."
+            ]
+          },
+          "You can choose a different mode each time you cast the spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unwilling Creatures",
+        "entries": [
+          "Each unwilling creature that would be transported by this spell must make a Charisma saving throw.",
+          "{@b Failed Save.} The creature is transported to the corresponding position in the destination Cube, along with everything it wears or carries.",
+          "{@b Successful Save.} The creature remains at its original location. If exchanged material would occupy its space, it instead appears in the nearest unoccupied space outside that material.",
+          "Willing creatures can choose whether to travel with their original area or remain at their current location.",
+          "Creatures aren't physically divided by the exchange. If a creature overlaps a Cube's boundary, it is treated as entirely inside that Cube if the center of its space is within the area."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Chain Exchange",
+        "entries": [
+          "Instead of exchanging two Cubes, you can choose three nonoverlapping Cubes of equal size.",
+          "When you do so, you determine their order. The contents of the first Cube move to the second, the contents of the second move to the third, and the contents of the third move to the first. All three exchanges happen simultaneously.",
+          "You can use any Exchange Mode with Chain Exchange, and each unwilling creature makes its own Charisma saving throw as normal."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Terrain and Structures",
+        "entries": [
+          "Terrain, buildings, and other physical materials are exchanged regardless of their weight, durability, or attachment to the surrounding environment. Materials crossing a Cube's boundary are cleanly separated, with only the portions inside the Cube being exchanged.",
+          "Magical objects move with their surrounding area. Ongoing magical effects attached to moving creatures or objects travel with them, while effects anchored to fixed locations remain at their original locations.",
+          "This movement doesn't provoke Opportunity Attacks. Creatures cannot become trapped inside solid material by the exchange; any creature that would occupy solid material instead appears in the nearest unoccupied space.",
+          "Environmental consequences, including falling, flooding, structural collapse, and exposure to hazardous terrain, occur normally after the exchange."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, the size of the exchanged Cubes and the available distance increase.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Exchanges",
+            "colLabels": [
+              "Spell Slot",
+              "Cube Size",
+              "Areas",
+              "Range and Placement"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-6"
+            ],
+            "rows": [
+              [
+                "6th",
+                "20 ft.",
+                "2 or 3",
+                "All visible within 300 ft."
+              ],
+              [
+                "7th",
+                "30 ft.",
+                "2 or 3",
+                "All visible within 600 ft."
+              ],
+              [
+                "8th",
+                "40 ft.",
+                "2 or 3",
+                "All but one visible within 300 ft.; one may be up to 10 miles away"
+              ],
+              [
+                "9th",
+                "60 ft.",
+                "2 or 3",
+                "All but one visible within 300 ft.; one may be anywhere on the same plane"
+              ]
+            ]
+          },
+          "When casting with an 8th- or 9th-level spell slot, a distant Cube that you cannot see must be located somewhere you have personally visited. You must clearly remember its location and choose its exact position and orientation.",
+          "All exchanged Cubes must have the same dimensions. Exchange Modes and Chain Exchange remain available at every spell level."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "f25bdc974fe59900",
+        "name": "Full Exchange — Two Cubes",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose two nonoverlapping, equally sized Cubes. Simultaneously exchange their selected contents, preserving corresponding positions and orientations.",
+          "Exchange all terrain, structures, creatures, objects, liquids, and air. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Full Exchange: two cubes. Exchange all terrain, structures, creatures, objects, liquids, and air. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "2"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "918b2d5632b13a73",
+        "name": "Full Exchange — Chain (Three Cubes)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose three nonoverlapping, equally sized Cubes and their order. Simultaneously move each Cube's selected contents to the next, with the third moving to the first.",
+          "Exchange all terrain, structures, creatures, objects, liquids, and air. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Full Exchange: chain (three cubes). Exchange all terrain, structures, creatures, objects, liquids, and air. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "3"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "3632d217e728fe89",
+        "name": "Contents Only — Two Cubes",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose two nonoverlapping, equally sized Cubes. Simultaneously exchange their selected contents, preserving corresponding positions and orientations.",
+          "Exchange creatures and movable objects; terrain and structures stay in place. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Contents Only: two cubes. Exchange creatures and movable objects; terrain and structures stay in place. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "2"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "ce9b27158b9cdcaf",
+        "name": "Contents Only — Chain (Three Cubes)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose three nonoverlapping, equally sized Cubes and their order. Simultaneously move each Cube's selected contents to the next, with the third moving to the first.",
+          "Exchange creatures and movable objects; terrain and structures stay in place. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Contents Only: chain (three cubes). Exchange creatures and movable objects; terrain and structures stay in place. Unwilling transported creatures make a Charisma save; on a success, they stay in their original location. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "3"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "67ae9daad8db0bc6",
+        "name": "Terrain Only — Two Cubes",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose two nonoverlapping, equally sized Cubes. Simultaneously exchange their selected contents, preserving corresponding positions and orientations.",
+          "Exchange terrain, structures, liquids, and air; creatures and movable objects stay in place. Any creature that would occupy solid material appears in the nearest unoccupied space.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Terrain Only: two cubes. Exchange terrain, structures, liquids, and air; creatures and movable objects stay in place. Any creature that would occupy solid material appears in the nearest unoccupied space. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "2"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        }
+      },
+      {
+        "foundryId": "003062c5211ccd4d",
+        "name": "Terrain Only — Chain (Three Cubes)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose three nonoverlapping, equally sized Cubes and their order. Simultaneously move each Cube's selected contents to the next, with the third moving to the first.",
+          "Exchange terrain, structures, liquids, and air; creatures and movable objects stay in place. Any creature that would occupy solid material appears in the nearest unoccupied space.",
+          "At 6th level the Cubes are 20 feet on each side and visible within 300 feet. At 7th, use 30-foot Cubes visible within 600 feet. At 8th, use 40-foot Cubes: all but one must be visible within 300 feet and one may be within 10 miles. At 9th, use 60-foot Cubes: all but one must be visible within 300 feet and one may be anywhere on the same plane. At 8th and 9th level an unseen distant location must have been personally visited and clearly remembered.",
+          "Willing creatures may travel or stay. A creature partially overlapping a Cube is counted inside if its space's center is inside. The movement provokes no Opportunity Attacks. Creatures that would occupy solid material appear in the nearest unoccupied space. Environmental consequences happen normally after the exchange."
+        ],
+        "descriptionEntriesChat": [
+          "Terrain Only: chain (three cubes). Exchange terrain, structures, liquids, and air; creatures and movable objects stay in place. Any creature that would occupy solid material appears in the nearest unoccupied space. The Cubes are 20/30/40/60 feet on a side for 6th/7th/8th/9th-level slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2))",
+            "units": "ft",
+            "count": "3"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Exchange the contents of two equal Cubes or rotate those of three Cubes. Choose Full Exchange, Contents Only, or Terrain Only. Unwilling creatures being transported make a Charisma save; higher slots increase Cube size and reach."
+      }
+    },
+    "html": "{@i Distance means nothing when two places become one.}\n{@i The earth, the walls, and everything between them exchange their rightful positions.}\n{@i What stood here now stands there.}\nYou exchange the physical contents of distant locations, allowing entire sections of the world to trade places.\nChoose two nonoverlapping 20-foot Cubes that you can see within range. Both areas must be on the same plane of existence. The contents of the Cubes instantly exchange positions, with everything appearing at the corresponding location within the other Cube. The exchanged contents retain their original orientation.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Exchange Modes</div><div class=\"parser-entries-content\">When you cast the spell, choose one of the following modes:<ul class=\"parser-list parser-list-default\"><li>{@b Full Exchange.} Exchange everything within the Cubes, including terrain, structures, creatures, objects, liquids, and air.</li><li>{@b Contents Only.} Exchange creatures and movable objects within the Cubes, including everything worn or carried by those creatures. Terrain, structures, and environmental features remain in their original locations.</li><li>{@b Terrain Only.} Exchange terrain, structures, liquids, and air within the Cubes. Creatures and movable objects remain at their original locations.</li></ul>You can choose a different mode each time you cast the spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unwilling Creatures</div><div class=\"parser-entries-content\">Each unwilling creature that would be transported by this spell must make a Charisma saving throw.{@b Failed Save.} The creature is transported to the corresponding position in the destination Cube, along with everything it wears or carries.{@b Successful Save.} The creature remains at its original location. If exchanged material would occupy its space, it instead appears in the nearest unoccupied space outside that material.Willing creatures can choose whether to travel with their original area or remain at their current location.Creatures aren't physically divided by the exchange. If a creature overlaps a Cube's boundary, it is treated as entirely inside that Cube if the center of its space is within the area.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Chain Exchange</div><div class=\"parser-entries-content\">Instead of exchanging two Cubes, you can choose three nonoverlapping Cubes of equal size.When you do so, you determine their order. The contents of the first Cube move to the second, the contents of the second move to the third, and the contents of the third move to the first. All three exchanges happen simultaneously.You can use any Exchange Mode with Chain Exchange, and each unwilling creature makes its own Charisma saving throw as normal.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Terrain and Structures</div><div class=\"parser-entries-content\">Terrain, buildings, and other physical materials are exchanged regardless of their weight, durability, or attachment to the surrounding environment. Materials crossing a Cube's boundary are cleanly separated, with only the portions inside the Cube being exchanged.Magical objects move with their surrounding area. Ongoing magical effects attached to moving creatures or objects travel with them, while effects anchored to fixed locations remain at their original locations.This movement doesn't provoke Opportunity Attacks. Creatures cannot become trapped inside solid material by the exchange; any creature that would occupy solid material instead appears in the nearest unoccupied space.Environmental consequences, including falling, flooding, structural collapse, and exposure to hazardous terrain, occur normally after the exchange.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

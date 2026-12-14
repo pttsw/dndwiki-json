@@ -1,0 +1,2388 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mana Burn|FftForbiddenTome",
+  "id": "Mana Burn|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Mana Burn"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mana Burn",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "intelligence"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Magic is power waiting to be released.}",
+      "{@i You reach into the heart of that power and set it ablaze.}",
+      "{@i What was meant to fuel a spell becomes its master's destruction.}",
+      "Choose one creature you can see within range. You violently ignite its magical reserves from within, forcing it to make an Intelligence saving throw.",
+      "{@b Failed Save.} The creature takes {@damage 8d10} Force damage and expends its highest-level unexpended Spell Slot that is no higher than the level of the slot used to cast this spell. It takes an additional {@damage 2d10} Force damage for each level of the expended Spell Slot.",
+      "If the creature has no eligible Spell Slots, it takes {@damage 12d10} Force damage instead.",
+      "{@b Successful Save.} The creature takes half of the base {@damage 8d10} Force damage, and none of its Spell Slots are expended.",
+      "All damage from this spell is combined into a single instance of Force damage."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, its damage increases.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Base Damage",
+              "Bonus per Expended Slot Level",
+              "Damage Without Eligible Slots"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-4 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "6th",
+                "8d10",
+                "+2d10",
+                "12d10"
+              ],
+              [
+                "7th",
+                "10d10",
+                "+2d10",
+                "14d10"
+              ],
+              [
+                "8th",
+                "12d10",
+                "+3d10",
+                "16d10"
+              ],
+              [
+                "9th",
+                "14d10",
+                "+4d10",
+                "18d10"
+              ]
+            ]
+          },
+          "The expended Spell Slot cannot be higher than the level used to cast Mana Burn. Calculate the bonus damage using the actual level of the slot expended."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "71d026ebfd1a8c74",
+        "name": "Mana Burn — Cast (INT Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "As an Action, choose one creature you can see within 120 feet. It makes an Intelligence saving throw.",
+          "On a failed save, the target takes 8d10 Force damage and expends its highest-level unexpended Spell Slot no higher than the spell slot level used to cast Mana Burn. The target takes another 2d10 Force damage per level of the slot expended.",
+          "On a failed save with no eligible unexpended Spell Slots, the target instead takes 12d10 Force damage at 6th level.",
+          "On a successful save, the creature takes half the base Force damage, and none of its Spell Slots are expended.",
+          "For upcasting, use the matching spell-slot level and the actual level of the enemy slot expended to determine the total dice. All dice are one instance of Force damage.",
+          "Use one matching damage activity within this spell after resolving the save. A successful save uses the Base Damage option and halves it. A failed save uses the No Eligible Slot option or the option matching the slot actually expended. Do not use multiple damage activities for the same target.",
+          "The target's expended Spell Slot must be adjusted manually; the damage activity does not alter a different creature's Spell Slots."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "int"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose one creature you can see within 120 feet. On a failed save, the target takes 8d10 Force damage and expends its highest-level unexpended Spell Slot no higher than the spell slot level used to cast Mana Burn. The target takes another 2d10 Force damage per level of the slot expended. On a failed save with no eligible unexpended Spell Slots, the target instead takes 12d10 Force damage at 6th level."
+        ]
+      },
+      {
+        "foundryId": "8615840b59cf0c13",
+        "name": "Mana Burn — 6th Cast — Save Succeeded (8d10; Half)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 6th-level spell slot. Roll {@damage 8d10} and apply HALF the roll as Force damage. No Spell Slot is expended by the target.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 6th-level spell slot. Roll [[/r 8d10]] and apply HALF the roll as Force damage."
+        ]
+      },
+      {
+        "foundryId": "93080632dbe85b76",
+        "name": "Mana Burn — 6th Cast — No Eligible Slot (12d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level spell slot but has no unexpended Spell Slot of a level no higher than 6. It takes {@damage 12d10} Force damage instead of the normal base-plus-slot damage.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level spell slot but has no unexpended Spell Slot of a level no higher than 6. It takes [[/r 12d10]] Force damage instead of the normal base-plus-slot damage."
+        ]
+      },
+      {
+        "foundryId": "bbfbd1b79e2e0b9b",
+        "name": "Mana Burn — 6th Cast — Lose Level 1 Slot (10d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 1. The target expends that level-1 slot, and takes {@damage 10d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 1. The target expends that level-1 slot, and takes [[/r 10d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "d0acfcf4e9b1ed14",
+        "name": "Mana Burn — 6th Cast — Lose Level 2 Slot (12d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 2. The target expends that level-2 slot, and takes {@damage 12d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 2. The target expends that level-2 slot, and takes [[/r 12d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "f038f510ee1fcbd4",
+        "name": "Mana Burn — 6th Cast — Lose Level 3 Slot (14d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 3. The target expends that level-3 slot, and takes {@damage 14d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 3. The target expends that level-3 slot, and takes [[/r 14d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "ce1405ae83c7466c",
+        "name": "Mana Burn — 6th Cast — Lose Level 4 Slot (16d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 4. The target expends that level-4 slot, and takes {@damage 16d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 4. The target expends that level-4 slot, and takes [[/r 16d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "7e96d1fe4097ae65",
+        "name": "Mana Burn — 6th Cast — Lose Level 5 Slot (18d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 5. The target expends that level-5 slot, and takes {@damage 18d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 5. The target expends that level-5 slot, and takes [[/r 18d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "259967b6df9d9838",
+        "name": "Mana Burn — 6th Cast — Lose Level 6 Slot (20d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 6. The target expends that level-6 slot, and takes {@damage 20d10} Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 6th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 6 is level 6. The target expends that level-6 slot, and takes [[/r 20d10]] Force damage as one damage instance (8d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "e026c7057f23a3d2",
+        "name": "Mana Burn — 7th Cast — Save Succeeded (10d10; Half)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 7th-level spell slot. Roll {@damage 10d10} and apply HALF the roll as Force damage. No Spell Slot is expended by the target.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 7th-level spell slot. Roll [[/r 10d10]] and apply HALF the roll as Force damage."
+        ]
+      },
+      {
+        "foundryId": "96d764c26ceb0ef2",
+        "name": "Mana Burn — 7th Cast — No Eligible Slot (14d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level spell slot but has no unexpended Spell Slot of a level no higher than 7. It takes {@damage 14d10} Force damage instead of the normal base-plus-slot damage.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level spell slot but has no unexpended Spell Slot of a level no higher than 7. It takes [[/r 14d10]] Force damage instead of the normal base-plus-slot damage."
+        ]
+      },
+      {
+        "foundryId": "1483d30ff10d168b",
+        "name": "Mana Burn — 7th Cast — Lose Level 1 Slot (12d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 1. The target expends that level-1 slot, and takes {@damage 12d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 1. The target expends that level-1 slot, and takes [[/r 12d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "750dbe501f8a5f44",
+        "name": "Mana Burn — 7th Cast — Lose Level 2 Slot (14d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 2. The target expends that level-2 slot, and takes {@damage 14d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 2. The target expends that level-2 slot, and takes [[/r 14d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "e5ab31be6efc2d85",
+        "name": "Mana Burn — 7th Cast — Lose Level 3 Slot (16d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 3. The target expends that level-3 slot, and takes {@damage 16d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 3. The target expends that level-3 slot, and takes [[/r 16d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "c202d7e9054a05e3",
+        "name": "Mana Burn — 7th Cast — Lose Level 4 Slot (18d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 4. The target expends that level-4 slot, and takes {@damage 18d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 4. The target expends that level-4 slot, and takes [[/r 18d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "6949536c3a388e97",
+        "name": "Mana Burn — 7th Cast — Lose Level 5 Slot (20d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 5. The target expends that level-5 slot, and takes {@damage 20d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 5. The target expends that level-5 slot, and takes [[/r 20d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "9a4eefbcb4b0d669",
+        "name": "Mana Burn — 7th Cast — Lose Level 6 Slot (22d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 6. The target expends that level-6 slot, and takes {@damage 22d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 6. The target expends that level-6 slot, and takes [[/r 22d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "f264e8488dd892ef",
+        "name": "Mana Burn — 7th Cast — Lose Level 7 Slot (24d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 7. The target expends that level-7 slot, and takes {@damage 24d10} Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 7th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 7 is level 7. The target expends that level-7 slot, and takes [[/r 24d10]] Force damage as one damage instance (10d10 base + 2d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "9acf3f930efd95d5",
+        "name": "Mana Burn — 8th Cast — Save Succeeded (12d10; Half)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 8th-level spell slot. Roll {@damage 12d10} and apply HALF the roll as Force damage. No Spell Slot is expended by the target.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 8th-level spell slot. Roll [[/r 12d10]] and apply HALF the roll as Force damage."
+        ]
+      },
+      {
+        "foundryId": "6e0e0622e8456121",
+        "name": "Mana Burn — 8th Cast — No Eligible Slot (16d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level spell slot but has no unexpended Spell Slot of a level no higher than 8. It takes {@damage 16d10} Force damage instead of the normal base-plus-slot damage.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level spell slot but has no unexpended Spell Slot of a level no higher than 8. It takes [[/r 16d10]] Force damage instead of the normal base-plus-slot damage."
+        ]
+      },
+      {
+        "foundryId": "44a11af8cd866617",
+        "name": "Mana Burn — 8th Cast — Lose Level 1 Slot (15d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 1. The target expends that level-1 slot, and takes {@damage 15d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "15d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 1. The target expends that level-1 slot, and takes [[/r 15d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "41b84f40fbd0f977",
+        "name": "Mana Burn — 8th Cast — Lose Level 2 Slot (18d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 2. The target expends that level-2 slot, and takes {@damage 18d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 2. The target expends that level-2 slot, and takes [[/r 18d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "dc81e4d753420570",
+        "name": "Mana Burn — 8th Cast — Lose Level 3 Slot (21d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 3. The target expends that level-3 slot, and takes {@damage 21d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "21d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 3. The target expends that level-3 slot, and takes [[/r 21d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "9b525175a641f545",
+        "name": "Mana Burn — 8th Cast — Lose Level 4 Slot (24d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 4. The target expends that level-4 slot, and takes {@damage 24d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 4. The target expends that level-4 slot, and takes [[/r 24d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "cdaeb6a28b10c68e",
+        "name": "Mana Burn — 8th Cast — Lose Level 5 Slot (27d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 5. The target expends that level-5 slot, and takes {@damage 27d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "27d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 5. The target expends that level-5 slot, and takes [[/r 27d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "986b6a17cea3a35d",
+        "name": "Mana Burn — 8th Cast — Lose Level 6 Slot (30d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 6. The target expends that level-6 slot, and takes {@damage 30d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "30d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 6. The target expends that level-6 slot, and takes [[/r 30d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "65aed9f74e0f35ed",
+        "name": "Mana Burn — 8th Cast — Lose Level 7 Slot (33d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 7. The target expends that level-7 slot, and takes {@damage 33d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "33d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 7. The target expends that level-7 slot, and takes [[/r 33d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "3324d55d4bf40598",
+        "name": "Mana Burn — 8th Cast — Lose Level 8 Slot (36d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 8. The target expends that level-8 slot, and takes {@damage 36d10} Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "36d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 8th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 8 is level 8. The target expends that level-8 slot, and takes [[/r 36d10]] Force damage as one damage instance (12d10 base + 3d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "385c19364f78ef57",
+        "name": "Mana Burn — 9th Cast — Save Succeeded (14d10; Half)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 9th-level spell slot. Roll {@damage 14d10} and apply HALF the roll as Force damage. No Spell Slot is expended by the target.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this option only after a successful Intelligence saving throw against Mana Burn cast with a 9th-level spell slot. Roll [[/r 14d10]] and apply HALF the roll as Force damage."
+        ]
+      },
+      {
+        "foundryId": "6d6a01f846a8fdd6",
+        "name": "Mana Burn — 9th Cast — No Eligible Slot (18d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level spell slot but has no unexpended Spell Slot of a level no higher than 9. It takes {@damage 18d10} Force damage instead of the normal base-plus-slot damage.",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level spell slot but has no unexpended Spell Slot of a level no higher than 9. It takes [[/r 18d10]] Force damage instead of the normal base-plus-slot damage."
+        ]
+      },
+      {
+        "foundryId": "f651af867c80e20a",
+        "name": "Mana Burn — 9th Cast — Lose Level 1 Slot (18d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 1. The target expends that level-1 slot, and takes {@damage 18d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 1. The target expends that level-1 slot, and takes [[/r 18d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "c1f7ddad1935de74",
+        "name": "Mana Burn — 9th Cast — Lose Level 2 Slot (22d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 2. The target expends that level-2 slot, and takes {@damage 22d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 2. The target expends that level-2 slot, and takes [[/r 22d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "a62ef5b71701a00c",
+        "name": "Mana Burn — 9th Cast — Lose Level 3 Slot (26d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 3. The target expends that level-3 slot, and takes {@damage 26d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "26d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 3. The target expends that level-3 slot, and takes [[/r 26d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "8bd9f8fc69275ac3",
+        "name": "Mana Burn — 9th Cast — Lose Level 4 Slot (30d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 4. The target expends that level-4 slot, and takes {@damage 30d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "30d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 4. The target expends that level-4 slot, and takes [[/r 30d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "f6db6f86909d1b87",
+        "name": "Mana Burn — 9th Cast — Lose Level 5 Slot (34d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 5. The target expends that level-5 slot, and takes {@damage 34d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "34d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 5. The target expends that level-5 slot, and takes [[/r 34d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "aed8711786edc13d",
+        "name": "Mana Burn — 9th Cast — Lose Level 6 Slot (38d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 6. The target expends that level-6 slot, and takes {@damage 38d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "38d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 6. The target expends that level-6 slot, and takes [[/r 38d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "159a9d2cdc1d0c3d",
+        "name": "Mana Burn — 9th Cast — Lose Level 7 Slot (42d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 7. The target expends that level-7 slot, and takes {@damage 42d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "42d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 7. The target expends that level-7 slot, and takes [[/r 42d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "6cd76f06b8126ebe",
+        "name": "Mana Burn — 9th Cast — Lose Level 8 Slot (46d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 8. The target expends that level-8 slot, and takes {@damage 46d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "46d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 8. The target expends that level-8 slot, and takes [[/r 46d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      },
+      {
+        "foundryId": "a7c0249ac90d79b5",
+        "name": "Mana Burn — 9th Cast — Lose Level 9 Slot (50d10)",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 9. The target expends that level-9 slot, and takes {@damage 50d10} Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot).",
+          "Resolve this as a single instance of Force damage. This damage is part of the original Mana Burn and spends no additional Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "50d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use when the target fails its Intelligence save against Mana Burn cast with a 9th-level slot, and the highest-level unexpended Spell Slot it has that is no higher than 9 is level 9. The target expends that level-9 slot, and takes [[/r 50d10]] Force damage as one damage instance (14d10 base + 4d10 per level of the lost slot)."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Attack a creature's magic with Force damage and destruction of an eligible spell slot. Burning a higher-level slot increases the damage; targets without eligible slots suffer the alternative damage."
+      }
+    },
+    "html": "{@i Magic is power waiting to be released.}\n{@i You reach into the heart of that power and set it ablaze.}\n{@i What was meant to fuel a spell becomes its master's destruction.}\nChoose one creature you can see within range. You violently ignite its magical reserves from within, forcing it to make an Intelligence saving throw.\n{@b Failed Save.} The creature takes {@damage 8d10} Force damage and expends its highest-level unexpended Spell Slot that is no higher than the level of the slot used to cast this spell. It takes an additional {@damage 2d10} Force damage for each level of the expended Spell Slot.\nIf the creature has no eligible Spell Slots, it takes {@damage 12d10} Force damage instead.\n{@b Successful Save.} The creature takes half of the base {@damage 8d10} Force damage, and none of its Spell Slots are expended.\nAll damage from this spell is combined into a single instance of Force damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "intelligence"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

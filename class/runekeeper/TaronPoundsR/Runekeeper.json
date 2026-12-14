@@ -1,0 +1,916 @@
+{
+  "dataType": "class",
+  "uid": "class_Runekeeper|TaronPoundsR",
+  "id": "Runekeeper|TaronPoundsR",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "int",
+    "wis"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "符文守护者",
+    "en": "Runekeeper"
+  },
+  "mainSource": {
+    "source": "TaronPoundsR",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TaronPoundsR",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "符文守护者",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "history",
+              "insight",
+              "investigation",
+              "nature",
+              "perception",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "{@item 战锤|PHB|战锤}",
+        "长柄武器"
+      ],
+      "tools": [
+        "{@item 书法工具|PHB}和一套自选类型的{@item 工匠工具|PHB}"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) 一把{@item 轻弩|PHB}和{@item 弩矢(20)|PHB|20支弩矢}，或 (b) 一件{@filter 简易武器|items|source=phb|category=基础|type=简易武器}",
+        "(a) 一个{@item 学者套组|PHB}，或 (b) 一个{@item 祭司套组|PHB}",
+        "一套你拥有熟练项的{@item 工匠工具|PHB}",
+        "{@item 皮甲|PHB}、任意一件{@filter 简易武器|items|source=phb|category=基础|type=简易武器}，以及一根{@item 长棍|PHB}"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易"
+        ],
+        "tools": [
+          "一套自选的{@item 工匠工具|PHB|工匠工具}"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "{@filter 已铭刻符文|optionalfeatures|feature type=R}"
+        ],
+        "rows": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Runic Lore",
+        "name": "符文学识",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 1,
+        "entries": [
+          "你获得了铭刻并激活{@filter 魔法符文|optionalfeatures|feature type=R}的能力。",
+          {
+            "ENG_name": "Runic Lexicon",
+            "type": "entries",
+            "name": "符文语汇",
+            "entries": [
+              "在第 1 级，你拥有一部深植于心中的符文语汇，其中包含四个{@filter 自选符文|optionalfeatures|feature type=R}。",
+              "每当你获得一个符文守护者等级，你就可以将一个自选符文加入你的符文语汇。你必须能够阅读、口说并书写该符文的语言，并且必须有能力铭刻它，才能将其加入。在冒险途中，你也可能发现其他可以加入符文语汇的符文（例如某个符文赋予了一件魔法物品其属性，或被蚀刻在墙上）。将其加入需要花费时间冥想该符文的真理，需时 8 小时，可作为一次长休的一部分完成。"
+            ]
+          },
+          {
+            "ENG_name": "Inscribing Runes",
+            "type": "entries",
+            "name": "铭刻符文",
+            "entries": [
+              "你固然可以将符文永久地雕刻或描绘在物品上，但真正唤醒其潜能并使其可供你激活的，是铭刻这一魔法性的冥想过程。除非某符文的前提中说明了特定物品或物品类型，否则它可以被铭刻在任何物品上。",
+              "你铭刻的符文会无限期地留在物品上，但当你死亡时，经过等于你智力调整值的天数后符文便会消失（最少 1 天）。如果你以某种方式将符文从你的符文语汇中移除，符文同样会消失。",
+              "你可以在完成一次长休时更改你已铭刻的符文；你一次能铭刻的符文数量上限见符文守护者表格中的\"已铭刻符文\"一栏。一件物品同时只能承载你的一个已铭刻符文。如果你铭刻的符文将超出你的已铭刻符文上限，则由你选择一个符文将其解除。",
+              "符文一经铭刻，便会提供一项被动效应，且可以被激活。"
+            ]
+          },
+          {
+            "ENG_name": "Invoking Runes",
+            "type": "entries",
+            "name": "激活符文",
+            "entries": [
+              "其他生物虽然可以同调并受益于你铭刻的符文，但只有你能激活它们。激活一个符文需要执行其描述中指定的动作，并持续其持续时间。要激活符文，你必须能够触碰该符文或念出它的名字，而且任何能阻止你施法的事物同样会阻止你激活符文。例如，如果你或你的某个符文处于反魔法区域内，你就无法激活该符文。如果多件物品承载着你铭刻的同一个符文，则由你选择激活其中哪一个。",
+              "当你激活一个符文后，它会进入失活状态，直到你再次铭刻它为止。失活的符文无法被激活，但仍会提供其被动效应。"
+            ]
+          },
+          {
+            "ENG_name": "Runic Invocation",
+            "type": "entries",
+            "name": "符文激活",
+            "entries": [
+              "作为符文真理的哲人，若某个符文需要进行豁免检定或攻击检定，你使用智力作为属性。",
+              {
+                "ENG_name": "Runic",
+                "name": "符文",
+                "type": "abilityDc",
+                "attributes": [
+                  "int"
+                ]
+              },
+              {
+                "ENG_name": "Runic",
+                "name": "符文",
+                "type": "abilityAttackMod",
+                "attributes": [
+                  "int"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Polyglot",
+        "name": "通晓众语",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 1,
+        "entries": [
+          "你对符文的研习以超自然的方式发展了你的语言能力，并赐予你符文守护者之眼。你能够阅读一切文字。",
+          "此外，当你完成一次长休时，你可以将你已知的一门标准语言或奇异语言替换为另一门标准语言或奇异语言（参见《玩家手册》第 123 页）。你不能用此特性替换通用语。"
+        ]
+      },
+      {
+        "ENG_name": "Keeper's Dialect",
+        "name": "守护者方言",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 2,
+        "entries": [
+          "符文守护者会为其哲学采取一种特定的论述与逻辑形式，即其守护者方言。这些方言塑造着一个人对现实的理解与操纵现实的能力。你现在做出这一选择，它将在第 2 级赋予你特性，并在第 6、第 10 和第 14 级再次赋予特性。"
+        ],
+        "classFeature": "守护者方言|符文守护者|TaronPoundsR|2",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Rune Stance",
+        "name": "符文架势",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 2,
+        "entries": [
+          "你学会了通过符文架势的技艺来引导符文中潜藏的可能性。在你自己回合的附赠动作中，你可以选择进入一种符文架势。若你如此做，该架势的效果将作用于你周围 10 尺半径的区域内。这些效果持续到你切换到另一种架势或陷入{@condition 昏迷}为止。你可以从以下架势中选择：",
+          {
+            "ENG_name": "Destruction Stance",
+            "type": "entries",
+            "name": "毁灭架势",
+            "entries": [
+              "敌人在一回合内首次在该区域中受到伤害时，它额外受到等同于你已铭刻符文数量一半的伤害。"
+            ]
+          },
+          {
+            "ENG_name": "Protection Stance",
+            "type": "entries",
+            "name": "守护架势",
+            "entries": [
+              "你或你的盟友在一回合内首次在该区域中受到伤害时，所受伤害减少等同于你已铭刻符文数量一半的数值。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Hermetic Intuition",
+        "name": "秘传直觉",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 3,
+        "entries": [
+          "你可以向创世的共鸣敞开心灵，从而感知你周围的魔法能量。你以一个动作如此做，这会使你处于{@spell 侦测魔法}法术的影响之下，只要你对此保持专注。",
+          "此外，当你察觉到某件物品或某个表面上有魔法存在时，你可以自由地与之互动，而不会触发任何法术或魔法效应。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 4,
+        "entries": [
+          "当你达到 4 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Causal Invocation",
+        "name": "因果激活",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 5,
+        "entries": [
+          "通过汲取创世的精粹，你获得了使用符文充能来激活一个失活符文的能力。你获得的符文充能数量等于你的符文守护者等级的一半（向下取整）。",
+          "你可以选择一个你的失活符文，并花费符文充能再次激活它。除非其激活效果中另有说明，激活一个失活符文只需 1 点符文充能。",
+          "当你完成一次长休时，你恢复所有已消耗的符文充能。"
+        ]
+      },
+      {
+        "ENG_name": "Keeper's Dialect feature",
+        "name": "守护者方言特性",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 6,
+        "entries": [
+          "在第 6 级，你获得一项由你的守护者方言赋予的特性。"
+        ],
+        "classFeature": "守护者方言特性|符文守护者|TaronPoundsR|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Harmonic Attunement",
+        "name": "谐和同调",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 7,
+        "entries": [
+          "当一名生物同调一件承载着你的某个需要同调的已铭刻符文的魔法物品时，同调该物品也会使该生物同调该符文，且该符文不计入其已同调魔法物品的数量上限。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 8,
+        "entries": [
+          "当你达到 8 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Rune Chant",
+        "name": "符文吟诵",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 9,
+        "entries": [
+          "当你使用动作激活一个符文时，你可以激活两个你已铭刻的、激活时间为 1 个动作的符文。",
+          "当你在本职业中达到 20 级时，你可以用此特性最多激活三个符文。"
+        ]
+      },
+      {
+        "ENG_name": "Keeper's Dialect feature",
+        "name": "守护者方言特性",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 10,
+        "entries": [
+          "在第 10 级，你获得一项由你的守护者方言赋予的特性。"
+        ],
+        "classFeature": "守护者方言特性|符文守护者|TaronPoundsR|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Omnipresence",
+        "name": "无所不在",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 11,
+        "entries": [
+          "你始终知晓你的任何已铭刻符文的位置，即使该符文与你处于不同的位面。此外，如果你死亡，你的已铭刻符文在你死亡期间仍会保持铭刻在物品上。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 12,
+        "entries": [
+          "当你达到 12 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Keeper's Dialect feature",
+        "name": "守护者方言特性",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 14,
+        "entries": [
+          "在第 14 级，你获得一项由你的守护者方言赋予的特性。"
+        ],
+        "classFeature": "守护者方言特性|符文守护者|TaronPoundsR|14",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Omniscience",
+        "name": "无所不知",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 15,
+        "entries": [
+          "你知晓如何口说与书写一切语言，包括那些不属于标准语言或奇异语言的语言。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 16,
+        "entries": [
+          "当你达到 16 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Omnipotence",
+        "name": "无所不能",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 18,
+        "entries": [
+          "你的符文架势的范围增加至 30 尺。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 19,
+        "entries": [
+          "当你达到 19 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Rune Chant Improvement",
+        "name": "符文吟诵进阶",
+        "source": "TaronPoundsR",
+        "className": "符文守护者",
+        "classSource": "TaronPoundsR",
+        "level": 20,
+        "entries": [
+          "当你在本职业中达到 20 级时，你可以用你的{@classFeature 符文吟诵|符文守护者|TaronPoundsR|9}最多激活三个符文。"
+        ]
+      }
+    ],
+    "subclassTitle": "守护者方言",
+    "ENG_name": "Runekeeper"
+  },
+  "en": {
+    "name": "Runekeeper",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "history",
+              "insight",
+              "investigation",
+              "nature",
+              "perception",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@item warhammer|PHB|warhammers}",
+        "polearms"
+      ],
+      "tools": [
+        "{@item Calligrapher's supplies|PHB} and one type of {@item artisan's tools|PHB} of your choice"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item light crossbow|PHB} and {@item Crossbow Bolts (20)|PHB|20 bolts} or (b) a {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}",
+        "(a) an {@item scholar's pack|PHB} or (b) an {@item priest's pack|PHB}",
+        "A set of {@item artisan's tools|PHB} you are proficient with",
+        "{@item Leather armor|PHB}, any {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}, and a {@item quarterstaff|PHB}"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple"
+        ],
+        "tools": [
+          "an {@item artisan's tools|PHB|artisan's tool} of your choice"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "{@filter Inscribed Runes|optionalfeatures|feature type=R}"
+        ],
+        "rows": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Runic Lore",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 1,
+        "entries": [
+          "You gain the ability to inscribe and invoke {@filter magical runes|optionalfeatures|feature type=R}.",
+          {
+            "type": "entries",
+            "name": "Runic Lexicon",
+            "entries": [
+              "At 1st level, you have a lexicon of runes which are fixed in your mind, and contains four {@filter runes of your choice|optionalfeatures|feature type=R}.",
+              "Each time you gain a runekeeper level, you can add one rune of your choice to your lexicon. You must know how to read, speak, and write the rune's language and must be able to inscribe it to add it. On your adventures, you might find other runes that you can add to your lexicon (such as if a rune gives a magic item its properties or if it is etched into a wall). Adding it requires time spent in contemplation of the rune's truths, requiring 8 hours, which can be completed as a part of a long rest."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Inscribing Runes",
+            "entries": [
+              "While you might permanently carve or paint a rune onto an object, it's the magical, meditative process of inscription that awakens its potential and makes it available for you to invoke. The rune can be inscribed onto any object, unless a specific object or type of object is detailed in its prerequisites.",
+              "Your inscribed rune remains on the object indefinitely, but when you die, the rune vanishes after a number of days have passed equal to your Intelligence modifier (minimum of 1 day). The rune also vanishes if you somehow remove it from your runic lexicon.",
+              "You can change which runes you have inscribed when you finish a long rest; the maximum number of runes you can inscribe at a time appears in the Inscribed Runes column of the Runekeeper table. An object can only bear one of your inscribed runes at a time. If you inscribe a rune that would exceed your limit of Inscribed Runes, you choose one to dismiss.",
+              "Once a rune is inscribed, it provides a passive effect and can be invoked."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Invoking Runes",
+            "entries": [
+              "While other creatures can attune to and benefit from your inscribed runes, only you can invoke them. Invoking a rune calls for the action specified in its description and lasts for its duration. You must be able to either touch the rune or speak its name to invoke it, and anything that would prevent you from casting a spell also prevents you from invoking a rune. For example, if you or one of your runes were within an area of antimagic, you could not invoke the rune. If multiple objects bear the same rune you have inscribed, you choose which of those runes you invoke.",
+              "When you invoke a rune, it becomes inert until you inscribe it again. Inert runes cannot be invoked, but still provide their passive effect."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Runic Invocation",
+            "entries": [
+              "As a philosopher of runic truths, Intelligence is the ability you use if a rune requires a saving throw or calls for an attack roll.",
+              {
+                "type": "abilityDc",
+                "name": "Runic",
+                "attributes": [
+                  "int"
+                ]
+              },
+              {
+                "type": "abilityAttackMod",
+                "name": "Runic",
+                "attributes": [
+                  "int"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Polyglot",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 1,
+        "entries": [
+          "Your studies of runes supernaturally develops your linguistic capabilities and granting you the eyes of the runekeepers. You can read all writing.",
+          "Further, when you finish a long rest, you can replace any Standard or Exotic language you know with another Standard or Exotic language (see: Player's Handbook p. 123). You cannot replace Common with this feature."
+        ]
+      },
+      {
+        "name": "Keeper's Dialect",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 2,
+        "entries": [
+          "Runekeepers adopt a form of discussion and logic towards their philosophies, their Keeper's Dialect. These dialects shape one's understanding and ability to manipulate reality. You make that choice now, which grants you features at 2nd level, then again at 6th, 10th, and 14th level."
+        ],
+        "classFeature": "Keeper's Dialect|Runekeeper|TaronPoundsR|2",
+        "gainSubclassFeature": true,
+        "ENG_name": "Keeper's Dialect"
+      },
+      {
+        "name": "Rune Stance",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 2,
+        "entries": [
+          "You have learned to channel the latent potential of your runes through the artistry of rune stance. As a bonus action on your turn, you can choose to enter a rune stance. If you do, that stance's effects apply in a 10-foot radius area around you. The effects last until you switch to another stance or are knocked {@condition unconscious}. You can choose between the following stances:",
+          {
+            "type": "entries",
+            "name": "Destruction Stance",
+            "entries": [
+              "The first time an enemy within the area takes damage on a turn, it takes extra damage equal to half the number of runes you have inscribed."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Protection Stance",
+            "entries": [
+              "The first time you or your allies within the area take damage on a turn, the damage taken is reduced by an amount equal to half the number of runes you have inscribed."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hermetic Intuition",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 3,
+        "entries": [
+          "You can open your mind to resonance of creation, allowing you to sense magic energy around you. You do so as an action, which places you under the effects of the {@spell detect magic} spell as long as you maintain concentration on it.",
+          "Further, when you are aware of magic's presence on an object or surface, you can freely interact with it without causing any spell or magical effect to trigger."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Causal Invocation",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 5,
+        "entries": [
+          "By tapping into the essence of creation, you gain the ability to invoke one of your inert runes by using runic charges. You gain a number of these charges equal to half your runekeeper level, rounded down.",
+          "You can choose one of your inert runes and invoke it again by spending runic charges. Unless otherwise stated in its invoked effect, an inert rune only requires 1 runic charge to invoke.",
+          "You regain all of your spent runic charges when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Keeper's Dialect feature",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain one feature granted by your Keeper's Dialect."
+        ],
+        "classFeature": "Keeper's Dialect feature|Runekeeper|TaronPoundsR|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Keeper's Dialect feature"
+      },
+      {
+        "name": "Harmonic Attunement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 7,
+        "entries": [
+          "When a creature attunes to a magic item that bears one of your inscribed runes that requires attunement, attuning to the item also attunes the creature to the rune without the rune counting against their limit of attuned magic items."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Rune Chant",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 9,
+        "entries": [
+          "When you use your action to invoke a rune, you can invoke two runes you have inscribed with an invoking time of 1 action.",
+          "When you reach 20th level in this class, you can invoke up to three runes with this feature."
+        ]
+      },
+      {
+        "name": "Keeper's Dialect feature",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain one feature granted by your Keeper's Dialect."
+        ],
+        "classFeature": "Keeper's Dialect feature|Runekeeper|TaronPoundsR|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Keeper's Dialect feature"
+      },
+      {
+        "name": "Omnipresence",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 11,
+        "entries": [
+          "You are always aware of the location of any of your inscribed runes, even if the rune is on a different plane of existence as you and, if you die, your inscribed runes remain inscribed on the object while you are dead."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Keeper's Dialect feature",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain one feature granted by your Keeper's Dialect."
+        ],
+        "classFeature": "Keeper's Dialect feature|Runekeeper|TaronPoundsR|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Keeper's Dialect feature"
+      },
+      {
+        "name": "Omniscience",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 15,
+        "entries": [
+          "You know how to speak and write all languages, including those that are not Standard or Exotic languages."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Omnipotence",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 18,
+        "entries": [
+          "The range of your Rune Stance increases to 30 feet."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Rune Chant Improvement",
+        "source": "TaronPoundsR",
+        "className": "Runekeeper",
+        "classSource": "TaronPoundsR",
+        "level": 20,
+        "entries": [
+          "When you reach 20th level in this class, you can invoke up to three runes with your {@classFeature Rune Chant|Runekeeper|TaronPoundsR|9}."
+        ]
+      }
+    ],
+    "subclassTitle": "Keeper's Dialect"
+  },
+  "classes": [
+    "Dethek|TaronPoundsR",
+    "Fiendish|TaronPoundsR",
+    "Ghukliak|TaronPoundsR",
+    "Iokharic|TaronPoundsR",
+    "Jotun|TaronPoundsR",
+    "Supernal|TaronPoundsR"
+  ]
+}

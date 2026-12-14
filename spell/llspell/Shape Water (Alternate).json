@@ -1,0 +1,344 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Shape Water (Alternate)|llspell",
+  "id": "Shape Water (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "T",
+  "level": 0,
+  "displayName": {
+    "zh": "操水术（变体）",
+    "en": "Shape Water (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "XGE",
+      "page": 164
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Shape Water (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 164
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You can manipulate water and use it to assault your enemies. When you cast this spell choose one of the following effects:",
+      {
+        "type": "entries",
+        "name": "Manipulate Water",
+        "entries": [
+          "You manipulate water in a 5-foot cube within range, harmlessly changing the direction it is flowing, altering its color or opacity, causing simple animated shapes to appear, or if there are no creatures in it you can freeze it."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Hurl Wave",
+        "entries": [
+          "You create a small orb of tempestuous water in your hand and hurl it at one target you can see within range, forcing it to make a Dexterity saving throw. On a failed save, the target takes {@damage 1d8} cold damage, and any non-magical flame it is holding, or within 5 feet of it, is instantly extinguished."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage of this Cantrip increases by {@dice 1d8} at 5th ({@damage 2d8}), 11th ({@damage 3d8}), and 17th level ({@damage 4d8})."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "scalingLevelDice": {
+      "label": "cold damage",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "OBJ",
+      "SCL"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Manipulate Water",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "name": "Hurl Wave",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        },
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target": {
+        "affects.type": "",
+        "template.type": ""
+      }
+    },
+    "foundryImg": "icons/creatures/fish/fish-marlin-swordfight-blue.webp",
+    "html": "You can manipulate water and use it to assault your enemies. When you cast this spell choose one of the following effects:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Manipulate Water</div><div class=\"parser-entries-content\">You manipulate water in a 5-foot cube within range, harmlessly changing the direction it is flowing, altering its color or opacity, causing simple animated shapes to appear, or if there are no creatures in it you can freeze it.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Hurl Wave</div><div class=\"parser-entries-content\">You create a small orb of tempestuous water in your hand and hurl it at one target you can see within range, forcing it to make a Dexterity saving throw. On a failed save, the target takes {@damage 1d8} cold damage, and any non-magical flame it is holding, or within 5 feet of it, is instantly extinguished.</div></div>"
+  },
+  "zh": {
+    "name": "操水术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 164
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你可以操控水并用其攻击敌人。施放此法术时，选择下列效应之一：",
+      {
+        "ENG_name": "Manipulate Water",
+        "type": "entries",
+        "name": "操控水",
+        "entries": [
+          "你操控范围内一个 5 尺立方体中的水，无害地改变其流动方向、改变其颜色或透明度、创造简单的动态形状，或者如果水中没有生物，你可以将其冻结。"
+        ]
+      },
+      {
+        "ENG_name": "Hurl Wave",
+        "type": "entries",
+        "name": "猛投波涛",
+        "entries": [
+          "你在手中制造一个由狂暴水流组成的小型法球，并将其猛投向一个你在射程内可见的单一目标，迫使其进行一次敏捷豁免检定。豁免失败时，目标受到 {@damage 1d8} 点寒冷伤害，并且任何其持有的非魔法火焰，或距离其 5 尺内的非魔法火焰，都会瞬间熄灭。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此戏法的伤害在 5 级（{@damage 2d8}）、11 级（{@damage 3d8}）和 17 级（{@damage 4d8}）时增加 {@dice 1d8}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "scalingLevelDice": {
+      "label": "寒冷伤害",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "OBJ",
+      "SCL"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Manipulate Water",
+        "name": "操控水",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "ENG_name": "Hurl Wave",
+        "name": "猛投波涛",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        },
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target": {
+        "affects.type": "",
+        "template.type": ""
+      }
+    },
+    "foundryImg": "icons/creatures/fish/fish-marlin-swordfight-blue.webp",
+    "ENG_name": "Shape Water (Alternate)",
+    "html": "你可以操控水并用其攻击敌人。施放此法术时，选择下列效应之一：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">操控水</div><div class=\"parser-entries-eng-name\">Manipulate Water</div><div class=\"parser-entries-content\">你操控范围内一个 5 尺立方体中的水，无害地改变其流动方向、改变其颜色或透明度、创造简单的动态形状，或者如果水中没有生物，你可以将其冻结。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">猛投波涛</div><div class=\"parser-entries-eng-name\">Hurl Wave</div><div class=\"parser-entries-content\">你在手中制造一个由狂暴水流组成的小型法球，并将其猛投向一个你在射程内可见的单一目标，迫使其进行一次敏捷豁免检定。豁免失败时，目标受到 {@damage 1d8} 点寒冷伤害，并且任何其持有的非魔法火焰，或距离其 5 尺内的非魔法火焰，都会瞬间熄灭。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

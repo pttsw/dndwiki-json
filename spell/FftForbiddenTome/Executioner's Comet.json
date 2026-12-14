@@ -1,0 +1,475 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Executioner's Comet|FftForbiddenTome",
+  "id": "Executioner's Comet|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Executioner's Comet"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Executioner's Comet",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You condense destructive force into a single blazing projectile and drive it through one target with catastrophic precision. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.",
+      {
+        "type": "entries",
+        "name": "Penetrating Impact",
+        "entries": [
+          "If the attack hits, the projectile continues through the target in a 60-foot-long, 5-foot-wide line extending directly away from you. Each other creature in that line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 6d8} Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Execution",
+        "entries": [
+          "If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes {@damage 12d10} Force damage instead. If the target is reduced to 0 Hit Points by the initial damage, the projectile doesn't lose any force passing through it. Creatures struck by Penetrating Impact instead take {@damage 8d8} Force damage on a failed save."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each spell slot level above 4, the initial damage increases by {@damage 2d10}, the Execution damage increases by an additional {@damage 1d10}, and Penetrating Impact increases by {@damage 2d8}."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "areaTags": [
+      "L"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "7a65f3013f5fe99b",
+        "name": "Executioner's Comet",
+        "type": "utility",
+        "descriptionEntries": [
+          "You condense destructive force into a single blazing projectile and drive it through one target with catastrophic precision. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.",
+          "[[/item activity=ac60fcee19cf2c43]]{Attack} · [[/item activity=4669a1522f8c97e2]]{Force {@dice 10d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage.",
+          "[[/item activity=ac60fcee19cf2c43]]{Attack} · [[/item activity=4669a1522f8c97e2]]{Force {@dice 10d10}}"
+        ]
+      },
+      {
+        "foundryId": "ac60fcee19cf2c43",
+        "name": "Executioner's Comet — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "You condense destructive force into a single blazing projectile and drive it through one target with catastrophic precision. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "4669a1522f8c97e2",
+        "name": "Executioner's Comet — Force 10d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, the target takes {@damage 10d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, the target takes [[/r 10d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "5dda121aa763e1e0",
+        "name": "Penetrating Impact",
+        "type": "save",
+        "descriptionEntries": [
+          "If the attack hits, the projectile continues through the target in a 60-foot-long, 5-foot-wide line extending directly away from you. Each other creature in that line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 6d8} Force damage. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "line",
+            "size": "60",
+            "width": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "If the attack hits, the projectile continues through the target in a 60-foot-long, 5-foot-wide line extending directly away from you. Each other creature in that line must make a Dexterity saving throw. On a failed save, a creature takes [[/r 6d8]] Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "d3f6ab4ce4a0109f",
+        "name": "Execution",
+        "type": "utility",
+        "descriptionEntries": [
+          "If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes {@damage 12d10} Force damage instead. If the target is reduced to 0 Hit Points by the initial damage, the projectile doesn't lose any force passing through it. Creatures struck by Penetrating Impact instead take {@damage 8d8} Force damage on a failed save.",
+          "[[/item activity=b128dc0cc809964e]]{Force {@dice 12d10}} · [[/item activity=e37e7ecd3c509415]]{Force {@dice 8d8}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes [[/r 12d10]] Force damage instead. If the target is reduced to 0 Hit Points by the initial damage, the projectile doesn't lose any force passing through it. Creatures struck by Penetrating Impact instead take [[/r 8d8]] Force damage on a failed save.",
+          "[[/item activity=b128dc0cc809964e]]{Force {@dice 12d10}} · [[/item activity=e37e7ecd3c509415]]{Force {@dice 8d8}}"
+        ]
+      },
+      {
+        "foundryId": "b128dc0cc809964e",
+        "name": "Execution — Force 12d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes {@damage 12d10} Force damage instead."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes [[/r 12d10]] Force damage instead."
+        ]
+      },
+      {
+        "foundryId": "e37e7ecd3c509415",
+        "name": "Execution — Force 8d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "Creatures struck by Penetrating Impact instead take {@damage 8d8} Force damage on a failed save."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Creatures struck by Penetrating Impact instead take [[/r 8d8]] Force damage on a failed save."
+        ]
+      },
+      {
+        "foundryId": "3c980b65f0595e42",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each spell slot level above 4, the initial damage increases by {@damage 2d10}, the Execution damage increases by an additional {@damage 1d10}, and Penetrating Impact increases by {@damage 2d8}."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each spell slot level above 4, the initial damage increases by [[/r 2d10]], the Execution damage increases by an additional [[/r 1d10]], and Penetrating Impact increases by [[/r 2d8]]."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage. If the attack hits, the projectile continues through the target in a 60-foot-long, 5-foot-wide line extending directly away from you. Each other creature in that line must make a Dexterity saving throw."
+      }
+    },
+    "html": "You condense destructive force into a single blazing projectile and drive it through one target with catastrophic precision. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Penetrating Impact</div><div class=\"parser-entries-content\">If the attack hits, the projectile continues through the target in a 60-foot-long, 5-foot-wide line extending directly away from you. Each other creature in that line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 6d8} Force damage. On a successful save, it takes half as much damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Execution</div><div class=\"parser-entries-content\">If the original target is below half its Hit Point maximum when the spell hits, the initial damage becomes {@damage 12d10} Force damage instead. If the target is reduced to 0 Hit Points by the initial damage, the projectile doesn't lose any force passing through it. Creatures struck by Penetrating Impact instead take {@damage 8d8} Force damage on a failed save.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "spellAttack": "",
+    "areaTags": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

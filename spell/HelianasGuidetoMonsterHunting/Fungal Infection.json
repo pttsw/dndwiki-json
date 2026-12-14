@@ -1,0 +1,280 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Fungal Infection|HelianasGuidetoMonsterHunting",
+  "id": "Fungal Infection|HelianasGuidetoMonsterHunting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "BM",
+  "foundrySystem": {
+    "target.value": 4.5,
+    "target.units": "m",
+    "target.type": "sphere",
+    "actionType": "save"
+  },
+  "displayName": {
+    "zh": "真菌感染",
+    "en": "Fungal Infection"
+  },
+  "mainSource": {
+    "source": "HelianasGuidetoMonsterHunting",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "HelianasGuidetoMonsterHunting",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Fungal Infection",
+    "source": "HelianasGuidetoMonsterHunting",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a mushroom"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "concentration": true,
+        "duration": {
+          "type": "minute",
+          "amount": 1,
+          "upTo": true
+        }
+      }
+    ],
+    "entries": [
+      "With an exhalation, fungal spores waft their way towards a point within range Each creature in a 15-foot-radius sphere centred on that point must succeed on a Constitution saving throw or become cursed until the spell ends",
+      "An affected creature can repeat the saving throw at the end of each of its turns (after the effects of this spell have triggered), ending the effect on itself on a success.",
+      "When you cast the spell, choose one of the following fungi to grow on the cursed creatures:",
+      {
+        "type": "entries",
+        "name": "Amanita Rotgut",
+        "entries": [
+          "The creature immediately takes {@damage 2d6} poison damage and becomes {@condition poisoned} While {@condition poisoned} in this way, the creature takes {@damage 2d6} poison damage at the end of each of its subsequent turns"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Necrotising Zygomycosis",
+        "entries": [
+          "The creature immediately takes {@damage 2d8} necrotic damage, and takes {@damage 2d8} necrotic damage at the start of each of its turns"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Psilocybin Quickitrippiae",
+        "entries": [
+          "The creature begins 'tripping' It must roll a {@dice d4} at the start of each of its turns On a 1 the creature doesn't move or take actions this turn"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Paralysing Mucorales",
+        "entries": [
+          "At the end of each of the creature's turns, it becomes {@condition stunned} until the start of its next turn If the creature failed its previous saving throw against this spell by 5 or more, it is {@condition paralysed} instead"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Raging Henbane",
+        "entries": [
+          "The creature becomes {@condition charmed} by you and must use its reaction at the start of each of its turns to make one weapon attack against a randomly determined creature within its reach/range other than you"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Veiled Lady",
+        "entries": [
+          "The creature's vision darkens to a pinhole; the creature has disadvantage on Dexterity saving throws, and ranged attacks have advantage against the creature"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th level or higher, the damage of Amanita Rotgut and Necrotising Zygomycosis increases by {@scaledamage  2d6|4-9|1d6} and {@scaledamage  2d8|4-9|1d8}, respectively, for each slot level above 4th When you cast this spell using a spell slot of 6th level or higher, you can choose two different fungi to grow on affected targets instead of one."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "poison"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "html": "With an exhalation, fungal spores waft their way towards a point within range Each creature in a 15-foot-radius sphere centred on that point must succeed on a Constitution saving throw or become cursed until the spell ends\nAn affected creature can repeat the saving throw at the end of each of its turns (after the effects of this spell have triggered), ending the effect on itself on a success.\nWhen you cast the spell, choose one of the following fungi to grow on the cursed creatures:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Amanita Rotgut</div><div class=\"parser-entries-content\">The creature immediately takes {@damage 2d6} poison damage and becomes {@condition poisoned|PHB} While {@condition poisoned|PHB} in this way, the creature takes {@damage 2d6} poison damage at the end of each of its subsequent turns</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Necrotising Zygomycosis</div><div class=\"parser-entries-content\">The creature immediately takes {@damage 2d8} necrotic damage, and takes {@damage 2d8} necrotic damage at the start of each of its turns</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Psilocybin Quickitrippiae</div><div class=\"parser-entries-content\">The creature begins 'tripping' It must roll a {@dice d4} at the start of each of its turns On a 1 the creature doesn't move or take actions this turn</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Paralysing Mucorales</div><div class=\"parser-entries-content\">At the end of each of the creature's turns, it becomes {@condition stunned|PHB} until the start of its next turn If the creature failed its previous saving throw against this spell by 5 or more, it is {@condition paralysed|PHB} instead</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Raging Henbane</div><div class=\"parser-entries-content\">The creature becomes {@condition charmed|PHB} by you and must use its reaction at the start of each of its turns to make one weapon attack against a randomly determined creature within its reach/range other than you</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Veiled Lady</div><div class=\"parser-entries-content\">The creature's vision darkens to a pinhole; the creature has disadvantage on Dexterity saving throws, and ranged attacks have advantage against the creature</div></div>"
+  },
+  "zh": {
+    "name": "真菌感染",
+    "source": "HelianasGuidetoMonsterHunting",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一朵蘑菇"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "concentration": true,
+        "duration": {
+          "type": "minute",
+          "amount": 1,
+          "upTo": true
+        }
+      }
+    ],
+    "entries": [
+      "随着一次呼气，真菌孢子飘向射程内的一点。以该点为中心、15尺半径球状区域内的每个生物必须通过一次体质豁免，否则在法术结束前受到诅咒。",
+      "受影响的生物可以在其每个回合结束时（在此法术的效果触发之后）重复豁免，成功则结束其身上的效果。",
+      "施放此法术时，选择以下真菌之一，生长于受诅咒的生物身上：",
+      {
+        "type": "entries",
+        "ENG_name": "Amanita Rotgut",
+        "name": "烂醉鹅膏",
+        "entries": [
+          "该生物立即受到{@damage 2d6}点毒素伤害并{@condition 中毒}。以此方式{@condition 中毒}期间，该生物在随后每个回合结束时受到{@damage 2d6}点毒素伤害。"
+        ]
+      },
+      {
+        "type": "entries",
+        "ENG_name": "Necrotising Zygomycosis",
+        "name": "坏死性接合菌病",
+        "entries": [
+          "该生物立即受到{@damage 2d8}点暗蚀伤害，并在其每个回合开始时受到{@damage 2d8}点暗蚀伤害。"
+        ]
+      },
+      {
+        "type": "entries",
+        "ENG_name": "Psilocybin Quickitrippiae",
+        "name": "裸盖菇素速幻菌",
+        "entries": [
+          "该生物开始\"迷幻之旅\"。它必须在其每个回合开始时掷一枚{@dice d4}。掷出1时，该生物本回合不移动也不采取动作。"
+        ]
+      },
+      {
+        "type": "entries",
+        "ENG_name": "Paralysing Mucorales",
+        "name": "麻痹性毛霉菌",
+        "entries": [
+          "在该生物的每个回合结束时，它{@condition 震慑}直到其下回合开始。若该生物上一次对抗此法术的豁免失败5点或更多，则改为{@condition 麻痹}。"
+        ]
+      },
+      {
+        "type": "entries",
+        "ENG_name": "Raging Henbane",
+        "name": "狂暴天仙子",
+        "entries": [
+          "该生物被你{@condition 魅惑}，且必须在其每个回合开始时使用其反应，对其触及或射程内一个随机确定的、除你以外的生物发动一次武器攻击。"
+        ]
+      },
+      {
+        "type": "entries",
+        "ENG_name": "Veiled Lady",
+        "name": "竹荪女士",
+        "entries": [
+          "该生物的视野收窄如针孔；该生物的敏捷豁免具有劣势，且远程攻击对它具有优势。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "ENG_name": "At Higher Levels",
+        "name": "升环施法",
+        "entries": [
+          "当你使用5环或更高法术位施展此法术时，法术位每比4环高一环，烂醉鹅膏与坏死性接合菌病的伤害分别提高{@scaledamage  2d6|4-9|1d6}和{@scaledamage  2d8|4-9|1d8}。当你使用6环或更高法术位施展此法术时，你可以改为选择两种不同真菌生长于受影响的目标身上。"
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "poison"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "ENG_name": "Fungal Infection",
+    "html": "随着一次呼气，真菌孢子飘向射程内的一点。以该点为中心、15尺半径球状区域内的每个生物必须通过一次体质豁免，否则在法术结束前受到诅咒。\n受影响的生物可以在其每个回合结束时（在此法术的效果触发之后）重复豁免，成功则结束其身上的效果。\n施放此法术时，选择以下真菌之一，生长于受诅咒的生物身上：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">烂醉鹅膏</div><div class=\"parser-entries-eng-name\">Amanita Rotgut</div><div class=\"parser-entries-content\">该生物立即受到{@damage 2d6}点毒素伤害并{@condition 中毒|PHB}。以此方式{@condition 中毒|PHB}期间，该生物在随后每个回合结束时受到{@damage 2d6}点毒素伤害。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">坏死性接合菌病</div><div class=\"parser-entries-eng-name\">Necrotising Zygomycosis</div><div class=\"parser-entries-content\">该生物立即受到{@damage 2d8}点暗蚀伤害，并在其每个回合开始时受到{@damage 2d8}点暗蚀伤害。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">裸盖菇素速幻菌</div><div class=\"parser-entries-eng-name\">Psilocybin Quickitrippiae</div><div class=\"parser-entries-content\">该生物开始\"迷幻之旅\"。它必须在其每个回合开始时掷一枚{@dice d4}。掷出1时，该生物本回合不移动也不采取动作。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">麻痹性毛霉菌</div><div class=\"parser-entries-eng-name\">Paralysing Mucorales</div><div class=\"parser-entries-content\">在该生物的每个回合结束时，它{@condition 震慑|PHB}直到其下回合开始。若该生物上一次对抗此法术的豁免失败5点或更多，则改为{@condition 麻痹|PHB}。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">狂暴天仙子</div><div class=\"parser-entries-eng-name\">Raging Henbane</div><div class=\"parser-entries-content\">该生物被你{@condition 魅惑|PHB}，且必须在其每个回合开始时使用其反应，对其触及或射程内一个随机确定的、除你以外的生物发动一次武器攻击。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">竹荪女士</div><div class=\"parser-entries-eng-name\">Veiled Lady</div><div class=\"parser-entries-content\">该生物的视野收窄如针孔；该生物的敏捷豁免具有劣势，且远程攻击对它具有优势。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

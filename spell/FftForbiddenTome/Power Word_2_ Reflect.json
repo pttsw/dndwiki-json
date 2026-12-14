@@ -1,0 +1,381 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Reflect|FftForbiddenTome",
+  "id": "Power Word: Reflect|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Reflect"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Reflect",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied. When cast as a Reaction, the creature that triggered the spell must be among the targets. The other wards remain available for subsequent attacks or spells."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word turns destruction against its master.}",
+      "{@i Steel, flame, and sorcery recoil from your command.}",
+      "{@i Let those who strike be the first to suffer.}",
+      "You speak a word that turns hostile power against its source. Choose one creature you can see within range. The target becomes protected by a reflective ward for the duration.",
+      {
+        "type": "entries",
+        "name": "Damage Reflection",
+        "entries": [
+          "When the protected creature would take damage from an attack or spell originating from another creature, the ward activates before the damage is applied.",
+          "Roll {@dice 5d10}. Reduce the triggering damage by the amount rolled, up to the total damage the protected creature would have taken.",
+          "The creature responsible for the attack or spell immediately takes Force damage equal to the amount of damage actually prevented.",
+          "The reflective ward then ends on that target.",
+          "This reflection does not require an Attack Roll or Saving Throw and works against melee attacks, ranged attacks, spell attacks, and spells requiring Saving Throws."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Immediate Reflection",
+        "entries": [
+          "When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied.",
+          "The triggering creature must be among the spell's targets.",
+          "Its reflective ward activates immediately against the triggering damage. Any additional targets receive their own wards, which remain until triggered or until the spell's duration ends."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Perfect Reflection",
+        "entries": [
+          "If the ward reduces the triggering damage to 0, the protected creature gains the following additional benefits:",
+          {
+            "type": "list",
+            "items": [
+              "It can immediately move up to 10 feet without spending movement or provoking Opportunity Attacks.",
+              "The creature responsible for the damage cannot take Reactions until the start of its next turn."
+            ]
+          },
+          "This movement requires no Action or Reaction."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Limits of Reflection",
+        "entries": [
+          "The spell reflects only damage from an attack or spell originating from another creature. It does not activate against environmental hazards, falling damage, or damage without an identifiable creature responsible for the attack or spell.",
+          "Reducing damage does not automatically prevent nondamaging effects of the triggering attack or spell, such as conditions or forced movement.",
+          "The reflected Force damage cannot itself trigger another instance of Power Word: Reflect."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, the damage reduction increases by {@dice 2d10} for each spell slot level above 4.",
+          "Additionally, you can protect one additional creature when using a spell slot of level 6 or higher, and another at level 8 or higher.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Damage Reduction"
+            ],
+            "rows": [
+              [
+                "4th",
+                "1",
+                "{@dice 5d10}"
+              ],
+              [
+                "5th",
+                "1",
+                "{@dice 7d10}"
+              ],
+              [
+                "6th",
+                "2",
+                "{@dice 9d10}"
+              ],
+              [
+                "7th",
+                "2",
+                "{@dice 11d10}"
+              ],
+              [
+                "8th",
+                "3",
+                "{@dice 13d10}"
+              ],
+              [
+                "9th",
+                "3",
+                "{@dice 15d10}"
+              ]
+            ]
+          },
+          "Each target receives an independent reflective ward and rolls its damage reduction separately when that ward activates.",
+          "When cast as a Reaction, the creature that triggered the spell must be among the targets. The other wards remain available for subsequent attacks or spells."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Ward a creature against the next attack or spell damage from another creature. Reduce that damage by [[/r 5d10]] and reflect the amount prevented as Force damage. A Reaction can ward against incoming damage immediately. Spell Slot | Targets | Damage Reduction; 4th | 1 | {@dice 5d10}; 5th | 1 | {@dice 7d10}; 6th | 2 | {@dice 9d10}; 7th | 2 | {@dice 11d10}; 8th | 3 | {@dice 13d10}; 9th | 3 | {@dice 15d10}"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "d5ee3db86ad72efb",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Ward a creature against the next attack or spell damage from another creature. Reduce that damage by {@dice 5d10} and reflect the amount prevented as Force damage. A Reaction can ward against incoming damage immediately."
+        ],
+        "descriptionEntriesChat": [
+          "Ward a creature against the next attack or spell damage from another creature. Reduce that damage by {@dice 5d10} and reflect the amount prevented as Force damage. A Reaction can ward against incoming damage immediately."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-3))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "foundryId": "1743679a80fbf688",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "4d745405d497c586",
+        "name": "Cast as Reaction",
+        "type": "utility",
+        "descriptionEntries": [
+          "When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied. When cast as a Reaction, the creature that triggered the spell must be among the targets. The other wards remain available for subsequent attacks or spells.",
+          "Ward a creature against the next attack or spell damage from another creature. Reduce that damage by {@dice 5d10} and reflect the amount prevented as Force damage. A Reaction can ward against incoming damage immediately."
+        ],
+        "descriptionEntriesChat": [
+          "When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied. When cast as a Reaction, the creature that triggered the spell must be among the targets. The other wards remain available for subsequent attacks or spells."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied. When cast as a Reaction, the creature that triggered the spell must be among the targets. The other wards remain available for subsequent attacks or spells."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-3))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "foundryId": "1743679a80fbf688",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "dec01de43b4febc1",
+        "name": "Damage Reduction",
+        "type": "utility",
+        "descriptionEntries": [
+          "When the protected creature would take damage from an attack or spell originating from another creature, the ward activates before the damage is applied.",
+          "Roll {@dice 5d10}. Reduce the triggering damage by the amount rolled, up to the total damage the protected creature would have taken.",
+          "The creature responsible for the attack or spell immediately takes Force damage equal to the amount of damage actually prevented.",
+          "The reflective ward then ends on that target.",
+          "This reflection does not require an Attack Roll or Saving Throw and works against melee attacks, ranged attacks, spell attacks, and spells requiring Saving Throws.",
+          "Use the slot level of the existing ward. Reflect only the damage actually prevented."
+        ],
+        "descriptionEntriesChat": [
+          "When the protected creature would take damage from an attack or spell originating from another creature, the ward activates before the damage is applied.",
+          "Roll {@dice 5d10}. Reduce the triggering damage by the amount rolled, up to the total damage the protected creature would have taken.",
+          "The creature responsible for the attack or spell immediately takes Force damage equal to the amount of damage actually prevented.",
+          "The reflective ward then ends on that target.",
+          "This reflection does not require an Attack Roll or Saving Throw and works against melee attacks, ranged attacks, spell attacks, and spells requiring Saving Throws."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "roll": {
+          "prompt": true,
+          "visible": false,
+          "name": "Damage Reduction",
+          "formula": "(5+2*@scaling.increase)d10"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "1743679a80fbf688",
+        "name": "Reflective Ward",
+        "descriptionEntries": [
+          "Ward a creature against the next attack or spell damage from another creature. Reduce that damage by {@dice 5d10} and reflect the amount prevented as Force damage. A Reaction can ward against incoming damage immediately."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word turns destruction against its master.}\n{@i Steel, flame, and sorcery recoil from your command.}\n{@i Let those who strike be the first to suffer.}\nYou speak a word that turns hostile power against its source. Choose one creature you can see within range. The target becomes protected by a reflective ward for the duration.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Damage Reflection</div><div class=\"parser-entries-content\">When the protected creature would take damage from an attack or spell originating from another creature, the ward activates before the damage is applied.Roll {@dice 5d10}. Reduce the triggering damage by the amount rolled, up to the total damage the protected creature would have taken.The creature responsible for the attack or spell immediately takes Force damage equal to the amount of damage actually prevented.The reflective ward then ends on that target.This reflection does not require an Attack Roll or Saving Throw and works against melee attacks, ranged attacks, spell attacks, and spells requiring Saving Throws.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Immediate Reflection</div><div class=\"parser-entries-content\">When you or a creature you can see within range would take damage from another creature's attack or spell, you can cast Power Word: Reflect as a Reaction, after the triggering damage has been determined but before it is applied.The triggering creature must be among the spell's targets.Its reflective ward activates immediately against the triggering damage. Any additional targets receive their own wards, which remain until triggered or until the spell's duration ends.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Perfect Reflection</div><div class=\"parser-entries-content\">If the ward reduces the triggering damage to 0, the protected creature gains the following additional benefits:<ul class=\"parser-list parser-list-default\"><li>It can immediately move up to 10 feet without spending movement or provoking Opportunity Attacks.</li><li>The creature responsible for the damage cannot take Reactions until the start of its next turn.</li></ul>This movement requires no Action or Reaction.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Limits of Reflection</div><div class=\"parser-entries-content\">The spell reflects only damage from an attack or spell originating from another creature. It does not activate against environmental hazards, falling damage, or damage without an identifiable creature responsible for the attack or spell.Reducing damage does not automatically prevent nondamaging effects of the triggering attack or spell, such as conditions or forced movement.The reflected Force damage cannot itself trigger another instance of Power Word: Reflect.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

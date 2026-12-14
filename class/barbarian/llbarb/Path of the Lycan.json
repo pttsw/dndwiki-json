@@ -1,0 +1,195 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Lycan|llbarb",
+  "id": "Path of the Lycan|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Lycan"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Lycan",
+    "shortName": "Lycan",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Lycan",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Lycanthropy is an ancient curse that changes those afflicted into mindless beasts with a wild hunger for flesh. However, there are some who purposefully contract this dreaded curse. Willing to give themselves over so that they may use this feral power to rid the world of other lycanthropes.",
+          "The barbarians who walk this Path often gain their power from an aging mentor who seeks an apprentice to take up the mantle of the hunt for the monsters cursed with lycanthropy."
+        ]
+      },
+      {
+        "name": "Animal Form",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "You have learned to control your lycanthropy and can shift your physical form at will. As an action on your turn, you can transform into the Animal Form of your lycanthropy, much like a Druid takes the shapes of beasts with Wild Shape.",
+          "Choose a {@filter beast of CR 1 or lower|bestiary|Challenge Rating=[&0;&1]|type=beast} that best represents the animal your lycanthropic curse is based on. Common beasts include {@creature boar|mm|boars}, {@creature brown bear|mm|brown bears}, {@creature dire wolf|mm|dire wolves}, {@creature tiger|mm|tigers}, and {@creature rat|mm|rats}. This choice is permanent as it reflects the unchanging nature of your curse, and cannot be changed short of a {@spell wish|PHB} spell.",
+          "When you transform into your Animal Form, you follow all the rules of the {@classFeature Wild Shape|Druid||2} feature from the Druid class, which can be found in Chapter 3 of the Player's Handbook.",
+          "You can remain in your Animal form for up to 1 hour. Your transformation ends early if you drop to 0 hit points, or you use a bonus action to revert back to your normal form.",
+          "Once you shift into your Animal Form, you must finish a short or long rest before you can do so again. If you have no uses left, you can expend a use of Rage to transform again."
+        ],
+        "foundryImg": "icons/creatures/mammals/wolf-howl-moon-gray.webp"
+      },
+      {
+        "name": "Hybrid Form",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Your Rage draws out the power of your inner beast. When you {@classFeature Rage|Barbarian||1}, you can transform into a Hybrid Form, a fusion between beast and humanoid. While in your Hybrid Form, you gain the benefits below for the duration of your Rage:",
+          {
+            "type": "list",
+            "items": [
+              "You gain a +1 bonus to your Armor Class.",
+              "Your fingers and teeth become claws and fangs that count as simple weapons with the light property. On hit, they deal {@damage 1d6} slashing (claws) or piercing (fangs) damage.",
+              "Your walking speed increases by 10 feet."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you Rage"
+          }
+        },
+        "foundryImg": "icons/creatures/mammals/humanoid-fox-cat-archer.webp"
+      },
+      {
+        "name": "Savage Instinct",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "The curse that flows in your veins empowers your senses. When you make a Wisdom ({@skill Perception|PHB}) check that relies on your hearing, sight, or smell you gain a bonus to your roll equal to your Constitution modifier (minimum of +1).",
+          "Also, your natural weapon attacks in both your {@subclassFeature Animal Form|Barbarian||Lycan|llbarb|3||Animal} and {@subclassFeature Hybrid Form|Barbarian||Lycan|llbarb|3||Hybrid Forms} count as magical for the sake of overcoming resistance and immunity to non-magical attacks and damage."
+        ],
+        "foundryImg": "icons/creatures/abilities/bull-head-horns-glowing.webp"
+      },
+      {
+        "name": "Lycan Warrior",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You draw on the full power of your curse. When you shift into {@subclassFeature Animal Form|Barbarian||Lycan|llbarb|3||Animal} or {@subclassFeature Hybrid Form|Barbarian||Lycan|llbarb|3}, you gain these additional benefits:",
+          {
+            "type": "list",
+            "items": [
+              "You can choose to grow by one size category.",
+              "The reach of your melee attacks increases by 5 feet.",
+              "Your walking speed increases by an additional 10 feet.",
+              "The damage of your natural weapons becomes {@damage 1d8}.",
+              "If you have less than half of your hit points at the start of your turn, you instantly regain hit points equal to your Constitution modifier (minimum of 1 hit point)."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you shift into Animal or Hybrid Form"
+          },
+          "damage.parts": [
+            [
+              "max(1, @abilities.con.mod)",
+              "healing"
+            ]
+          ]
+        },
+        "foundryImg": "icons/creatures/abilities/cougar-pounce-stalk-black.webp"
+      },
+      {
+        "name": "Howl of Primal Fury",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Lycan",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "When you expend a use of {@classFeature Rage|Barbarian||1}, you can let forth a blood-curdling howl. Creatures of your choice that can hear you within 30 feet must succeed on a Wisdom saving throw (DC = 8 + your proficiency bonus + your Constitution modifier) or be {@condition frightened|PHB} of you for up to 1 minute. They can repeat this saving throw at the end of each turn, ending the effect on a success.",
+          "Any creature that succeeds on its saving throw against this effect are immune to this feature for the next 24 hours."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you expend a use of Rage"
+          },
+          "duration": {
+            "value": 1,
+            "units": "minute"
+          }
+        },
+        "foundryImg": "icons/creatures/abilities/wolf-howl-moon-purple.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Natural Weapon Damage",
+        "configuration": {
+          "identifier": "natural-weapon",
+          "type": "dice",
+          "scale": {
+            "3": {
+              "n": 1,
+              "die": 6
+            },
+            "10": {
+              "n": 1,
+              "die": 8
+            }
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/creatures/mammals/wolf-shadow-black.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

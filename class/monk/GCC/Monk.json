@@ -1,0 +1,1394 @@
+{
+  "dataType": "class",
+  "uid": "class_Monk|GCC",
+  "id": "Monk|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "str",
+    "dex"
+  ],
+  "displayName": {
+    "zh": "武僧",
+    "en": "Monk"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "武僧",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "history",
+              "insight",
+              "religion",
+              "stealth"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "{@item 短剑|phb|短剑}"
+      ],
+      "tools": [
+        "选择一种{@item 工匠工具|phb}或一件{@item 乐器|phb}。"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）一把{@item 短剑|phb}，或（b）任意一件{@filter 简易武器|items|source=phb|category=基础|type=简易武器}。",
+        "（a）一个{@item 地城套组|phb}，或（b）一个{@item 探索套组|phb}。",
+        "10 枚{@item 飞镖|phb}。"
+      ],
+      "goldAlternative": "{@dice 5d4|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            "短剑|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "a": [
+            "地城套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        },
+        {
+          "_": [
+            {
+              "item": "飞镖|phb",
+              "quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "{@item 短剑|phb|短剑}"
+        ]
+      },
+      "entries": [
+        "{@b Ki：}在你达到 3 级之前，你无法消耗 Ki。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "龙爪",
+          "Ki 点数",
+          "已掌握真言",
+          "无甲移动"
+        ],
+        "rows": [
+          [
+            "1d4",
+            3,
+            3,
+            "—"
+          ],
+          [
+            "1d4",
+            6,
+            3,
+            "+10 尺"
+          ],
+          [
+            "1d4",
+            9,
+            4,
+            "+10 尺"
+          ],
+          [
+            "1d4",
+            12,
+            4,
+            "+10 尺"
+          ],
+          [
+            "1d6",
+            15,
+            4,
+            "+10 尺"
+          ],
+          [
+            "1d6",
+            18,
+            5,
+            "+15 尺"
+          ],
+          [
+            "1d6",
+            21,
+            5,
+            "+15 尺"
+          ],
+          [
+            "1d6",
+            24,
+            5,
+            "+15 尺"
+          ],
+          [
+            "1d8",
+            27,
+            5,
+            "+15 尺"
+          ],
+          [
+            "1d8",
+            30,
+            6,
+            "+20 尺"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Martial Arts",
+        "name": "武艺",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你的武艺训练使你精通徒手打击与武僧武器。当你（a）未持武器或仅持用武僧武器、且（b）未穿着护甲或持用盾牌时，你获得以下收益：",
+          {
+            "type": "list",
+            "items": [
+              "{@b 蝎刺：}你的徒手打击与武僧武器的攻击检定和伤害掷骰可以使用敏捷代替力量。",
+              "{@b 龙爪：}你可以掷{@damage 1d4}来代替你的徒手打击或武僧武器的常规伤害。该骰随你等级提升而变化，如\"武僧职业特性\"表中{@i 龙爪}一列所示。",
+              "{@b 虎扫：}当你（a）以徒手打击或武僧武器采取攻击动作，或（b）作为你动作的一部分消耗任意数量的 Ki 点时，你可以用附赠动作进行一次徒手打击。"
+            ]
+          },
+          {
+            "ENG_name": "Monk Weapons",
+            "name": "武僧武器",
+            "entries": [
+              "你可以选择等同于 5＋你的感知调整值数量的武器作为你的武僧武器（至少五件武器）。所选的每件武器都必须满足以下条件：",
+              {
+                "type": "list",
+                "items": [
+                  "该武器必须是简易武器或军用武器。",
+                  "你必须熟练该武器。",
+                  "该武器不得具有以下属性：重型、特殊或双手。"
+                ]
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Unarmored Defense",
+        "name": "无甲防御",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "当你未穿着任何护甲且未持用盾牌时，你的护甲等级等于 10＋你的敏捷调整值＋你的感知调整值。",
+          {
+            "type": "inset",
+            "entries": [
+              {
+                "ENG_name": "Armor Class (AC)",
+                "type": "abilityGeneric",
+                "name": "护甲等级（AC）",
+                "text": "10＋你的敏捷调整值＋你的感知调整值"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Ki",
+        "name": "Ki",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你拥有一定数量的 Ki 点，如\"武僧职业特性\"表中{@i Ki点数}一列所示。你可以消耗 Ki，以真言克服险境——你还可能从你的修行宗派学到其他用法。",
+          "当你完成一次长休后，你恢复所有已消耗的 Ki 点。"
+        ]
+      },
+      {
+        "ENG_name": "Flurry of Blows",
+        "name": "疾风连击",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "在你的回合采取攻击动作后立即，你可以消耗 1 点 Ki，以附赠动作进行两次徒手打击。"
+        ]
+      },
+      {
+        "ENG_name": "Mantras",
+        "name": "真言",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你从你的真言选项列表中掌握三项自选真言。要使用一项已掌握的真言，你必须消耗 1 点 Ki。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Mastering New Mantras:",
+                "name": "掌握新真言：",
+                "entries": [
+                  "随着你获得更多武僧等级，你会掌握更多真言，如\"武僧职业特性\"表中{@i 已掌握真言}一列所示。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Replacing a Mantra:",
+                "name": "替换真言：",
+                "entries": [
+                  "当你完成一次长休后，你可以选择一项你已掌握的真言，并用另一个不同的选项替换它。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Saving Throws:",
+                "name": "豁免：",
+                "entries": [
+                  "你的某些真言需要你的目标进行一次豁免。豁免 DC 计算如下：",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "ENG_name": "Mantra",
+                        "type": "abilityDc",
+                        "name": "真言",
+                        "attributes": [
+                          "wis"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "ENG_name": "Crashing Thunder",
+                "name": "雷霆震退",
+                "entries": [
+                  "每回合一次，当你以近战武器攻击命中一个大型或更小的生物时，你可以尝试将该生物推离你。该生物必须进行一次力量豁免。豁免失败时，你将该生物击退至多 10 尺。",
+                  {
+                    "ENG_name": "Greater Crashing Thunder:",
+                    "name": "高等雷霆震退：",
+                    "entries": [
+                      "（5 级）你可以对巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Crashing Thunder:",
+                    "name": "超级雷霆震退：",
+                    "entries": [
+                      "（9 级）你可以对超巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Fell the Forest",
+                "name": "摧林倒木",
+                "entries": [
+                  "每回合一次，当你以武器攻击命中一个大型或更小的生物时，你可以消耗一个附赠动作尝试将该生物击倒。该生物必须进行一次力量豁免。豁免失败时，你将目标击倒至{@condition 倒地}状态。",
+                  {
+                    "ENG_name": "Greater Fell the Forest:",
+                    "name": "高等摧林倒木：",
+                    "entries": [
+                      "（5 级）你可以对巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Fell the Forest:",
+                    "name": "超级摧林倒木：",
+                    "entries": [
+                      "（9 级）你可以对超巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Hawk Slash",
+                "name": "鹰隼击",
+                "entries": [
+                  "当你在对某生物的攻击检定中即将失手时，你可以掷{@dice 1d6}并将其加到你的攻击检定上。",
+                  {
+                    "ENG_name": "Greater Hawk Slash:",
+                    "name": "高等鹰隼击：",
+                    "entries": [
+                      "（5 级）你可以掷{@dice 1d8}并将其加到你的攻击检定上。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Hawk Slash:",
+                    "name": "超级鹰隼击：",
+                    "entries": [
+                      "（9 级）你可以掷{@dice 1d10}并将其加到你的攻击检定上。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Leaping Dragon",
+                "name": "跃龙",
+                "entries": [
+                  "当你以近战武器攻击命中一个生物时，你可以向自选方向跃出至多 10 尺。这段移动不会引发你所命中生物的借机攻击。你必须有足够的速度才能跃出这段距离。",
+                  {
+                    "ENG_name": "Greater Leaping Dragon:",
+                    "name": "高等跃龙：",
+                    "entries": [
+                      "（5 级）你可以跃出的距离从 10 尺增加到 15 尺。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Leaping Dragon:",
+                    "name": "超级跃龙：",
+                    "entries": [
+                      "（9 级）你可以跃出的距离从 15 尺增加到 20 尺。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Move the Mountain",
+                "name": "移山",
+                "entries": [
+                  "每回合一次，当你以近战武器攻击命中一个大型或更小的生物时，你可以尝试挪动该生物。该生物必须进行一次力量豁免。豁免失败时，你可以将目标向自选方向移动至多 5 尺。此外，你也可以向自选方向移动至多 5 尺。这两段移动都不会触发借机攻击。",
+                  {
+                    "ENG_name": "Greater Move the Mountain:",
+                    "name": "高等移山：",
+                    "entries": [
+                      "（5 级）你可以对巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Move the Mountain:",
+                    "name": "超级移山：",
+                    "entries": [
+                      "（9 级）你可以对超巨型生物使用此真言。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Tempest Spear",
+                "name": "暴风矛",
+                "entries": [
+                  "在你的回合内，你可以延长你在回合结束前进行的一次徒手打击的触及。触及增加+5 尺。",
+                  {
+                    "ENG_name": "Greater Tempest Spear:",
+                    "name": "高等暴风矛：",
+                    "entries": [
+                      "（5 级）你可以延长你在回合结束前进行的两次徒手打击的触及。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Superior Tempest Spear:",
+                    "name": "超级暴风矛：",
+                    "entries": [
+                      "（9 级）你可以延长你在回合结束前进行的三次徒手打击的触及。"
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Monastic Tradition",
+        "name": "修行宗派",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你是一名武僧，精通武艺战斗与心灵 Ki 的大师。你可以引导流经你身体的神秘能量——但你如何运用它？",
+          "你是跃入战团中心，化作拳影与怒火的残像？是驯服自然元素为己所用，以火、水、土、气痛击你的敌人？还是无声穿行于暗影之中，静候你的敌人犯下致命的错误？",
+          "选择一个{@i 修行宗派}，在你修习内心平和的同时驾驭你神秘的 Ki。你在 1 级、3 级、6 级和 10 级时获得来自你修行宗派的特性。",
+          {
+            "ENG_name": "Monastic Mantras",
+            "name": "武僧真言",
+            "entries": [
+              "你可以从你的修行宗派获得四项独特的真言。将它们加入你的真言选项列表。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "修行宗派|武僧|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Unarmored Movement",
+        "name": "无甲移动",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "当你（a）未穿着护甲且（b）未持用盾牌时，你的速度增加 10 尺。该加值在你达到特定武僧等级时提升，如\"武僧职业特性\"表中所示。",
+          "此外，当你未穿着护甲且未持用盾牌时，你可以使用{@i 龟息守势}和{@i 疾步如风}能力。",
+          {
+            "ENG_name": "Patient Turtle",
+            "name": "龟息守势",
+            "entries": [
+              "你可以消耗 1 点 Ki，以附赠动作采取{@action 回避}动作。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Step of the Wind",
+            "name": "疾步如风",
+            "entries": [
+              "你可以消耗 1 点 Ki，以附赠动作采取{@action 撤离}或{@action 疾走}动作。此外，直到你的回合结束，你的跳跃距离翻倍。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Deflect Missiles",
+        "name": "拨挡飞弹",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "当你被一次远程武器攻击命中时，你可以消耗你的反应来拨挡飞弹。此时，你从该攻击受到的伤害减少 1d10＋你的敏捷调整值＋你的武僧等级。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Catching Butterflies:",
+                "name": "扑蝶：",
+                "entries": [
+                  "如果你在拨挡飞弹时将伤害减至 0，你可以接住它。该飞弹必须小到能让你单手握持，且你至少要有一只手空闲。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Spitting Wasp:",
+                "name": "蜂刺：",
+                "entries": [
+                  "当你以此方式接住一枚飞弹时，你可以消耗 1 点 Ki（作为同一反应的一部分），用你刚接住的武器或弹药进行一次远程攻击。",
+                  "无论你的武器熟练如何，你进行此次攻击时都视为熟练。就本次攻击而言，该飞弹视为一件武僧武器，常规射程 20 尺、最大射程 60 尺。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Monastic Tradition Feature",
+        "name": "修行宗派特性",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的修行宗派获得一项特性。"
+        ],
+        "classFeature": "修行宗派特性|武僧|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Slow Fall",
+        "name": "轻身坠",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "当你坠落时，你可以消耗你的反应，将你所受的坠落伤害减少等同于你的武僧等级五倍的数值。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "你在自己的回合采取攻击动作时，你可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Meditation",
+        "name": "冥想",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "当你完成一次短休后，你可以冥想来恢复{@dice 1d6}点已消耗的 Ki 点。你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Mantras",
+        "name": "高等真言",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "你的真言现在更为有效。"
+        ]
+      },
+      {
+        "ENG_name": "Ki-Empowered Strikes",
+        "name": "真气驻拳",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在克服对非魔法攻击和伤害的抗性与免疫时，你的徒手打击视为魔法攻击和伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Monastic Tradition Feature",
+        "name": "修行宗派特性",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你从你的修行宗派获得一项特性。"
+        ],
+        "classFeature": "修行宗派特性|武僧|GCC|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Evasion",
+        "name": "反射闪避",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "当你受到一个允许你以敏捷豁免使伤害减半的效应影响时，如果你豁免成功，则你不受任何伤害；如果你豁免失败，则你只受一半伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Inner Peace",
+        "name": "内心平和",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "你可以消耗一个动作，结束你自身身上一个正使你{@condition 魅惑}或{@condition 恐慌}的效应。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Ability Score Improvement",
+        "name": "高等属性值提升",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Sky Walk",
+        "name": "天空漫步",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "当你（a）未穿着护甲且（b）未持用盾牌时，你在自己的回合可以沿垂直表面移动并横渡液体，且移动期间不会坠落。"
+        ]
+      },
+      {
+        "ENG_name": "Superior Mantras",
+        "name": "超级真言",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "你的真言已臻化境。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Flurry",
+        "name": "闪电连击",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在你的回合内，你可以爆发你的 Ki，激活一股凝练的力量。在接下来的 1 分钟内，你可以使用疾风连击特性而无需消耗 Ki 点。如果你被打至昏迷，或你选择以自由动作结束它，你的闪电连击会提前结束。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Inner Peace",
+        "name": "高等内心平和",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "从 10 级起，你对疾病和毒素免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Monastic Tradition Feature",
+        "name": "修行宗派特性",
+        "source": "GCC",
+        "className": "武僧",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，你从你的修行宗派获得一项特性。"
+        ],
+        "classFeature": "修行宗派特性|武僧|GCC|10",
+        "gainSubclassFeature": true
+      }
+    ],
+    "subclassTitle": "修行宗派",
+    "ENG_name": "Monk"
+  },
+  "en": {
+    "name": "Monk",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "history",
+              "insight",
+              "religion",
+              "stealth"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@item shortsword|phb|shortswords}"
+      ],
+      "tools": [
+        "Choose one type of {@item artisan's tools|phb} or one {@item musical instrument|phb}."
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item shortsword|phb} or (b) any {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}.",
+        "(a) a {@item dungeoneer's pack|phb}, or (b) an {@item explorer's pack|phb}.",
+        "10 {@item darts|phb}."
+      ],
+      "goldAlternative": "{@dice 5d4|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            "shortsword|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        },
+        {
+          "_": [
+            {
+              "item": "dart|phb",
+              "quantity": 10
+            }
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "{@item shortsword|phb|shortswords}"
+        ]
+      },
+      "entries": [
+        "{@b Ki:} You can't spend ki until you are 3rd-level."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Dragon's Claw",
+          "Ki Points",
+          "Mantras Mastered",
+          "Unarmored Movement"
+        ],
+        "rows": [
+          [
+            "1d4",
+            3,
+            3,
+            "—"
+          ],
+          [
+            "1d4",
+            6,
+            3,
+            "+10 ft"
+          ],
+          [
+            "1d4",
+            9,
+            4,
+            "+10 ft"
+          ],
+          [
+            "1d4",
+            12,
+            4,
+            "+10 ft"
+          ],
+          [
+            "1d6",
+            15,
+            4,
+            "+10 ft"
+          ],
+          [
+            "1d6",
+            18,
+            5,
+            "+15 ft"
+          ],
+          [
+            "1d6",
+            21,
+            5,
+            "+15 ft"
+          ],
+          [
+            "1d6",
+            24,
+            5,
+            "+15 ft"
+          ],
+          [
+            "1d8",
+            27,
+            5,
+            "+15 ft"
+          ],
+          [
+            "1d8",
+            30,
+            6,
+            "+20 ft"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Martial Arts",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Your training in the martial arts gives you mastery of unarmed strikes and monk weapons. You gain the following benefits while you are (a) unarmed or wielding only monk weapons and (b) you aren't wearing armor or wielding a shield:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Scorpion Sting:} You can use Dexterity instead of Strength for the attack and damage rolls of your unarmed strikes and monk weapons.",
+              "{@b Dragon's Claw:} You can roll {@damage 1d4} in place of the normal damage of your unarmed strike or monk weapon. This die changes as you gain levels, as shown in the {@i Dragon's Claw} column of the Class Features (Monk) table.",
+              "{@b Tiger Swipe:} When you (a) use the Attack action with an unarmed strike or a monk weapon or (b) spend any number of ki points as part of your action, you can make one unarmed strike as a bonus action."
+            ]
+          },
+          {
+            "name": "Monk Weapons",
+            "entries": [
+              "You can choose a number of weapons to be your monk weapons equal to 5 + your Wisdom modifier (minimum of five weapons). The chosen weapons must each meet the following criteria:",
+              {
+                "type": "list",
+                "items": [
+                  "The weapon must be a simple or martial weapon.",
+                  "You must be proficient with the weapon.",
+                  "The weapon must lack these properties: heavy, special, or two-handed."
+                ]
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Unarmored Defense",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "While you are wearing no armor and not wielding a shield, your armor class equals 10 + your Dexterity modifier + your Wisdom modifier.",
+          {
+            "type": "inset",
+            "entries": [
+              {
+                "type": "abilityGeneric",
+                "name": "Armor Class (AC)",
+                "entry": "10 + your Dexterity modifier + your Wisdom modifier"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ki",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You have a number of ki points as shown in the {@i Ki Points} column of the Class Features (Monk) table. You can spend ki to overcome danger with mantras—and you may learn other applications from your Monastic Tradition.",
+          "You recover all expended ki points when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Flurry of Blows",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Immediately after you take the Attack action on your turn, you can spend 1 ki point to make two unarmed strikes as a bonus action."
+        ]
+      },
+      {
+        "name": "Mantras",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You master three mantras of your choice from your list of mantra options. To use a mastered mantra, you must spend one ki point.",
+          {
+            "entries": [
+              {
+                "name": "Mastering New Mantras:",
+                "entries": [
+                  "You master additional mantras as you gain monk levels, as show in the {@i Mantras Mastered} column of the Class Features (Monk) table."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Replacing a Mantra:",
+                "entries": [
+                  "When you finish a long rest, you may choose one of your mastered mantras and replace it with a different option."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Saving Throws:",
+                "entries": [
+                  "Some of your mantras require your target to make a saving throw. The saving throw DC is calculated as follows:",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "type": "abilityDc",
+                        "name": "Mantra",
+                        "attributes": [
+                          "wis"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "name": "Crashing Thunder",
+                "entries": [
+                  "Once per turn, when you hit a Large or smaller creature with a melee weapon attack, you can attempt to push the creature away from you. The creature must make a Strength saving throw. On a failed save, you push the creature back up to 10 ft.",
+                  {
+                    "name": "Greater Crashing Thunder:",
+                    "entries": [
+                      "(5th-level) You can use this mantra on Huge creatures."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Crashing Thunder:",
+                    "entries": [
+                      "(9th-level) You can use this mantra on Gargantuan creatures."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Fell the Forest",
+                "entries": [
+                  "Once per turn, when you hit a Large or smaller creature with a weapon attack, you can spend a bonus action to attempt to knock the creature down. The creature must make a Strength saving throw. On a failed save, you knock the creature {@condition prone}.",
+                  {
+                    "name": "Greater Fell the Forest:",
+                    "entries": [
+                      "(5th-level) You can use this mantra on Huge creatures."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Fell the Forest:",
+                    "entries": [
+                      "(9th-level) You can use this mantra on Gargantuan creatures."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Hawk Slash",
+                "entries": [
+                  "When you would miss with an attack roll against a creature, you can roll {@dice 1d6} and add it to your attack roll.",
+                  {
+                    "name": "Greater Hawk Slash:",
+                    "entries": [
+                      "(5th-level) You can roll {@dice 1d8} and add it to your attack roll."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Hawk Slash:",
+                    "entries": [
+                      "(9th-level) You can roll {@dice 1d10} and add it to your attack roll."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Leaping Dragon",
+                "entries": [
+                  "When you hit a creature with a melee weapon attack, you can leap up to 10 ft in a direction of your choice. This movement doesn't provoke opportunity attacks from the creature you hit. You must have enough speed to leap this distance.",
+                  {
+                    "name": "Greater Leaping Dragon:",
+                    "entries": [
+                      "(5th-level) The distance you can leap increases from 10 ft to 15 ft."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Leaping Dragon:",
+                    "entries": [
+                      "(9th-level) The distance you can leap increases from 15 ft to 20 ft."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Move the Mountain",
+                "entries": [
+                  "Once per turn, when you hit a Large or smaller creature with a melee weapon attack, you can attempt to move the creature. The creature must make a Strength saving throw. On a failed save, you can move the target up to 5 ft in a direction of your choice. In addition, you may move up to 5 ft in a direction of your choice. Neither movement triggers an attack of opportunity.",
+                  {
+                    "name": "Greater Move the Mountain:",
+                    "entries": [
+                      "(5th-level) You can use this mantra on Huge creatures."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Move the Mountain:",
+                    "entries": [
+                      "(9th-level) You can use this mantra on Gargantuan creatures."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Tempest Spear",
+                "entries": [
+                  "During your turn, you can extend the reach of one unarmed attack you make before the end of your turn. The reach is increased by +5 ft.",
+                  {
+                    "name": "Greater Tempest Spear:",
+                    "entries": [
+                      "(5th-level) You can extend the reach of two unarmed attacks you make before the end of your turn."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Superior Tempest Spear:",
+                    "entries": [
+                      "(9th-level) You can extend the reach of three unarmed attacks you make before the end of your turn."
+                    ],
+                    "type": "entries"
+                  }
+                ],
+                "type": "entries"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monastic Tradition",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You are a monk, a master of martial combat and spiritual ki. You can channel the mystical energy that flows through your body—but how do you wield it?",
+          "Do you leap into the heart of battle, a blur of fists and fury? Do you bend the elements of nature to your will, striking at your enemies with fire, water, earth, and air? Or do you move silently through shadows, waiting for your enemies to make a lethal mistake?",
+          "Choose a {@i Monastic Tradition} to help harness your mystical ki as you master inner peace. You gain features from your Monastic Tradition at 1st, 3rd, 6th, and 10th-level.",
+          {
+            "name": "Monastic Mantras",
+            "entries": [
+              "You gain access to four unique mantras from your Monastic Tradition. Add these to your list of mantra options."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Monastic Tradition|Monk|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Monastic Tradition"
+      },
+      {
+        "name": "Unarmored Movement",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "Your speed increases by 10 feet while you are both (a) not wearing armor and (b) not wielding a shield. This bonus increases when you reach certain monk levels, as shown in the Class Features (Monk) table.",
+          "In addition, while you are not wearing armor and not wielding a shield, you can use the {@i Patient Turtle} and {@i Step of the Wind} abilities.",
+          {
+            "name": "Patient Turtle",
+            "entries": [
+              "You can spend one ki point to take the {@action Dodge} action as a bonus action."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Step of the Wind",
+            "entries": [
+              "You can spend one ki point to take the {@action Disengage} or {@action Dash} action as a bonus action. In addition, your jump distance is doubled until the end of your turn."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Deflect Missiles",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "When you are hit by a ranged weapon attack, you can spend your reaction to deflect the missile. When you do so, the damage you take from the attack is reduced by 1d10 + your Dexterity modifier + your monk level.",
+          {
+            "entries": [
+              {
+                "name": "Catching Butterflies:",
+                "entries": [
+                  "If you reduce the damage to 0 when deflecting a missile, you can catch it. The missile must be small enough for you to hold in one hand and you must have at least one hand free."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Spitting Wasp:",
+                "entries": [
+                  "When you catch a missile in this way, you can spend 1 ki point to (as part of the same reaction) make a ranged attack with the weapon or piece of ammunition you just caught.",
+                  "You make this attack with proficiency, regardless of your weapon proficiencies. For the attack, the missile counts as a monk weapon with a normal range of 20 feet and a long range of 60 feet."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Monastic Tradition Feature",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Monastic Tradition."
+        ],
+        "classFeature": "Monastic Tradition Feature|Monk|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Monastic Tradition Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Slow Fall",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "When you fall, you can spend your reaction to reduce any falling damage you take by an amount equal to five times your monk level."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "You can attack twice, instead of once, whenever you take the Attack action on your turn."
+        ]
+      },
+      {
+        "name": "Meditation",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "When you finish a short rest, you can meditate to regain {@dice 1d6} expended ki points. You can use this feature once, and you regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Greater Mantras",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "Your mantras are now more effective."
+        ]
+      },
+      {
+        "name": "Ki-Empowered Strikes",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "Your unarmed strikes count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage."
+        ]
+      },
+      {
+        "name": "Monastic Tradition Feature",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature from your Monastic Tradition."
+        ],
+        "classFeature": "Monastic Tradition Feature|Monk|GCC|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Monastic Tradition Feature"
+      },
+      {
+        "name": "Evasion",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail."
+        ]
+      },
+      {
+        "name": "Inner Peace",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "You can spend an action to end one effect on yourself that is causing you to be {@condition charmed} or {@condition frightened}."
+        ]
+      },
+      {
+        "name": "Greater Ability Score Improvement",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "At 8th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Sky Walk",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "While you are (a) not wearing armor and (b) not wielding a shield, you can move along vertical surfaces and across liquids on your turn without falling during the move."
+        ]
+      },
+      {
+        "name": "Superior Mantras",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "Your mantras have reached their full potential."
+        ]
+      },
+      {
+        "name": "Lightning Flurry",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "During your turn, you can flare your ki to activate a burst of focused power. For the next minute, you can use your Flurry of Blows feature without needing to spend a ki point. Your lightning flurry ends early if you are knocked unconscious or you choose to end it as a free action.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Greater Inner Peace",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "Starting at 10th-level, you are immune to disease and poison."
+        ]
+      },
+      {
+        "name": "Monastic Tradition Feature",
+        "source": "GCC",
+        "className": "Monk",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature from your Monastic Tradition."
+        ],
+        "classFeature": "Monastic Tradition Feature|Monk|GCC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Monastic Tradition Feature"
+      }
+    ],
+    "subclassTitle": "Monastic Tradition"
+  },
+  "classes": [
+    "Way of the Elementalist|GCC",
+    "Way of the Open Hand|GCC",
+    "Way of the Shadow|AACC"
+  ]
+}

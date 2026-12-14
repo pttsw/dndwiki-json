@@ -1,0 +1,503 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Predator Lightning|FftForbiddenTome",
+  "id": "Predator Lightning|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Predator Lightning"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Predator Lightning",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes {@damage 8d10} Lightning damage. On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Hunt",
+        "entries": [
+          "After the damage is resolved, if the target failed its saving throw, the lightning leaps to another creature of your choice within 30 feet of it. The new target makes a Dexterity saving throw, taking {@damage 6d8} Lightning damage on a failed save or half as much on a successful one. The lightning can continue leaping this way as long as each new target fails its saving throw. Each successive leap deals {@damage 2d8} less damage than the previous leap, to a minimum of {@damage 2d8}. A creature can be targeted only once by a single casting of this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Blood in the Storm",
+        "entries": [
+          "If any target is reduced to 0 Hit Points by this spell, the lightning becomes empowered. The next leap deals the same damage as the attack that killed that creature instead of decreasing. If that leap also reduces its target to 0 Hit Points, the effect repeats."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Refuse to Die",
+        "entries": [
+          "If the lightning reaches {@damage 2d8} and the target fails its saving throw, it doesn't dissipate. Instead, it remains crackling around that creature until the end of your next turn. The next time that creature takes damage before then, the lightning detonates and deals an additional {@damage 4d8} Lightning damage to it."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each spell slot level above 4, the initial damage increases by {@damage 2d10}, the first Hunt leap increases by {@damage 1d8}, and Refuse to Die increases by {@damage 1d8}."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "5954bae8278924cb",
+        "name": "Predator Lightning",
+        "type": "utility",
+        "descriptionEntries": [
+          "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes {@damage 8d10} Lightning damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=f41a7b76994bff86]]{Dexterity Save} · [[/item activity=a53a3fbbe33a1640]]{Lightning {@dice 8d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes [[/r 8d10]] Lightning damage.",
+          "[[/item activity=f41a7b76994bff86]]{Dexterity Save} · [[/item activity=a53a3fbbe33a1640]]{Lightning {@dice 8d10}}"
+        ]
+      },
+      {
+        "foundryId": "f41a7b76994bff86",
+        "name": "Predator Lightning — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes {@damage 8d10} Lightning damage. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d10"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes [[/r 8d10]] Lightning damage."
+        ]
+      },
+      {
+        "foundryId": "a53a3fbbe33a1640",
+        "name": "Predator Lightning — Lightning 8d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 8d10} Lightning damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d10"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 8d10]] Lightning damage."
+        ]
+      },
+      {
+        "foundryId": "8b8ba9c8f318f04c",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Predator Lightning — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Hunt",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After the damage is resolved, if the target failed its saving throw, the lightning leaps to another creature of your choice within 30 feet of it. The new target makes a Dexterity saving throw, taking {@damage 6d8} Lightning damage on a failed save or half as much on a successful one. The lightning can continue leaping this way as long as each new target fails its saving throw. Each successive leap deals {@damage 2d8} less damage than the previous leap, to a minimum of {@damage 2d8}. A creature can be targeted only once by a single casting of this spell.",
+                    "[[/item activity=40c62ccef6a868f9]]{Dexterity Save} · [[/item activity=806f16c1cd135521]]{Lightning {@dice 6d8}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Refuse to Die",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the lightning reaches {@damage 2d8} and the target fails its saving throw, it doesn't dissipate. Instead, it remains crackling around that creature until the end of your next turn. The next time that creature takes damage before then, the lightning detonates and deals an additional {@damage 4d8} Lightning damage to it.",
+                    "[[/item activity=5bc7712a583d9b1c]]{Lightning {@dice 4d8}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Predator Lightning. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "40c62ccef6a868f9",
+        "name": "Hunt — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "After the damage is resolved, if the target failed its saving throw, the lightning leaps to another creature of your choice within 30 feet of it. The new target makes a Dexterity saving throw, taking {@damage 6d8} Lightning damage on a failed save or half as much on a successful one. The lightning can continue leaping this way as long as each new target fails its saving throw. Each successive leap deals {@damage 2d8} less damage than the previous leap, to a minimum of {@damage 2d8}. A creature can be targeted only once by a single casting of this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "After the damage is resolved, if the target failed its saving throw, the lightning leaps to another creature of your choice within 30 feet of it. The new target makes a Dexterity saving throw, taking [[/r 6d8]] Lightning damage on a failed save or half as much on a successful one. The lightning can continue leaping this way as long as each new target fails its saving throw."
+        ]
+      },
+      {
+        "foundryId": "806f16c1cd135521",
+        "name": "Hunt — Lightning 6d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "The new target makes a Dexterity saving throw, taking {@damage 6d8} Lightning damage on a failed save or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The new target makes a Dexterity saving throw, taking [[/r 6d8]] Lightning damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "5bc7712a583d9b1c",
+        "name": "Refuse to Die — Lightning 4d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "The next time that creature takes damage before then, the lightning detonates and deals an additional {@damage 4d8} Lightning damage to it."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The next time that creature takes damage before then, the lightning detonates and deals an additional [[/r 4d8]] Lightning damage to it."
+        ]
+      },
+      {
+        "foundryId": "a18a5db1cf7db927",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each spell slot level above 4, the initial damage increases by {@damage 2d10}, the first Hunt leap increases by {@damage 1d8}, and Refuse to Die increases by {@damage 1d8}."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each spell slot level above 4, the initial damage increases by [[/r 2d10]], the first Hunt leap increases by [[/r 1d8]], and Refuse to Die increases by [[/r 1d8]]."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes [[/r 8d10]] Lightning damage."
+      }
+    },
+    "html": "You create a living bolt of lightning that tears through one creature, then immediately hunts for another. Choose one creature you can see within range. It must make a Dexterity saving throw. On a failed save, it takes {@damage 8d10} Lightning damage. On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Hunt</div><div class=\"parser-entries-content\">After the damage is resolved, if the target failed its saving throw, the lightning leaps to another creature of your choice within 30 feet of it. The new target makes a Dexterity saving throw, taking {@damage 6d8} Lightning damage on a failed save or half as much on a successful one. The lightning can continue leaping this way as long as each new target fails its saving throw. Each successive leap deals {@damage 2d8} less damage than the previous leap, to a minimum of {@damage 2d8}. A creature can be targeted only once by a single casting of this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Blood in the Storm</div><div class=\"parser-entries-content\">If any target is reduced to 0 Hit Points by this spell, the lightning becomes empowered. The next leap deals the same damage as the attack that killed that creature instead of decreasing. If that leap also reduces its target to 0 Hit Points, the effect repeats.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Refuse to Die</div><div class=\"parser-entries-content\">If the lightning reaches {@damage 2d8} and the target fails its saving throw, it doesn't dissipate. Instead, it remains crackling around that creature until the end of your next turn. The next time that creature takes damage before then, the lightning detonates and deals an additional {@damage 4d8} Lightning damage to it.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

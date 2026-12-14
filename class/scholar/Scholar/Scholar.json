@@ -1,0 +1,1087 @@
+{
+  "dataType": "class",
+  "uid": "class_Scholar|Scholar",
+  "id": "Scholar|Scholar",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "hd": {
+    "faces": 8,
+    "number": 1
+  },
+  "proficiency": [
+    "int"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "学者",
+    "en": "Scholar"
+  },
+  "mainSource": {
+    "source": "Scholar",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "Scholar",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "学者",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "history",
+              "insight",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "performance",
+              "persuasion",
+              "religion",
+              "survival"
+            ],
+            "count": 4
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "{@item 手弩|phb|手弩}",
+        "{@item 重弩|phb|重弩}",
+        "{@item 短剑|phb|短剑}"
+      ],
+      "tools": [
+        "任意两个"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) 一把短剑、(b) 一件任意简易武器，或 (c) 一件任意军用武器（若熟练）",
+        "(a) 一件皮甲或 (b) 一件鳞甲（若熟练）",
+        "(a) 一把轻弩和 20 支弩矢，或 (b) 一件任意简易武器",
+        "(a) 一个学者套组或 (b) 一个探索套组",
+        "一个医疗箱（仅限医师追求）"
+      ],
+      "goldAlternative": "{@dice 5d4×10|5d4 × 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [],
+          "b": [],
+          "c": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "_": []
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "proficienciesGained": {
+        "skills": [
+          {
+            "choose": {
+              "from": [
+                "animal handling",
+                "history",
+                "insight",
+                "investigation",
+                "medicine",
+                "nature",
+                "perception",
+                "performance",
+                "persuasion",
+                "religion",
+                "survival"
+              ],
+              "count": 1
+            }
+          }
+        ],
+        "weapons": [
+          "简易"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "{@filter 实践课|optionalfeatures|source=null|feature type=PR}"
+        ],
+        "rows": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Keen Intellect",
+        "name": "敏锐才智",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 1,
+        "entries": [
+          "在第 1 级，你获得在战斗内外运用敏捷思维为自己谋利的能力。你学会由称为才智骰的特殊骰子驱动的奇策。奇策让你得以将心智投入解决问题，并创造与利用他人无法看见的机会。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Gambits",
+                "type": "entries",
+                "name": "奇策",
+                "entries": [
+                  "你知晓下文\"奇策\"条目下列出的所有奇策，并可在稍后的等级再学会一种你的追求独有的奇策。许多奇策会以某种方式强化一次攻击。每次攻击你只能使用一个奇策。"
+                ]
+              },
+              {
+                "ENG_name": "Intellect Dice",
+                "type": "entries",
+                "name": "才智骰",
+                "entries": [
+                  "你拥有数量等同于你的智力调整值的才智骰（最少为 1 枚），这些骰子为 d8。使用奇策时会消耗一枚才智骰，完成长休后你恢复所有已消耗的才智骰。"
+                ]
+              },
+              {
+                "ENG_name": "Saving Throws",
+                "type": "entries",
+                "name": "豁免检定",
+                "entries": [
+                  "某些奇策要求你的目标进行一次豁免以抵抗其效应。豁免 DC 计算如下：",
+                  {
+                    "ENG_name": "Gambit",
+                    "type": "abilityDc",
+                    "name": "奇策",
+                    "attributes": [
+                      "int"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ENG_name": "Gambits",
+            "type": "entries",
+            "name": "奇策",
+            "entries": [
+              "以下奇策按字母顺序排列。",
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "ENG_name": "Agitating Attack",
+                    "type": "entries",
+                    "name": "乱神攻击",
+                    "entries": [
+                      "当你以一次武器攻击命中一个生物时，你可以消耗一枚才智骰，尝试迫使该生物分神。你将才智骰加到伤害掷骰上，且目标必须进行一次感知豁免。豁免失败者，在你的下一回合结束前，其进行的下一次智力、感知或魅力豁免具有劣势。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Defensive Posture",
+                    "type": "entries",
+                    "name": "防御姿态",
+                    "entries": [
+                      "你可以消耗一枚才智骰，在你的回合以一个附赠动作采取回避动作。若一个生物在你的下一回合开始前以一次攻击未命中你，且该生物在你的攻击范围内，你可以用你的反应对其进行一次武器攻击，并将才智骰加到攻击检定上。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Foiling Strike",
+                    "type": "entries",
+                    "name": "挫敌打击",
+                    "entries": [
+                      "当一个你能看见的生物被迫进行一次力量、敏捷或体质豁免时，你可以消耗一枚才智骰，若该生物在你的攻击范围内，用你的反应对其进行一次武器攻击。若该攻击命中，你将才智骰加到该攻击的伤害掷骰上，且目标在该豁免上具有劣势。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Sage Advice",
+                    "type": "entries",
+                    "name": "智者建议",
+                    "entries": [
+                      "当你或另一个生物准备进行一项需要属性检定的动作时，你可以消耗一枚才智骰，并用一个动作分析局势，基于你的观察与推论给出建议。在接下来的 1 分钟内，任何能听见并理解你、且尝试该动作的生物（包括你自己），进行该尝试时加上才智骰的掷骰结果。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Unsticky the Situation",
+                    "type": "entries",
+                    "name": "摆脱困局",
+                    "entries": [
+                      "当你一次豁免失败时，你可以消耗一枚才智骰并将其加到掷骰结果上，从而有可能将其转为成功。"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "ScholaryPursuit",
+        "name": "学术追求",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 1,
+        "entries": [
+          "在第 1 级，你选择专注钻研的学术追求。从探险家、发明家、哲学家、医师、位面贤者或战术家中选择其一，其详述见职业描述末尾。你所选的追求会在第 1 级赋予你特性，并在第 3、6、13 和 18 级再次赋予。"
+        ],
+        "classFeature": "学术追求|学者|Scholar|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Practica",
+        "name": "实践课",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 2,
+        "entries": [
+          "你的研究让你接触了无数科目的学问与理论，但要将这些知识应用于现实世界，还需要更高一层的投入。",
+          "从第 2 级开始，你精通三项自选的{@filter 实践课|optionalfeatures|source=null|feature type=PR}。你的实践课选项详述于职业描述末尾。当你达到特定的学者等级时，你会精通新的自选实践课，如\"学者表\"中\"实践课\"一栏所示。",
+          "此外，当你在此职业中获得等级时，你可以选择一项已知的实践课，并将其替换为另一项你满足先决条件的实践课。你无法替换让你学会一种语言的实践课。"
+        ]
+      },
+      {
+        "ENG_name": "Pursuit Feature",
+        "name": "追求特性",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 3,
+        "entries": [
+          "在第 3 级，你从你的学术追求中获得另一个特性"
+        ],
+        "classFeature": "追求特性|学者|Scholar|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 4,
+        "entries": [
+          "在第 4 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Boundless Intellect",
+        "name": "无穷才智",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 5,
+        "entries": [
+          "从你达到第 5 级开始，你在完成短休或长休后恢复所有已消耗的才智骰。"
+        ]
+      },
+      {
+        "ENG_name": "Pursuit Feature",
+        "name": "追求特性",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 6,
+        "entries": [
+          "在第 6 级，你从你的学术追求中获得另一个特性"
+        ],
+        "classFeature": "追求特性|学者|Scholar|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Field Research",
+        "name": "实地研究",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 7,
+        "entries": [
+          "从第 7 级开始，若你在战斗外花费至少 1 分钟观察或接触另一个生物，你便可以获知其能力相关的信息。选择一个你曾见过的同类型参照生物，由 DM 告知你：就你自选的以下两项特征而言，你所研究的生物与该参照生物相比是相当、较强还是较弱：",
+          {
+            "type": "list",
+            "items": [
+              "力量值",
+              "敏捷值",
+              "体质值",
+              "智力值",
+              "护甲等级",
+              "最大生命值",
+              "总职业等级（如果有）"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 8,
+        "entries": [
+          "在第 8 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Moment of Genius",
+        "name": "天才时刻",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 9,
+        "entries": [
+          "从第 9 级开始，当你使用奇策时，你可以选择直接取才智骰的最大值，而无需掷骰。才智骰仍照常消耗。",
+          "一旦你使用了此特性，在完成长休之前你无法再次使用。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 10,
+        "entries": [
+          "在第 10 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Improved Keen intellect (d10)",
+        "name": "强化的敏锐才智（d10）",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 11,
+        "entries": [
+          "在第 11 级，你的才智骰从 d8 变为 d10。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 12,
+        "entries": [
+          "在第 12 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Pursuit Feature",
+        "name": "追求特性",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 13,
+        "entries": [
+          "在第 13 级，你从你的学术追求中获得另一个特性"
+        ],
+        "classFeature": "追求特性|学者|Scholar|13",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Clear Mind",
+        "name": "清明心智",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 14,
+        "entries": [
+          "从第 14 级开始，你可以用你的动作结束你自身一个正使你陷入魅惑或恐慌的效应。"
+        ]
+      },
+      {
+        "ENG_name": "Analytical Mind",
+        "name": "分析心智",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 15,
+        "entries": [
+          "在第 15 级，进行感知属性检定与感知豁免时，你可以改用你的智力调整值而非感知调整值。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 16,
+        "entries": [
+          "在第 16 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Improved Keen Intellect (d12)",
+        "name": "强化的敏锐才智（d12）",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 17,
+        "entries": [
+          "在第 17 级，你的才智骰从 d10 变为 d12。"
+        ]
+      },
+      {
+        "ENG_name": "Pursuit Feature",
+        "name": "追求特性",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 18,
+        "entries": [
+          "在第 18 级，你从你的学术追求中获得另一个特性"
+        ],
+        "classFeature": "追求特性|学者|Scholar|18",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 19,
+        "entries": [
+          "在第 19 级，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性时你无法将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "True Genius",
+        "name": "真正的天才",
+        "source": "Scholar",
+        "className": "学者",
+        "classSource": "Scholar",
+        "level": 20,
+        "entries": [
+          "在第 20 级，你对心智锤炼的投入已将你磨砺成一位真正的天才。你全部阅历的积淀赋予你无与伦比的敏锐。你的智力值提升 4 点，且你的智力上限提升至 24。"
+        ]
+      }
+    ],
+    "subclassTitle": "学术追求",
+    "ENG_name": "Scholar"
+  },
+  "en": {
+    "name": "Scholar",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "history",
+              "insight",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "performance",
+              "persuasion",
+              "religion",
+              "survival"
+            ],
+            "count": 4
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@item hand crossbow|phb|hand crossbows}",
+        "{@item heavy crossbow|phb|heavy crossbows}",
+        "{@item shortsword|phb|shortswords}"
+      ],
+      "tools": [
+        "any two"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a shortsword, (b) any simple weapon, or (c) any martial weapon (if proficient)",
+        "(a) leather armor or (b) scale armor (if proficient)",
+        "(a) a light crossbow and 20 bolts or (b) any simple weapon",
+        "(a) a scholar's pack or (b) an explorer's pack",
+        "a medical kit (Physician pursuit only)"
+      ],
+      "goldAlternative": "{@dice 5d4×10|5d4 × 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [],
+          "b": [],
+          "c": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "_": []
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "proficienciesGained": {
+        "skills": [
+          {
+            "choose": {
+              "from": [
+                "animal handling",
+                "history",
+                "insight",
+                "investigation",
+                "medicine",
+                "nature",
+                "perception",
+                "performance",
+                "persuasion",
+                "religion",
+                "survival"
+              ],
+              "count": 1
+            }
+          }
+        ],
+        "weapons": [
+          "simple"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "{@filter Practica|optionalfeatures|source=null|feature type=PR}"
+        ],
+        "rows": [
+          [
+            0
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Keen Intellect",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 1,
+        "entries": [
+          "At first level, you gain the ability to use your quick wits to your advantage both in and out of combat. You learn gambits that are fueled by special dice called intellect dice. Gambits allow you to bring your mind to bear in order to solve problems, and to create and exploit opportunities that others cannot see.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Gambits",
+                "entries": [
+                  "You know all the gambits listed under \"Gambits\" below, and may learn another at a later level, unique to your Pursuit. Many gambits enhance an attack in some way. You can use only one gambit per attack."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Intellect Dice",
+                "entries": [
+                  "You have a number of intellect dice equal to your Intelligence modifier (a minimum of one), which are d8s. An intellect die is expended when you use a gambit, and you regain all expended intellect dice when you finish a long rest."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Saving Throws",
+                "entries": [
+                  "Some gambits require your target to make a saving throw to resist its effects. The saving throw DC is calculated as follows: ",
+                  {
+                    "type": "abilityDc",
+                    "name": "Gambit",
+                    "attributes": [
+                      "int"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Gambits",
+            "entries": [
+              "The gambits are presented in alphabetical order.",
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "type": "entries",
+                    "name": "Agitating Attack",
+                    "entries": [
+                      "When you hit a creature with a weapon attack, you can expend one intellect die to attempt to force the creature to lose focus. You add the intellect die to the damage roll and the target must make a Wisdom saving throw. On a failed save, the target has disadvantage on the next Intelligence, Wisdom, or Charisma saving throw it makes before the end of your next turn."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Defensive Posture",
+                    "entries": [
+                      "You can expend one intellect die and take the Dodge action as a bonus action on your turn. If a creature misses you with an attack before the start of your next turn, you can use your reaction to make a weapon attack against the creature if it is within range, adding the intellect die to the attack roll."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Foiling Strike",
+                    "entries": [
+                      "When a creature you can see is forced to make a Strength, Dexterity, or Constitution saving throw, you can expend an intellect die and use your reaction to make a weapon attack against the creature if it is within range. If the attack hits, you add the intellect die to the damage roll of the attack, and the target has disadvantage on the saving throw."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Sage Advice",
+                    "entries": [
+                      "When you or another creature is preparing to take an action that requires an ability check, you can expend an intellect die and use an action to analyze the situation and give advice based on your observations and deductions. Add the number rolled on the intellect die to any creature who can hear and understand you who attempts that action within the next minute, including yourself. "
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Unsticky the Situation",
+                    "entries": [
+                      "When you fail a saving throw, you can expend an intellect die and add it to the roll, potentially turning it into a success."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ScholaryPursuit",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 1,
+        "entries": [
+          "At 1st level, you choose the scholarly pursuit on which you have focused your learning. Choose Explorer, Inventor, Philosopher, Physician, Planar Sage, or Tactician, detailed at the end of the class description. The pursuit you choose grants you features at 1st level, and again at 3rd, 6th, 13th, and 18th level."
+        ],
+        "classFeature": "ScholaryPursuit|Scholar|Scholar|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "ScholaryPursuit"
+      },
+      {
+        "name": "Practica",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 2,
+        "entries": [
+          "Your studies have exposed you to research and theory on any number of subjects, but applying that knowledge to the real world requires an extra level of dedication.",
+          "Beginning at 2nd level, you master three {@filter practica|optionalfeatures|source=null|feature type=PR} of your choice. Your practica options are detailed at the end of the class description. When you gain certain scholar levels, you master new practica of your choice, as shown in the Practica column of the Scholar table.",
+          "Additionally, when you gain a level in this class, you can choose one of the practica you know and replace it with another for which you meet the requirements. You cannot replace practica that allow you to learn a language. "
+        ]
+      },
+      {
+        "name": "Pursuit Feature",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain another feature from your Scholarly Pursuit"
+        ],
+        "classFeature": "Pursuit Feature|Scholar|Scholar|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Pursuit Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 4,
+        "entries": [
+          "At the 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Boundless Intellect",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 5,
+        "entries": [
+          "Beginning when you reach 5th level, you regain all of your expended intellect dice when you finish a short or long rest."
+        ]
+      },
+      {
+        "name": "Pursuit Feature",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain another feature from your Scholarly Pursuit"
+        ],
+        "classFeature": "Pursuit Feature|Scholar|Scholar|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Pursuit Feature"
+      },
+      {
+        "name": "Field Research",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 7,
+        "entries": [
+          "Starting at 7th level, if you spend at least 1 minute observing or interacting with another creature outside of combat, you can learn information about its capabilities. Choose a reference creature of the same type that you have seen, and the DM tells you if the creature you are researching is equal, superior, or inferior to the reference creature in regard to two of the following characteristics of your choice: ",
+          {
+            "type": "list",
+            "items": [
+              "Strength score",
+              "Dexterity score",
+              "Constitution score",
+              "Intelligence score",
+              "Armor Class",
+              "Maximum hit points",
+              "Total class levels (if any)"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 8,
+        "entries": [
+          "At the 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Moment of Genius",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 9,
+        "entries": [
+          "Beginning at 9th level, when you use a gambit you can choose to take the highest value on your intellect die instead of rolling. The intellect die is still expended as normal.",
+          "Once you use this feature, you cannot do so again until you finish a long rest. "
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 10,
+        "entries": [
+          "At the 10th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Improved Keen intellect (d10)",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 11,
+        "entries": [
+          "At 11th level, your Intellect Dice are now d10s instead of d8s."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 12,
+        "entries": [
+          "At the 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Pursuit Feature",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 13,
+        "entries": [
+          "At 13th level, you gain another feature from your Scholarly Pursuit"
+        ],
+        "classFeature": "Pursuit Feature|Scholar|Scholar|13",
+        "gainSubclassFeature": true,
+        "ENG_name": "Pursuit Feature"
+      },
+      {
+        "name": "Clear Mind",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 14,
+        "entries": [
+          "Beginning at 14th level, you can use your action to end one effect on yourself that is causing you to be charmed or frightened."
+        ]
+      },
+      {
+        "name": "Analytical Mind",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 15,
+        "entries": [
+          "At 15th level, you can apply your Intelligence modifier instead of your Wisdom modifier to Wisdom ability checks and Wisdom saving throws."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 16,
+        "entries": [
+          "At the 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Improved Keen Intellect (d12)",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 17,
+        "entries": [
+          "At 17th level, your Intellect Dice are now d12s instead of d10s."
+        ]
+      },
+      {
+        "name": "Pursuit Feature",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain another feature from your Scholarly Pursuit"
+        ],
+        "classFeature": "Pursuit Feature|Scholar|Scholar|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Pursuit Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 19,
+        "entries": [
+          "At the 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "True Genius",
+        "source": "Scholar",
+        "className": "Scholar",
+        "classSource": "Scholar",
+        "level": 20,
+        "entries": [
+          "At 20th level, your dedication to developing your mind has honed you into a true genius. The sum total of your experiences lends you an incisiveness that is unmatched. Your Intelligence score increases by 4 and your maximum Intelligence increases to 24."
+        ]
+      }
+    ],
+    "subclassTitle": "Scholarly Pursuits"
+  },
+  "classes": [
+    "Explorer|Scholar",
+    "Inventor|Scholar",
+    "Philosopher|Scholar",
+    "Physician|Scholar",
+    "Planar Sage|Scholar",
+    "Tactician|Scholar"
+  ]
+}

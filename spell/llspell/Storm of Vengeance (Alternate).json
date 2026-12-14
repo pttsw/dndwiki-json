@@ -1,0 +1,776 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Storm of Vengeance (Alternate)|llspell",
+  "id": "Storm of Vengeance (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "C",
+  "displayName": {
+    "zh": "复仇风暴（变体）",
+    "en": "Storm of Vengeance (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 279
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Storm of Vengeance (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 279
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "sight"
+      },
+      "type": "special"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You conjure a terrifying mass of storm clouds centered on a point you can see, spreading outward to a radius of 360 feet. You are completely immune to the effects of this dark storm. Violent winds, thunder, and lighting fill the storm, forcing all creatures within and below the storm to make a Constitution saving throw. On a failed save, they take {@damage 2d6} thunder damage and are {@condition Deafened} while they remain in the area.",
+      "Each subsequent round the storm lasts, you can use your action to add (or end) one of the weather effects below, which lasts for the duration. They affect all creatures and objects in and below the storm, and each can only be added once:",
+      {
+        "type": "entries",
+        "name": "Acid Rain",
+        "entries": [
+          "Acidic rain falls from the clouds, dealing {@damage 1d6} acid damage to all creatures at the end of each of your turns."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Freezing Rain",
+        "entries": [
+          "Frigid rain falls from the clouds. The area becomes {@quickref difficult terrain||3} and heavily obscured. Targets in the area take {@damage 1d6} cold damage at the end of each of your turns."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Hail Stones",
+        "entries": [
+          "You infuse the storm with bitter cold. At the end of each of your turns, creatures and objects in the area take {@damage 2d6} bludgeoning damage and crops are destroyed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "High Winds",
+        "entries": [
+          "Strong winds up to 50 miles per hour rage, instantly dispersing all fog, mist, or similar effects, mundane or magical. Ranged attacks in the area become impossible."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Lightning Strikes",
+        "entries": [
+          "You charge the storm with lightning. As a bonus action on each turn, you can call six bolts of lighting from the cloud, each striking targets of your choice within the area. They must make a Dexterity saving throw, taking {@damage 10d6} lighting damage on a failure, and half on a success."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "bludgeoning",
+      "cold",
+      "lightning",
+      "thunder"
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity"
+    ],
+    "conditionInflict": [
+      "deafened"
+    ],
+    "miscTags": [
+      "DFT",
+      "OBJ",
+      "OBS",
+      "SGT"
+    ],
+    "areaTags": [
+      "R"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Damage",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnEnd'"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "target.prompt": false
+      },
+      {
+        "name": "Acid Rain",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVAR9"
+          }
+        ]
+      },
+      {
+        "name": "Freezing Rain",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVFR9"
+          }
+        ]
+      },
+      {
+        "name": "Hail Stones",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVHS9"
+          }
+        ]
+      },
+      {
+        "name": "High Winds",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVHW9"
+          }
+        ]
+      },
+      {
+        "name": "Lightning Strikes",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVLS9",
+            "riders.activity": [
+              "LLCSActivitySVS9"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Strike",
+        "type": "save",
+        "foundryId": "LLCSActivitySVS9",
+        "activation": {
+          "override": true,
+          "type": "bonus"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 6,
+            "type": "any"
+          }
+        },
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 10,
+            "denomination": 6,
+            "types": [
+              "lightning"
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Acid Rain",
+        "foundryId": "LLCSEnchantSVAR9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Acidic {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"1\", \"denomination\": \"6\", \"types\": [\"acid\"]}"
+          }
+        ]
+      },
+      {
+        "name": "Freezing Rain",
+        "foundryId": "LLCSEnchantSVFR9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Freezing {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"1\", \"denomination\": \"6\", \"types\": [\"cold\"]}"
+          }
+        ]
+      },
+      {
+        "name": "Hail Stones",
+        "foundryId": "LLCSEnchantSVHS9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Hailing {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"2\", \"denomination\": \"6\", \"types\": [\"bludgeoning\"]}"
+          }
+        ]
+      },
+      {
+        "name": "High Winds",
+        "foundryId": "LLCSEnchantSVHW9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Windy {}"
+          }
+        ]
+      },
+      {
+        "name": "Lightning Strikes",
+        "foundryId": "LLCSEnchantSVLS9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Lightning {}"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "size": 360,
+        "units": "ft",
+        "type": "radius"
+      }
+    },
+    "foundryImg": "icons/magic/lightning/bolt-strike-clouds-blue.webp",
+    "html": "You conjure a terrifying mass of storm clouds centered on a point you can see, spreading outward to a radius of 360 feet. You are completely immune to the effects of this dark storm. Violent winds, thunder, and lighting fill the storm, forcing all creatures within and below the storm to make a Constitution saving throw. On a failed save, they take {@damage 2d6} thunder damage and are {@condition Deafened|PHB} while they remain in the area.\nEach subsequent round the storm lasts, you can use your action to add (or end) one of the weather effects below, which lasts for the duration. They affect all creatures and objects in and below the storm, and each can only be added once:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Acid Rain</div><div class=\"parser-entries-content\">Acidic rain falls from the clouds, dealing {@damage 1d6} acid damage to all creatures at the end of each of your turns.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Freezing Rain</div><div class=\"parser-entries-content\">Frigid rain falls from the clouds. The area becomes {@quickref difficult terrain|PHB|3} and heavily obscured. Targets in the area take {@damage 1d6} cold damage at the end of each of your turns.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Hail Stones</div><div class=\"parser-entries-content\">You infuse the storm with bitter cold. At the end of each of your turns, creatures and objects in the area take {@damage 2d6} bludgeoning damage and crops are destroyed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">High Winds</div><div class=\"parser-entries-content\">Strong winds up to 50 miles per hour rage, instantly dispersing all fog, mist, or similar effects, mundane or magical. Ranged attacks in the area become impossible.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Lightning Strikes</div><div class=\"parser-entries-content\">You charge the storm with lightning. As a bonus action on each turn, you can call six bolts of lighting from the cloud, each striking targets of your choice within the area. They must make a Dexterity saving throw, taking {@damage 10d6} lighting damage on a failure, and half on a success.</div></div>"
+  },
+  "zh": {
+    "name": "复仇风暴（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 279
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "sight"
+      },
+      "type": "special"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你以可见的一点为中心咒唤一团骇人的风暴云，向外扩展至半径 360 尺。你对这场黑暗风暴的效应完全免疫。狂风、雷鸣与闪电充斥风暴，迫使风暴之中及其下方的所有生物进行一次体质豁免检定：失败者受到{@damage 2d6} 点雷鸣伤害，且只要处于该区域内就保持{@condition 耳聋}。",
+      "风暴持续的每个后续回合，你可以用动作添加（或结束）以下一种天气效应，其持续至法术结束。这些效应影响风暴之中及其下方的所有生物和物件，且每种效应只能添加一次：",
+      {
+        "ENG_name": "Acid Rain",
+        "type": "entries",
+        "name": "酸雨",
+        "entries": [
+          "酸雨自云中降下，在你的每个回合结束时，对所有生物造成{@damage 1d6} 点强酸伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Freezing Rain",
+        "type": "entries",
+        "name": "冰雨",
+        "entries": [
+          "冰冷的雨水自云中降下。该区域变为{@quickref 困难地形||3}且处于重度遮蔽。区域内的目标在你的每个回合结束时受到{@damage 1d6} 点寒冷伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Hail Stones",
+        "type": "entries",
+        "name": "冰雹",
+        "entries": [
+          "你为风暴注入刺骨的严寒。在你的每个回合结束时，区域内的生物和物件受到{@damage 2d6} 点钝击伤害，农作物尽毁。"
+        ]
+      },
+      {
+        "ENG_name": "High Winds",
+        "type": "entries",
+        "name": "强风",
+        "entries": [
+          "时速可达 50 里的强风肆虐，瞬间驱散所有雾气、薄雾或类似效应，无论其为凡俗还是魔法。该区域内的远程攻击无法进行。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Strikes",
+        "type": "entries",
+        "name": "闪电轰击",
+        "entries": [
+          "你为风暴注入闪电。每回合，你可以用一个附赠动作从云中唤下六道闪电，各自打击区域内你选择的目标。它们必须进行一次敏捷豁免检定：失败者受到{@damage 10d6} 点闪电伤害，成功者伤害减半。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "bludgeoning",
+      "cold",
+      "lightning",
+      "thunder"
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity"
+    ],
+    "conditionInflict": [
+      "deafened"
+    ],
+    "miscTags": [
+      "DFT",
+      "OBJ",
+      "OBS",
+      "SGT"
+    ],
+    "areaTags": [
+      "R"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "thunder"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Damage",
+        "name": "伤害",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnEnd'"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "target.prompt": false
+      },
+      {
+        "ENG_name": "Acid Rain",
+        "name": "酸雨",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVAR9"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Freezing Rain",
+        "name": "冰雨",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVFR9"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Hail Stones",
+        "name": "冰雹",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVHS9"
+          }
+        ]
+      },
+      {
+        "ENG_name": "High Winds",
+        "name": "强风",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVHW9"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Lightning Strikes",
+        "name": "闪电轰击",
+        "type": "enchant",
+        "enchant.self": true,
+        "target.prompt": false,
+        "duration": {
+          "override": true,
+          "units": "spec"
+        },
+        "consumption.spellSlot": false,
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantSVLS9",
+            "riders.activity": [
+              "LLCSActivitySVS9"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Strike",
+        "name": "轰击",
+        "type": "save",
+        "foundryId": "LLCSActivitySVS9",
+        "activation": {
+          "override": true,
+          "type": "bonus"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 6,
+            "type": "any"
+          }
+        },
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 10,
+            "denomination": 6,
+            "types": [
+              "lightning"
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Acid Rain",
+        "name": "酸雨",
+        "foundryId": "LLCSEnchantSVAR9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Acidic {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"1\", \"denomination\": \"6\", \"types\": [\"acid\"]}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Freezing Rain",
+        "name": "冰雨",
+        "foundryId": "LLCSEnchantSVFR9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Freezing {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"1\", \"denomination\": \"6\", \"types\": [\"cold\"]}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Hail Stones",
+        "name": "冰雹",
+        "foundryId": "LLCSEnchantSVHS9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Hailing {}"
+          },
+          {
+            "key": "activities[damage].damage.parts",
+            "mode": "add",
+            "value": "{\"number\": \"2\", \"denomination\": \"6\", \"types\": [\"bludgeoning\"]}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "High Winds",
+        "name": "强风",
+        "foundryId": "LLCSEnchantSVHW9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Windy {}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Lightning Strikes",
+        "name": "闪电轰击",
+        "foundryId": "LLCSEnchantSVLS9",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Lightning {}"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "size": 360,
+        "units": "ft",
+        "type": "radius"
+      }
+    },
+    "foundryImg": "icons/magic/lightning/bolt-strike-clouds-blue.webp",
+    "ENG_name": "Storm of Vengeance (Alternate)",
+    "html": "你以可见的一点为中心咒唤一团骇人的风暴云，向外扩展至半径 360 尺。你对这场黑暗风暴的效应完全免疫。狂风、雷鸣与闪电充斥风暴，迫使风暴之中及其下方的所有生物进行一次体质豁免检定：失败者受到{@damage 2d6} 点雷鸣伤害，且只要处于该区域内就保持{@condition 耳聋|PHB}。\n风暴持续的每个后续回合，你可以用动作添加（或结束）以下一种天气效应，其持续至法术结束。这些效应影响风暴之中及其下方的所有生物和物件，且每种效应只能添加一次：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">酸雨</div><div class=\"parser-entries-eng-name\">Acid Rain</div><div class=\"parser-entries-content\">酸雨自云中降下，在你的每个回合结束时，对所有生物造成{@damage 1d6} 点强酸伤害。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">冰雨</div><div class=\"parser-entries-eng-name\">Freezing Rain</div><div class=\"parser-entries-content\">冰冷的雨水自云中降下。该区域变为{@quickref 困难地形|PHB|3}且处于重度遮蔽。区域内的目标在你的每个回合结束时受到{@damage 1d6} 点寒冷伤害。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">冰雹</div><div class=\"parser-entries-eng-name\">Hail Stones</div><div class=\"parser-entries-content\">你为风暴注入刺骨的严寒。在你的每个回合结束时，区域内的生物和物件受到{@damage 2d6} 点钝击伤害，农作物尽毁。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">强风</div><div class=\"parser-entries-eng-name\">High Winds</div><div class=\"parser-entries-content\">时速可达 50 里的强风肆虐，瞬间驱散所有雾气、薄雾或类似效应，无论其为凡俗还是魔法。该区域内的远程攻击无法进行。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">闪电轰击</div><div class=\"parser-entries-eng-name\">Lightning Strikes</div><div class=\"parser-entries-content\">你为风暴注入闪电。每回合，你可以用一个附赠动作从云中唤下六道闪电，各自打击区域内你选择的目标。它们必须进行一次敏捷豁免检定：失败者受到{@damage 10d6} 点闪电伤害，成功者伤害减半。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "bludgeoning",
+    "cold",
+    "lightning",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "deafened"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

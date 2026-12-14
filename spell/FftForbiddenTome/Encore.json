@@ -1,0 +1,1288 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Encore|FftForbiddenTome",
+  "id": "Encore|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Encore"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Encore",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Once is an action.}",
+      "{@i Twice is a performance.}",
+      "{@i And you will perform until I am satisfied.}",
+      "You place a magical compulsion upon a creature, forcing its actions to repeat like a performance that refuses to end. Choose one creature you can see within range. The target must make a Wisdom saving throw.",
+      {
+        "type": "entries",
+        "name": "Failed Save",
+        "entries": [
+          "For the duration, the creature is compelled to repeat the Action it took on its previous turn. At the start of each of its turns, the target must choose one of the following:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Repeat.} The target must take the same Action it took on its previous turn. If that Action involved attacks, spells, or abilities, it can choose new legal targets and make any choices normally permitted by that Action, unless you use Director's Cut. All resources are expended normally.",
+              "{@b Break the Performance.} The target can act freely during its turn, but immediately takes {@damage 5d8} Psychic damage that cannot be reduced by Resistance. Its Speed also becomes 0, and it cannot take Reactions until the start of its next turn."
+            ]
+          },
+          "If the target cannot repeat the previous Action, it must choose Break the Performance. An Action is considered the same when it is the same named Action or ability. Repeating the Magic action requires using the same spell or named magical ability, not merely casting any spell.",
+          "If the target took no Action on its previous turn, it can act normally on its next turn. The target remembers its most recently taken Action, even if that Action occurred before this spell was cast."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Successful Save",
+        "entries": [
+          "The creature is unaffected."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Director's Cut",
+        "entries": [
+          "When an affected creature chooses Repeat, you can use your Reaction to take control of its performance. You can move the creature up to half its Speed along a path you choose, using its available movement. This movement doesn't provoke Opportunity Attacks.",
+          "You then choose the legal targets, points of origin, and other targeting choices for its repeated Action instead of the creature. The repeated Action uses the creature's own attack rolls, Spell Save DC, equipment, abilities, and resources. All targets must be legal under the Action's normal rules."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Encore Performance",
+        "entries": [
+          "As a Bonus Action while the spell lasts, you can command one affected creature you can see within 90 feet to immediately perform an encore. The creature must expend its Reaction and choose one of the following:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Repeat Immediately.} It repeats the Action it took on its most recent turn, even though it is not currently its turn. It expends any required resources normally. You choose all legal targets and targeting choices for this repeated Action.",
+              "{@b Refuse the Encore.} It takes the spell's Break the Performance Psychic damage and cannot take Reactions until the start of its next turn."
+            ]
+          },
+          "If the creature has no Reaction available, this Bonus Action has no effect on it. If it cannot repeat its previous Action, it must choose Refuse the Encore. An Action repeated through Encore Performance doesn't replace or alter the Action the creature must repeat on its next turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Breaking the Spell",
+        "entries": [
+          "At the end of each of its turns, an affected creature repeats the Wisdom saving throw, ending the spell's effect on itself on a success. The spell also ends when your Concentration ends."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, you can affect additional creatures and the Psychic damage for breaking or refusing the performance increases.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Psychic Damage",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "1",
+                "5d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "2",
+                "6d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "3",
+                "7d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "6th",
+                "4",
+                "8d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "7th",
+                "5",
+                "10d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "8th",
+                "6",
+                "12d8 Psychic",
+                "1 minute"
+              ],
+              [
+                "9th",
+                "8",
+                "16d8 Psychic",
+                "1 minute"
+              ]
+            ]
+          },
+          "Each target makes its own Wisdom saving throw and chooses independently whether to repeat or break its performance. Director's Cut affects one creature per Reaction. Encore Performance affects one creature per Bonus Action, regardless of the spell slot used."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "5599b6279530cb03",
+        "name": "Encore — Cast (WIS Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose up to the allowed number of creatures within 90 feet. Each makes a Wisdom saving throw. On failure, the creature is compelled to repeat its previous Action or pay the Break the Performance cost at the start of each of its turns. It repeats the Wisdom save at the end of its turns, ending the effect on success."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+@scaling.increase+max(0,@scaling.increase-5)",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": true
+        },
+        "effects": [
+          {
+            "foundryId": "2b86e0c4ebc44dea",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "A creature that fails its Wisdom save must repeat its previous Action or take Psychic damage and suffer the movement and Reaction penalties. It can repeat the saving throw at the end of each turn."
+        ]
+      },
+      {
+        "foundryId": "493f2e2c6e8a9805",
+        "name": "Encore — Director's Cut",
+        "type": "utility",
+        "descriptionEntries": [
+          "When an affected creature chooses Repeat, use your Reaction to move it up to half its Speed using its movement and choose the repeated Action's legal targets, origin, and other targeting choices. No new saving throw is required."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use your Reaction when an affected creature repeats its Action to control its movement and choose that Action's legal targets."
+        ]
+      },
+      {
+        "foundryId": "8ff6fc4ebd728ee7",
+        "name": "Encore — Encore Performance",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, choose one affected creature you can see within 90 feet that has its Reaction available. It must spend that Reaction to repeat its previous Action immediately with targets you choose, or refuse and take the Break the Performance damage with no Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Command an affected creature to spend its Reaction on an immediate repeat of its previous Action or refuse and take Psychic damage."
+        ]
+      },
+      {
+        "foundryId": "598ea114104a5b43",
+        "name": "Encore — Repeat WIS Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of each of its turns, an affected creature repeats the Wisdom saving throw, ending Encore on success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "descriptionEntriesChat": [
+          "Repeat Wisdom save at the end of the affected creature's turn; success ends the spell on that creature."
+        ]
+      },
+      {
+        "foundryId": "48ea4f6d953de14b",
+        "name": "Encore — Break the Performance (3th-Level Slot, 5d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 3th-level casting, deal 5d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 5d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "2aedf47b43c06ef4",
+        "name": "Encore — Refuse the Encore (3th-Level Slot, 5d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 3th-level casting, deal 5d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 5d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "698c7fac04f3bea3",
+        "name": "Encore — Break the Performance (4th-Level Slot, 6d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 4th-level casting, deal 6d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 6d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "35638aa0c69c7459",
+        "name": "Encore — Refuse the Encore (4th-Level Slot, 6d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 4th-level casting, deal 6d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 6d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "5c02b745aaedb0bc",
+        "name": "Encore — Break the Performance (5th-Level Slot, 7d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 5th-level casting, deal 7d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 7d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "a387454771a0d08b",
+        "name": "Encore — Refuse the Encore (5th-Level Slot, 7d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 5th-level casting, deal 7d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 7d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "5b5a8390777b4c26",
+        "name": "Encore — Break the Performance (6th-Level Slot, 8d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 6th-level casting, deal 8d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 8d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "9aee3844d73a11c1",
+        "name": "Encore — Refuse the Encore (6th-Level Slot, 8d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 6th-level casting, deal 8d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 8d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "85323fab6ca5fc86",
+        "name": "Encore — Break the Performance (7th-Level Slot, 10d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 7th-level casting, deal 10d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 10d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "4029ae216f20bd57",
+        "name": "Encore — Refuse the Encore (7th-Level Slot, 10d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 7th-level casting, deal 10d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 10d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "56fbe971fe4631f9",
+        "name": "Encore — Break the Performance (8th-Level Slot, 12d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 8th-level casting, deal 12d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 12d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "ad5e42a994b089dc",
+        "name": "Encore — Refuse the Encore (8th-Level Slot, 12d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 8th-level casting, deal 12d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 12d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "32b947bfe793547f",
+        "name": "Encore — Break the Performance (9th-Level Slot, 16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature breaks the repeated Action compulsion after a 9th-level casting, deal 16d8 Psychic damage without applying Psychic Resistance. Its Speed becomes 0 and it cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "5f050cae5387a18a"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Breaking Encore: 16d8 Psychic damage (ignore Resistance), Speed 0, and no Reactions until its next turn."
+        ]
+      },
+      {
+        "foundryId": "6a7bedcdc9c74666",
+        "name": "Encore — Refuse the Encore (9th-Level Slot, 16d8)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When an affected creature refuses an extra performance triggered by Encore Performance after a 9th-level casting, deal 16d8 Psychic damage without applying Psychic Resistance. The creature cannot take Reactions until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "effects": [
+          {
+            "foundryId": "46ae282140798f6c"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Refusing Encore Performance: 16d8 Psychic damage (ignore Resistance) and no Reactions until its next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "2b86e0c4ebc44dea",
+        "name": "Encore — Compelled",
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        },
+        "descriptionEntries": [
+          "On a failed Wisdom save, the creature must repeat its previous Action or suffer Break the Performance at the start of each turn. If its previous turn had no Action, it can act normally. At the end of each of its turns, it repeats the Wisdom save, ending the compulsion on a success. The effect ends if the caster loses Concentration."
+        ]
+      },
+      {
+        "foundryId": "5f050cae5387a18a",
+        "name": "Encore — Break the Performance",
+        "descriptionEntries": [
+          "After choosing Break the Performance, the creature takes Psychic damage based on the slot used, its Speed becomes 0, and it cannot take Reactions until the start of its next turn. This temporary effect must be removed at that time."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0"
+          }
+        ]
+      },
+      {
+        "foundryId": "46ae282140798f6c",
+        "name": "Encore — Refuse the Encore",
+        "descriptionEntries": [
+          "After choosing Refuse the Encore, the creature takes Psychic damage based on the slot used and cannot take Reactions until the start of its next turn. Remove this effect at that time."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "On a failed Wisdom save, the target repeats its previous Action or takes Psychic damage, has Speed 0, and cannot take Reactions. Director's Cut lets you direct a repeat; Encore Performance offers another repeat or a damage penalty. The target saves again at each turn's end. Higher slots increase targets and damage."
+      }
+    },
+    "html": "{@i Once is an action.}\n{@i Twice is a performance.}\n{@i And you will perform until I am satisfied.}\nYou place a magical compulsion upon a creature, forcing its actions to repeat like a performance that refuses to end. Choose one creature you can see within range. The target must make a Wisdom saving throw.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Failed Save</div><div class=\"parser-entries-content\">For the duration, the creature is compelled to repeat the Action it took on its previous turn. At the start of each of its turns, the target must choose one of the following:<ul class=\"parser-list parser-list-default\"><li>{@b Repeat.} The target must take the same Action it took on its previous turn. If that Action involved attacks, spells, or abilities, it can choose new legal targets and make any choices normally permitted by that Action, unless you use Director's Cut. All resources are expended normally.</li><li>{@b Break the Performance.} The target can act freely during its turn, but immediately takes {@damage 5d8} Psychic damage that cannot be reduced by Resistance. Its Speed also becomes 0, and it cannot take Reactions until the start of its next turn.</li></ul>If the target cannot repeat the previous Action, it must choose Break the Performance. An Action is considered the same when it is the same named Action or ability. Repeating the Magic action requires using the same spell or named magical ability, not merely casting any spell.If the target took no Action on its previous turn, it can act normally on its next turn. The target remembers its most recently taken Action, even if that Action occurred before this spell was cast.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Successful Save</div><div class=\"parser-entries-content\">The creature is unaffected.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Director's Cut</div><div class=\"parser-entries-content\">When an affected creature chooses Repeat, you can use your Reaction to take control of its performance. You can move the creature up to half its Speed along a path you choose, using its available movement. This movement doesn't provoke Opportunity Attacks.You then choose the legal targets, points of origin, and other targeting choices for its repeated Action instead of the creature. The repeated Action uses the creature's own attack rolls, Spell Save DC, equipment, abilities, and resources. All targets must be legal under the Action's normal rules.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Encore Performance</div><div class=\"parser-entries-content\">As a Bonus Action while the spell lasts, you can command one affected creature you can see within 90 feet to immediately perform an encore. The creature must expend its Reaction and choose one of the following:<ul class=\"parser-list parser-list-default\"><li>{@b Repeat Immediately.} It repeats the Action it took on its most recent turn, even though it is not currently its turn. It expends any required resources normally. You choose all legal targets and targeting choices for this repeated Action.</li><li>{@b Refuse the Encore.} It takes the spell's Break the Performance Psychic damage and cannot take Reactions until the start of its next turn.</li></ul>If the creature has no Reaction available, this Bonus Action has no effect on it. If it cannot repeat its previous Action, it must choose Refuse the Encore. An Action repeated through Encore Performance doesn't replace or alter the Action the creature must repeat on its next turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Breaking the Spell</div><div class=\"parser-entries-content\">At the end of each of its turns, an affected creature repeats the Wisdom saving throw, ending the spell's effect on itself on a success. The spell also ends when your Concentration ends.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

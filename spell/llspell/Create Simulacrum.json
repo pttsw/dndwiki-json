@@ -1,0 +1,300 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Create Simulacrum|llspell",
+  "id": "Create Simulacrum|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "I",
+  "displayName": {
+    "zh": "创造拟像",
+    "en": "Create Simulacrum"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Create Simulacrum",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 12,
+        "unit": "hour"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "snow, the severed finger of the target, and two rubies worth 500 gold, all of which is consumed",
+        "cost": 50000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "permanent",
+        "ends": [
+          "dispel"
+        ]
+      }
+    ],
+    "entries": [
+      "While maintaining unwavering focus, you sculpt snow into a duplicate of a Humanoid within range for the entire casting. Placing its severed finger in its place and using the rubies as eyes, the Simulacrum comes to life, using these rules:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The Simulacrum uses the same statistics as the target Humanoid, but its creature type is Construct, it cannot regain hit points or benefit from short or long rests, and it is vulnerable to fire damage (due to being made of snow)."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "The Simulacrum is absolutely loyal to you and it obeys any orders you give it without hesitation. In combat, the Simulacrum shares your initiative and acts during your turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Illusory Being",
+        "entries": [
+          "The Simulacrum cannot gain experience or levels, and it can't learn new abilities or spells of any kind.",
+          "The only way for the Simulacrum to regain hit points is for a creature to touch it and spend a spell slot. The Simulacrum then regains hit points equal to 10 times that slot's level."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Spellcasting",
+        "entries": [
+          "If the target creature can cast spells, you can command the Simulacrum to cast them, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast spells without expending spell slots."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Paradoxical Prevention",
+        "entries": [
+          "Casting this spell again instantly destroys any other Simulacrums you have created. Moreover, each individual creature can only have one Simulacrum of it created at a time. Should another spellcaster uses this spell to craft a Simulacrum of a creature for which a Simulacrum already exists, the spell instantly fails and the slot is wasted."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "PRM"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "types": [
+              "humanoid"
+            ]
+          }
+        ],
+        "match.disposition": true,
+        "creatureTypes": [
+          "construct"
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectCS0007"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Simulacrum",
+        "foundryId": "LLCSEffectCS0007",
+        "changes": [
+          {
+            "key": "system.traits.dv.value",
+            "mode": "ADD",
+            "value": "fire"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "duration.units": "disp"
+    },
+    "html": "While maintaining unwavering focus, you sculpt snow into a duplicate of a Humanoid within range for the entire casting. Placing its severed finger in its place and using the rubies as eyes, the Simulacrum comes to life, using these rules:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The Simulacrum uses the same statistics as the target Humanoid, but its creature type is Construct, it cannot regain hit points or benefit from short or long rests, and it is vulnerable to fire damage (due to being made of snow).</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">The Simulacrum is absolutely loyal to you and it obeys any orders you give it without hesitation. In combat, the Simulacrum shares your initiative and acts during your turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Illusory Being</div><div class=\"parser-entries-content\">The Simulacrum cannot gain experience or levels, and it can't learn new abilities or spells of any kind.The only way for the Simulacrum to regain hit points is for a creature to touch it and spend a spell slot. The Simulacrum then regains hit points equal to 10 times that slot's level.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spellcasting</div><div class=\"parser-entries-content\">If the target creature can cast spells, you can command the Simulacrum to cast them, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast spells without expending spell slots.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Paradoxical Prevention</div><div class=\"parser-entries-content\">Casting this spell again instantly destroys any other Simulacrums you have created. Moreover, each individual creature can only have one Simulacrum of it created at a time. Should another spellcaster uses this spell to craft a Simulacrum of a creature for which a Simulacrum already exists, the spell instantly fails and the slot is wasted.</div></div>"
+  },
+  "zh": {
+    "name": "创造拟像",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 12,
+        "unit": "hour"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "雪、目标生物的断指，以及两颗价值 500 金币的红宝石，全部消耗",
+        "cost": 50000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "permanent",
+        "ends": [
+          "解除"
+        ]
+      }
+    ],
+    "entries": [
+      "你保持着毫不动摇的专注，在整个施法过程中将积雪塑造成射程内一名类人生物的复制品。你将其断指安放在相应位置，并以红宝石作为双眼，拟像由此获得生命，并遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "拟像使用与目标类人生物相同的数据，但其生物类型为构装体，无法恢复生命值，也无法从短休或长休中获益，且对火焰伤害易伤（因为它是雪构成的）。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "拟像对你绝对忠诚，会毫不犹豫地服从你下达的任何命令。在战斗中，拟像与你共享先攻，并在你的回合行动。"
+        ]
+      },
+      {
+        "ENG_name": "Illusory Being",
+        "type": "entries",
+        "name": "幻象存在",
+        "entries": [
+          "拟像无法获得经验值或等级，也无法以任何方式学习新的能力或法术。",
+          "拟像恢复生命值的唯一方式，是由一个生物触碰它并消耗一个法术位。随后拟像恢复的生命值等于该法术位环阶的 10 倍。"
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "type": "entries",
+        "name": "施法",
+        "entries": [
+          "如果目标生物能够施法，你可以命令拟像施展这些法术，但它会使用你的法术位来驱动其施法，即使它通常能够在不消耗法术位的情况下施法。"
+        ]
+      },
+      {
+        "ENG_name": "Paradoxical Prevention",
+        "type": "entries",
+        "name": "防止悖论",
+        "entries": [
+          "再次施放此法术会立即摧毁你创造的其他所有拟像。此外，每个单独的生物同一时间只能拥有一具它的拟像。如果另一位施法者试图以此法术为已存在拟像的生物再制造拟像，法术会立即失败，法术位也随之浪费。"
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "PRM"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "types": [
+              "humanoid"
+            ]
+          }
+        ],
+        "match.disposition": true,
+        "creatureTypes": [
+          "construct"
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectCS0007"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Simulacrum",
+        "name": "拟像",
+        "foundryId": "LLCSEffectCS0007",
+        "changes": [
+          {
+            "key": "system.traits.dv.value",
+            "mode": "ADD",
+            "value": "fire"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "duration.units": "disp"
+    },
+    "ENG_name": "Create Simulacrum",
+    "html": "你保持着毫不动摇的专注，在整个施法过程中将积雪塑造成射程内一名类人生物的复制品。你将其断指安放在相应位置，并以红宝石作为双眼，拟像由此获得生命，并遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">拟像使用与目标类人生物相同的数据，但其生物类型为构装体，无法恢复生命值，也无法从短休或长休中获益，且对火焰伤害易伤（因为它是雪构成的）。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">拟像对你绝对忠诚，会毫不犹豫地服从你下达的任何命令。在战斗中，拟像与你共享先攻，并在你的回合行动。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">幻象存在</div><div class=\"parser-entries-eng-name\">Illusory Being</div><div class=\"parser-entries-content\">拟像无法获得经验值或等级，也无法以任何方式学习新的能力或法术。拟像恢复生命值的唯一方式，是由一个生物触碰它并消耗一个法术位。随后拟像恢复的生命值等于该法术位环阶的 10 倍。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">施法</div><div class=\"parser-entries-eng-name\">Spellcasting</div><div class=\"parser-entries-content\">如果目标生物能够施法，你可以命令拟像施展这些法术，但它会使用你的法术位来驱动其施法，即使它通常能够在不消耗法术位的情况下施法。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">防止悖论</div><div class=\"parser-entries-eng-name\">Paradoxical Prevention</div><div class=\"parser-entries-content\">再次施放此法术会立即摧毁你创造的其他所有拟像。此外，每个单独的生物同一时间只能拥有一具它的拟像。如果另一位施法者试图以此法术为已存在拟像的生物再制造拟像，法术会立即失败，法术位也随之浪费。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,505 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Extinction Chain|FftForbiddenTome",
+  "id": "Extinction Chain|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Extinction Chain"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Extinction Chain",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You detonate a sphere of destructive energy that feeds upon every life it extinguishes, using each death to ignite another catastrophe. Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 24d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage.",
+      {
+        "type": "entries",
+        "name": "Extinction",
+        "entries": [
+          "If at least one creature is reduced to 0 Hit Points by the initial explosion, choose another point you can see within 120 feet of the first explosion's center. A new 40-foot-radius explosion occurs at that point. Every creature of your choice in the new explosion makes a new Constitution saving throw and takes the spell's full {@damage 24d12} Force damage again on a failed save, or half as much on a successful one.",
+          "This second explosion is treated as a new instance of Extinction Chain for all purposes except that it costs no action, components, or spell slot."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Chain Cataclysm",
+        "entries": [
+          "Each explosion reducing at least one creature to 0 Hit Points permits another full explosion at a point you choose within 120 feet of its center, without chain limit. Each creature can be damaged only once per original casting."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Feeding the Chain",
+        "entries": [
+          "For every three creatures reduced to 0 Hit Points by a single explosion, the next explosion gains {@damage 4d12} Force damage. For example, defeating 0–2 creatures causes the next blast to deal {@damage 24d12}; 3–5 causes {@damage 28d12}; 6–8 causes {@damage 32d12}; and 9 causes {@damage 36d12}. There is no maximum to this bonus. The bonus applies only to the next explosion, which then determines its own bonus based on the creatures it defeats."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The base damage becomes {@damage 40d12} Force damage. Each explosion has a 60-foot radius, and the next explosion can be placed within 300 feet of the previous one's center. Feeding the Chain grants {@damage 8d12} Force damage for every three creatures reduced to 0 Hit Points by the previous explosion. At 9th level, the spell ignores Resistance to Force damage, and Force Immunity instead functions as Resistance."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "bfdc20db6c8c3979",
+        "name": "Extinction Chain",
+        "type": "utility",
+        "descriptionEntries": [
+          "You detonate a sphere of destructive energy that feeds upon every life it extinguishes, using each death to ignite another catastrophe. Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 24d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage.",
+          "[[/item activity=1d120595c4a2fc7f]]{Constitution Save} · [[/item activity=c9579c9fbebe2d96]]{Force {@dice 24d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 24d12]] Force damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=1d120595c4a2fc7f]]{Constitution Save} · [[/item activity=c9579c9fbebe2d96]]{Force {@dice 24d12}}"
+        ]
+      },
+      {
+        "foundryId": "1d120595c4a2fc7f",
+        "name": "Extinction Chain — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You detonate a sphere of destructive energy that feeds upon every life it extinguishes, using each death to ignite another catastrophe. Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 24d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 24d12]] Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "c9579c9fbebe2d96",
+        "name": "Extinction Chain — Force 24d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 24d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 24d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "260585e06e081646",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Extinction Chain — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Extinction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If at least one creature is reduced to 0 Hit Points by the initial explosion, choose another point you can see within 120 feet of the first explosion's center. A new 40-foot-radius explosion occurs at that point. Every creature of your choice in the new explosion makes a new Constitution saving throw and takes the spell's full {@damage 24d12} Force damage again on a failed save, or half as much on a successful one.",
+                    "This second explosion is treated as a new instance of Extinction Chain for all purposes except that it costs no action, components, or spell slot.",
+                    "[[/item activity=6ecc174a2b5c0ff1]]{Force {@dice 24d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Chain Cataclysm",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each explosion reducing at least one creature to 0 Hit Points permits another full explosion at a point you choose within 120 feet of its center, without chain limit. Each creature can be damaged only once per original casting."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Feeding the Chain",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "For every three creatures reduced to 0 Hit Points by a single explosion, the next explosion gains {@damage 4d12} Force damage. For example, defeating 0–2 creatures causes the next blast to deal {@damage 24d12}; 3–5 causes {@damage 28d12}; 6–8 causes {@damage 32d12}; and 9 causes {@damage 36d12}. There is no maximum to this bonus. The bonus applies only to the next explosion, which then determines its own bonus based on the creatures it defeats.",
+                    "[[/item activity=6f709adfd22d2098]]{Force {@dice 4d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Extinction Chain. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "6ecc174a2b5c0ff1",
+        "name": "Extinction — Force 24d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Every creature of your choice in the new explosion makes a new Constitution saving throw and takes the spell's full {@damage 24d12} Force damage again on a failed save, or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Every creature of your choice in the new explosion makes a new Constitution saving throw and takes the spell's full [[/r 24d12]] Force damage again on a failed save, or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "6f709adfd22d2098",
+        "name": "Feeding the Chain — Force 4d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For every three creatures reduced to 0 Hit Points by a single explosion, the next explosion gains {@damage 4d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For every three creatures reduced to 0 Hit Points by a single explosion, the next explosion gains [[/r 4d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "bc602135ba07442e",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The base damage becomes {@damage 40d12} Force damage. Each explosion has a 60-foot radius, and the next explosion can be placed within 300 feet of the previous one's center. Feeding the Chain grants {@damage 8d12} Force damage for every three creatures reduced to 0 Hit Points by the previous explosion. At 9th level, the spell ignores Resistance to Force damage, and Force Immunity instead functions as Resistance."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The base damage becomes [[/r 40d12]] Force damage. Each explosion has a 60-foot radius, and the next explosion can be placed within 300 feet of the previous one's center. Feeding the Chain grants [[/r 8d12]] Force damage for every three creatures reduced to 0 Hit Points by the previous explosion. At 9th level, the spell ignores Resistance to Force damage, and Force Immunity instead functions as Resistance."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 24d12]] Force damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You detonate a sphere of destructive energy that feeds upon every life it extinguishes, using each death to ignite another catastrophe. Choose a point you can see within range. Each creature of your choice in a 40-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 24d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Extinction</div><div class=\"parser-entries-content\">If at least one creature is reduced to 0 Hit Points by the initial explosion, choose another point you can see within 120 feet of the first explosion's center. A new 40-foot-radius explosion occurs at that point. Every creature of your choice in the new explosion makes a new Constitution saving throw and takes the spell's full {@damage 24d12} Force damage again on a failed save, or half as much on a successful one.This second explosion is treated as a new instance of Extinction Chain for all purposes except that it costs no action, components, or spell slot.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Chain Cataclysm</div><div class=\"parser-entries-content\">Each explosion reducing at least one creature to 0 Hit Points permits another full explosion at a point you choose within 120 feet of its center, without chain limit. Each creature can be damaged only once per original casting.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Feeding the Chain</div><div class=\"parser-entries-content\">For every three creatures reduced to 0 Hit Points by a single explosion, the next explosion gains {@damage 4d12} Force damage. For example, defeating 0–2 creatures causes the next blast to deal {@damage 24d12}; 3–5 causes {@damage 28d12}; 6–8 causes {@damage 32d12}; and 9 causes {@damage 36d12}. There is no maximum to this bonus. The bonus applies only to the next explosion, which then determines its own bonus based on the creatures it defeats.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

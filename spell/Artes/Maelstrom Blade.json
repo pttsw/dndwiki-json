@@ -1,0 +1,178 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Maelstrom Blade|Artes",
+  "id": "Maelstrom Blade|Artes",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Maelstrom Blade"
+  },
+  "mainSource": {
+    "source": "Artes",
+    "page": 17
+  },
+  "allSources": [
+    {
+      "source": "Artes",
+      "page": 17
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Maelstrom Blade",
+    "source": "Artes",
+    "page": 17,
+    "subschools": [
+      "Grand"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "radius",
+      "distance": {
+        "type": "feet",
+        "amount": 20
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a weapon"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "Elemental energies surge forth as a devastating wave and linger on your weapon. You choose cold, fire, or lightning, and all creatures of your choice within 20 feet of you must succeed on a Dexterity saving throw against your Artes save DC or take {@damage 3d6} damage of that type, or half on a successful save. For 1 minute, one weapon you are holding deals an additional {@damage 1d6} damage of that type on a hit. This effect ends if you drop that weapon.",
+      "This grand arte's initial damage increases by {@dice 1d6} when you reach 9th level ({@damage 4d6}), and again at 13th ({@damage 5d6}) and 17th ({@damage 6d6})."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "cold damage",
+        "scaling": {
+          "5": "3d6",
+          "9": "4d6",
+          "13": "5d6",
+          "17": "6d6"
+        }
+      },
+      {
+        "label": "fire damage",
+        "scaling": {
+          "5": "3d6",
+          "9": "4d6",
+          "13": "5d6",
+          "17": "6d6"
+        }
+      },
+      {
+        "label": "lightning damage",
+        "scaling": {
+          "5": "3d6",
+          "9": "4d6",
+          "13": "5d6",
+          "17": "6d6"
+        }
+      }
+    ],
+    "damageInflict": [
+      "cold",
+      "fire",
+      "lightning"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "save.scaling": "str",
+      "scaling.mode": "none",
+      "damage.parts": [
+        [
+          "3d6 + (floor((@details.level - 5) / 4))d6[cold, fire or lightning]",
+          "lightning"
+        ]
+      ],
+      "uses.max": "1",
+      "uses.per": "sr",
+      "uses.value": "1"
+    },
+    "foundryEffects": [
+      {
+        "name": "Maelstrom Blade",
+        "changes": [
+          {
+            "key": "data.bonuses.mwak.damage",
+            "mode": "ADD",
+            "value": "1d6"
+          },
+          {
+            "key": "data.bonuses.rwak.damage",
+            "mode": "ADD",
+            "value": "1d6"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/skills/melee/sword-stuck-glowing-pink.webp",
+    "html": "Elemental energies surge forth as a devastating wave and linger on your weapon. You choose cold, fire, or lightning, and all creatures of your choice within 20 feet of you must succeed on a Dexterity saving throw against your Artes save DC or take {@damage 3d6} damage of that type, or half on a successful save. For 1 minute, one weapon you are holding deals an additional {@damage 1d6} damage of that type on a hit. This effect ends if you drop that weapon.\nThis grand arte's initial damage increases by {@dice 1d6} when you reach 9th level ({@damage 4d6}), and again at 13th ({@damage 5d6}) and 17th ({@damage 6d6})."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "subschools": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

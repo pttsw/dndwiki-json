@@ -1,0 +1,236 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Conjure Beast|llspell",
+  "id": "Conjure Beast|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "C",
+  "displayName": {
+    "zh": "咒唤野兽",
+    "en": "Conjure Beast"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Conjure Beast",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a silver bone, feather, scale, or hair worth at least 1 gold, willingly gifted to you by a Fey spirit",
+        "cost": 100,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You grasp the material component of this spell and call its Fey spirit to your aid. It is Friendly to you and your allies, and it follows your commands to the best of its abilities. For the duration, the spirit uses the following rules:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The Fey spirit appears in an unoccupied space that you can see, where it takes on the shape and statistics of a {@filter Beast of CR 1 or lower|bestiary|Challenge Rating=[&0;&1]|type=beast}. You choose the Beast, but it must be one you have seen a living specimen of before."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Combat",
+        "entries": [
+          "In combat, the Beast shares your initiative and it acts during your turn. You can issue it verbal commands (no action required). If the Beast has not received a command, it will move and defend itself to the best of its abilities. When the Beast is reduced to 0 hit points, the spirit disappears."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 3rd level or higher, the CR of the Beast this spirit can take on increases by 1 for each slot level above 2nd."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "cr": "@item.level - 1",
+            "types": [
+              "beast"
+            ]
+          }
+        ],
+        "match.disposition": true
+      }
+    ],
+    "foundryImg": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
+    "html": "You grasp the material component of this spell and call its Fey spirit to your aid. It is Friendly to you and your allies, and it follows your commands to the best of its abilities. For the duration, the spirit uses the following rules:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The Fey spirit appears in an unoccupied space that you can see, where it takes on the shape and statistics of a {@filter Beast of CR 1 or lower|bestiary|Challenge Rating=[&0;&1]|type=beast}. You choose the Beast, but it must be one you have seen a living specimen of before.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Combat</div><div class=\"parser-entries-content\">In combat, the Beast shares your initiative and it acts during your turn. You can issue it verbal commands (no action required). If the Beast has not received a command, it will move and defend itself to the best of its abilities. When the Beast is reduced to 0 hit points, the spirit disappears.</div></div>"
+  },
+  "zh": {
+    "name": "咒唤野兽",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Ranger",
+          "name": "游侠",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一根银质骨头、羽毛、鳞片或毛发，价值至少 1 金币，由妖精灵魄自愿赠予你",
+        "cost": 100,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你握住此法术的材料成分，呼唤其妖精灵魄前来助战。它对你和你的盟友保持友好，并会竭尽全力听从你的命令。在法术持续时间内，此精魄遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "妖精灵魄会出现在你可见的一个未占据空间中，并在那里呈现出{@filter 挑战等级1或更低的野兽|bestiary|Challenge Rating=[&0;&1]|type=beast}的形态与数值。由你选择该野兽，但它必须是你之前曾见过活体样本的生物。"
+        ]
+      },
+      {
+        "ENG_name": "Combat",
+        "type": "entries",
+        "name": "战斗",
+        "entries": [
+          "在战斗中，野兽与你共享先攻，并在你的回合内行动。你可以向其发出口头命令（无需动作）。如果野兽未收到命令，它会自行移动并竭尽全力自卫。当野兽的生命值降至 0 时，精魄消失。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用三环或更高法术位施放此法术时，此精魄可化形的野兽挑战等级每比二环高一环，就提升 1。"
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "cr": "@item.level - 1",
+            "types": [
+              "beast"
+            ]
+          }
+        ],
+        "match.disposition": true
+      }
+    ],
+    "foundryImg": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
+    "ENG_name": "Conjure Beast",
+    "html": "你握住此法术的材料成分，呼唤其妖精灵魄前来助战。它对你和你的盟友保持友好，并会竭尽全力听从你的命令。在法术持续时间内，此精魄遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">妖精灵魄会出现在你可见的一个未占据空间中，并在那里呈现出{@filter 挑战等级1或更低的野兽|bestiary|Challenge Rating=[&0;&1]|type=beast}的形态与数值。由你选择该野兽，但它必须是你之前曾见过活体样本的生物。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">战斗</div><div class=\"parser-entries-eng-name\">Combat</div><div class=\"parser-entries-content\">在战斗中，野兽与你共享先攻，并在你的回合内行动。你可以向其发出口头命令（无需动作）。如果野兽未收到命令，它会自行移动并竭尽全力自卫。当野兽的生命值降至 0 时，精魄消失。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

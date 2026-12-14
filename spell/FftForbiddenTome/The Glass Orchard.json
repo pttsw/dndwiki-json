@@ -1,0 +1,946 @@
+{
+  "dataType": "spell",
+  "uid": "spell_The Glass Orchard|FftForbiddenTome",
+  "id": "The Glass Orchard|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "The Glass Orchard"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "The Glass Orchard",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a glass seed worth 100 gp, which is not consumed",
+        "cost": 10000
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "dexterity",
+      "strength"
+    ],
+    "damageInflict": [
+      "slashing",
+      "radiant",
+      "piercing"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "miscTags": [
+      "SCL",
+      "UBA",
+      "OBJ"
+    ],
+    "entries": [
+      "{@i From barren earth, a forest of crystal flowers.}",
+      "{@i Every branch remembers what it has witnessed.}",
+      "{@i And every beautiful fruit conceals a thousand blades.}",
+      "You conjure an enchanted orchard within a 20-foot-radius Sphere centered on a point on the ground you can see within range. Four crystalline trees rise from unoccupied spaces of your choice in the area.",
+      "Each tree occupies a 5-foot space, stands up to 15 feet tall, and has AC 17, 40 Hit Points, and Immunity to Poison and Psychic damage. Its trunk and branches are solid, providing Half Cover to creatures behind them.",
+      "The trees are magical objects, and their roots hold them in place. You can distinguish creatures as allies or enemies when you cast the spell and change those designations without using an Action.",
+      {
+        "type": "entries",
+        "name": "Living Glass",
+        "entries": [
+          "As a Bonus Action, choose one tree and activate one of the following abilities. You can activate different trees on successive turns and use Living Glass any number of times while the spell lasts.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Ability",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-3",
+              "col-9"
+            ],
+            "rows": [
+              [
+                "Shatter Bloom",
+                "The tree explodes into countless razor-sharp petals. Creatures of your choice within 15 feet of it make a Dexterity saving throw, taking {@damage 6d8} Slashing plus {@damage 4d8} Radiant damage on a failure, or half as much on a success. The tree is destroyed."
+              ],
+              [
+                "Crystal Roots",
+                "One creature you can see within 30 feet of the tree must make a Strength saving throw. On a failure, it takes {@damage 4d8} Piercing damage and becomes {@condition Restrained|XPHB} for 1 minute. The creature repeats the save at the end of each of its turns, ending the condition on a success."
+              ],
+              [
+                "Mirror Blossom",
+                "Until the start of your next turn, allies within 15 feet of the tree gain Three-Quarters Cover as mirrored branches intercept attacks and effects."
+              ],
+              [
+                "Whispering Branches",
+                "You can see and hear from the tree's space for up to 10 minutes without losing access to your own senses. You can also speak through the tree, perfectly reproducing your voice."
+              ],
+              [
+                "Crystal Restoration",
+                "Choose one creature within 15 feet of the tree. It regains {@dice 5d8} Hit Points, and you can end the {@condition Poisoned|XPHB} or {@condition Blinded|XPHB} condition on it."
+              ],
+              [
+                "Growing Paths",
+                "The tree extends sturdy branches toward a surface or another tree within 30 feet, creating a bridge, staircase, ladder, or platform up to 10 feet wide. The construction lasts until the spell ends."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Fruits of Remembrance",
+        "entries": [
+          "Each tree produces three translucent fruits when it appears. A creature can pluck one fruit as an object interaction. Each fruit can be used in one of the following ways:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Record.} A creature holding the fruit can use a Bonus Action to activate it. For the next 10 minutes, it records everything visible and audible within 30 feet of itself. Anyone holding the fruit can use an Action to replay the recording as a three-dimensional image with sound.",
+              "{@b Reveal.} As a Bonus Action, crush the fruit to reveal invisible creatures and objects within 30 feet of you until the end of your next turn. They gain no benefit from Invisibility against you during that time.",
+              "{@b Nourish.} As a Bonus Action, consume the fruit to regain {@dice 4d8} Hit Points and end one disease affecting you."
+            ]
+          },
+          "A fruit used to Record is destroyed after its first replay; using it for Reveal or Nourish destroys it immediately. An unused fruit remains functional for 24 hours after being plucked, even if the spell has ended."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Renew the Orchard",
+        "entries": [
+          "As an Action, you can regrow any number of destroyed trees in unoccupied spaces within the original Sphere. Each regrown tree returns with all its Hit Points and produces three new fruits. Once you use Renew the Orchard, you cannot use it again until the start of your next turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Lasting Crystal",
+        "entries": [
+          "When the spell ends, surviving trees and their constructions lose their magic but remain as permanent, nonmagical glass structures. They retain their shapes and physical integrity until damaged, dismantled, or destroyed."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 6 or higher, the number of trees, Sphere radius, damage of Shatter Bloom, and duration increase as shown below. Each row gives the spell's total benefits at that spell slot level. All other abilities remain unchanged.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot Level",
+              "Trees",
+              "Sphere Radius",
+              "Shatter Bloom",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-1 text-center",
+              "col-2 text-center",
+              "col-4",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "5th",
+                "4",
+                "20 ft.",
+                "6d8 Slashing + 4d8 Radiant",
+                "1 hour"
+              ],
+              [
+                "6th",
+                "6",
+                "30 ft.",
+                "8d8 Slashing + 5d8 Radiant",
+                "2 hours"
+              ],
+              [
+                "7th",
+                "8",
+                "40 ft.",
+                "10d8 Slashing + 6d8 Radiant",
+                "4 hours"
+              ],
+              [
+                "8th",
+                "10",
+                "50 ft.",
+                "12d8 Slashing + 7d8 Radiant",
+                "8 hours"
+              ],
+              [
+                "9th",
+                "12",
+                "60 ft.",
+                "14d8 Slashing + 8d8 Radiant",
+                "24 hours"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "245e1e6e1d789871",
+        "name": "The Glass Orchard",
+        "type": "utility",
+        "descriptionEntries": [
+          "You conjure an enchanted orchard within a 20-foot-radius Sphere centered on a point on the ground you can see within range. Four crystalline trees rise from unoccupied spaces of your choice in the area.",
+          "Each tree occupies a 5-foot space, stands up to 15 feet tall, and has AC 17, 40 Hit Points, and Immunity to Poison and Psychic damage. Its trunk and branches are solid, providing Half Cover to creatures behind them.",
+          "The trees are magical objects, and their roots hold them in place. You can distinguish creatures as allies or enemies when you cast the spell and change those designations without using an Action.",
+          "Each tree produces three fruits. While the spell lasts, you can activate one tree's Living Glass ability as a Bonus Action. All trees and constructions that survive become permanent nonmagical glass when the spell ends."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "units": "ft",
+            "size": "20 + 10 * @scaling.increase",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1 + min(1,max(0,@scaling.increase)) + 2 * min(1,max(0,@scaling.increase - 1)) + 4 * min(1,max(0,@scaling.increase - 2)) + 16 * min(1,max(0,@scaling.increase - 3))",
+          "override": true,
+          "concentration": false
+        },
+        "descriptionEntriesChat": [
+          "Conjure four crystal trees that provide Cover and magical fruit. As a Bonus Action, activate one tree to attack, restrain, protect, heal, observe, or build a path. Fruits can preserve sensory memories."
+        ]
+      },
+      {
+        "foundryId": "14636cb0e8f35673",
+        "name": "Living Glass — Shatter Bloom",
+        "type": "save",
+        "descriptionEntries": [
+          "The tree explodes into countless razor-sharp petals. Creatures of your choice within 15 feet of it make a Dexterity saving throw, taking {@damage 6d8} Slashing plus {@damage 4d8} Radiant damage on a failure, or half as much on a success. The tree is destroyed."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "units": "ft",
+            "size": "15",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(6 + 2 * @scaling.increase)d8"
+              },
+              "types": [
+                "slashing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            },
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(4 + @scaling.increase)d8"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Creatures of your choice within 15 feet of it make a Dexterity saving throw, taking [[/r 6d8]] Slashing plus [[/r 4d8]] Radiant damage on a failure, or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "139a639ee5745266",
+        "name": "Living Glass — Crystal Roots",
+        "type": "save",
+        "descriptionEntries": [
+          "One creature you can see within 30 feet of the tree must make a Strength saving throw. On a failure, it takes {@damage 4d8} Piercing damage and becomes {@condition Restrained|XPHB} for 1 minute. The creature repeats the save at the end of each of its turns, ending the condition on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "duration": {
+          "units": "minute",
+          "value": 1,
+          "override": true,
+          "concentration": false
+        },
+        "descriptionEntriesChat": [
+          "One creature you can see within 30 feet of the tree must make a Strength saving throw. On a failure, it takes [[/r 4d8]] Piercing damage and becomes &Reference[condition=restrained] for 1 minute."
+        ],
+        "effects": [
+          {
+            "foundryId": "e12c1ac3b9213cb2",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "a2ee5bdbea2893e6",
+        "name": "Crystal Roots — Repeat Strength Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of each of its turns, a creature Restrained by Crystal Roots repeats the Strength saving throw. On a success, the Restrained condition ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "At the end of each of its turns, a creature Restrained by Crystal Roots repeats the Strength saving throw. On a success, the Restrained condition ends."
+        ]
+      },
+      {
+        "foundryId": "39473db213aabec6",
+        "name": "Living Glass — Mirror Blossom",
+        "type": "utility",
+        "descriptionEntries": [
+          "Until the start of your next turn, allies within 15 feet of the tree gain Three-Quarters Cover as mirrored branches intercept attacks and effects."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Until the start of your next turn, allies within 15 feet of the tree gain Three-Quarters Cover as mirrored branches intercept attacks and effects."
+        ],
+        "effects": [
+          {
+            "foundryId": "9e632bce9f9cad2b"
+          }
+        ]
+      },
+      {
+        "foundryId": "2bbf33e3902ddc8a",
+        "name": "Living Glass — Whispering Branches",
+        "type": "utility",
+        "descriptionEntries": [
+          "You can see and hear from the tree's space for up to 10 minutes without losing access to your own senses. You can also speak through the tree, perfectly reproducing your voice."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "duration": {
+          "units": "minute",
+          "value": 10,
+          "override": true,
+          "concentration": false
+        },
+        "descriptionEntriesChat": [
+          "You can see and hear from the tree's space for up to 10 minutes without losing access to your own senses. You can also speak through the tree, perfectly reproducing your voice."
+        ]
+      },
+      {
+        "foundryId": "c4420e05d0bbbcb4",
+        "name": "Living Glass — Crystal Restoration",
+        "type": "heal",
+        "descriptionEntries": [
+          "Choose one creature within 15 feet of the tree. It regains {@dice 5d8} Hit Points, and you can end the {@condition Poisoned|XPHB} or {@condition Blinded|XPHB} condition on it."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "5d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature within 15 feet of the tree. It regains [[/r 5d8]] Hit Points, and you can end the &Reference[condition=poisoned] or &Reference[condition=blinded] condition on it."
+        ]
+      },
+      {
+        "foundryId": "09cff9a45546fdd5",
+        "name": "Living Glass — Growing Paths",
+        "type": "utility",
+        "descriptionEntries": [
+          "The tree extends sturdy branches toward a surface or another tree within 30 feet, creating a bridge, staircase, ladder, or platform up to 10 feet wide. The construction lasts until the spell ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "The tree extends sturdy branches toward a surface or another tree within 30 feet, creating a bridge, staircase, ladder, or platform up to 10 feet wide. The construction lasts until the spell ends."
+        ]
+      },
+      {
+        "foundryId": "d6099fd0d8d6f08b",
+        "name": "Fruits of Remembrance — Record",
+        "type": "utility",
+        "descriptionEntries": [
+          "A creature holding the fruit can use a Bonus Action to activate it. For the next 10 minutes, it records everything visible and audible within 30 feet of itself. Anyone holding the fruit can use an Action to replay the recording as a three-dimensional image with sound."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "self",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "duration": {
+          "units": "minute",
+          "value": 10,
+          "override": true,
+          "concentration": false
+        },
+        "descriptionEntriesChat": [
+          "A creature holding the fruit can use a Bonus Action to activate it. For the next 10 minutes, it records everything visible and audible within 30 feet of itself. Anyone holding the fruit can use an Action to replay the recording as a three-dimensional image with sound."
+        ]
+      },
+      {
+        "foundryId": "7249f68db55a728c",
+        "name": "Fruits of Remembrance — Replay",
+        "type": "utility",
+        "descriptionEntries": [
+          "Anyone holding a fruit that has recorded a scene can use an Action to replay the recording as a three-dimensional image with sound. The fruit is destroyed when this recording is played. The replay appears as a 10-foot Cube within 5 feet of its user."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "units": "ft",
+            "size": "10",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Anyone holding a fruit that has recorded a scene can use an Action to replay the recording as a three-dimensional image with sound. The replay appears as a 10-foot Cube within 5 feet of its user."
+        ]
+      },
+      {
+        "foundryId": "90ecab0811b488bd",
+        "name": "Fruits of Remembrance — Reveal",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, crush the fruit to reveal invisible creatures and objects within 30 feet of you until the end of your next turn. They gain no benefit from Invisibility against you during that time."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "units": "ft",
+            "size": "30",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "round",
+          "value": 2,
+          "override": true,
+          "concentration": false
+        },
+        "descriptionEntriesChat": [
+          "As a Bonus Action, crush the fruit to reveal invisible creatures and objects within 30 feet of you until the end of your next turn. They gain no benefit from Invisibility against you during that time."
+        ]
+      },
+      {
+        "foundryId": "9bf503c0065998b8",
+        "name": "Fruits of Remembrance — Nourish",
+        "type": "heal",
+        "descriptionEntries": [
+          "As a Bonus Action, consume the fruit to regain {@dice 4d8} Hit Points and end one disease affecting you."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "4d8"
+          },
+          "types": [
+            "healing"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "descriptionEntriesChat": [
+          "As a Bonus Action, consume the fruit to regain [[/r 4d8]] Hit Points and end one disease affecting you."
+        ]
+      },
+      {
+        "foundryId": "c0e6112dbf7001fd",
+        "name": "Renew the Orchard",
+        "type": "utility",
+        "descriptionEntries": [
+          "As an Action, you can regrow any number of destroyed trees in unoccupied spaces within the original Sphere. Each regrown tree returns with all its Hit Points and produces three new fruits. Once you use Renew the Orchard, you cannot use it again until the start of your next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "units": "ft",
+            "size": "20 + 10 * @scaling.increase",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, you can regrow any number of destroyed trees in unoccupied spaces within the original Sphere. Each regrown tree returns with all its Hit Points and produces three new fruits. Once you use Renew the Orchard, you cannot use it again until the start of your next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "e12c1ac3b9213cb2",
+        "name": "Crystal Roots — Restrained",
+        "descriptionEntries": [
+          "After failing Crystal Roots Strength save, the creature is Restrained for up to 1 minute. It repeats the Strength save at the end of each of its turns; the effect ends on a success."
+        ],
+        "statuses": [
+          "restrained"
+        ],
+        "duration": {
+          "value": 1,
+          "units": "minute"
+        }
+      },
+      {
+        "foundryId": "9e632bce9f9cad2b",
+        "name": "Mirror Blossom — Three-Quarters Cover",
+        "descriptionEntries": [
+          "For allies within 15 feet of the chosen orchard tree: Three-Quarters Cover until the start of the caster's next turn. Cover bonus is situational; apply its AC and Dexterity save benefits when relevant."
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Conjure four crystal trees that provide Cover and magical fruit. As a Bonus Action, activate one tree to attack, restrain, protect, heal, observe, or build a path. Fruits can preserve sensory memories."
+      }
+    },
+    "html": "{@i From barren earth, a forest of crystal flowers.}\n{@i Every branch remembers what it has witnessed.}\n{@i And every beautiful fruit conceals a thousand blades.}\nYou conjure an enchanted orchard within a 20-foot-radius Sphere centered on a point on the ground you can see within range. Four crystalline trees rise from unoccupied spaces of your choice in the area.\nEach tree occupies a 5-foot space, stands up to 15 feet tall, and has AC 17, 40 Hit Points, and Immunity to Poison and Psychic damage. Its trunk and branches are solid, providing Half Cover to creatures behind them.\nThe trees are magical objects, and their roots hold them in place. You can distinguish creatures as allies or enemies when you cast the spell and change those designations without using an Action.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Living Glass</div><div class=\"parser-entries-content\">As a Bonus Action, choose one tree and activate one of the following abilities. You can activate different trees on successive turns and use Living Glass any number of times while the spell lasts.<table class=\"wiki-table\"><tr><th class=\"parser-col-3\">Ability</th><th class=\"parser-col-9\">Effect</th></tr><tr><td class=\"parser-col-3\">Shatter Bloom</td><td class=\"parser-col-9\">The tree explodes into countless razor-sharp petals. Creatures of your choice within 15 feet of it make a Dexterity saving throw, taking {@damage 6d8} Slashing plus {@damage 4d8} Radiant damage on a failure, or half as much on a success. The tree is destroyed.</td></tr><tr><td class=\"parser-col-3\">Crystal Roots</td><td class=\"parser-col-9\">One creature you can see within 30 feet of the tree must make a Strength saving throw. On a failure, it takes {@damage 4d8} Piercing damage and becomes {@condition Restrained|XPHB} for 1 minute. The creature repeats the save at the end of each of its turns, ending the condition on a success.</td></tr><tr><td class=\"parser-col-3\">Mirror Blossom</td><td class=\"parser-col-9\">Until the start of your next turn, allies within 15 feet of the tree gain Three-Quarters Cover as mirrored branches intercept attacks and effects.</td></tr><tr><td class=\"parser-col-3\">Whispering Branches</td><td class=\"parser-col-9\">You can see and hear from the tree's space for up to 10 minutes without losing access to your own senses. You can also speak through the tree, perfectly reproducing your voice.</td></tr><tr><td class=\"parser-col-3\">Crystal Restoration</td><td class=\"parser-col-9\">Choose one creature within 15 feet of the tree. It regains {@dice 5d8} Hit Points, and you can end the {@condition Poisoned|XPHB} or {@condition Blinded|XPHB} condition on it.</td></tr><tr><td class=\"parser-col-3\">Growing Paths</td><td class=\"parser-col-9\">The tree extends sturdy branches toward a surface or another tree within 30 feet, creating a bridge, staircase, ladder, or platform up to 10 feet wide. The construction lasts until the spell ends.</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Fruits of Remembrance</div><div class=\"parser-entries-content\">Each tree produces three translucent fruits when it appears. A creature can pluck one fruit as an object interaction. Each fruit can be used in one of the following ways:<ul class=\"parser-list parser-list-default\"><li>{@b Record.} A creature holding the fruit can use a Bonus Action to activate it. For the next 10 minutes, it records everything visible and audible within 30 feet of itself. Anyone holding the fruit can use an Action to replay the recording as a three-dimensional image with sound.</li><li>{@b Reveal.} As a Bonus Action, crush the fruit to reveal invisible creatures and objects within 30 feet of you until the end of your next turn. They gain no benefit from Invisibility against you during that time.</li><li>{@b Nourish.} As a Bonus Action, consume the fruit to regain {@dice 4d8} Hit Points and end one disease affecting you.</li></ul>A fruit used to Record is destroyed after its first replay; using it for Reveal or Nourish destroys it immediately. An unused fruit remains functional for 24 hours after being plucked, even if the spell has ended.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Renew the Orchard</div><div class=\"parser-entries-content\">As an Action, you can regrow any number of destroyed trees in unoccupied spaces within the original Sphere. Each regrown tree returns with all its Hit Points and produces three new fruits. Once you use Renew the Orchard, you cannot use it again until the start of your next turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Lasting Crystal</div><div class=\"parser-entries-content\">When the spell ends, surviving trees and their constructions lose their magic but remain as permanent, nonmagical glass structures. They retain their shapes and physical integrity until damaged, dismantled, or destroyed.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "slashing",
+    "radiant",
+    "piercing"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity",
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": true
+}

@@ -1,0 +1,351 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Wall of Ice (Alternate)|llspell",
+  "id": "Wall of Ice (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "C",
+  "displayName": {
+    "zh": "冰墙术（变体）",
+    "en": "Wall of Ice (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 285
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Wall of Ice (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 285
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a small piece of quartz"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You create a 1-foot thick wall of ice on a solid surface within range. You create it as a hemispherical dome or a sphere with radius of up to 10 feet, or you shape a flat surface made up of ten 10-foot-square panels. All panels must be contiguous with another panel. The ice wall lasts for the duration.",
+      "When the wall appears, creatures in its space must make a Dexterity saving throw. On a failure, you decide which side of the wall they are pushed to, then they take {@damage 6d6} cold damage. On a success, they decide which side they are pushed to, and they take half as much cold damage.",
+      "The wall has an AC of 12, 30 hit points per 10-foot section, and it is Vulnerable to fire damage. When a 10-foot section is destroyed, a sheet of frigid air remains in that space. When a creature passes through a sheet of this frigid air it must make a Constitution saving throw. It takes {@damage 2d6} cold damage on a failure, and half as much on a success. A creature can only be forced to make this saving throw once per turn."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell using a spell slot of 5th-level or higher, the damage the wall deals when it appears increases by {@scaledamage 6d6|4-9|2d6}, and damage from passing through a sheet of frigid air increases by {@scaledamage 2d6|4-9|1d6}, for each slot level above 4th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity",
+      "constitution"
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "miscTags": [
+      "FMV",
+      "SCL"
+    ],
+    "areaTags": [
+      "H",
+      "S",
+      "W"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 6,
+            "types": [
+              "cold"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Frigid Air",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range.override": true,
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "count": 10,
+        "contiguous": true,
+        "width": 1,
+        "size": 10,
+        "height": 10,
+        "units": "ft",
+        "type": "wall"
+      }
+    },
+    "foundryImg": "icons/magic/water/barrier-ice-wall-explosion.webp",
+    "html": "You create a 1-foot thick wall of ice on a solid surface within range. You create it as a hemispherical dome or a sphere with radius of up to 10 feet, or you shape a flat surface made up of ten 10-foot-square panels. All panels must be contiguous with another panel. The ice wall lasts for the duration.\nWhen the wall appears, creatures in its space must make a Dexterity saving throw. On a failure, you decide which side of the wall they are pushed to, then they take {@damage 6d6} cold damage. On a success, they decide which side they are pushed to, and they take half as much cold damage.\nThe wall has an AC of 12, 30 hit points per 10-foot section, and it is Vulnerable to fire damage. When a 10-foot section is destroyed, a sheet of frigid air remains in that space. When a creature passes through a sheet of this frigid air it must make a Constitution saving throw. It takes {@damage 2d6} cold damage on a failure, and half as much on a success. A creature can only be forced to make this saving throw once per turn."
+  },
+  "zh": {
+    "name": "冰墙术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 285
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一小块石英"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你在射程内的固体表面上创造一堵 1 尺厚的冰墙。你可以将其塑造为半球形穹顶或半径至多 10 尺的球体，也可以塑造一个由十块 10 尺见方面板构成的平面。所有面板必须彼此相连。冰墙持续存在至持续时间结束。",
+      "冰墙出现时，处于其空间内的生物必须进行一次敏捷豁免检定。豁免失败时，由你决定它被推到冰墙的哪一侧，且它受到{@damage 6d6} 点寒冷伤害；豁免成功时，由它自己决定被推到哪一侧，且只受一半的寒冷伤害。",
+      "冰墙的护甲等级为 12，每 10 尺段落有 30 点生命值，且对火焰伤害易伤。当一个 10 尺段落被摧毁时，该空间会残留一片严寒空气。生物穿过这片严寒空气时必须进行一次体质豁免检定：失败受到{@damage 2d6} 点寒冷伤害，成功则伤害减半。一个生物每回合最多被强制进行一次此豁免检定。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "如果你使用五环或更高环阶的法术位施放此法术，每比四环高一环，冰墙出现时造成的伤害增加{@scaledamage 6d6|4-9|2d6}，穿过严寒空气造成的伤害增加{@scaledamage 2d6|4-9|1d6}。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity",
+      "constitution"
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "miscTags": [
+      "FMV",
+      "SCL"
+    ],
+    "areaTags": [
+      "H",
+      "S",
+      "W"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 6,
+            "types": [
+              "cold"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frigid Air",
+        "name": "严寒空气",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "range.override": true,
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.template": {
+        "count": 10,
+        "contiguous": true,
+        "width": 1,
+        "size": 10,
+        "height": 10,
+        "units": "ft",
+        "type": "wall"
+      }
+    },
+    "foundryImg": "icons/magic/water/barrier-ice-wall-explosion.webp",
+    "ENG_name": "Wall of Ice (Alternate)",
+    "html": "你在射程内的固体表面上创造一堵 1 尺厚的冰墙。你可以将其塑造为半球形穹顶或半径至多 10 尺的球体，也可以塑造一个由十块 10 尺见方面板构成的平面。所有面板必须彼此相连。冰墙持续存在至持续时间结束。\n冰墙出现时，处于其空间内的生物必须进行一次敏捷豁免检定。豁免失败时，由你决定它被推到冰墙的哪一侧，且它受到{@damage 6d6} 点寒冷伤害；豁免成功时，由它自己决定被推到哪一侧，且只受一半的寒冷伤害。\n冰墙的护甲等级为 12，每 10 尺段落有 30 点生命值，且对火焰伤害易伤。当一个 10 尺段落被摧毁时，该空间会残留一片严寒空气。生物穿过这片严寒空气时必须进行一次体质豁免检定：失败受到{@damage 2d6} 点寒冷伤害，成功则伤害减半。一个生物每回合最多被强制进行一次此豁免检定。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity",
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

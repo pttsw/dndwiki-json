@@ -1,0 +1,1113 @@
+{
+  "dataType": "class",
+  "uid": "class_Cultivator|CC",
+  "id": "Cultivator|CC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "int",
+    "con"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "修炼者",
+    "en": "Cultivator"
+  },
+  "mainSource": {
+    "source": "CC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "CC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "修炼者",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "deception",
+              "history",
+              "intimidation",
+              "sleight of hand",
+              "stealth",
+              "survival"
+            ],
+            "count": 3
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "tools": [
+        "{@item 书法工具|phb}"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) 一件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}和一面{@item 盾牌|phb}，或 (b) 两件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}",
+        "(a) 一把{@item 长弓|phb}和{@item 箭矢 (20)|phb|20支箭}，或 (b) 两把{@item 手斧|phb|手斧}",
+        "(a) 一个{@item 学者套组|phb}，或 (b) 一个{@item 探索套组|phb}"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13,
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "军用"
+        ],
+        "armor": [
+          "light",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "气池"
+        ],
+        "rows": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ],
+          [
+            13
+          ],
+          [
+            14
+          ],
+          [
+            15
+          ],
+          [
+            16
+          ],
+          [
+            17
+          ],
+          [
+            18
+          ],
+          [
+            19
+          ],
+          [
+            20
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Cultivator's Aura",
+        "name": "修炼者灵光",
+        "source": "CC",
+        "page": 4,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "高强度的锻炼与淬体让你能够将自身的技艺与力量外放于形，借此威压他人、甚至对其造成实质影响。只要你还有至少 1 点气，你的灵光便会一直生效，范围为 10 尺，并具有以下能力：",
+          {
+            "type": "list",
+            "items": [
+              "你可以使用你的智力调整值进行基于魅力的技能检定。",
+              "在你灵光范围内进行豁免检定的敌人在检定中承受减值，数值等于你智力调整值的一半（向下取整）。",
+              "你的移动速度提升 5 尺。"
+            ]
+          },
+          "你可以用一个附赠动作收起并重新激活你的灵光；当你{@condition 昏迷}时，灵光会自动收起。"
+        ]
+      },
+      {
+        "ENG_name": "Ki",
+        "name": "气",
+        "source": "CC",
+        "page": 4,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "你的修炼已开始让你得以触及凝聚形态的纯粹能量。你对这种能量的掌握由你的气池表示。你的修炼者等级决定了你拥有多少气，如修炼者职业表中\"气池\"一栏所示。你拥有的气不能超过此上限。",
+          "你可以消耗这些气点来驱动各种功法、姿态能力与特性。你起始便知晓其中三项特性：强化肉身、坚韧追击、突进攻击。",
+          "当你消耗气后，在完成一次短休或长休之前，这些气都无法使用；休息结束时，你将凝聚出新的气，重新填满丹田。",
+          "你的部分功法与姿态特性会要求目标进行豁免检定以抵抗其效应。豁免 DC 计算如下：",
+          {
+            "ENG_name": "Cultivator",
+            "type": "abilityDc",
+            "name": "修炼者",
+            "attributes": [
+              "int"
+            ]
+          },
+          {
+            "ENG_name": "Empowered Body",
+            "name": "强化肉身",
+            "source": "CC",
+            "page": 4,
+            "className": "修炼者",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "你可以消耗 1 点气，在一次基于敏捷或力量的技能检定中加入你的熟练加值。若你已熟练于该技能，则改为将你的熟练加值加倍。"
+            ],
+            "type": "refClassFeature"
+          },
+          {
+            "ENG_name": "Relentless Pursuit",
+            "name": "坚韧追击",
+            "source": "CC",
+            "page": 4,
+            "className": "修炼者",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "当与你相邻的敌人尝试移动时，你可以作为反应消耗 1 点气，跟随该敌人移动至多你的移动速度的距离。"
+            ],
+            "type": "refClassFeature"
+          },
+          {
+            "ENG_name": "Spring Attack",
+            "name": "突进攻击",
+            "source": "CC",
+            "page": 4,
+            "className": "修炼者",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "每当你采取{@action 疾走}动作时，你可以消耗 1 点气，以一个附赠动作进行一次攻击。"
+            ],
+            "type": "refClassFeature"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Unarmored Defense",
+        "name": "无甲防御",
+        "source": "CC",
+        "page": 4,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "当你未穿着任何护甲时，你的护甲等级等于 10＋你的敏捷调整值＋你的智力调整值。你可以手持盾牌并同时获得此收益。"
+        ]
+      },
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "CC",
+        "page": 4,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 2,
+        "entries": [
+          "在 2 级时，你采用一种特定的战斗风格作为专长。从可选特性列表中选择一项战斗风格。即使你再次获得选择机会，也不能重复选择同一战斗风格选项。",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "箭术|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "近距离射手|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "防御|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "对决|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "巨武器战斗|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "拦截|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "投掷武器战斗|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "双武器战斗|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "徒手战斗|CC"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Techniques",
+        "name": "功法",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 3,
+        "entries": [
+          "你开始将毕生投入到众多功法之一的修炼与完善之中。选择一门功法。你的选择会在 3 级以及其后的 7 级、11 级和 15 级赋予你特性。"
+        ],
+        "classFeature": "功法|修炼者|CC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "CC",
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 4,
+        "entries": [
+          "当你到达 4 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。与通常规则相同，你无法借此特性将属性值提升至 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为选择一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 5,
+        "entries": [
+          "从 5 级起，当你在自己回合采取{@action 攻击}动作时，你可以进行两次攻击而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Breakthrough",
+        "name": "突破",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 5,
+        "entries": [
+          "在 5 级时，你的修炼更上一层楼，强化了身体的某些方面。获得此特性时，你可以从以下两个选项中选择其一：",
+          {
+            "type": "list",
+            "items": [
+              "你的速度增加 5 尺。",
+              "你的生命值上限提高 5。"
+            ]
+          },
+          "你可以在 10 级、15 级和 20 级再次选择这些选项中的任意一个。"
+        ]
+      },
+      {
+        "ENG_name": "Aura Infusion",
+        "name": "灵光灌注",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 6,
+        "entries": [
+          "到达 6 级时，你驾驭灵光中的滋养之力，加速身体的自然恢复。你可以用一个附赠动作消耗 1 点气，为自身恢复{@dice 2d4}点生命值。你也可以用一个动作消耗 2 点气，以触碰为另一名生物恢复{@dice 2d4}点生命值。",
+          "你可以使用此能力的次数等于你的智力调整值（至少一次）。"
+        ]
+      },
+      {
+        "ENG_name": "Technique feature",
+        "name": "功法特性",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 7,
+        "entries": [
+          "在 7 级时，你获得一项由你的功法赋予的特性。"
+        ],
+        "classFeature": "功法特性|修炼者|CC|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "CC",
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 8,
+        "entries": [
+          "当你到达 8 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。与通常规则相同，你无法借助此特性将属性值提升至 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为选择一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Of Sound Mind and Body",
+        "name": "身心健全",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 9,
+        "entries": [
+          "在 9 级时，你对气的精通使你能更好地守护自己的身心。当你受到某个允许你进行体质或智力豁免检定以只受一半伤害的法术或效应影响时，你可以消耗 1 点气，改为在豁免成功时不受任何伤害。",
+          "当你{@condition 昏迷}时，你无法获得此能力的收益。"
+        ]
+      },
+      {
+        "ENG_name": "Auric Influence",
+        "name": "灵光感召",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 10,
+        "entries": [
+          "从 10 级起，你对灵光的掌控已臻于无形，能持续影响你与之交流的对象。你可以再选择一项基于魅力的技能并获得熟练。",
+          "此外，每当你进行一次基于魅力的技能检定时，你可以消耗 1 点气重骰该检定，并采用第二次结果。"
+        ]
+      },
+      {
+        "ENG_name": "Technique feature",
+        "name": "功法特性",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 11,
+        "entries": [
+          "在 11 级时，你获得一项由你的功法赋予的特性。"
+        ],
+        "classFeature": "功法特性|修炼者|CC|11",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "CC",
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 12,
+        "entries": [
+          "当你到达 12 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。与通常规则相同，你无法借助此特性将属性值提升至 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为选择一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Reforged Body",
+        "name": "重铸之躯",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 13,
+        "entries": [
+          "当你到达 13 级时，你开始在修炼中汲取材料之力以重铸肉身、以元素淬炼己身。你获得一种自选伤害类型的抗性。"
+        ]
+      },
+      {
+        "ENG_name": "Aura Mastery",
+        "name": "灵光掌握",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 14,
+        "entries": [
+          "在 14 级时，你已能娴熟操弄灵光，从中获取海量情报、扩大其影响范围，或将效应聚焦于单一敌人。你可以用一个动作将你的灵光范围扩展至 30 尺，持续到你下回合结束。范围扩展期间，你能察觉灵光范围内的任何生物，无论其死活。此能力不会告诉你它们的位置，只会让你知道它们身处灵光之中。",
+          "你也可以改为用一个动作将灵光聚焦于一名生物以增强其效应。你可以在 30 尺内为你的\"修炼者灵光\"能力选择唯一一个目标并消耗 1 点气：豁免减值提高 1，且你攻击该生物的攻击检定获得等同于减值总值的加值。此能力持续 1 分钟，且每次长休只能使用一次。"
+        ]
+      },
+      {
+        "ENG_name": "Technique feature",
+        "name": "功法特性",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 15,
+        "entries": [
+          "在 15 级时，你获得一项由你的功法赋予的特性。"
+        ],
+        "classFeature": "功法特性|修炼者|CC|15",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "CC",
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 16,
+        "entries": [
+          "当你到达 16 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。与通常规则相同，你无法借助此特性将属性值提升至 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为选择一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Cultivation Assault",
+        "name": "修炼强袭",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 17,
+        "entries": [
+          "到达 17 级时，你学会了以修炼功法侵袭敌人的丹田，将其损伤乃至击碎。只要你还有至少 1 点气，当你以攻击对一名生物造成伤害时，你可以令该攻击附加额外伤害，数值等于你修炼者等级的一半。你每次长休可使用此能力的次数等于你的智力调整值（至少一次）。"
+        ]
+      },
+      {
+        "ENG_name": "Accelerated Infusion",
+        "name": "加速灌注",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 18,
+        "entries": [
+          "在 18 级时，你的灵光治疗自身与他者的速度得到了提升。你的灵光灌注治疗量提高至{@dice 2d8}，并且你可以用一个附赠动作触碰其他生物以治疗它们。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "CC",
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 19,
+        "entries": [
+          "当你到达 19 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。与通常规则相同，你无法借助此特性将属性值提升至 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为选择一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Ki Incarnate",
+        "name": "气之化身",
+        "source": "CC",
+        "page": 5,
+        "className": "修炼者",
+        "classSource": "CC",
+        "level": 20,
+        "entries": [
+          "从 20 级起，你便是气所化之身。即使没有气，你也可以使用气特性。每当你如此做时，你每以此避免消耗 1 点气，就要受到{@dice 1d4}点无法规避的力场伤害。"
+        ]
+      }
+    ],
+    "ENG_name": "Cultivator"
+  },
+  "en": {
+    "name": "Cultivator",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "deception",
+              "history",
+              "intimidation",
+              "sleight of hand",
+              "stealth",
+              "survival"
+            ],
+            "count": 3
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "tools": [
+        "{@item calligrapher's supplies|PHB}"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|PHB} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}",
+        "(a) a {@item longbow|PHB} and {@item arrows (20)|PHB|20 arrows} or (b) two {@item handaxe|PHB|handaxes}",
+        "(a) a {@item scholar's pack|PHB} or (b) an {@item explorer's pack|PHB}"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13,
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Ki Pools"
+        ],
+        "rows": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ],
+          [
+            13
+          ],
+          [
+            14
+          ],
+          [
+            15
+          ],
+          [
+            16
+          ],
+          [
+            17
+          ],
+          [
+            18
+          ],
+          [
+            19
+          ],
+          [
+            20
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Cultivator's Aura",
+        "source": "CC",
+        "page": 4,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "Your intense training and tempering of your body has left you with the ability to physically exude your skill and power, allowing you to coerce or even physically affect others. As long as you have at least 1 ki point remaining your aura is active with a range of 10 feet, and has the following abilities:",
+          {
+            "type": "list",
+            "items": [
+              "You may make Charisma based skill checks using your Intelligence modifier.",
+              "Enemies that make a saving throw while in your aura do so at a penalty equal to half your Intelligence modifier rounded down.",
+              "Your movement speed increases by 5 feet."
+            ]
+          },
+          "You may dismiss and reactivate your aura as a bonus action, and it is automatically dismissed once you become {@condition unconscious}."
+        ]
+      },
+      {
+        "name": "Ki",
+        "source": "CC",
+        "page": 4,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "Your cultivation has begun to afford you to access to the condensed form of pure energy. Your access to this energy is represented by your ki pool. Your cultivator level determines the amount of ki you have, as shown in the Ki Pool column of the cultivator table. You may not have more ki than this maximum amount.",
+          "You can spend these points to fuel various techniques, stance abilities, and features. You start knowing three such features: Empowered Body, Relentless Pursuit, Spring Attack.",
+          "When you spend ki, that ki is unavailable until you finish a short or long rest, at the end of which you condense more ki, refilling your core.",
+          "Some of your technique and stance features require your target to make a saving throw to resist the feature's effects. The saving throw DC is calculated as follows:",
+          {
+            "type": "abilityDc",
+            "name": "Cultivator",
+            "attributes": [
+              "int"
+            ]
+          },
+          {
+            "name": "Empowered Body",
+            "source": "CC",
+            "page": 4,
+            "className": "Cultivator",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "You may spend 1 ki point to add your proficiency bonus to any Dexterity or Strength based skill check. If you are already proficient in the skill, then you instead double your proficiency bonus."
+            ],
+            "type": "refClassFeature"
+          },
+          {
+            "name": "Relentless Pursuit",
+            "source": "CC",
+            "page": 4,
+            "className": "Cultivator",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "When an enemy adjacent to you would attempt to move, you may, as a reaction, spend 1 ki point to move up to your movement speed following that enemy."
+            ],
+            "type": "refClassFeature"
+          },
+          {
+            "name": "Spring Attack",
+            "source": "CC",
+            "page": 4,
+            "className": "Cultivator",
+            "classSource": "CC",
+            "level": 1,
+            "header": 2,
+            "entries": [
+              "Whenever you take the {@action Dash} action you may spend 1 ki point to make an attack as a bonus action."
+            ],
+            "type": "refClassFeature"
+          }
+        ]
+      },
+      {
+        "name": "Unarmored Defense",
+        "source": "CC",
+        "page": 4,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 1,
+        "entries": [
+          "While you are not wearing any armor, your Armor Class equals 10 + your Dexterity modifier + your Intelligence modifier. You can use a Shield and still gain this benefit."
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "CC",
+        "page": 4,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you adopt a particular style of fighting as your specialty. Choose a Fighting Style from the list of optional features. You can't take the same Fighting Style option more than once, even if you get to choose again.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Archery|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Close Quarters Shooter|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Defense|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Dueling|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Great Weapon Fighting|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Interception|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Thrown Weapon Fighting|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Two-Weapon Fighting|CC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Unarmed Fighting|CC"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Techniques",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 3,
+        "entries": [
+          "You begin to devote your life to cultivating and perfecting one of many techniques. Choose a technique. Your choice grants you features at 3rd level and again at 7th, 11th, and 15th levels."
+        ],
+        "classFeature": "Techniques|Cultivator|CC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Techniques"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "CC",
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Breakthrough",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 5,
+        "entries": [
+          "At 5th level, you progress to the next step in your cultivation, strengthening certain aspects of your body. When you gain this feature you may choose one of two options:",
+          {
+            "type": "list",
+            "items": [
+              "Your speed increases by 5 feet.",
+              "Your hit point maximum increases by 5."
+            ]
+          },
+          "You may choose either of these options again at 10th, 15th, and 20th level."
+        ]
+      },
+      {
+        "name": "Aura Infusion",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 6,
+        "entries": [
+          "Upon reaching 6th level, you harness the beneficial aspects of your aura to accelerate your body's natural healing. As a bonus action you may spend 1 ki point to heal yourself for {@dice 2d4}. You may instead use an action and 2 ki points to touch and heal another creature for {@dice 2d4}.",
+          "You can use this ability a number of times equal to your Intelligence modifier (minimum once)."
+        ]
+      },
+      {
+        "name": "Technique feature",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Technique."
+        ],
+        "classFeature": "Technique feature|Cultivator|CC|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Technique feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "CC",
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Of Sound Mind and Body",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 9,
+        "entries": [
+          "At 9th level, your mastery over ki allows you to better safeguard yourself mentally and physically. When you are subjected to a spell or effect that allows you to make a Constitution or Intelligence saving throw to take only half damage, you may spend 1 ki point to instead take no damage if you succeed on the saving throw.",
+          "You do not gain the benefit of this ability when you are {@condition unconscious}."
+        ]
+      },
+      {
+        "name": "Auric Influence",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 10,
+        "entries": [
+          "Beginning at 10th level, your aura control has become subtle enough to continually influence those you would interact with. You may choose one additional Charisma based skill to gain proficiency in.",
+          "Additionally, whenever you make a Charisma based skill check, you can spend 1 ki point to reroll it and take the second result."
+        ]
+      },
+      {
+        "name": "Technique feature",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 11,
+        "entries": [
+          "At 11th level, you gain a feature granted by your Technique."
+        ],
+        "classFeature": "Technique feature|Cultivator|CC|11",
+        "gainSubclassFeature": true,
+        "ENG_name": "Technique feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "CC",
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Reforged Body",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 13,
+        "entries": [
+          "When you reach 13th level, you begin to integrate materials into your cultivation to reforge your body, tempering it with the elements. You gain resistance to one damage type of your choice."
+        ]
+      },
+      {
+        "name": "Aura Mastery",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 14,
+        "entries": [
+          "At 14th level, you become adept at manipulating your aura to gain a multitude of information from it, affecting a larger area, or focus its effects on a single enemy. As an action you may extend the range of your aura to 30 feet until the end of your next turn. While the range is extended you are aware of any creatures, living or otherwise, within your aura. This ability does not tell you their location, only that they are within your aura.",
+          "You may choose to instead, as an action, focus your aura on one creature to enhance its effect. You may choose only one target for your Cultivator's Aura ability within 30 feet and spend 1 ki point, the saving throw penalty increases by 1 and you have a bonus to your attacks to hit that creature equal to the total penalty. This ability lasts for a minute and can only be used once per long rest."
+        ]
+      },
+      {
+        "name": "Technique feature",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Technique."
+        ],
+        "classFeature": "Technique feature|Cultivator|CC|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Technique feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "CC",
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Cultivation Assault",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 17,
+        "entries": [
+          "Upon reachin 17th level, you learned to assail an enemy's core using your cultivation technique to damage and/or shatter it. As long as you have at least 1 ki point, when you damage a creature with an attack, you can cause that attack to deal extra damage equal to half your Cultivator level. You may use this ability a number of times per long rest equal to your Intelligence modifier (minimum once)."
+        ]
+      },
+      {
+        "name": "Accelerated Infusion",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 18,
+        "entries": [
+          "At 18th level, the speed at which your aura heals you and others has increased. Your Aura Infusion healing increases to {@dice 2d8} and you may touch other creatures as a bonus action to heal them."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "CC",
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Ki Incarnate",
+        "source": "CC",
+        "page": 5,
+        "className": "Cultivator",
+        "classSource": "CC",
+        "level": 20,
+        "entries": [
+          "Beginning at 20th level, you are ki made flesh. You may use ki features despite having no ki. Whenever you do so, take {@dice 1d4} unavoidable force damage per ki point you avoided spending."
+        ]
+      }
+    ]
+  },
+  "classes": [
+    "Dark Thralls|CC",
+    "Falling Phoenix|CC",
+    "Four Winds|CC",
+    "Fulminis Soul|CC",
+    "Iaijutsu|CC",
+    "Ki Caster|CC",
+    "Ki Fortress|CC",
+    "Soul Arms|CC",
+    "Taiji|CC"
+  ]
+}

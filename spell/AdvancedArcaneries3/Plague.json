@@ -1,0 +1,209 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Plague|AdvancedArcaneries3",
+  "id": "Plague|AdvancedArcaneries3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Plague"
+  },
+  "mainSource": {
+    "source": "AdvancedArcaneries3",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "AdvancedArcaneries3",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Plague",
+    "source": "AdvancedArcaneries3",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a sprinkling of several dead fleas"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "{@i You unleash a vile disease that scours the battlefield in search of victims to infect.}",
+      "Choose one creature that you can see within range to make a Constitution saving throw. It takes {@damage 3d6} poison damage and {@damage 2d6} necrotic damage on a failed save, or half as much on a successful one.",
+      "Then, roll on the following table:",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d6}",
+          "Result"
+        ],
+        "colStyles": [
+          "col-1 text-center no-wrap",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 2
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Backfire!",
+              "entries": [
+                "The nearest creature to the current target that is friendly to you (including yourself) and within range becomes the new target of the spell and it must a Constitution saving throw as if it was the original target of the spell.",
+                "If there is more than one possible target, the DM chooses between the targets. If there are no valid targets within range, the spell ends.",
+                "Then, roll on this table again."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 3,
+                "max": 4
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Dissipate",
+              "entries": [
+                "The spell ends with no further effect."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 5,
+                "max": 6
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Spread!",
+              "entries": [
+                "The nearest creature to the current target that is hostile to you and within range becomes the new target of the spell and it must a Constitution saving throw as if it was the original target of the spell.",
+                "If there is more than one possible target, you choose between the targets. If there are no valid targets within range, the spell ends.",
+                "Then, roll on this table again."
+              ]
+            }
+          ]
+        ]
+      },
+      "A creature can only be the target of this spell once each time it is cast."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th level or higher, the necrotic damage increases by {@dice 1d6} for each slot level above 4th."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Plague",
+            "shortName": "Plague",
+            "source": "FFPlagueCleric"
+          }
+        }
+      ]
+    },
+    "damageInflict": [
+      "necrotic",
+      "poison"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "RO",
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "MT",
+      "ST"
+    ],
+    "html": "{@i You unleash a vile disease that scours the battlefield in search of victims to infect.}\nChoose one creature that you can see within range to make a Constitution saving throw. It takes {@damage 3d6} poison damage and {@damage 2d6} necrotic damage on a failed save, or half as much on a successful one.\nThen, roll on the following table:\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center no-wrap\">{@dice d6}</th><th class=\"parser-col-11\">Result</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table>\nA creature can only be the target of this spell once each time it is cast."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic",
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

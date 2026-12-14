@@ -1,0 +1,629 @@
+{
+  "dataType": "class",
+  "uid": "class_Zoologist|ZL",
+  "id": "Zoologist|ZL",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Zoologist"
+  },
+  "mainSource": {
+    "source": "ZL",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ZL",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classFeatures": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Zoologist",
+    "hd": {
+      "number": 1,
+      "faces": 8
+    },
+    "proficiency": [
+      "int",
+      "wis"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "arcana",
+              "athletics",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "stealth",
+              "survival"
+            ],
+            "count": 3
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@item blowgun|phb|blowguns}",
+        "{@item net|phb|nets}",
+        "{@item whip|phb|whips}"
+      ],
+      "tools": [
+        "{@item Calligrapher's supplies|phb}"
+      ],
+      "armor": [
+        "light",
+        "medium"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item leather armor|phb} or (b) a {@item chain shirt|phb}",
+        "an {@item explorer's pack|phb} and {@item calligrapher's supplies|phb}",
+        "a {@item whip|phb}, 3 {@item net|phb|nets}, and any {@filter simple weapon|items|category=basic|type=simple weapon}",
+        "A bestiary"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "proficienciesGained": {
+        "skills": [
+          {
+            "choose": {
+              "from": [
+                "animal handling",
+                "arcana",
+                "athletics",
+                "investigation",
+                "medicine",
+                "nature",
+                "perception",
+                "stealth",
+                "survival"
+              ],
+              "count": 1
+            }
+          }
+        ],
+        "weapons": [
+          "{@item net|phb|nets}",
+          "{@item whip|phb|whips}"
+        ],
+        "tools": [
+          "{@item Calligrapher's supplies|phb}"
+        ],
+        "armor": [
+          "light",
+          "medium"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "name": "Field Research",
+        "source": "ZL",
+        "page": 4,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 1,
+        "entries": [
+          "You will do whatever it takes to track, reach, and research creatures in the wild. You gain the Bestiary benefit below, and you gain an additional benefit below when you reach 6th level and 10th level in this class.",
+          {
+            "type": "entries",
+            "name": "Bestiary (1st level)",
+            "entries": [
+              "You collect all of your research and exploration notes into a tome called a bestiary. This knowledge provides you with significant advantages on your adventures. You have advantage on Wisdom ({@skill Survival}) checks to track non-humanoid creatures, as well as on Intelligence ({@skill Nature}) checks to recall information about them. Whenever you make a Wisdom check, you gain a bonus to the check equal to your Intelligence modifier (minimum of +1).",
+              {
+                "type": "abilityDc",
+                "name": "Bestiary",
+                "attributes": [
+                  "int"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Migration Patterns (6th level)",
+            "entries": [
+              "Your walking speed increases by 5, and you gain a climbing speed and a swimming speed equal to your walking speed."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Part of the Pack (10th level)",
+            "entries": [
+              "Your study of wild animals has given you keen insight into how they cooperate to bring down their prey. Your guardian beast gains advantage on attacks if you are within 10 feet of its target.",
+              "Additionally, attacks against you are made with disadvantage if the attacking creature is within 5 feet of your guardian beast."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Loyalty",
+        "source": "ZL",
+        "page": 4,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 1,
+        "entries": [
+          "Your study of the world's creatures has earned you the loyalty of a guardian beast spirit that takes physical form to accompany you. The beast is friendly to you and your companions and obeys your commands. Choose its stat block—{@creature Beast of the Land|ZL}, {@creature Beast of the Sea|ZL}, or {@creature Beast of the Sky|ZL}—which uses your proficiency bonus (PB) in several places{@homebrew |; modified stat blocks are provided after the class description}. You also determine the beast's appearance, choosing something appropriate for the stat block.",
+          "In combat, the beast acts during your turn. It can move and use its reaction on its own, but the only action it takes is the {@action Dodge} action, unless you take a bonus action on your turn to command it to take another available action. You can command it to use a bonus action at the same time if it has one available. You can also sacrifice one of your attacks when you take the {@action Attack} action to command the beast to take the {@action Attack} action. If you are {@condition incapacitated}, the beast can take any action of its choice, not just {@action Dodge}.",
+          "If the beast has died within the last hour, you can use your action to touch it and expend one of your hit dice. Roll the die, as well as any number of the beast's available hit dice, and add the total. The beast returns to life after 1 minute with that number of hit points, up to its maximum.",
+          "When you finish a long rest, your companion can reconstitute itself into a new form. The beast vanishes and reappears in an unoccupied space within 5 feet of you, and you choose its stat block and appearance. The beast vanishes if you die."
+        ]
+      },
+      {
+        "name": "Capture",
+        "source": "ZL",
+        "page": 5,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 1,
+        "entries": [
+          "Capturing and studying wild animals requires a lot of skill to get the job done safely. You've learned to use your equipment to help you subdue creatures in the wild. {@item net|phb|Nets} and {@item whip|phb|whips} have the capture property for you.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Nets",
+                "entries": [
+                  "When you restrain a creature with a net, add your proficiency bonus to the DC of the Strength check to escape. The net's thrown range is 10/20 ft for you. You can repair a torn net with 1 minute of work and 5 feet of rope."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Whips",
+                "entries": [
+                  "You can attempt to trip Large or smaller creatures with a whip. If you're able to make multiple attacks with the {@action Attack} action, this attack replaces one of them. Make an attack roll with the whip; the target makes a Dexterity ({@skill Acrobatics}) check against that roll. You succeed automatically if the creature is {@condition incapacitated}. If the creature fails, it falls {@condition prone}."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Capture",
+            "entries": [
+              "When making an attack with a capture weapon, you use your Intelligence modifier for the attack and damage rolls."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "First Aid",
+        "source": "ZL",
+        "page": 5,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 2,
+        "entries": [
+          "You are trained to give medical aid to your guardian beast. You have a pool of healing power that replenishes when you take a long rest. With that pool, you can restore a total number of hit points equal to your zoologist level × 5.",
+          "As an action, you can touch your guardian beast or yourself and draw power from the pool to restore a number of hit points, up to the maximum amount remaining in your pool."
+        ]
+      },
+      {
+        "name": "Traps",
+        "source": "ZL",
+        "page": 5,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 2,
+        "entries": [
+          "Your work often requires you to immobilize and subdue dangerous creatures. Sometimes the best way to do that is by setting a trap and you've become quite the expert with them. You have advantage on all Wisdom ({@skill Perception}) checks made to spot a trap and on all rolls to disarm one.",
+          "You can create two kinds of {@filter traps|optionalfeatures|Feature Type=Trap}: {@filter simple|optionalfeatures|Feature Type=Simple Trap} and {@filter complex|optionalfeatures|Feature Type=Complex Trap}. Simple traps are designed for quick release and can be used in combat. Complex traps usually cannot be set up in combat.{@homebrew |Your trap options are detailed at the end of the class description.}",
+          "When a creature other than you moves into a trap's space, it must make a Dexterity saving throw against your bestiary save DC; if it fails, it triggers the trap. If it succeeds, it can avoid the trap, which remains dormant until another creature enters the space. If a creature concentrating on a spell triggers a non-damaging trap, it must make a Concentration check as if it took 1 point of damage.",
+          "A creature can spot your trap if its passive Perception is equal to or higher than your bestiary save DC. Otherwise, it must make a Wisdom ({@skill Perception}) check against your bestiary save DC to spot it. If a creature spots a trap, it can use an action to make an Intelligence check against the same DC to disable it. It must be within 5 feet of the trap to make the attempt, but a failed disarm attempt triggers the trap. You can automatically disable your own traps as an action.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Simple Traps",
+                "entries": [
+                  "You can deploy a simple trap at any point within 10 feet of you as an action; if not triggered, it disappears after 1 minute. You can deploy a trap into a creature's space; treat this as if the creature entered the trap's space. If you take 1 minute to set a simple trap, treat it like a complex trap."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Complex Traps",
+                "entries": [
+                  "It takes 1 minute to set a complex trap, which lasts up to 8 hours before deactivating. You can reactivate a complex trap as an action within 1 hour of its deactivation; otherwise, it disappears."
+                ]
+              }
+            ]
+          },
+          "You can create a number of traps equal to your Intelligence modifier (minimum 1); you cannot have more active traps than this. You regain all expended uses when you finish a short or long rest."
+        ]
+      },
+      {
+        "name": "Research League",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 3,
+        "entries": [
+          "Your research habits grant you entry into an acclaimed league of zoologists specializing in a particular field, from the list of available options. Your choice grants you features at 3rd level and again at 5th, 11th, 14th, and 18th level."
+        ],
+        "classFeature": "Research League|Zoologist|ZL|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Research League"
+      },
+      {
+        "name": "Tranquilizer",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 3,
+        "entries": [
+          "You can distill the sedative from your tranquilizer trap and use it to coat weapons like a poison. If you hit a creature with a weapon coated in the sedative, it makes a Constitution saving throw against your bestiary save DC. If it fails, its movement is cut in half and it can't take reactions until the end of its next turn. If the target fails by 5 or more, it is {@condition restrained} and {@condition incapacitated} until the end of its next turn.",
+          "You can distill a number of doses of sedative equal to your Intelligence modifier (minimum 1) over 1 minute. You regain all expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html} at any of these levels."
+        ]
+      },
+      {
+        "name": "Research League Feature",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 5,
+        "entries": [
+          "At 5th level, you gain a feature from your Research League."
+        ],
+        "classFeature": "Research League Feature|Zoologist|ZL|5",
+        "gainSubclassFeature": true,
+        "ENG_name": "Research League Feature"
+      },
+      {
+        "name": "Improved Loyalty",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 5,
+        "entries": [
+          "Your time with your guardian beast spirit has increased its devotion to you. It gains the Multiattack benefit below, and it gains an additional benefit below when you reach 10th and 15th level in this class.",
+          {
+            "type": "entries",
+            "name": "Multiattack (5th level)",
+            "entries": [
+              "The beast becomes a better guardian. When you command it to take the {@action Attack} action, it can make two attacks."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Living Vessel (10th level)",
+            "entries": [
+              "The beast gains the ability to attune to 1 magic item. The item must grant a passive effect. During the attunement process, the beast magically absorbs the item into its body. If the beast's attunement ends, the item reappears next to it.",
+              "While attuned, the beast gains the passive magical properties of the item (such as +1 to attack and damage from a {@item dagger of venom|dmg}, but not its poison effect)."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Unbound Form (15th level)",
+            "entries": [
+              "The beast reveals its true form. Choose one of the options below; the beast gains the benefit. You can change your selection each time you gain a level in this class.",
+              {
+                "type": "entries",
+                "name": "Wings",
+                "entries": [
+                  "The beast grows a pair of wings; it gains a flying speed of 40 feet (or increases its flying speed if it has one)."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Third Eye",
+                "entries": [
+                  "The beast unveils a mystical third eye. It can attune to 2 magic items."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Field Research Improvement",
+        "source": "ZL",
+        "page": 4,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 6,
+        "entries": [
+          {
+            "type": "entries",
+            "name": "Migration Patterns (6th level)",
+            "entries": [
+              "Your walking speed increases by 5, and you gain a climbing speed and a swimming speed equal to your walking speed."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Smuggler",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 7,
+        "entries": [
+          "Traveling with animals is not always convenient, but your resourcefulness is unmatched. You have seen how those with familiars can dismiss their pets and have made the technique your own. As an action, you can send your guardian beast to a pocket dimension, where it awaits your summons for up to 1 hour. It is unconscious while there, but rests peacefully; it gains the benefits of a short rest if it spends the full hour there. You can recall the beast as an action. When you do, or if the hour expires, the beast appears in an unoccupied space next to you (your choice).",
+          "You can use this feature a number of times equal to your proficiency bonus, and regain all expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html} at any of these levels."
+        ]
+      },
+      {
+        "name": "Hunting Blind",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 9,
+        "entries": [
+          "To facilitate your research in even the most dangerous areas, you learn new ways to conceal your presence. When you use your Smuggler feature, you can also cast {@spell rope trick} without expending a spell slot or material components."
+        ]
+      },
+      {
+        "name": "Field Research Improvement",
+        "source": "ZL",
+        "page": 4,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 10,
+        "entries": [
+          {
+            "type": "entries",
+            "name": "Part of the Pack (10th level)",
+            "entries": [
+              "Your study of wild animals has given you keen insight into how they cooperate to bring down their prey. Your guardian beast gains advantage on attacks if you are within 10 feet of its target.",
+              "Additionally, attacks against you are made with disadvantage if the attacking creature is within 5 feet of your guardian beast."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Improved Loyalty",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 10,
+        "entries": [
+          {
+            "type": "entries",
+            "name": "Living Vessel",
+            "entries": [
+              "The beast gains the ability to attune to 1 magic item. The item must grant a passive effect. During the attunement process, the beast magically absorbs the item into its body. If the beast's attunement ends, the item reappears next to it.",
+              "While attuned, the beast gains the passive magical properties of the item (such as +1 to attack and damage from a {@item dagger of venom|DMG}, but not its poison effect)."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Research League Feature",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 11,
+        "entries": [
+          "At 11th level, you gain a feature from your Research League."
+        ],
+        "classFeature": "Research League Feature|Zoologist|ZL|11",
+        "gainSubclassFeature": true,
+        "ENG_name": "Research League Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html} at any of these levels."
+        ]
+      },
+      {
+        "name": "Wild Surge",
+        "source": "ZL",
+        "page": 7,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 13,
+        "entries": [
+          "Your guardian beast continues to benefit from your experiences. As an action, you can command the beast to grow larger. Its size doubles in all dimensions and its weight is multiplied by eight. This growth increases its size by one category—from Medium to Large, for example. If there isn't enough room for it to double its size, it attains the maximum possible size in the space available. Its natural weapons deal {@dice 1d4} extra damage.",
+          "The beast can maintain this size for a number of hours equal to your zoologist level, all at once or in several bursts, each one using a minimum of 1 hour from the duration. You can give another command for it to return to its normal size. The duration fully refreshes when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Research League Feature",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain a feature from your Research League."
+        ],
+        "classFeature": "Research League Feature|Zoologist|ZL|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Research League Feature"
+      },
+      {
+        "name": "Field-Hardened",
+        "source": "ZL",
+        "page": 7,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 15,
+        "entries": [
+          "Your time exploring the wilds has toughened you. You gain proficiency in Constitution saving throws."
+        ]
+      },
+      {
+        "name": "Improved Loyalty",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 15,
+        "entries": [
+          {
+            "type": "entries",
+            "name": "Unbound Form (15th level)",
+            "entries": [
+              "The beast reveals its true form. Choose one of the options below; the beast gains the benefit. You can change your selection each time you gain a level in this class.",
+              {
+                "type": "entries",
+                "name": "Wings",
+                "entries": [
+                  "The beast grows a pair of wings; it gains a flying speed of 40 feet (or increases its flying speed if it has one)."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Third Eye",
+                "entries": [
+                  "The beast unveils a mystical third eye. It can attune to 2 magic items."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html} at any of these levels."
+        ]
+      },
+      {
+        "name": "Stampede",
+        "source": "ZL",
+        "page": 7,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 17,
+        "entries": [
+          "When cornered, you're as ferocious as a wild animal. As an action, you can expend a use of your Smuggler feature to unleash a stampede. Magical echoes of the various creatures you and other zoologists have sent to that pocket dimension rush from you in a 60-foot cone. Each creature in the area must make a Dexterity saving throw against your bestiary save DC. A creature takes {@dice 8d10} force damage on a failed save, or half as much damage on a successful one."
+        ]
+      },
+      {
+        "name": "Research League Feature",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain a feature from your Research League."
+        ],
+        "classFeature": "Research League Feature|Zoologist|ZL|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Research League Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ZL",
+        "page": 6,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html} at any of these levels."
+        ]
+      },
+      {
+        "name": "Wildlife Preserve",
+        "source": "ZL",
+        "page": 7,
+        "className": "Zoologist",
+        "classSource": "ZL",
+        "level": 20,
+        "entries": [
+          "You are the ultimate creature conservationist. You can create an area around you to defend and protect creatures you care about. As an action, you manifest a 30-foot aura for 1 minute which grants the following benefits to any creatures you choose:",
+          {
+            "type": "list",
+            "items": [
+              "They regain the maximum number of hit points possible from any healing and automatically stabilize if they are reduced to 0 hit points.",
+              "Attacks against them have disadvantage.",
+              "They gain resistance to all damage if they are beasts or dragons."
+            ]
+          },
+          "Once you use this feature, you can't use it again until you finish a long rest."
+        ]
+      }
+    ],
+    "hasFluff": true
+  },
+  "classes": [
+    "League of Beastkin|ZL",
+    "League of Dracologists|ZL",
+    "League of Tamers|ZL",
+    "League of Veterinarians|ZL"
+  ]
+}

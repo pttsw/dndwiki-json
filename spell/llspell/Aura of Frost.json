@@ -1,0 +1,558 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Aura of Frost|llspell",
+  "id": "Aura of Frost|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "C",
+  "displayName": {
+    "zh": "寒霜灵光",
+    "en": "Aura of Frost"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Aura of Frost",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "radius"
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "Arcane frost, snow, and wind swirl about you in an aura with a 10-foot radius, and until the spell ends, the aura moves with you, centered on you. When a creature other than you, enters the area for the first time on a turn or starts its turn there, it must succeed on a Constitution saving throw or it takes {@damage 2d8} cold damage and have its speed is reduced by 20 feet until the start of its next turn. On a successful save, it takes half as much cold damage and its speed isn't reduced."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 3rd-level or higher, a creature that fails its save takes an additional {@scaledamage 2d8|2-9|1d8} cold damage and has its speed reduced by an additional 10 feet for each spell level above 2nd."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "R"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Save",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 8,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectAF0022",
+            "level.max": 2
+          },
+          {
+            "foundryId": "LLCSEffectAF0032",
+            "level": {
+              "min": 3,
+              "max": 3
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0042",
+            "level": {
+              "min": 4,
+              "max": 4
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0052",
+            "level": {
+              "min": 5,
+              "max": 5
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0062",
+            "level": {
+              "min": 6,
+              "max": 6
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0072",
+            "level": {
+              "min": 7,
+              "max": 7
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0082",
+            "level": {
+              "min": 8,
+              "max": 8
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0092",
+            "level.min": 9
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Frosted (-20 ft.)",
+        "foundryId": "LLCSEffectAF0022",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -20
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-30 ft.)",
+        "foundryId": "LLCSEffectAF0032",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -30
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-40 ft.)",
+        "foundryId": "LLCSEffectAF0042",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -40
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-50 ft.)",
+        "foundryId": "LLCSEffectAF0052",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -50
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-60 ft.)",
+        "foundryId": "LLCSEffectAF0062",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -60
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-70 ft.)",
+        "foundryId": "LLCSEffectAF0072",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -70
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-80 ft.)",
+        "foundryId": "LLCSEffectAF0082",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -80
+          }
+        ]
+      },
+      {
+        "name": "Frosted (-90 ft.)",
+        "foundryId": "LLCSEffectAF0092",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -90
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/air/wind-weather-snow-gusts.webp",
+    "html": "Arcane frost, snow, and wind swirl about you in an aura with a 10-foot radius, and until the spell ends, the aura moves with you, centered on you. When a creature other than you, enters the area for the first time on a turn or starts its turn there, it must succeed on a Constitution saving throw or it takes {@damage 2d8} cold damage and have its speed is reduced by 20 feet until the start of its next turn. On a successful save, it takes half as much cold damage and its speed isn't reduced."
+  },
+  "zh": {
+    "name": "寒霜灵光",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "radius"
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "奥术寒霜、雪花与风势在你周身形成一个半径 10 尺的光环，法术持续期间，该光环会随你移动，始终以你为中心。当除你以外的生物在回合内首次进入该区域或在该区域开始其回合时，它必须成功通过一次体质豁免检定，否则将受到{@damage 2d8} 点寒冷伤害，且其速度降低 20 尺，持续至其下一回合开始。若豁免成功，则受到一半的寒冷伤害，且速度不会降低。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用三环或更高法术位施放此法术时，法术位每比二环高一环，豁免失败的生物受到的额外寒冷伤害便增加{@scaledamage 2d8|2-9|1d8}，且其速度的降低值再增加 10 尺。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "R"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Save",
+        "name": "豁免",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 8,
+            "types": [
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectAF0022",
+            "level.max": 2
+          },
+          {
+            "foundryId": "LLCSEffectAF0032",
+            "level": {
+              "min": 3,
+              "max": 3
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0042",
+            "level": {
+              "min": 4,
+              "max": 4
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0052",
+            "level": {
+              "min": 5,
+              "max": 5
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0062",
+            "level": {
+              "min": 6,
+              "max": 6
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0072",
+            "level": {
+              "min": 7,
+              "max": 7
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0082",
+            "level": {
+              "min": 8,
+              "max": 8
+            }
+          },
+          {
+            "foundryId": "LLCSEffectAF0092",
+            "level.min": 9
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Frosted (-20 ft.)",
+        "name": "结霜（-20 尺）",
+        "foundryId": "LLCSEffectAF0022",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -20
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-30 ft.)",
+        "name": "结霜（-30 尺）",
+        "foundryId": "LLCSEffectAF0032",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -30
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-40 ft.)",
+        "name": "结霜（-40 尺）",
+        "foundryId": "LLCSEffectAF0042",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -40
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-50 ft.)",
+        "name": "结霜（-50 尺）",
+        "foundryId": "LLCSEffectAF0052",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -50
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-60 ft.)",
+        "name": "结霜（-60 尺）",
+        "foundryId": "LLCSEffectAF0062",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -60
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-70 ft.)",
+        "name": "结霜（-70 尺）",
+        "foundryId": "LLCSEffectAF0072",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -70
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-80 ft.)",
+        "name": "结霜（-80 尺）",
+        "foundryId": "LLCSEffectAF0082",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -80
+          }
+        ]
+      },
+      {
+        "ENG_name": "Frosted (-90 ft.)",
+        "name": "结霜（-90 尺）",
+        "foundryId": "LLCSEffectAF0092",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "ADD",
+            "value": -90
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/air/wind-weather-snow-gusts.webp",
+    "ENG_name": "Aura of Frost",
+    "html": "奥术寒霜、雪花与风势在你周身形成一个半径 10 尺的光环，法术持续期间，该光环会随你移动，始终以你为中心。当除你以外的生物在回合内首次进入该区域或在该区域开始其回合时，它必须成功通过一次体质豁免检定，否则将受到{@damage 2d8} 点寒冷伤害，且其速度降低 20 尺，持续至其下一回合开始。若豁免成功，则受到一半的寒冷伤害，且速度不会降低。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

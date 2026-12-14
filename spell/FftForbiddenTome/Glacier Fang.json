@@ -1,0 +1,335 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Glacier Fang|FftForbiddenTome",
+  "id": "Glacier Fang|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Glacier Fang"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Glacier Fang",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "A ridge of frost along the weapon bites after its edge and steals momentum.",
+      {
+        "type": "entries",
+        "name": "Frozen Weapon",
+        "entries": [
+          "Touch one weapon. For the duration, attacks made with it deal an extra {@damage 1d4} Cold damage. Once on each turn when the weapon deals this extra damage to a creature, that creature's Speed is reduced by 5 feet until the start of the attacker's next turn. As a Bonus Action while holding the affected weapon, you can extinguish one ordinary flame no larger than a torch within 5 feet of the weapon or freeze a small amount of exposed water it touches. If you stop holding the weapon, the spell remains on it until the end of your next turn before ending."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The extra damage becomes {@damage 2d4} at level 5, {@damage 3d4} at level 11, and {@damage 4d4} at level 17. The Speed reduction becomes 10 feet at level 11 and 15 feet at level 17."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "4ae6b2b739bff228",
+        "name": "Glacier Fang",
+        "type": "utility",
+        "descriptionEntries": [
+          "Touch one weapon. For the duration, attacks made with it deal an extra {@damage 1d4} Cold damage. Once on each turn when the weapon deals this extra damage to a creature, that creature's Speed is reduced by 5 feet until the start of the attacker's next turn. As a Bonus Action while holding the affected weapon, you can extinguish one ordinary flame no larger than a torch within 5 feet of the weapon or freeze a small amount of exposed water it touches. If you stop holding the weapon, the spell remains on it until the end of your next turn before ending.",
+          "[[/item activity=d36565967f20cc62]]{Cold {@dice 1d4}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Enchant a weapon with extra Cold damage. Once per turn, its extra damage slows the target; the weapon can also extinguish small flames or freeze exposed water.",
+          "[[/item activity=d36565967f20cc62]]{Cold {@dice 1d4}}"
+        ]
+      },
+      {
+        "foundryId": "d36565967f20cc62",
+        "name": "Frozen Weapon — Cold 1d4",
+        "type": "damage",
+        "descriptionEntries": [
+          "For the duration, attacks made with it deal an extra {@damage 1d4} Cold damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d4"
+              },
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For the duration, attacks made with it deal an extra [[/r 1d4]] Cold damage."
+        ]
+      },
+      {
+        "foundryId": "c7a00744d5dcce48",
+        "name": "Cantrip Upgrade",
+        "type": "utility",
+        "descriptionEntries": [
+          "The extra damage becomes {@damage 2d4} at level 5, {@damage 3d4} at level 11, and {@damage 4d4} at level 17. The Speed reduction becomes 10 feet at level 11 and 15 feet at level 17."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The extra damage becomes [[/r 2d4]] at level 5, [[/r 3d4]] at level 11, and [[/r 4d4]] at level 17. The Speed reduction becomes 10 feet at level 11 and 15 feet at level 17."
+        ]
+      },
+      {
+        "foundryId": "146d46e268ebcb61",
+        "name": "Frozen Weapon",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "c89759023481f8ce"
+          },
+          {
+            "foundryId": "384711d708b68e2a"
+          },
+          {
+            "foundryId": "d8b14c03ee4284b5"
+          },
+          {
+            "foundryId": "73aefb9e387538c2"
+          }
+        ],
+        "descriptionEntries": [
+          "After casting Glacier Fang, choose the profile for the caster's character level and apply it to the touched weapon for the spell's remaining duration."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Enchant a weapon with extra Cold damage. Once per turn, its extra damage slows the target; the weapon can also extinguish small flames or freeze exposed water."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "c89759023481f8ce",
+        "name": "Level 1–4 — Frozen Weapon",
+        "descriptionEntries": [
+          "Frozen Weapon adds 1d4 Cold damage on every hit while the spell lasts."
+        ],
+        "changes": [
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"1d4\",\"cold\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "duration": {
+          "seconds": 60
+        }
+      },
+      {
+        "foundryId": "384711d708b68e2a",
+        "name": "Level 5–10 — Frozen Weapon",
+        "descriptionEntries": [
+          "Frozen Weapon adds 2d4 Cold damage on every hit while the spell lasts."
+        ],
+        "changes": [
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"2d4\",\"cold\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "duration": {
+          "seconds": 60
+        }
+      },
+      {
+        "foundryId": "d8b14c03ee4284b5",
+        "name": "Level 11–16 — Frozen Weapon",
+        "descriptionEntries": [
+          "Frozen Weapon adds 3d4 Cold damage on every hit while the spell lasts."
+        ],
+        "changes": [
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"3d4\",\"cold\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "duration": {
+          "seconds": 60
+        }
+      },
+      {
+        "foundryId": "73aefb9e387538c2",
+        "name": "Level 17–20 — Frozen Weapon",
+        "descriptionEntries": [
+          "Frozen Weapon adds 4d4 Cold damage on every hit while the spell lasts."
+        ],
+        "changes": [
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"4d4\",\"cold\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "duration": {
+          "seconds": 60
+        }
+      }
+    ],
+    "html": "A ridge of frost along the weapon bites after its edge and steals momentum.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Frozen Weapon</div><div class=\"parser-entries-content\">Touch one weapon. For the duration, attacks made with it deal an extra {@damage 1d4} Cold damage. Once on each turn when the weapon deals this extra damage to a creature, that creature's Speed is reduced by 5 feet until the start of the attacker's next turn. As a Bonus Action while holding the affected weapon, you can extinguish one ordinary flame no larger than a torch within 5 feet of the weapon or freeze a small amount of exposed water it touches. If you stop holding the weapon, the spell remains on it until the end of your next turn before ending.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The extra damage becomes {@damage 2d4} at level 5, {@damage 3d4} at level 11, and {@damage 4d4} at level 17. The Speed reduction becomes 10 feet at level 11 and 15 feet at level 17.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

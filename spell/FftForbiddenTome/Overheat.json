@@ -1,0 +1,2789 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Overheat|FftForbiddenTome",
+  "id": "Overheat|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Overheat"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Overheat",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity"
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "miscTags": [
+      "SCL",
+      "UBA"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "entries": [
+      "{@i The first spark is barely noticeable.}",
+      "{@i Then the blood boils, the armor glows, and every movement feeds the flame.}",
+      "{@i By the time they understand, their own body has become the furnace.}",
+      "You force a creature's body to generate supernatural amounts of heat from within. Choose one creature you can see within range. The target makes a Constitution saving throw.",
+      "{@b Failed Save.} The creature takes {@damage 8d8} Fire damage and becomes Overheated for the duration.",
+      "{@b Successful Save.} The creature takes half as much damage and isn't Overheated.",
+      "While Overheated, the creature visibly radiates intense heat. Its skin, scales, armor, or other outer surfaces glow with an unnatural red light, and the air around it shimmers.",
+      {
+        "type": "entries",
+        "name": "I. Thermal Runaway",
+        "entries": [
+          "An Overheated creature suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Burning Movement.} Whenever the creature moves 10 feet, it takes {@damage 2d8} Fire damage. This damage applies to voluntary and forced movement, accumulating for every 10 feet traveled.",
+              "{@b Burning Actions.} Whenever the creature takes an Action or Bonus Action to make an attack or cast a spell, it takes {@damage 3d8} Fire damage immediately before that action resolves.",
+              "{@b Burning Reactions.} Whenever the creature takes a Reaction, it takes {@damage 2d8} Fire damage before the triggering action resolves.",
+              "{@b Scorching Presence.} The first time another creature moves within 5 feet of the Overheated creature on a turn or starts its turn there, it must make a Dexterity saving throw, taking {@damage 2d8} Fire damage on a failed save or half as much on a successful one. You can exempt any creatures you choose from this effect."
+            ]
+          },
+          "The Overheated creature repeats the Constitution saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "II. Critical Mass",
+        "entries": [
+          "As a Bonus Action, you can force an Overheated creature you can see within 120 feet to release all its accumulated heat in a violent explosion.",
+          "Every creature of your choice within a 20-foot-radius Sphere centered on the Overheated creature, including that creature, makes a Dexterity saving throw.",
+          "On a failed save, a creature takes {@damage 8d8} Fire damage. On a successful save, it takes half as much damage.",
+          "The explosion ignites flammable objects in the area that are not being worn or carried.",
+          "The Overheated effect ends on the creature that detonated after the explosion resolves."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "III. Meltdown",
+        "entries": [
+          "If an Overheated creature is reduced to 0 Hit Points before the effect ends, it immediately undergoes Critical Mass without requiring your Bonus Action.",
+          "The explosion resolves using the normal Critical Mass rules.",
+          "If another Overheated creature is reduced to 0 Hit Points by that explosion, it also undergoes Meltdown, potentially causing a chain of explosions.",
+          "Each creature can undergo Meltdown only once per casting of this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "IV. Feed the Fire",
+        "entries": [
+          "While the spell lasts, you can use a Bonus Action to intensify the heat within any one Overheated creature you can see within 120 feet.",
+          "The creature takes {@damage 4d8} Fire damage immediately.",
+          "If it is concentrating on a spell, it makes the Constitution saving throw to maintain Concentration with Disadvantage.",
+          "This ability does not end its Overheated effect."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "V. Heat Beyond Flame",
+        "entries": [
+          "The supernatural heat produced by this spell can damage objects and structures.",
+          "When an Overheated creature touches a nonmagical object, the object begins heating rapidly. Unattended flammable objects ignite, ice begins to melt, and metal becomes dangerously hot.",
+          "If the creature is wearing nonmagical metal armor, the armor glows red while the creature remains Overheated.",
+          "Whenever the creature takes damage from Burning Movement, Burning Actions, or Burning Reactions, the metal armor conducts the heat through its body, causing an additional {@damage 1d8} Fire damage.",
+          "Magical armor is not damaged or permanently altered by this effect."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 6 or higher, you can Overheat multiple creatures simultaneously, and the damage increases.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Slot",
+              "Targets",
+              "Initial Damage",
+              "Movement / 10 ft.",
+              "Action Damage",
+              "Reaction Damage",
+              "Scorching Presence",
+              "Feed the Fire",
+              "Critical Mass / Meltdown",
+              "Metal Armor Bonus"
+            ],
+            "rows": [
+              [
+                "5th",
+                "1",
+                "8d8",
+                "2d8",
+                "3d8",
+                "2d8",
+                "2d8",
+                "4d8",
+                "8d8",
+                "1d8"
+              ],
+              [
+                "6th",
+                "2",
+                "9d8",
+                "3d8",
+                "4d8",
+                "3d8",
+                "3d8",
+                "5d8",
+                "9d8",
+                "1d8"
+              ],
+              [
+                "7th",
+                "3",
+                "10d8",
+                "4d8",
+                "5d8",
+                "4d8",
+                "4d8",
+                "6d8",
+                "10d8",
+                "2d8"
+              ],
+              [
+                "8th",
+                "4",
+                "12d8",
+                "5d8",
+                "6d8",
+                "5d8",
+                "5d8",
+                "8d8",
+                "12d8",
+                "2d8"
+              ],
+              [
+                "9th",
+                "6",
+                "14d8",
+                "6d8",
+                "8d8",
+                "6d8",
+                "6d8",
+                "10d8",
+                "16d8",
+                "3d8"
+              ]
+            ]
+          },
+          "Each target makes its own initial saving throw. All Overheated targets are affected independently.",
+          "The damage from Burning Reactions and Scorching Presence increases by 1d8 for every spell slot level above 5th. The damage from Burning Movement and Burning Actions, Feed the Fire, and Critical Mass changes as shown in the table.",
+          "The additional damage from heated metal armor increases to {@damage 2d8} at 7th level and {@damage 3d8} at 9th level.",
+          "You can use Feed the Fire or Critical Mass against any one of your Overheated targets, but each activation requires its own Bonus Action.",
+          "{@b 9th Level — Unstoppable Heat.} Fire Resistance does not reduce damage from this spell. Fire Immunity instead grants Resistance against its damage."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "0e21985e79a8f32a",
+        "name": "Overheat — Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "As an Action, choose one creature within 120 feet (2/3/4/6 at 6th/7th/8th/9th level). Each makes a Constitution save. Failure: Fire damage and Overheated for up to 1 minute; success: half Fire damage without Overheated. An Overheated creature repeats the Constitution saving throw at the end of each turn, removing Overheated on success."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + min(2,@scaling.increase) + 2 * max(0,@scaling.increase - 2))d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1 + min(3,@scaling.increase) + 2 * max(0,@scaling.increase - 3)",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "22acdf241526518c",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "As an Action, choose one creature within 120 feet (2/3/4/6 at 6th/7th/8th/9th level). Failure: Fire damage and Overheated for up to 1 minute; success: half Fire damage without Overheated."
+        ]
+      },
+      {
+        "foundryId": "5df5feb452abb761",
+        "name": "Overheated — Repeat Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of each of its turns, an Overheated creature repeats the Constitution saving throw, ending Overheated on a successful save. No damage from this save."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "At the end of each of its turns, an Overheated creature repeats the Constitution saving throw, ending Overheated on a successful save. No damage from this save."
+        ]
+      },
+      {
+        "foundryId": "b539ead57975dedf",
+        "name": "Burning Movement — 5th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 2d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 2d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ]
+      },
+      {
+        "foundryId": "758f23a7b4453f90",
+        "name": "Burning Actions — 5th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 3d8 Fire damage before the action resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 3d8 Fire damage before the action resolves."
+        ]
+      },
+      {
+        "foundryId": "d19a1ec62b6ef17c",
+        "name": "Burning Reactions — 5th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When the creature takes a Reaction, it takes 2d8 Fire damage before the reaction resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When the creature takes a Reaction, it takes 2d8 Fire damage before the reaction resolves."
+        ]
+      },
+      {
+        "foundryId": "1a1debfde9b1649f",
+        "name": "Scorching Presence — 5th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 2d8 Fire on failure, half on success. The caster may exempt chosen creatures. Center the template on the Overheated creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 2d8 Fire on failure, half on success."
+        ]
+      },
+      {
+        "foundryId": "bf082e9779d02bbb",
+        "name": "Feed the Fire — 5th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 4d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage. Overheated does not end."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 4d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage."
+        ]
+      },
+      {
+        "foundryId": "3559a8a4697b8fac",
+        "name": "Critical Mass — 5th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 8d8 Fire damage on a failure or half on a success. Ignite unattended flammable objects. The detonated creature is no longer Overheated after resolving this explosion."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 8d8 Fire damage on a failure or half on a success."
+        ]
+      },
+      {
+        "foundryId": "17696cd9c68c2f47",
+        "name": "Meltdown — 5th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 8d8 Fire damage on failure or half on success. Other Overheated creatures reduced to 0 HP can also trigger Meltdown; each creature can undergo Meltdown only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 8d8 Fire damage on failure or half on success."
+        ]
+      },
+      {
+        "foundryId": "8ba2f8cdcf31cf12",
+        "name": "Heated Metal Armor — 5th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 1d8 Fire damage. No save. This does not apply to any other damage from this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 5th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 1d8 Fire damage."
+        ]
+      },
+      {
+        "foundryId": "44f3e14c7d7ccebd",
+        "name": "Burning Movement — 6th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 3d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 3d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ]
+      },
+      {
+        "foundryId": "334c8f182869db85",
+        "name": "Burning Actions — 6th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 4d8 Fire damage before the action resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 4d8 Fire damage before the action resolves."
+        ]
+      },
+      {
+        "foundryId": "2c8cefec17c2f486",
+        "name": "Burning Reactions — 6th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When the creature takes a Reaction, it takes 3d8 Fire damage before the reaction resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When the creature takes a Reaction, it takes 3d8 Fire damage before the reaction resolves."
+        ]
+      },
+      {
+        "foundryId": "c9cb869d1082edea",
+        "name": "Scorching Presence — 6th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 3d8 Fire on failure, half on success. The caster may exempt chosen creatures. Center the template on the Overheated creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 3d8 Fire on failure, half on success."
+        ]
+      },
+      {
+        "foundryId": "460e5e04354012b0",
+        "name": "Feed the Fire — 6th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 5d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage. Overheated does not end."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 5d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage."
+        ]
+      },
+      {
+        "foundryId": "4b7597a49ec1f8b8",
+        "name": "Critical Mass — 6th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 9d8 Fire damage on a failure or half on a success. Ignite unattended flammable objects. The detonated creature is no longer Overheated after resolving this explosion."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 9d8 Fire damage on a failure or half on a success."
+        ]
+      },
+      {
+        "foundryId": "559057719f1cccad",
+        "name": "Meltdown — 6th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 9d8 Fire damage on failure or half on success. Other Overheated creatures reduced to 0 HP can also trigger Meltdown; each creature can undergo Meltdown only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 9d8 Fire damage on failure or half on success."
+        ]
+      },
+      {
+        "foundryId": "c2c40cd8cf899c3c",
+        "name": "Heated Metal Armor — 6th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 1d8 Fire damage. No save. This does not apply to any other damage from this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 6th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 1d8 Fire damage."
+        ]
+      },
+      {
+        "foundryId": "a16e7a5203ee9d29",
+        "name": "Burning Movement — 7th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 4d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 4d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ]
+      },
+      {
+        "foundryId": "0a5acb963e43d503",
+        "name": "Burning Actions — 7th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 5d8 Fire damage before the action resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 5d8 Fire damage before the action resolves."
+        ]
+      },
+      {
+        "foundryId": "50048331f804db67",
+        "name": "Burning Reactions — 7th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When the creature takes a Reaction, it takes 4d8 Fire damage before the reaction resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When the creature takes a Reaction, it takes 4d8 Fire damage before the reaction resolves."
+        ]
+      },
+      {
+        "foundryId": "30ad8c7e47d2f44e",
+        "name": "Scorching Presence — 7th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 4d8 Fire on failure, half on success. The caster may exempt chosen creatures. Center the template on the Overheated creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 4d8 Fire on failure, half on success."
+        ]
+      },
+      {
+        "foundryId": "977b92a4ce8dbcd9",
+        "name": "Feed the Fire — 7th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 6d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage. Overheated does not end."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 6d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage."
+        ]
+      },
+      {
+        "foundryId": "0a1dc9ebbfdbee87",
+        "name": "Critical Mass — 7th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 10d8 Fire damage on a failure or half on a success. Ignite unattended flammable objects. The detonated creature is no longer Overheated after resolving this explosion."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 10d8 Fire damage on a failure or half on a success."
+        ]
+      },
+      {
+        "foundryId": "89bd73d39c5b8718",
+        "name": "Meltdown — 7th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 10d8 Fire damage on failure or half on success. Other Overheated creatures reduced to 0 HP can also trigger Meltdown; each creature can undergo Meltdown only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 10d8 Fire damage on failure or half on success."
+        ]
+      },
+      {
+        "foundryId": "68e31f8b4535e3b3",
+        "name": "Heated Metal Armor — 7th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 2d8 Fire damage. No save. This does not apply to any other damage from this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 7th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 2d8 Fire damage."
+        ]
+      },
+      {
+        "foundryId": "83ec2373c6e50ae5",
+        "name": "Burning Movement — 8th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 5d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 5d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ]
+      },
+      {
+        "foundryId": "47c8b6c6dfb6b0aa",
+        "name": "Burning Actions — 8th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 6d8 Fire damage before the action resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 6d8 Fire damage before the action resolves."
+        ]
+      },
+      {
+        "foundryId": "815ce810a7d21889",
+        "name": "Burning Reactions — 8th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When the creature takes a Reaction, it takes 5d8 Fire damage before the reaction resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When the creature takes a Reaction, it takes 5d8 Fire damage before the reaction resolves."
+        ]
+      },
+      {
+        "foundryId": "03bbfdc811df625d",
+        "name": "Scorching Presence — 8th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 5d8 Fire on failure, half on success. The caster may exempt chosen creatures. Center the template on the Overheated creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 5d8 Fire on failure, half on success."
+        ]
+      },
+      {
+        "foundryId": "b029a8b138a30b1e",
+        "name": "Feed the Fire — 8th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 8d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage. Overheated does not end."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 8d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage."
+        ]
+      },
+      {
+        "foundryId": "25c7f299ff2f1114",
+        "name": "Critical Mass — 8th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 12d8 Fire damage on a failure or half on a success. Ignite unattended flammable objects. The detonated creature is no longer Overheated after resolving this explosion."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 12d8 Fire damage on a failure or half on a success."
+        ]
+      },
+      {
+        "foundryId": "0b01aee46ede4df9",
+        "name": "Meltdown — 8th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 12d8 Fire damage on failure or half on success. Other Overheated creatures reduced to 0 HP can also trigger Meltdown; each creature can undergo Meltdown only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 12d8 Fire damage on failure or half on success."
+        ]
+      },
+      {
+        "foundryId": "c7f523b6f23d7909",
+        "name": "Heated Metal Armor — 8th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 2d8 Fire damage. No save. This does not apply to any other damage from this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 8th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 2d8 Fire damage."
+        ]
+      },
+      {
+        "foundryId": "959b1456c3adac22",
+        "name": "Burning Movement — 9th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 6d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. Each time the creature moves 10 feet, voluntarily or by forced movement, it takes 6d8 Fire damage. Repeat this roll for every 10 feet traveled; no saving throw."
+        ]
+      },
+      {
+        "foundryId": "20bf2c2ff569acd3",
+        "name": "Burning Actions — 9th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 8d8 Fire damage before the action resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When the creature takes an Action or Bonus Action to attack or cast a spell, it takes 8d8 Fire damage before the action resolves."
+        ]
+      },
+      {
+        "foundryId": "5f3187d651a31ea8",
+        "name": "Burning Reactions — 9th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When the creature takes a Reaction, it takes 6d8 Fire damage before the reaction resolves. No saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When the creature takes a Reaction, it takes 6d8 Fire damage before the reaction resolves."
+        ]
+      },
+      {
+        "foundryId": "63e103107b13c003",
+        "name": "Scorching Presence — 9th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 6d8 Fire on failure, half on success. The caster may exempt chosen creatures. Center the template on the Overheated creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. The first time a creature comes within 5 feet of an Overheated creature on a turn or starts its turn there, it makes a Dexterity save: 6d8 Fire on failure, half on success."
+        ]
+      },
+      {
+        "foundryId": "3cc7669b688fea50",
+        "name": "Feed the Fire — 9th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 10d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage. Overheated does not end."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. As a Bonus Action, choose one Overheated creature you can see within 120 feet. It immediately takes 10d8 Fire damage without a save. If concentrating, it makes the Constitution save to maintain concentration with Disadvantage."
+        ]
+      },
+      {
+        "foundryId": "ba0d0e4993ca2480",
+        "name": "Critical Mass — 9th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 16d8 Fire damage on a failure or half on a success. Ignite unattended flammable objects. The detonated creature is no longer Overheated after resolving this explosion."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. As a Bonus Action, detonate one Overheated creature you can see within 120 feet. The creature and each other creature you choose within a 20-foot-radius Sphere centered on it make a Dexterity save, taking 16d8 Fire damage on a failure or half on a success."
+        ]
+      },
+      {
+        "foundryId": "73fb255478f815c6",
+        "name": "Meltdown — 9th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 16d8 Fire damage on failure or half on success. Other Overheated creatures reduced to 0 HP can also trigger Meltdown; each creature can undergo Meltdown only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. When an Overheated creature drops to 0 HP, it automatically detonates, without using your Bonus Action. The creature and each other creature you choose within a 20-foot-radius Sphere make a Dexterity save, taking 16d8 Fire damage on failure or half on success."
+        ]
+      },
+      {
+        "foundryId": "7337ffd3c75ccaf4",
+        "name": "Heated Metal Armor — 9th-Level",
+        "type": "damage",
+        "descriptionEntries": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 3d8 Fire damage. No save. This does not apply to any other damage from this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use only for an Overheated target of this spell cast using a 9th-level spell slot. If the Overheated creature wears nonmagical metal armor, whenever it takes damage from Burning Movement, Burning Actions, or Burning Reactions, it takes an additional 3d8 Fire damage."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "22acdf241526518c",
+        "name": "Overheated",
+        "descriptionEntries": [
+          "Applied only if the initial Constitution saving throw fails. For up to 1 minute, the target takes Fire damage whenever it moves 10 feet, takes an Action or Bonus Action to attack or cast, or uses a Reaction. Nearby creatures can take Scorching Presence damage, and nonmagical metal armor increases damage on qualifying triggers. Damage amounts are determined by the slot used to cast Overheat.",
+          "At the end of each of its turns, the target repeats the Constitution save, ending this effect on a success. Critical Mass also ends the effect on that creature after the explosion. Remove the effect manually when either ending condition occurs."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Force a creature to resist Fire damage and overheating. An Overheated creature suffers additional Fire damage as it moves."
+      }
+    },
+    "html": "{@i The first spark is barely noticeable.}\n{@i Then the blood boils, the armor glows, and every movement feeds the flame.}\n{@i By the time they understand, their own body has become the furnace.}\nYou force a creature's body to generate supernatural amounts of heat from within. Choose one creature you can see within range. The target makes a Constitution saving throw.\n{@b Failed Save.} The creature takes {@damage 8d8} Fire damage and becomes Overheated for the duration.\n{@b Successful Save.} The creature takes half as much damage and isn't Overheated.\nWhile Overheated, the creature visibly radiates intense heat. Its skin, scales, armor, or other outer surfaces glow with an unnatural red light, and the air around it shimmers.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">I. Thermal Runaway</div><div class=\"parser-entries-content\">An Overheated creature suffers the following effects:<ul class=\"parser-list parser-list-default\"><li>{@b Burning Movement.} Whenever the creature moves 10 feet, it takes {@damage 2d8} Fire damage. This damage applies to voluntary and forced movement, accumulating for every 10 feet traveled.</li><li>{@b Burning Actions.} Whenever the creature takes an Action or Bonus Action to make an attack or cast a spell, it takes {@damage 3d8} Fire damage immediately before that action resolves.</li><li>{@b Burning Reactions.} Whenever the creature takes a Reaction, it takes {@damage 2d8} Fire damage before the triggering action resolves.</li><li>{@b Scorching Presence.} The first time another creature moves within 5 feet of the Overheated creature on a turn or starts its turn there, it must make a Dexterity saving throw, taking {@damage 2d8} Fire damage on a failed save or half as much on a successful one. You can exempt any creatures you choose from this effect.</li></ul>The Overheated creature repeats the Constitution saving throw at the end of each of its turns, ending the effect on itself on a success.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">II. Critical Mass</div><div class=\"parser-entries-content\">As a Bonus Action, you can force an Overheated creature you can see within 120 feet to release all its accumulated heat in a violent explosion.Every creature of your choice within a 20-foot-radius Sphere centered on the Overheated creature, including that creature, makes a Dexterity saving throw.On a failed save, a creature takes {@damage 8d8} Fire damage. On a successful save, it takes half as much damage.The explosion ignites flammable objects in the area that are not being worn or carried.The Overheated effect ends on the creature that detonated after the explosion resolves.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">III. Meltdown</div><div class=\"parser-entries-content\">If an Overheated creature is reduced to 0 Hit Points before the effect ends, it immediately undergoes Critical Mass without requiring your Bonus Action.The explosion resolves using the normal Critical Mass rules.If another Overheated creature is reduced to 0 Hit Points by that explosion, it also undergoes Meltdown, potentially causing a chain of explosions.Each creature can undergo Meltdown only once per casting of this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">IV. Feed the Fire</div><div class=\"parser-entries-content\">While the spell lasts, you can use a Bonus Action to intensify the heat within any one Overheated creature you can see within 120 feet.The creature takes {@damage 4d8} Fire damage immediately.If it is concentrating on a spell, it makes the Constitution saving throw to maintain Concentration with Disadvantage.This ability does not end its Overheated effect.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">V. Heat Beyond Flame</div><div class=\"parser-entries-content\">The supernatural heat produced by this spell can damage objects and structures.When an Overheated creature touches a nonmagical object, the object begins heating rapidly. Unattended flammable objects ignite, ice begins to melt, and metal becomes dangerously hot.If the creature is wearing nonmagical metal armor, the armor glows red while the creature remains Overheated.Whenever the creature takes damage from Burning Movement, Burning Actions, or Burning Reactions, the metal armor conducts the heat through its body, causing an additional {@damage 1d8} Fire damage.Magical armor is not damaged or permanently altered by this effect.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "areaTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "fire"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,219 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Scintillating Doom|BoLS",
+  "id": "Scintillating Doom|BoLS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Scintillating Doom"
+  },
+  "mainSource": {
+    "source": "BoLS",
+    "page": 102
+  },
+  "allSources": [
+    {
+      "source": "BoLS",
+      "page": 102
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Scintillating Doom",
+    "source": "BoLS",
+    "page": 102,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 50
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You create a field of multicolored rays bouncing around inside a cubic area 20 feet on a side, formed around a point you can see. Each creature that starts its turn in the affected area or enters it must roll {@dice 1d8} to determine which color of ray strikes it, and apply the appropriate result from the following table. Every result on the table also calls for a Dexterity saving throw.",
+      {
+        "type": "table",
+        "caption": "Chaos Bolt",
+        "colLabels": [
+          "{@dice d8}",
+          "Damage Type"
+        ],
+        "colStyles": [
+          "col-3 text-center",
+          "col-9"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "The target takes {@damage 8d8} fire damage, or half damage with a successful Dexterity saving throw."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "The target takes {@damage 8d8} acid damage, or half damage with a successful Dexterity saving throw."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "The target takes {@damage 8d8} lightning damage, or half damage with a successful Dexterity saving throw."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "The target takes {@damage 8d8} poison damage, or half damage with a successful Dexterity saving throw."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "The target takes {@damage 8d8} cold damage, or half damage with a successful Dexterity saving throw."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "The target is {@condition restrained} if the Dexterity saving throw fails. A {@condition restrained} creature makes a Constitution saving throw at the end of each of its turns. The restraint ends when it accumulates three successes, or it becomes {@condition petrified} when it accumulates three failures, whichever happens first. Successes and failures don't need to be consecutive."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 7
+              }
+            },
+            "The target is {@condition blinded} if the Dexterity saving throw fails. At the start of your next turn, it must make a Wisdom saving throw; a successful save ends the effect, but a failed saving throw transports the blind creature to a plane of the GM's choosing."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 8
+              }
+            },
+            "The target is struck by two rays; roll twice more, re-rolling results of 8."
+          ]
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "petrified",
+      "restrained"
+    ],
+    "savingThrow": [
+      "dexterity",
+      "constitution",
+      "wisdom"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "html": "You create a field of multicolored rays bouncing around inside a cubic area 20 feet on a side, formed around a point you can see. Each creature that starts its turn in the affected area or enters it must roll {@dice 1d8} to determine which color of ray strikes it, and apply the appropriate result from the following table. Every result on the table also calls for a Dexterity saving throw.\n<table class=\"wiki-table\"><caption>Chaos Bolt</caption><tr><th class=\"parser-col-3 text-center\">{@dice d8}</th><th class=\"parser-col-9\">Damage Type</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-9\">The target takes {@damage 8d8} fire damage, or half damage with a successful Dexterity saving throw.</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-9\">The target takes {@damage 8d8} acid damage, or half damage with a successful Dexterity saving throw.</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-9\">The target takes {@damage 8d8} lightning damage, or half damage with a successful Dexterity saving throw.</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-9\">The target takes {@damage 8d8} poison damage, or half damage with a successful Dexterity saving throw.</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-9\">The target takes {@damage 8d8} cold damage, or half damage with a successful Dexterity saving throw.</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-9\">The target is {@condition restrained|PHB} if the Dexterity saving throw fails. A {@condition restrained|PHB} creature makes a Constitution saving throw at the end of each of its turns. The restraint ends when it accumulates three successes, or it becomes {@condition petrified|PHB} when it accumulates three failures, whichever happens first. Successes and failures don't need to be consecutive.</td></tr><tr><td class=\"parser-cell\" data-roll=\"7\"></td><td class=\"parser-col-9\">The target is {@condition blinded|PHB} if the Dexterity saving throw fails. At the start of your next turn, it must make a Wisdom saving throw; a successful save ends the effect, but a failed saving throw transports the blind creature to a plane of the GM's choosing.</td></tr><tr><td class=\"parser-cell\" data-roll=\"8\"></td><td class=\"parser-col-9\">The target is struck by two rays; roll twice more, re-rolling results of 8.</td></tr></table>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "blinded",
+    "petrified",
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity",
+    "constitution",
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

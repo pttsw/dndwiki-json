@@ -1,0 +1,227 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Reaver|llbarb",
+  "id": "Path of the Reaver|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Reaver"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "optionalfeatureProgression": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Reaver",
+    "shortName": "Reaver",
+    "className": "Barbarian",
+    "optionalfeatureProgression": [
+      {
+        "name": "Maneuvers",
+        "featureType": [
+          "MV:R"
+        ],
+        "progression": {
+          "3": 2,
+          "6": 3,
+          "10": 4,
+          "14": 5
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Path of the Reaver",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "While most Barbarians focus on overcoming their foes with raw power and brute force, those known as Reavers augment their impressive strength with martial technique and tactical maneuvers. These fearless warriors are often employed as advance forces, and their combat skill and resilience strikes fear into the heart of any who stand against them in battle."
+        ]
+      },
+      {
+        "name": "Swift Strides",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Rather than become blinded by Rage, you enter a heightened state of focus and move with purpose. When you are {@classFeature Rage|Barbarian||1||Raging}, opportunity attacks against you are made at disadvantage, and whenever you make a Strength ({@skill Athletics|PHB}) or Dexterity ({@skill Acrobatics|PHB}) check to move or jump, you gain a bonus to the roll equal to your Constitution modifier (minimum of +1)."
+        ],
+        "foundryImg": "icons/skills/movement/feet-winged-boots-glowing-yellow.webp"
+      },
+      {
+        "name": "Savage Superiority",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "resources": [
+          {
+            "name": "Superiority Die",
+            "type": "dicePool",
+            "count": "@scale.path-of-the-reaver.dice",
+            "number": 1,
+            "faces": "(@scale.path-of-the-reaver.die)",
+            "recharge": "restShort"
+          }
+        ],
+        "entries": [
+          "You have studied martial techniques to enhance your ability on the fields of battle. You gain the features below:",
+          {
+            "type": "entries",
+            "name": "Maneuvers",
+            "entries": [
+              "You learn two {@filter Maneuvers|optionalfeatures|feature type=mv:r} of your choice from the list at the end of this Primal Path. You can use only one Maneuver per attack. When you gain a level, you can replace one Maneuver you know with another Maneuver of your choice."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Superiority Dice",
+            "entries": [
+              "You have three Superiority Dice, which are d6s. You must expend one of your Superiority Dice to use one of the Maneuvers you know, and you regain all expended Superiority Dice when you finish a short or long rest."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Saving Throws",
+            "entries": [
+              "Some of your Maneuvers require your target to make a saving throw to resist the Maneuver's effects. The saving throw DC is calculated as follows:",
+              {
+                "type": "abilityDc",
+                "name": "Maneuver",
+                "attributes": [
+                  "str",
+                  "dex"
+                ]
+              }
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation.type": null,
+          "uses": {
+            "value": null,
+            "max": null,
+            "per": null
+          }
+        },
+        "foundryImg": "icons/skills/melee/hand-grip-sword-orange.webp"
+      },
+      {
+        "name": "Improved Technique",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "Your combat prowess rivals that of heroes of great renown. You gain one additional Superiority Die (for a total of four), and all of your Superiority Dice become {@dice d8}s.",
+          "You also learn one additional Maneuver of your choice."
+        ],
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-yellow.webp"
+      },
+      {
+        "name": "Unstoppable Warrior",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "The chaos of battle heightens your reflexes. While you are {@classFeature Rage|Barbarian||1||Raging}, you gain the benefits of {@spell freedom of movement|PHB}.",
+          "You also learn one additional Maneuver of your choice."
+        ],
+        "foundryImg": "icons/magic/control/control-influence-rally-purple.webp"
+      },
+      {
+        "name": "Storm of Flesh and Steel",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Reaver",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You have reached the pinnacle of your training, and woe to any who stand against you on the field of battle. You gain a final Superiority Die (for a total of five), and your Superiority Dice become {@dice d10}s. If you enter a {@classFeature Rage|Barbarian||1} with no Superiority Dice remaining, you regain one Superiority Die.",
+          "You also learn one additional Maneuver of your choice."
+        ],
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-white-blue.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Superiority Dice",
+        "configuration": {
+          "identifier": "dice",
+          "type": "numeric",
+          "scale": {
+            "3": {
+              "value": 3
+            },
+            "6": {
+              "value": 4
+            },
+            "14": {
+              "value": 5
+            }
+          }
+        }
+      },
+      {
+        "type": "ScaleValue",
+        "title": "Superiority Die Faces",
+        "configuration": {
+          "identifier": "die",
+          "type": "numeric",
+          "scale": {
+            "3": {
+              "value": 6
+            },
+            "6": {
+              "value": 8
+            },
+            "14": {
+              "value": 10
+            }
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/skills/melee/hand-grip-sword-strike-orange.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

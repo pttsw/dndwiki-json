@@ -1,0 +1,262 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Banishing Smite (Alternate)|llspell",
+  "id": "Banishing Smite (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "V",
+  "displayName": {
+    "zh": "放逐斩（变体）",
+    "en": "Banishing Smite (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 216
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Banishing Smite (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 216
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: On Hit|llspell|On hit}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "a melee weapon worth at least 1 sp",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "When you hit with a melee weapon attack you can cause the weapon to crackle with pure arcane force. This attack deals {@damage 5d10} bonus force damage, and if it reduces the target to 50 hit points or fewer, it is banished from the current plane.",
+      "If the target is native to a different plant of existence than the one you are currently on, it disappears, returning to its home plane. If the target is native to your current plane, it is banished to a harmless demiplane where it is {@condition incapacitated}. When the spell ends, the target returns to the space it was banished from, or the nearest unoccupied space.",
+      "If the target is not native to your current plane of existence this bonus force damage increases by {@damage 1d10}."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 6th-level or higher, the bonus force damage increases by {@scaledamage 5d10;6d10|5-9|1d10} for each spell slot level above 5th."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "conditionInflict": [
+      "incapacitated"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "damage",
+        "damage.parts": [
+          {
+            "number": 5,
+            "denomination": 10,
+            "types": [
+              "force"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "name": "Cast (Non-native)",
+        "type": "damage",
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 10,
+            "types": [
+              "force"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/magic/control/silhouette-fall-slip-prone.webp",
+    "html": "When you hit with a melee weapon attack you can cause the weapon to crackle with pure arcane force. This attack deals {@damage 5d10} bonus force damage, and if it reduces the target to 50 hit points or fewer, it is banished from the current plane.\nIf the target is native to a different plant of existence than the one you are currently on, it disappears, returning to its home plane. If the target is native to your current plane, it is banished to a harmless demiplane where it is {@condition incapacitated|PHB}. When the spell ends, the target returns to the space it was banished from, or the nearest unoccupied space.\nIf the target is not native to your current plane of existence this bonus force damage increases by {@damage 1d10}."
+  },
+  "zh": {
+    "name": "放逐斩（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 216
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：命中时|llspell|命中时}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "一把价值至少 1sp 的近战武器",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "当你以近战武器攻击命中时，你可以令武器迸发出纯粹的奥术之力。此次攻击造成额外的{@damage 5d10} 点力场伤害，如果此伤害使目标的生命值降至 50 点或更少，它就会被放逐出当前位面。",
+      "如果目标原生自与你当前所在不同的位面，它会消失并返回其家园位面。如果目标是当前位面的原生生物，它会被放逐到一个无害的半位面，并在那里处于{@condition 失能}状态。法术结束时，目标会回到它被放逐的位置，或最近的未占据空间。",
+      "如果目标并非当前位面的原生生物，此额外力场伤害增加{@damage 1d10}。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用六环或更高环阶的法术位施放此法术时，每比五环高一环，此额外力场伤害增加{@scaledamage 5d10;6d10|5-9|1d10}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "conditionInflict": [
+      "incapacitated"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "damage",
+        "damage.parts": [
+          {
+            "number": 5,
+            "denomination": 10,
+            "types": [
+              "force"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Cast (Non-native)",
+        "name": "施放（非本位面）",
+        "type": "damage",
+        "damage.parts": [
+          {
+            "number": 6,
+            "denomination": 10,
+            "types": [
+              "force"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/magic/control/silhouette-fall-slip-prone.webp",
+    "ENG_name": "Banishing Smite (Alternate)",
+    "html": "当你以近战武器攻击命中时，你可以令武器迸发出纯粹的奥术之力。此次攻击造成额外的{@damage 5d10} 点力场伤害，如果此伤害使目标的生命值降至 50 点或更少，它就会被放逐出当前位面。\n如果目标原生自与你当前所在不同的位面，它会消失并返回其家园位面。如果目标是当前位面的原生生物，它会被放逐到一个无害的半位面，并在那里处于{@condition 失能|PHB}状态。法术结束时，目标会回到它被放逐的位置，或最近的未占据空间。\n如果目标并非当前位面的原生生物，此额外力场伤害增加{@damage 1d10}。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "incapacitated"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

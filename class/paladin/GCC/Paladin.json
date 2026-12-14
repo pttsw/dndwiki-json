@@ -1,0 +1,1813 @@
+{
+  "dataType": "class",
+  "uid": "class_Paladin|GCC",
+  "id": "Paladin|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 10
+  },
+  "proficiency": [
+    "wis",
+    "cha"
+  ],
+  "displayName": {
+    "zh": "圣武士",
+    "en": "Paladin"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "圣武士",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "insight",
+              "intimidation",
+              "medicine",
+              "persuasion",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）一件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}和一面{@item 盾牌|phb}，或（b）两件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}。",
+        "（a）五支{@item 标枪|phb|标枪}，或（b）一件{@filter 简易近战武器|items|source=phb|category=基础|type=简易武器;近战武器=sand}",
+        "（a）一个{@item 祭司套组|phb}，或（b）一个{@item 探索套组|phb}。",
+        "一件{@item 链甲|phb}和一个{@item 圣徽|phb}。"
+      ],
+      "goldAlternative": "{@dice 5d4*10|5d4 x 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "盾牌|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            {
+              "item": "标枪|phb",
+              "quantity": 5
+            }
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimpleMelee"
+            }
+          ]
+        },
+        {
+          "a": [
+            "祭司套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        },
+        {
+          "_": [
+            "链甲|phb",
+            "圣徽|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13,
+        "cha": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "军用"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b 信念：}在你达到 3 级之前，你无法使用惩击。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "信念点数",
+          "已掌握惩击",
+          "最高法术环阶"
+        ],
+        "rows": [
+          [
+            4,
+            2,
+            "—"
+          ],
+          [
+            6,
+            2,
+            "1 环"
+          ],
+          [
+            8,
+            3,
+            "1 环"
+          ],
+          [
+            10,
+            3,
+            "2 环"
+          ],
+          [
+            13,
+            3,
+            "2 环"
+          ],
+          [
+            16,
+            3,
+            "2 环"
+          ],
+          [
+            19,
+            4,
+            "2 环"
+          ],
+          [
+            22,
+            4,
+            "2 环"
+          ],
+          [
+            26,
+            4,
+            "3 环"
+          ],
+          [
+            30,
+            4,
+            "3 环"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Sacred Oath",
+        "name": "神圣誓言",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "言语拥有真实的力量，而圣武士对此的理解胜过任何人。通过立下神圣誓言，你能将你的信念化为力量。但你立下的是怎样的誓言？你寻求保护弱者、治愈病者吗？你审判罪人、惩处恶徒吗？还是毫不留情地毁灭你的敌人，让他们的土地盐碱荒芜？",
+          "选择一个{@i 神圣誓言}，来描述你想要在这个世界中促成的改变。你在 1 级、3 级、7 级和 9 级时获得来自你神圣誓言的特性。",
+          {
+            "ENG_name": "Tenets",
+            "name": "诫命",
+            "entries": [
+              "每个誓言都有三条指导原则——它的{@i 诫命}——指引你侍奉你的誓言。这些是你立下的神圣誓约。恪守这些诫命，以赢得并保持你的信念。",
+              {
+                "ENG_name": "Sacred Favor:",
+                "name": "神恩：",
+                "entries": [
+                  "如果你为恪守某条诫命付出了值得称道的努力，你可能蒙受{@i 神恩}。你同一时间最多能持有的神恩数量等于你的魅力调整值（至少为 1）。",
+                  "在你的回合，以一个自由动作，你可以消耗一点神恩来执行以下一项：",
+                  {
+                    "type": "list",
+                    "items": [
+                      "{@b 回复元气：}恢复 1 个已耗用的生命骰。",
+                      "{@b 回复威能：}恢复 1 个已耗用的 1 环法术位。",
+                      "{@b 扭转命运：}重掷一次属性检定、攻击检定或豁免。你必须接受第二次结果。",
+                      "{@b 加剧痛苦：}重掷你刚刚进行的一次攻击的所有伤害骰。你可以接受任意一次结果。",
+                      "{@b 宽恕：}赦免你所犯下的一次违逆。"
+                    ]
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Transgression:",
+                "name": "违逆：",
+                "entries": [
+                  "如果你违反或背弃了你誓言的某条诫命，你的部分神圣力量可能会被剥夺一段时间。",
+                  "掷一枚{@dice d6}并查阅下方的{@i 违逆}表，确定你失去哪个职业特性的使用权。掷出不完全适用于你的结果时，则重掷。",
+                  {
+                    "type": "table",
+                    "caption": "违逆",
+                    "colLabels": [
+                      "d6",
+                      "丧失特性"
+                    ],
+                    "colStyles": [
+                      "col-1 text-center",
+                      "col-11"
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        "圣誓法术"
+                      ],
+                      [
+                        "2",
+                        "{@dice 1d4} 信念点数"
+                      ],
+                      [
+                        "3",
+                        "圣疗"
+                      ],
+                      [
+                        "4",
+                        "神佑"
+                      ],
+                      [
+                        "5",
+                        "十字军之声"
+                      ],
+                      [
+                        "6",
+                        "其他特性"
+                      ]
+                    ]
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Penance:",
+                "name": "赎罪：",
+                "entries": [
+                  "如果你犯下违逆，就必须履行一次赎罪来重获你的信念。赎罪的分量视你违逆的严重程度而定，常见形式包括：",
+                  {
+                    "type": "list",
+                    "items": [
+                      "{@b 捐赠：}你向一项正义的事业捐赠财物、金钱或付出时间。",
+                      "{@b 忏悔：}向你信仰中位阶更高的代理人坦白你的违逆并获得宽恕。",
+                      "{@b 沉思：}你用一段时间专注地沉思你的誓言。",
+                      "{@b 服侍：}你完成一项侍奉你誓言的神圣使命。",
+                      "{@b 献祭：}你放弃一件对你个人具有重大价值的东西。"
+                    ]
+                  },
+                  "如果你的赎罪被接受，你重新获得一项失去的特性。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Lay on Hands",
+            "name": "圣疗",
+            "entries": [
+              "你能够通过简单的触碰分享你信念的力量。你从你的誓言获得一种{@i 圣疗}能力。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Oath Smite",
+            "name": "誓言惩击",
+            "entries": [
+              "你从你的神圣誓言获得一项独特的惩击。将它加入你的惩击选项列表。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Oath Spells",
+            "name": "圣誓法术",
+            "entries": [
+              "每个誓言都有一份法术列表——它的圣誓法术——你在誓言描述所示的圣武士等级获得这些法术。你一旦获得某项圣誓法术，便始终处于已准备状态，且不计入你每日可准备的法术数量。",
+              "如果你获得的圣誓法术不在圣武士法术列表中，该法术对你而言仍是圣武士法术。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Oath Aura",
+            "name": "誓言灵光",
+            "entries": [
+              "从 6 级起，你从你的神圣誓言获得一项独特的灵光。将它加入你的灵光选项列表。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "神圣誓言|圣武士|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Conviction",
+        "name": "信念",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你对誓言的信念给予你力量。你拥有一定数量的信念点，如\"圣武士职业特性\"表中{@i 信念点数}一列所示。你可以消耗信念来惩击你的敌人——你还可能从你的神圣誓言学到其他用法。",
+          "当你完成一次长休后，你恢复所有已消耗的信念点。"
+        ]
+      },
+      {
+        "ENG_name": "Smite",
+        "name": "惩击",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你从你的惩击选项列表中掌握两项自选惩击。每回合一次，当你以近战武器攻击命中一个生物时，你可以消耗一点或更多信念点来使用一项你掌握的惩击。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Mastering New Smites:",
+                "name": "掌握新惩击：",
+                "entries": [
+                  "随着你获得更多圣武士等级，你会掌握更多惩击，如\"圣武士职业特性\"表中{@i 已掌握惩击}一列所示。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Replacing a Mastered Smite:",
+                "name": "替换已掌握惩击：",
+                "entries": [
+                  "当你完成一次长休后，你可以用另一项不同的惩击替换一项你已掌握的惩击。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Saving Throws:",
+                "name": "豁免：",
+                "entries": [
+                  "你的某些惩击需要你的目标进行一次豁免。豁免 DC 计算如下：",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "ENG_name": "Smite",
+                        "type": "abilityDc",
+                        "name": "惩击",
+                        "attributes": [
+                          "cha"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Branding",
+            "name": "烙印",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}光耀伤害。此外，直到该惩击结束前，该生物在 5 尺半径内散发微光，且无法受益于{@condition 隐形}状态。",
+              {
+                "ENG_name": "Smite Duration:",
+                "name": "惩击持续：",
+                "entries": [
+                  "专注，至多 1 分钟。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Greater Branding:",
+                "name": "高等烙印：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Branding:",
+                "name": "超级烙印：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Blinding",
+            "name": "致盲",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}光耀伤害。此外，该生物必须进行一次体质豁免。豁免失败时，该生物{@condition 目盲}直到其下回合结束。",
+              {
+                "ENG_name": "Greater Blinding:",
+                "name": "高等致盲：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Blinding:",
+                "name": "超级致盲：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Divine",
+            "name": "神圣",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}光耀伤害。如果该生物是亡灵或邪魔，伤害增加{@damage 1d8}。",
+              {
+                "ENG_name": "Greater Divine:",
+                "name": "高等神圣：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Divine:",
+                "name": "超级神圣：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Searing",
+            "name": "灼热",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}火焰伤害。此外，该生物燃起火焰。",
+              "直到该惩击结束，在目标每回合开始时，它必须进行一次体质豁免。豁免失败时，它受到{@damage 1d8}火焰伤害。豁免成功时，该惩击结束。如果该生物——或其 5 尺内的另一个生物——用动作扑灭火焰（或其他效应浇灭火焰），该惩击结束。",
+              {
+                "ENG_name": "Smite Duration:",
+                "name": "惩击持续：",
+                "entries": [
+                  "专注，至多 1 分钟。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Greater Searing:",
+                "name": "高等灼热：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}，持续伤害增加到{@damage 1d10}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Searing:",
+                "name": "超级灼热：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}，持续伤害增加到{@damage 1d12}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Thunderous",
+            "name": "雷鸣",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}雷鸣伤害。该生物必须进行一次力量豁免，否则被击退 10 尺并{@condition 倒地}。",
+              {
+                "ENG_name": "Greater Thunderous:",
+                "name": "高等雷鸣：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}，且该生物被击退至多 15 尺。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Thunderous:",
+                "name": "超级雷鸣：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}，且该生物被击退至多 20 尺。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Wrathful",
+            "name": "愤怒",
+            "entries": [
+              "当你以近战武器攻击命中一个生物时，你可以消耗两点信念点，造成额外的{@damage 1d8}心灵伤害。此外，该生物必须进行一次感知豁免。豁免失败时，该生物对你{@condition 恐慌}，直到该效应结束。",
+              "该生物可以用一个动作进行一次对抗你惩击豁免 DC 的感知检定，以结束此效应。",
+              {
+                "ENG_name": "Smite Duration:",
+                "name": "惩击持续：",
+                "entries": [
+                  "专注，至多 1 分钟。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Greater Wrathful:",
+                "name": "高等愤怒：",
+                "entries": [
+                  "（5 级，+1 信念）基础伤害增加到{@damage 2d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Wrathful:",
+                "name": "超级愤怒：",
+                "entries": [
+                  "（9 级，+3 信念）基础伤害增加到{@damage 3d8}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "从下列战斗风格中选择一项。你不能多次选择同一项战斗风格选项，即使你之后能再次选择。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Changing Your Fighting Style:",
+                "name": "更换战斗风格：",
+                "entries": [
+                  "当你完成一次长休后，你可以选择一项你已知晓的战斗风格，并用另一项不同的战斗风格替换它。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Defense",
+            "name": "防御",
+            "entries": [
+              "当你穿着护甲时，你的 AC 获得+1 加值。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Dueling",
+            "name": "对决",
+            "entries": [
+              "当你单手持用一把近战武器且未持用其他武器时，你使用该武器的伤害掷骰获得+2 加值。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Great Weapon Fighting",
+            "name": "巨武器战斗",
+            "entries": [
+              "当你以双手持用的近战武器攻击并掷伤害骰得到 1 或 2 时，你可以重掷该骰，且必须使用新的结果，即使新结果是 1 或 2。",
+              "武器必须具有双手或多用属性，你才能获得此收益。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Protection",
+            "name": "守护",
+            "entries": [
+              "当一个你能看见的生物攻击距你 5 尺以内、除你以外的目标时，你可以用你的反应对该攻击检定施加劣势。你必须持用一面盾牌。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "你获得了通过引导你的信念来施放圣武士法术的能力。",
+          {
+            "ENG_name": "Preparing Spells",
+            "name": "准备法术",
+            "entries": [
+              "你从圣武士法术列表中选择，拟定你可施放的圣武士法术列表。",
+              {
+                "ENG_name": "Preparing Your Spell List:",
+                "name": "准备你的法术列表：",
+                "entries": [
+                  "准备数量等于你的魅力调整值＋你的圣武士等级的圣武士法术（至少一个法术）。这些法术的环阶必须低于或等于你的{@i 最高法术环阶}。施放法术不会将其从你的已准备法术列表中移除。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Changing Your Prepared Spells:",
+                "name": "更改已准备法术：",
+                "entries": [
+                  "你可以在完成一次长休后更改你的已准备法术列表。准备一份新的圣武士法术列表需要花费时间：列表上每个法术每环阶至少 1 分钟。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Casting Spells",
+            "name": "施法",
+            "entries": [
+              "要施放一个 1 环或更高的圣武士法术，你必须消耗下方{@i 圣武士施法}表所示数量的信念点。当你完成一次长休后，你恢复所有已消耗的信念点。",
+              {
+                "ENG_name": "Upcasting Spells:",
+                "name": "升环施法：",
+                "entries": [
+                  "当你以更高环阶施放圣武士法术时，你不能超出你的最高法术环阶——即使你有足够的信念点。"
+                ],
+                "type": "entries"
+              },
+              {
+                "type": "table",
+                "caption": "圣武士施法",
+                "colLabels": [
+                  "法术环阶",
+                  "信念点数"
+                ],
+                "colStyles": [
+                  "col-1 text-center",
+                  "col-11"
+                ],
+                "rows": [
+                  [
+                    "1 环",
+                    "2"
+                  ],
+                  [
+                    "2 环",
+                    "3"
+                  ],
+                  [
+                    "3 环",
+                    "5"
+                  ]
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Ability",
+            "name": "施法属性",
+            "entries": [
+              "魅力是你圣武士法术的施法属性。你施展圣武士法术时，使用你的魅力调整值来决定豁免 DC 或攻击加值。",
+              {
+                "ENG_name": "Spellcasting Ability",
+                "type": "inset",
+                "name": "施法属性",
+                "entries": [
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityDc",
+                    "name": "法术",
+                    "attributes": [
+                      "cha"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityAttackMod",
+                    "name": "法术",
+                    "attributes": [
+                      "cha"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Focus",
+            "name": "法器",
+            "entries": [
+              "你可以使用一件{@item 圣徽|phb}作为你圣武士法术的法器。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Divine Health",
+        "name": "神佑",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "你对疾病免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Sacred Oath Feature",
+        "name": "神圣誓言特性",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的神圣誓言获得一项特性。"
+        ],
+        "classFeature": "神圣誓言特性|圣武士|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "你在自己的回合采取攻击动作时，你可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Sacred Aura",
+        "name": "神圣灵光",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "你掌握一项自选的神圣灵光。你可以消耗一个附赠动作来散发你的神圣灵光，持续至多 10 分钟（或直到你失去知觉）。",
+          "你可以使用此特性的次数等同于你的魅力调整值（至少为 1），当你完成一次长休后恢复已耗用的次数。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Replacing a Sacred Aura:",
+                "name": "替换神圣灵光：",
+                "entries": [
+                  "当你完成一次长休后，你可以选择你的一项神圣灵光，并用另一个不同的选项替换它。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Unique Effect:",
+                "name": "独有效应：",
+                "entries": [
+                  "一个生物不能从多个来源受益于同一项神圣灵光。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Aura of Courage",
+            "name": "勇气灵光",
+            "entries": [
+              "你以及距你 10 尺以内的友方生物不能被{@condition 恐慌}。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Aura of Protection",
+            "name": "守护灵光",
+            "entries": [
+              "每当你或距你 10 尺以内的一个友方生物必须进行一次豁免时，该生物的豁免获得等同于你的魅力调整值的加值（加值至少为+1）。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Aura of Radiance",
+            "name": "光耀灵光",
+            "entries": [
+              "你以及距你 10 尺以内的友方生物获得对黯蚀伤害的抗性。此外，你的近战武器攻击造成+1 光耀伤害。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Aura of Wrath",
+            "name": "怒火灵光",
+            "entries": [
+              "你以及距你 10 尺以内的友方生物进行武器攻击时，伤害获得+1 加值。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Sacred Oath Feature",
+        "name": "神圣誓言特性",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "在 7 级时，你从你的神圣誓言获得一项特性。"
+        ],
+        "classFeature": "神圣誓言特性|圣武士|GCC|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Greater Ability Score Improvement",
+        "name": "高等属性值提升",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Sacred Oath Feature",
+        "name": "神圣誓言特性",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "在 9 级时，你从你的神圣誓言获得一项特性。"
+        ],
+        "classFeature": "神圣誓言特性|圣武士|GCC|9",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Voice of the Crusader",
+        "name": "十字军之声",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "凭借信念，你能够将你誓言的诫命灌输给即使是最危险的敌人。作为一个动作，你可以选择你誓言的一条诫命并宣告它。60 尺内你能看见的至多十二个自选生物必须进行一次魅力豁免。豁免失败时，该生物被你的诫命所激励——或束缚——至多 1 小时。",
+          "以此方式受影响的生物会被迫恪守你所宣告诫命的精神。该生物保留自己的意志，并可以自行选择实现方式。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Immunities:",
+                "name": "免疫：",
+                "entries": [
+                  "生物必须能听见并理解你。不能被魅惑的生物免疫此效应。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Conviction:",
+                "name": "信念：",
+                "entries": [
+                  "你可以在宣告你的诫命时消耗若干信念点。你每消耗一点信念，就可以多影响一个人。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Greater Sacred Aura",
+        "name": "高等神圣灵光",
+        "source": "GCC",
+        "className": "圣武士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，额外选择一项神圣灵光。你的灵光现在同时散发两种效应。"
+        ]
+      }
+    ],
+    "subclassTitle": "神圣誓言",
+    "ENG_name": "Paladin"
+  },
+  "en": {
+    "name": "Paladin",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "insight",
+              "intimidation",
+              "medicine",
+              "persuasion",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|phb} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}.",
+        "(a) five {@item javelin|phb|javelins} or (b) a {@filter simple melee weapon|items|source=phb|category=basic|type=simple weapon;melee weapon=sand}",
+        "(a) a {@item priest's pack|phb}, or (b) an {@item explorer's pack|phb}.",
+        "{@item Chain mail|phb} and a {@item holy symbol|phb}."
+      ],
+      "goldAlternative": "{@dice 5d4*10|5d4 x 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            {
+              "item": "javelin|phb",
+              "quantity": 5
+            }
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimpleMelee"
+            }
+          ]
+        },
+        {
+          "a": [
+            "priest's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        },
+        {
+          "_": [
+            "chain mail|phb",
+            "holy symbol|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13,
+        "cha": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b Conviction:} You can't smite until you are 3rd-level."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Conviction Points",
+          "Smites Mastered",
+          "Max. Spell Level"
+        ],
+        "rows": [
+          [
+            4,
+            2,
+            "—"
+          ],
+          [
+            6,
+            2,
+            "1st"
+          ],
+          [
+            8,
+            3,
+            "1st"
+          ],
+          [
+            10,
+            3,
+            "2nd"
+          ],
+          [
+            13,
+            3,
+            "2nd"
+          ],
+          [
+            16,
+            3,
+            "2nd"
+          ],
+          [
+            19,
+            4,
+            "2nd"
+          ],
+          [
+            22,
+            4,
+            "2nd"
+          ],
+          [
+            26,
+            4,
+            "3rd"
+          ],
+          [
+            30,
+            4,
+            "3rd"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Sacred Oath",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Words have real power, and the paladin understands this better than anyone. By swearing a sacred oath, you are able to channel your conviction into strength. But what kind of oath have you made? Do you seek to protect the weak and heal the sick? Do you judge the guilty and punish the wicked? Or do you destroy your enemies without mercy and salt their land?",
+          "Choose a {@i Sacred Oath} to describe the change you want to create in the world. You gain features from your Sacred Oath at 1st, 3rd, 7th, and 9th-level.",
+          {
+            "name": "Tenets",
+            "entries": [
+              "Each oath has a set of three guiding principles—its {@i tenets}—that help to direct you in the service of your oath. These are sacred vows that you have sworn. Honor these tenets to gain—and maintain—your conviction.",
+              {
+                "name": "Sacred Favor:",
+                "entries": [
+                  "If you make a notable effort to honor a tenet, you may be blessed with {@i sacred favor}. You can hold a maximum number of sacred favors at one time equal to your Charisma modifier (minimum 1).",
+                  "On your turn, as a free action, you may spend one sacred favor to do one of the following:",
+                  {
+                    "type": "list",
+                    "items": [
+                      "{@b Gain Stamina:} Regain 1 expended hit die.",
+                      "{@b Gain Power:} Regain 1 expended 1st-level spell slot.",
+                      "{@b Twist Fate:} Reroll 1 ability check, attack roll, or saving throw. You must accept the second result.",
+                      "{@b Cause Pain:} Reroll all damage dice of an attack you have just made. You may accept either result.",
+                      "{@b Forgiveness:} Forgive one transgression you have made."
+                    ]
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Transgression:",
+                "entries": [
+                  "If you break or reject one of the tenets of your oath, some of your sacred power may be stripped away for a time.",
+                  "Roll a {@dice d6} and check the {@i Transgression} table below to find out which class feature you lose access to. Reroll any result that doesn't fully apply to you.",
+                  {
+                    "type": "table",
+                    "caption": "Transgression",
+                    "colLabels": [
+                      "d6",
+                      "Feature Lost"
+                    ],
+                    "colStyles": [
+                      "col-1 text-center",
+                      "col-11"
+                    ],
+                    "rows": [
+                      [
+                        "1",
+                        "Oath Spells"
+                      ],
+                      [
+                        "2",
+                        "{@dice 1d4} Conviction Points"
+                      ],
+                      [
+                        "3",
+                        "Lay on Hands"
+                      ],
+                      [
+                        "4",
+                        "Divine Health"
+                      ],
+                      [
+                        "5",
+                        "Voice of the Crusader"
+                      ],
+                      [
+                        "6",
+                        "Another Feature"
+                      ]
+                    ]
+                  }
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Penance:",
+                "entries": [
+                  "If you have transgressed, you will have to perform a penance to regain your conviction. The scale of this penance may vary depending on the severity of your transgression, but some common forms include:",
+                  {
+                    "type": "list",
+                    "items": [
+                      "{@b Donate:} You make a charitable donation of goods, coin, or time to a worthy cause.",
+                      "{@b Confess:} You confess your transgression to a higher-ranking agent of your oath and are forgiven.",
+                      "{@b Contemplate:} You spend a period of time in dedicated contemplation of your oath.",
+                      "{@b Quest:} You complete a sacred quest in the service of your oath.",
+                      "{@b Sacrifice:} You give up something of significant personal value."
+                    ]
+                  },
+                  "If your penance is accepted, you regain one lost feature."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Lay on Hands",
+            "entries": [
+              "You are able to share the power of your conviction through a simple touch. You gain access to one {@i Lay on Hands} ability from your oath."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Oath Smite",
+            "entries": [
+              "You gain access to one unique smite from your Sacred Oath. Add this to your list of smite options."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Oath Spells",
+            "entries": [
+              "Each oath has a list of spells—its oath spells—that you gain at the paladin levels noted in the oath description. Once you gain an oath spell, you always have it prepared, and it doesn't count against the number of spells you can prepare each day.",
+              "If you have an oath spell that doesn't appear on the paladin spell list, the spell is nonetheless a paladin spell for you."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Oath Aura",
+            "entries": [
+              "Starting at 6th-level, you gain access to one unique aura from your Sacred Oath. Add this to your list of aura options."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Sacred Oath|Paladin|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sacred Oath"
+      },
+      {
+        "name": "Conviction",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Your conviction in your oath gives you strength. You have a number of conviction points, as shown in the {@i Conviction Points} column of the Class Features (Paladin) table. You can spend conviction to smite your enemies—and you may learn other applications from your Sacred Oath.",
+          "You recover all expended conviction points when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Smite",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You master two smites of your choice from your list of smite options. Once per turn, when you hit a creature with a melee weapon attack, you may spend one or more conviction points to use one of your mastered smites.",
+          {
+            "entries": [
+              {
+                "name": "Mastering New Smites:",
+                "entries": [
+                  "You master additional smites as you gain more paladin levels, as show in the {@i Smites Mastered} column of the Class Features (Paladin) table."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Replacing a Mastered Smite:",
+                "entries": [
+                  "When you finish a long rest, you may replace one of your mastered smites with a different one."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Saving Throws:",
+                "entries": [
+                  "Some of your smites require your target to make a saving throw. The saving throw DC is calculated as follows:",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "type": "abilityDc",
+                        "name": "Smite",
+                        "attributes": [
+                          "cha"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Branding",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} radiant damage. In addition, until the smite ends, the creature sheds dim light in a 5 ft radius and can't benefit from the {@condition Invisible} condition.",
+              {
+                "name": "Smite Duration:",
+                "entries": [
+                  "Concentration, up to 1 minute."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Greater Branding:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Branding:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Blinding",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} radiant damage. In addition, the creature must make a Constitution saving throw. If it fails, the creature is {@condition blinded} until the end of its next turn.",
+              {
+                "name": "Greater Blinding:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Blinding:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Divine",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} radiant damage. If the creature is undead or a fiend, the damage increases by {@damage 1d8}.",
+              {
+                "name": "Greater Divine:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Divine:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Searing",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} fire damage. In addition, the creature ignites in flame.",
+              "At the start of each of its turns until the smite ends, the target must make a Constitution saving throw. On a failed save, it takes {@damage 1d8} fire damage. On a successful save, the smite ends. If the creature—or another creature within 5 feet of it—uses an action to put out the flames (or if some other effect douses the flames), the smite ends.",
+              {
+                "name": "Smite Duration:",
+                "entries": [
+                  "Concentration, up to 1 minute."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Greater Searing:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8} and the ongoing damage increases to {@damage 1d10}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Searing:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8} and the ongoing damage increases to {@damage 1d12}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Thunderous",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} thunder damage. The creature must make a Strength saving throw or be pushed back 10 ft and knocked {@condition prone}.",
+              {
+                "name": "Greater Thunderous:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8} and the creature is pushed back up to 15 ft."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Thunderous:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8} and the creature is pushed back up to 20 ft."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Wrathful",
+            "entries": [
+              "When you hit a creature with a melee weapon attack, you can spend two conviction points to deal an additional {@damage 1d8} psychic damage. In addition, the creature must make a Wisdom saving throw. If it fails, the creature is {@condition fightened} of you until the effect ends.",
+              "As an action, the creature can make a Wisdom check against your smite save DC to end this effect.",
+              {
+                "name": "Smite Duration:",
+                "entries": [
+                  "Concentration, up to 1 minute."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Greater Wrathful:",
+                "entries": [
+                  "(5th-level, +1 conviction) The base damage increases to {@damage 2d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Wrathful:",
+                "entries": [
+                  "(9th-level, +3 conviction) The base damage increases to {@damage 3d8}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Choose one of the following Fighting Styles. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "entries": [
+              {
+                "name": "Changing Your Fighting Style:",
+                "entries": [
+                  "When you finish a long rest, you can choose one of the fighting styles you know and replace it with a different fighting style."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Defense",
+            "entries": [
+              "While you are wearing armor, you gain a +1 bonus to AC."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Dueling",
+            "entries": [
+              "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Great Weapon Fighting",
+            "entries": [
+              "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2.",
+              "The weapon must have the two-handed or versatile property for you to gain this benefit."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Protection",
+            "entries": [
+              "When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Spellcasting",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "You gain the ability to cast paladin spells by channeling your conviction.",
+          {
+            "name": "Preparing Spells",
+            "entries": [
+              "You prepare the list of paladin spells that are available for you to cast, choosing from the paladin spell list.",
+              {
+                "name": "Preparing Your Spell List:",
+                "entries": [
+                  "Choose a number of paladin spells equal to your Charisma modifier + your paladin level (minimum of one spell). The spells must be of a level lower than or equal to your {@i Maximum Spell Level}. Casting a spell doesn't remove it from your list of prepared spells."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Changing Your Prepared Spells:",
+                "entries": [
+                  "You can change your list of prepared spells when you finish a long rest. Preparing a new list of paladin spells requires time: at least 1 minute per spell level for each spell on your list."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Casting Spells",
+            "entries": [
+              "To cast a paladin spell of 1st-level or higher, you must spend a number of conviction points as shown in the {@i Paladin Spellcasting} table below. You recover all expended conviction points when you finish a long rest.",
+              {
+                "name": "Upcasting Spells:",
+                "entries": [
+                  "When you cast a paladin spell at a higher spell level, you can't exceed your Maximum Spell Level—even if you have enough conviction points."
+                ],
+                "type": "entries"
+              },
+              {
+                "type": "table",
+                "caption": "Paladin Spellcasting",
+                "colLabels": [
+                  "Spell Level",
+                  "Conviction Points"
+                ],
+                "colStyles": [
+                  "col-1 text-center",
+                  "col-11"
+                ],
+                "rows": [
+                  [
+                    "1st",
+                    "2"
+                  ],
+                  [
+                    "2nd",
+                    "3"
+                  ],
+                  [
+                    "3rd",
+                    "5"
+                  ]
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Ability",
+            "entries": [
+              "Charisma is your spellcasting ability for your paladin spells. Use your Charisma modifier to determine the saving throw DC or attack modifier for a paladin spell you cast.",
+              {
+                "type": "inset",
+                "name": "Spellcasting Ability",
+                "entries": [
+                  {
+                    "type": "abilityDc",
+                    "name": "Spell",
+                    "attributes": [
+                      "cha"
+                    ]
+                  },
+                  {
+                    "type": "abilityAttackMod",
+                    "name": "Spell",
+                    "attributes": [
+                      "cha"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Focus",
+            "entries": [
+              "You can use a {@item holy symbol|phb} as a spellcasting focus for your paladin spells."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Divine Health",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "You are immune to disease."
+        ]
+      },
+      {
+        "name": "Sacred Oath Feature",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Sacred Oath."
+        ],
+        "classFeature": "Sacred Oath Feature|Paladin|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sacred Oath Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "You can attack twice, instead of once, whenever you take the Attack action on your turn."
+        ]
+      },
+      {
+        "name": "Sacred Aura",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "You master one sacred aura of your choice. You can spend a bonus action to radiate your sacred aura lasting for up to 10 minutes (or until you are rendered unconcious).",
+          "You can use this feature a number of times equal to your Charisma modifier (minimum of 1), and you regain expended uses when you finish a long rest.",
+          {
+            "entries": [
+              {
+                "name": "Replacing a Sacred Aura:",
+                "entries": [
+                  "When you finish a long rest, you may choose one of your sacred auras and replace it with a different option."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Unique Effect:",
+                "entries": [
+                  "A creature can't benefit from the same sacred aura from multiple sources."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Aura of Courage",
+            "entries": [
+              "You and friendly creatures within 10 feet of you can't be {@condition frightened}."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Aura of Protection",
+            "entries": [
+              "Whenever you or a friendly creature within 10 feet of you must make a saving throw, the creature gains a bonus to the saving throw equal to your Charisma modifier (with a minimum bonus of +1)."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Aura of Radiance",
+            "entries": [
+              "You and friendly creatures within 10 feet of you gain resistance to necrotic damage. In addition, your melee weapon attacks deal +1 radiant damage."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Aura of Wrath",
+            "entries": [
+              "You and friendly creatures within 10 feet of you gain a +1 damage bonus when making weapon attacks."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Sacred Oath Feature",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature from your Sacred Oath."
+        ],
+        "classFeature": "Sacred Oath Feature|Paladin|GCC|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sacred Oath Feature"
+      },
+      {
+        "name": "Greater Ability Score Improvement",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "At 8th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Sacred Oath Feature",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "At 9th level, you gain a feature from your Sacred Oath."
+        ],
+        "classFeature": "Sacred Oath Feature|Paladin|GCC|9",
+        "gainSubclassFeature": true,
+        "ENG_name": "Sacred Oath Feature"
+      },
+      {
+        "name": "Voice of the Crusader",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "With conviction, you are able to instill the tenets of your oath in even the most dangerous of enemies. As an action, you may choose one of your oath's tenets and proclaim it. Up to twelve creatures of your choice that you can see within 60 ft must make a Charisma saving throw. On a failed save, the creature is inspired—or bound—by your tenet for up to 1 hour.",
+          "A creature affected in this way is compelled to honor the spirit of the tenet you have proclaimed. The creature retains its own will and may choose how it achieves this.",
+          {
+            "entries": [
+              {
+                "name": "Immunities:",
+                "entries": [
+                  "Creatures must be able to hear and understand you. Creatures that can't be charmed are immune to this effect."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Conviction:",
+                "entries": [
+                  "You may spend a number of conviction points as you proclaim your tenet. For every point of conviction, you may influence 1 additional person."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Greater Sacred Aura",
+        "source": "GCC",
+        "className": "Paladin",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th-level, choose one additional sacred aura. Your aura now radiates both effects at the same time."
+        ]
+      }
+    ],
+    "subclassTitle": "Sacred Oath"
+  },
+  "classes": [
+    "Oath of Devotion|GCC",
+    "Oath of Perseverance|AACC"
+  ]
+}

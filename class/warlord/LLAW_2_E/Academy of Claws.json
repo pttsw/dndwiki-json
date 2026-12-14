@@ -1,0 +1,515 @@
+{
+  "dataType": "class",
+  "uid": "class_Academy of Claws|LLAW:E",
+  "id": "Academy of Claws|LLAW:E",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": "利爪学院",
+    "en": "Academy of Claws"
+  },
+  "mainSource": {
+    "source": "LLAW:E",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "LLAW:E",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "利爪学院",
+    "shortName": "利爪",
+    "className": "督军",
+    "subclassFeatures": [
+      {
+        "ENG_name": "Academy of Claws",
+        "name": "利爪学院",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "你将战术知识与领导才能用于驯服异种怪物以投入战斗。利爪督军以他们的怪物仆从闻名，他们能以意志支配哪怕最狂野的生物。甚至有人说，其中最强大的督军能让神话中的怪物俯首听命，如同指挥一名普通士兵般驱策它们。"
+        ]
+      },
+      {
+        "ENG_name": "Monstrous Minion",
+        "name": "怪物仆从",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "你可以施加你强大的意志来支配生物，迫使其作为仆从为你效力，规则如下：",
+          {
+            "ENG_name": "Subjugating a Minion",
+            "type": "entries",
+            "name": "降服仆从",
+            "entries": [
+              "作为一个动作，你强制 10 尺内一个能听见你的生物进行一次魅力豁免检定。如果该生物对你友好，则豁免自动失败。豁免失败时，该生物成为你的仆从。",
+              "如果该生物豁免成功，它在接下来的 24 小时内免疫此能力且无法被指定。你同一时间只能拥有一名怪物仆从。"
+            ]
+          },
+          {
+            "ENG_name": "Potential Minions",
+            "type": "entries",
+            "name": "潜在仆从",
+            "entries": [
+              "你能支配的生物只受你意志的限制。你只能对挑战等级等于你的督军等级除以 3（向下取整）的{@loader 野兽|creature/LaserLlama; Compendium of Beasts.json}或怪兽使用此特性。"
+            ]
+          },
+          {
+            "ENG_name": "Minion Statistics",
+            "type": "entries",
+            "name": "仆从数据",
+            "entries": [
+              "你的仆从对你绝对忠诚。它继续使用其原本的数据块，并获得短休与长休的益处。"
+            ]
+          },
+          {
+            "ENG_name": "Combat",
+            "type": "entries",
+            "name": "战斗",
+            "entries": [
+              "在战斗中，你的仆从在你的回合行动。它可以自行移动和使用反应，但除非你用附赠动作命令它采取其数据块中的一个动作或其他动作，否则它只会采取{@action 回避|PHB}动作。",
+              "如果你{@condition 失能|PHB}，你的仆从会回归野性状态，通常会逃回荒野中的家园。"
+            ]
+          },
+          {
+            "ENG_name": "Exploits",
+            "type": "entries",
+            "name": "战技",
+            "entries": [
+              "你可以用战技指定你的仆从，且即使它不会说话，它也能理解你。"
+            ]
+          },
+          {
+            "ENG_name": "Duration",
+            "type": "entries",
+            "name": "持续时间",
+            "entries": [
+              "生物作为仆从的状态持续到它死亡为止。如果它有 1 小时看不见也听不见你，或你试图支配另一个生物将其变为你的仆从，它会提前回归野性状态。"
+            ]
+          }
+        ],
+        "foundryImg": "icons/commodities/tech/bearing-steel-green.webp"
+      },
+      {
+        "ENG_name": "Claw Exploits",
+        "name": "利爪战技",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "你在下表注明的督军等级习得特定战技。这些战技不计入你的已知战技总数，且获得等级时不可替换：",
+          {
+            "type": "table",
+            "colLabels": [
+              "督军等级",
+              "战技"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-9 text-left"
+            ],
+            "rows": [
+              [
+                "3 级",
+                "{@optfeature 攻击号令|LLExploits}、{@optfeature 庄严存形|LLExploits}"
+              ],
+              [
+                "5 级",
+                "{@optfeature 撕裂打击|LLExploits}、{@optfeature 狂野冲锋|LLExploits}"
+              ],
+              [
+                "9 级",
+                "{@optfeature 勘查荒野|LLExploits}"
+              ]
+            ]
+          },
+          {
+            "type": "options",
+            "count": 2,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "攻击号令|LLExploits"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "庄严存形|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "ENG_name": "Archetype Exploits",
+        "name": "原型战技",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 5,
+        "entries": [
+          "你为你的原型习得额外战技。",
+          {
+            "type": "options",
+            "count": 2,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "撕裂打击|LLExploits"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "狂野冲锋|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "ENG_name": "Iron Command",
+        "name": "钢铁号令",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 6,
+        "entries": [
+          "每当你的仆从在你 15 尺内进行攻击掷骰、属性检定或豁免检定时，你可以用你的反应将你的领袖调整值加到它的掷骰结果上。"
+        ],
+        "foundryImg": "icons/skills/targeting/crosshair-triple-strike-orange.webp"
+      },
+      {
+        "ENG_name": "Archetype Exploits",
+        "name": "原型战技",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 9,
+        "entries": [
+          "你为你的原型习得额外战技。",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "勘查荒野|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "ENG_name": "Monstrous Menagerie",
+        "name": "怪物兽园",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 14,
+        "entries": [
+          "你强大的意志使你得以驯服可怖的怪物。只要 CR 在通常的挑战等级规则之内，你可以用怪物仆从指定异怪、巨龙、巨人、软泥怪、植物和亡灵。",
+          "此外，一个生物作为你的仆从至少 24 小时后，它会无限期地对你保持友好，除非你给它再次对你敌视的理由。"
+        ],
+        "foundryImg": "icons/creatures/abilities/dragon-ice-breath-blue.webp"
+      },
+      {
+        "ENG_name": "Total Domination",
+        "name": "完全支配",
+        "source": "LLAW:E",
+        "className": "督军",
+        "classSource": "LLAW",
+        "subclassShortName": "利爪",
+        "subclassSource": "LLAW:E",
+        "level": 18,
+        "entries": [
+          "你坚定不移的意志使你能完全支配受你控制的生物。钢铁号令的范围为 30 尺，仆从处于该范围内时，对钝击、穿刺和挥砍伤害具有抗性。"
+        ],
+        "foundryImg": "icons/creatures/magical/construct-iron-stomping-yellow.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "钢铁号令",
+        "configuration": {
+          "identifier": "iron-command",
+          "type": "distance",
+          "distance.units": "ft",
+          "scale": {
+            "6": {
+              "value": 15
+            },
+            "20": {
+              "value": 30
+            }
+          }
+        }
+      }
+    ],
+    "ENG_name": "Academy of Claws"
+  },
+  "en": {
+    "name": "Academy of Claws",
+    "shortName": "Claws",
+    "className": "Warlord",
+    "subclassFeatures": [
+      {
+        "name": "Academy of Claws",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "You put your tactical knowledge and leadership skill to use in taming of exotic monsters for use in battle. Known for their Monstrous Minions, Warlords of the Claw can exert their will to dominate even the most wild creatures. Some even say the most powerful of these Warlords bring mythical monsters to heel, commanding them as they would a normal soldier."
+        ]
+      },
+      {
+        "name": "Monstrous Minion",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "You can exert your considerable will to dominate creatures, pressing them into service as a Minion, using these rules:",
+          {
+            "type": "entries",
+            "name": "Subjugating a Minion",
+            "entries": [
+              "As an action, you force a creature within 10 feet that can hear you to make a Charisma saving throw. If the creature is Friendly to you, it automatically fails. On a failed save, that creature becomes your Minion.",
+              "If a creature succeeds on this saving throw, it is immune to this ability for the next 24 hours and cannot be targeted. You can only have one Monstrous Minion at a time."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Potential Minions",
+            "entries": [
+              "The creatures you can dominate are limited only by your willpower. You can only use this feature on a {@loader Beast|creature/LaserLlama; Compendium of Beasts.json} or Monstrosity with a Challenge Rating equal to your Warlord level divided by three, rounded down."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Minion Statistics",
+            "entries": [
+              "Your Minion obeys you with total loyalty. It continues to use its normal stat block, and it gains the benefits from short and long rests."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Combat",
+            "entries": [
+              "In combat, your Minion acts during your turn. It can move and use its reaction on its own, but will only take the {@action Dodge|PHB} action unless you use a bonus action to order it to take one action from its stat block or another action.",
+              "If you are {@condition Incapacitated|PHB}, your Minion reverts to its wild state, normally fleeing to return to its home in the wilderness."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Exploits",
+            "entries": [
+              "You can target your Minion with Exploits, and it can understand you even if it can't speak."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Duration",
+            "entries": [
+              "A creature remains a Minion until it is slain. It returns to its wild state sooner if it can't see or hear you for 1 hour, or if you attempt to dominate another creature and turn it into your Minion."
+            ]
+          }
+        ],
+        "foundryImg": "icons/commodities/tech/bearing-steel-green.webp"
+      },
+      {
+        "name": "Claw Exploits",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 3,
+        "entries": [
+          "You learn certain Exploits at the Warlord levels noted in the table below. They do not count against your total number of Exploits Known and can't be switched upon gaining a level:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Warlord Level",
+              "Exploit"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-9 text-left"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "{@optfeature attack order|LLExploits}, {@optfeature imposing presence|LLExploits}"
+              ],
+              [
+                "5th",
+                "{@optfeature rending strike|LLExploits}, {@optfeature wild charge|LLExploits}"
+              ],
+              [
+                "9th",
+                "{@optfeature survey wilderness|LLExploits}"
+              ]
+            ]
+          },
+          {
+            "type": "options",
+            "count": 2,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "attack order|LLExploits"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "imposing presence|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "name": "Archetype Exploits",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 5,
+        "entries": [
+          "You learn additional exploits for your archetype.",
+          {
+            "type": "options",
+            "count": 2,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "rending strike|LLExploits"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "wild charge|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "name": "Iron Command",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 6,
+        "entries": [
+          "Whenever your Minion makes an attack roll, ability check, or saving throw within 15 feet of you, you can use your reaction to add your Leadership modifier to the result of its roll."
+        ],
+        "foundryImg": "icons/skills/targeting/crosshair-triple-strike-orange.webp"
+      },
+      {
+        "name": "Archetype Exploits",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 9,
+        "entries": [
+          "You learn additional exploits for your archetype.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "survey wilderness|LLExploits"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/trades/gaming-gambling-dice-gray.webp"
+      },
+      {
+        "name": "Monstrous Menagerie",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 14,
+        "entries": [
+          "Your impressive will allows you to tame fearsome monsters. You can target Aberrations, Dragons, Giants, Oozes, Plants, and Undead with Monstrous Minion, so long as their CR is within the normal Challenge Rating guidelines.",
+          "Also, once a creature has been your Minion for at least 24 hours, it remains Friendly to you indefinitely unless you give it a reason to become hostile toward you again."
+        ],
+        "foundryImg": "icons/creatures/abilities/dragon-ice-breath-blue.webp"
+      },
+      {
+        "name": "Total Domination",
+        "source": "LLAW:E",
+        "className": "Warlord",
+        "classSource": "LLAW",
+        "subclassShortName": "Claws",
+        "subclassSource": "LLAW:E",
+        "level": 18,
+        "entries": [
+          "Your unflinching willpower allows you to totally dominate the creatures under your control. The range of Iron Command is 30 feet, and while a Minion is within that range, it is resistant to bludgeoning, piercing, and slashing damage."
+        ],
+        "foundryImg": "icons/creatures/magical/construct-iron-stomping-yellow.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Iron Command",
+        "configuration": {
+          "identifier": "iron-command",
+          "type": "distance",
+          "distance.units": "ft",
+          "scale": {
+            "6": {
+              "value": 15
+            },
+            "20": {
+              "value": 30
+            }
+          }
+        }
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Warlord|LLAW",
+    "fork": 1
+  }
+}

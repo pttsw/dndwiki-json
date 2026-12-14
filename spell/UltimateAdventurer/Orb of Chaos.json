@@ -1,0 +1,508 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Orb of Chaos|UltimateAdventurer",
+  "id": "Orb of Chaos|UltimateAdventurer",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "V",
+  "displayName": {
+    "zh": "混沌宝珠",
+    "en": "Orb of Chaos"
+  },
+  "mainSource": {
+    "source": "UltimateAdventurer",
+    "page": 254
+  },
+  "allSources": [
+    {
+      "source": "UltimateAdventurer",
+      "page": 254
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Orb of Chaos",
+    "source": "UltimateAdventurer",
+    "page": 254,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You draw on the forces of chaos and entropy, condensing them into a small orb, and then launching the orb at a point you can see within range. When it is deployed, the orb emits a burst of its energies in a 30-foot radius sphere around it. Each creature within the sphere must make a saving throw, the type of which is determined by rolling a {@dice d6}.",
+      {
+        "type": "table",
+        "caption": "Orb of Chaos Saving Throw",
+        "colLabels": [
+          "d6",
+          "Saving Throw"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            "1",
+            "Strength"
+          ],
+          [
+            "2",
+            "Dexterity"
+          ],
+          [
+            "3",
+            "Constitution"
+          ],
+          [
+            "4",
+            "Intelligence"
+          ],
+          [
+            "5",
+            "Wisdom"
+          ],
+          [
+            "6",
+            "Charisma"
+          ]
+        ]
+      },
+      "A creature takes {@damage 10d8} damage on a failed save, or half as much on a successful one. An object that isn't being worn or carried in the area takes the full damage. A creature also becomes subject to an additional effect on a failed save. The spell's damage type and additional effect are determined by which number appears most on the damage dice after the roll; if two or more numbers are tied, you choose the damage type and the additional effect from among the tied numbers' possibilities. For example, If you roll five 1s and five 8s for the spell's damage roll, you can choose for the spell to deal either acid or thunder damage, and for every creature who failed its saving throw to be either {@condition stunned} or {@condition deafened} until the start of your next turn.",
+      {
+        "type": "table",
+        "caption": "Orb of Chaos Damage Type",
+        "colLabels": [
+          "Number",
+          "Damage Type",
+          "Additional Effect"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-2 text center",
+          "col-9 text-left"
+        ],
+        "rows": [
+          [
+            "1",
+            "Acid",
+            "A creature that fails its saving throw is {@condition stunned} until the start of your next turn."
+          ],
+          [
+            "2",
+            "Cold",
+            "A creature that fails its saving throw is {@condition restrained} until the start of your next turn."
+          ],
+          [
+            "3",
+            "Fire",
+            "A creature that fails its saving throw is {@condition frightened} until the start of your next turn."
+          ],
+          [
+            "4",
+            "Force",
+            "A creature that fails its saving throw takes an additional {@damage 1d8} force damage and is knocked {@condition prone}."
+          ],
+          [
+            "5",
+            "Lightning",
+            "A creature that fails its saving throw is {@condition blinded} until the start of your next turn."
+          ],
+          [
+            "6",
+            "Poison",
+            "A creature that fails its saving throw is {@condition poisoned} until the start of your next turn."
+          ],
+          [
+            "7",
+            "Psychic",
+            "A creature that fails its saving throw is {@condition charmed} until the start of your next turn."
+          ],
+          [
+            "8",
+            "Thunder",
+            "A creature that fails its saving throw is {@condition deafened} until the start of your next turn."
+          ]
+        ]
+      },
+      "At the start of each of your turns, you can move the orb up to 60 feet. Whether you move it or not, the orb releases a new burst in a 30-foot-radius sphere around it, randomly determining a new saving throw type, damage type, and additional effect using the tables above.",
+      "If you lose {@status concentration} on the spell, it doesn't end. Instead, you lose control of the orb and it lasts for its remaining duration. At the start of each of your turns after you lose control of the orb, it may or may not move, determined by rolling on the table below. If the orb moves, roll a {@dice d12}. It moves a number of feet in that direction equal to 5 times the number rolled, stopping if it encounters a solid object, such as the ground or a wall. It then releases a new burst in a 30-foot-radius sphere around it, randomly determining a new saving throw type, damage type, and additional effect using the tables above.",
+      {
+        "type": "table",
+        "caption": "Orb of Chaos Direction",
+        "colLabels": [
+          "d8",
+          "Movement Direction"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            "1",
+            "No movement"
+          ],
+          [
+            "2",
+            "Up"
+          ],
+          [
+            "3",
+            "Down"
+          ],
+          [
+            "4",
+            "North"
+          ],
+          [
+            "5",
+            "South"
+          ],
+          [
+            "6",
+            "East"
+          ],
+          [
+            "7",
+            "West"
+          ],
+          [
+            "8",
+            "Diagonal; roll twice more on this table, rerolling any 1s or 8s, or any opposite directions, such as if you roll Up and Down. The orb moves on the diagonal of the two directions rolled."
+          ]
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "force",
+      "lightning",
+      "poison",
+      "psychic",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "stunned",
+      "restrained",
+      "frightened",
+      "prone",
+      "blinded",
+      "poisoned",
+      "charmed",
+      "deafened"
+    ],
+    "savingThrow": [
+      "strength",
+      "constitution",
+      "dexterity",
+      "intelligence",
+      "wisdom",
+      "charisma"
+    ],
+    "miscTags": [
+      "OBJ",
+      "RO",
+      "SGT"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "html": "You draw on the forces of chaos and entropy, condensing them into a small orb, and then launching the orb at a point you can see within range. When it is deployed, the orb emits a burst of its energies in a 30-foot radius sphere around it. Each creature within the sphere must make a saving throw, the type of which is determined by rolling a {@dice d6}.\n<table class=\"wiki-table\"><caption>Orb of Chaos Saving Throw</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">Saving Throw</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">Strength</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">Dexterity</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">Constitution</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">Intelligence</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">Wisdom</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">Charisma</td></tr></table>\nA creature takes {@damage 10d8} damage on a failed save, or half as much on a successful one. An object that isn't being worn or carried in the area takes the full damage. A creature also becomes subject to an additional effect on a failed save. The spell's damage type and additional effect are determined by which number appears most on the damage dice after the roll; if two or more numbers are tied, you choose the damage type and the additional effect from among the tied numbers' possibilities. For example, If you roll five 1s and five 8s for the spell's damage roll, you can choose for the spell to deal either acid or thunder damage, and for every creature who failed its saving throw to be either {@condition stunned|PHB} or {@condition deafened|PHB} until the start of your next turn.\n<table class=\"wiki-table\"><caption>Orb of Chaos Damage Type</caption><tr><th class=\"parser-col-1 text-center\">Number</th><th class=\"parser-col-2 text center\">Damage Type</th><th class=\"parser-col-9 text-left\">Additional Effect</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-2 text center\">Acid</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition stunned|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-2 text center\">Cold</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition restrained|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-2 text center\">Fire</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition frightened|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-2 text center\">Force</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw takes an additional {@damage 1d8} force damage and is knocked {@condition prone|PHB}.</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-2 text center\">Lightning</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition blinded|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-2 text center\">Poison</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition poisoned|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-2 text center\">Psychic</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition charmed|PHB} until the start of your next turn.</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-2 text center\">Thunder</td><td class=\"parser-col-9 text-left\">A creature that fails its saving throw is {@condition deafened|PHB} until the start of your next turn.</td></tr></table>\nAt the start of each of your turns, you can move the orb up to 60 feet. Whether you move it or not, the orb releases a new burst in a 30-foot-radius sphere around it, randomly determining a new saving throw type, damage type, and additional effect using the tables above.\nIf you lose {@status concentration|PHB} on the spell, it doesn't end. Instead, you lose control of the orb and it lasts for its remaining duration. At the start of each of your turns after you lose control of the orb, it may or may not move, determined by rolling on the table below. If the orb moves, roll a {@dice d12}. It moves a number of feet in that direction equal to 5 times the number rolled, stopping if it encounters a solid object, such as the ground or a wall. It then releases a new burst in a 30-foot-radius sphere around it, randomly determining a new saving throw type, damage type, and additional effect using the tables above.\n<table class=\"wiki-table\"><caption>Orb of Chaos Direction</caption><tr><th class=\"parser-col-2 text-center\">d8</th><th class=\"parser-col-10\">Movement Direction</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">No movement</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">Up</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">Down</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">North</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">South</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">East</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">West</td></tr><tr><td class=\"parser-col-2 text-center\">8</td><td class=\"parser-col-10\">Diagonal; roll twice more on this table, rerolling any 1s or 8s, or any opposite directions, such as if you roll Up and Down. The orb moves on the diagonal of the two directions rolled.</td></tr></table>"
+  },
+  "zh": {
+    "name": "混沌宝珠",
+    "source": "UltimateAdventurer",
+    "page": 254,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "你汲取混沌与熵之力，将其凝缩为一枚小球，随后把这枚宝珠掷向射程内可见的一点。宝珠被投出时，以其为中心在 30 尺半径球体内迸发能量。球体内的每个生物必须进行一次豁免检定，其类型由掷{@dice d6}决定。",
+      {
+        "type": "table",
+        "caption": "混沌宝珠豁免检定",
+        "colLabels": [
+          "d6",
+          "豁免检定"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            "1",
+            "力量"
+          ],
+          [
+            "2",
+            "敏捷"
+          ],
+          [
+            "3",
+            "体质"
+          ],
+          [
+            "4",
+            "智力"
+          ],
+          [
+            "5",
+            "感知"
+          ],
+          [
+            "6",
+            "魅力"
+          ]
+        ]
+      },
+      "豁免失败的生物受到{@damage 10d8}伤害，成功则减半。区域内未被穿戴或携带的物件受到全额伤害。豁免失败的生物还会承受一项附加效应。法术的伤害类型与附加效应，由掷骰后伤害骰上出现最多的数字决定；若两个或更多数字并列，你从并列数字的可能性中选择伤害类型与附加效应。例如，若你为法术伤害掷出五个 1 和五个 8，你可以选择让法术造成强酸或雷鸣伤害，并让每个豁免失败的生物要么{@condition 震慑}要么{@condition 耳聋}直到你的下个回合开始。",
+      {
+        "type": "table",
+        "caption": "混沌宝珠伤害类型",
+        "colLabels": [
+          "数值",
+          "伤害类型",
+          "附加效应"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-2 text center",
+          "col-9 text-left"
+        ],
+        "rows": [
+          [
+            "1",
+            "强酸",
+            "豁免失败的生物{@condition 震慑}直到你的下个回合开始。"
+          ],
+          [
+            "2",
+            "寒冷",
+            "豁免失败的生物{@condition 束缚}直到你的下个回合开始。"
+          ],
+          [
+            "3",
+            "火焰",
+            "豁免失败的生物{@condition 恐慌}直到你的下个回合开始。"
+          ],
+          [
+            "4",
+            "力场",
+            "豁免失败的生物额外受到{@damage 1d8}力场伤害并被击{@condition 倒地}。"
+          ],
+          [
+            "5",
+            "闪电",
+            "豁免失败的生物{@condition 目盲}直到你的下个回合开始。"
+          ],
+          [
+            "6",
+            "毒素",
+            "豁免失败的生物{@condition 中毒}直到你的下个回合开始。"
+          ],
+          [
+            "7",
+            "心灵",
+            "豁免失败的生物{@condition 魅惑}直到你的下个回合开始。"
+          ],
+          [
+            "8",
+            "雷鸣",
+            "豁免失败的生物{@condition 耳聋}直到你的下个回合开始。"
+          ]
+        ]
+      },
+      "在你的每个回合开始时，你可以将宝珠移动至多 60 尺。无论你是否移动它，宝珠都会在其周围 30 尺半径球体内释放一次新的迸发，用上表随机决定新的豁免检定类型、伤害类型与附加效应。",
+      "若你失去对该法术的{@status 专注}，它不会结束。你改为失去对宝珠的控制，宝珠持续其剩余时间。自你失去控制后的你的每个回合开始时，宝珠可能移动也可能不移动，由下表掷骰决定。若宝珠移动，掷一颗{@dice d12}。它沿该方向移动等于掷出数字 5 倍的尺数，遇到坚实物体（如地面或墙壁）即停下。随后它在其周围 30 尺半径球体内释放一次新的迸发，用上表随机决定新的豁免检定类型、伤害类型与附加效应。",
+      {
+        "type": "table",
+        "caption": "混沌宝珠移动方向",
+        "colLabels": [
+          "d8",
+          "移动方向"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            "1",
+            "无法移动"
+          ],
+          [
+            "2",
+            "上"
+          ],
+          [
+            "3",
+            "下"
+          ],
+          [
+            "4",
+            "北"
+          ],
+          [
+            "5",
+            "南"
+          ],
+          [
+            "6",
+            "东"
+          ],
+          [
+            "7",
+            "西"
+          ],
+          [
+            "8",
+            "对角线：在本表再掷两次，重掷任何 1 或 8 以及任何相反方向（如掷出上与下）。宝珠沿所掷两个方向的对角线移动。"
+          ]
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "force",
+      "lightning",
+      "poison",
+      "psychic",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "stunned",
+      "restrained",
+      "frightened",
+      "prone",
+      "blinded",
+      "poisoned",
+      "charmed",
+      "deafened"
+    ],
+    "savingThrow": [
+      "strength",
+      "constitution",
+      "dexterity",
+      "intelligence",
+      "wisdom",
+      "charisma"
+    ],
+    "miscTags": [
+      "OBJ",
+      "RO",
+      "SGT"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "ENG_name": "Orb of Chaos",
+    "html": "你汲取混沌与熵之力，将其凝缩为一枚小球，随后把这枚宝珠掷向射程内可见的一点。宝珠被投出时，以其为中心在 30 尺半径球体内迸发能量。球体内的每个生物必须进行一次豁免检定，其类型由掷{@dice d6}决定。\n<table class=\"wiki-table\"><caption>混沌宝珠豁免检定</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">豁免检定</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">力量</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">敏捷</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">体质</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">智力</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">感知</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">魅力</td></tr></table>\n豁免失败的生物受到{@damage 10d8}伤害，成功则减半。区域内未被穿戴或携带的物件受到全额伤害。豁免失败的生物还会承受一项附加效应。法术的伤害类型与附加效应，由掷骰后伤害骰上出现最多的数字决定；若两个或更多数字并列，你从并列数字的可能性中选择伤害类型与附加效应。例如，若你为法术伤害掷出五个 1 和五个 8，你可以选择让法术造成强酸或雷鸣伤害，并让每个豁免失败的生物要么{@condition 震慑|PHB}要么{@condition 耳聋|PHB}直到你的下个回合开始。\n<table class=\"wiki-table\"><caption>混沌宝珠伤害类型</caption><tr><th class=\"parser-col-1 text-center\">数值</th><th class=\"parser-col-2 text center\">伤害类型</th><th class=\"parser-col-9 text-left\">附加效应</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-2 text center\">强酸</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 震慑|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-2 text center\">寒冷</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 束缚|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-2 text center\">火焰</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 恐慌|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-2 text center\">力场</td><td class=\"parser-col-9 text-left\">豁免失败的生物额外受到{@damage 1d8}力场伤害并被击{@condition 倒地|PHB}。</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-2 text center\">闪电</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 目盲|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-2 text center\">毒素</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 中毒|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-2 text center\">心灵</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 魅惑|PHB}直到你的下个回合开始。</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-2 text center\">雷鸣</td><td class=\"parser-col-9 text-left\">豁免失败的生物{@condition 耳聋|PHB}直到你的下个回合开始。</td></tr></table>\n在你的每个回合开始时，你可以将宝珠移动至多 60 尺。无论你是否移动它，宝珠都会在其周围 30 尺半径球体内释放一次新的迸发，用上表随机决定新的豁免检定类型、伤害类型与附加效应。\n若你失去对该法术的{@status 专注|PHB}，它不会结束。你改为失去对宝珠的控制，宝珠持续其剩余时间。自你失去控制后的你的每个回合开始时，宝珠可能移动也可能不移动，由下表掷骰决定。若宝珠移动，掷一颗{@dice d12}。它沿该方向移动等于掷出数字 5 倍的尺数，遇到坚实物体（如地面或墙壁）即停下。随后它在其周围 30 尺半径球体内释放一次新的迸发，用上表随机决定新的豁免检定类型、伤害类型与附加效应。\n<table class=\"wiki-table\"><caption>混沌宝珠移动方向</caption><tr><th class=\"parser-col-2 text-center\">d8</th><th class=\"parser-col-10\">移动方向</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">无法移动</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">上</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">下</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">北</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">南</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">东</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">西</td></tr><tr><td class=\"parser-col-2 text-center\">8</td><td class=\"parser-col-10\">对角线：在本表再掷两次，重掷任何 1 或 8 以及任何相反方向（如掷出上与下）。宝珠沿所掷两个方向的对角线移动。</td></tr></table>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "force",
+    "lightning",
+    "poison",
+    "psychic",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "stunned",
+    "restrained",
+    "frightened",
+    "prone",
+    "blinded",
+    "poisoned",
+    "charmed",
+    "deafened"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength",
+    "constitution",
+    "dexterity",
+    "intelligence",
+    "wisdom",
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

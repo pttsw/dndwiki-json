@@ -1,0 +1,238 @@
+{
+  "dataType": "class",
+  "uid": "class_Commander|llfafs",
+  "id": "Commander|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Commander"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": ""
+  },
+  "en": {
+    "name": "Commander",
+    "shortName": "Commander",
+    "className": "Fighter",
+    "subclassFeatures": [
+      {
+        "name": "Commander",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "Not all Fighters rely solely on themselves in battle, some use their knowledge of battlefield tactics to command their allies. Commanders are warriors who lead their soldiers from the front, issuing Commands and inspiring greatness in others by their own brave deeds. By their presence, a Commander can transform an unorganized militia into a deadly force.",
+          {
+            "type": "insetReadaloud",
+            "name": "Captains, Tacticians, & Warlords",
+            "entries": [
+              "The battlefield commander is an archetype that is conspicuously absent in 5e. This Archetype, along with the Warlord Class attempts to fill that niche."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Art of War",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "choose": {
+              "count": 1,
+              "from": [
+                "history",
+                "insight",
+                "investigation",
+                "persuasion"
+              ]
+            }
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You have spent time studying not only the strategy and tactics of war but also the theory of politics. You gain proficiency in one of the following skills: {@skill History|PHB}, {@skill Insight|PHB}, {@skill Investigation|PHB}, or {@skill Persuasion|PHB}. Moreover, whenever you make an ability check with that skill, you treat a d20 roll of 7 or lower as an 8."
+        ],
+        "foundryImg": "icons/sundries/books/symbol-axe-gold-grey.webp"
+      },
+      {
+        "name": "Tactical Orders",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "When you take the {@action Attack|PHB} action on your turn, you can issue one of the Orders from the list below in place of one attack. You can issue an Order to a willing creature within 30 feet, other than yourself, that can hear and understand you:",
+          {
+            "type": "list",
+            "style": "list-hang",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Attack Order",
+                "entries": [
+                  "The next time the target takes the {@action Attack|PHB} action before the beginning of your next turn, they can make one additional weapon attack as part of their {@action Attack|PHB} action."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Defensive Order",
+                "entries": [
+                  "The target of this Order can use its reaction to immediately take the {@action Dodge|PHB} action."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Maneuvering Order",
+                "entries": [
+                  "The target of this Order can use its reaction to move up to its speed without provoking opportunity attacks."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Support Order",
+                "entries": [
+                  "The target of this Order can use its reaction to immediately take the {@action Help|PHB}, {@action Hide|PHB}, {@action Search|PHB}, or {@action Use an Object|PHB} action."
+                ]
+              }
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you take the Attack action on your turn"
+          },
+          "range": {
+            "value": 30,
+            "units": "ft"
+          },
+          "target": {
+            "value": 1,
+            "type": "creature"
+          }
+        },
+        "foundryImg": "icons/environment/people/infantry-armored.webp"
+      },
+      {
+        "name": "Strategic Command",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "You rally your allies even as you fight. When you use {@classFeature Second Wind|Fighter||1}, you can choose three creatures within 30 feet that can hear you to regain hit points equal to your Fighter level."
+        ],
+        "foundrySystem": {
+          "actionType": "heal",
+          "activation": {
+            "type": "special",
+            "condition": "When you use Second Wind"
+          },
+          "damage.parts": [
+            [
+              "@classes.fighter.levels",
+              "healing"
+            ]
+          ],
+          "range": {
+            "value": 30,
+            "units": "ft"
+          },
+          "target": {
+            "value": 3,
+            "type": "creature"
+          }
+        },
+        "foundryImg": "icons/weapons/swords/sword-gold-holy.webp"
+      },
+      {
+        "name": "Heroic Surge",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Your action inspires your allies. When you use {@classFeature Action Surge|Fighter||2}, you can choose one creature within 30 feet that can hear you. As a reaction, it can move up to its speed without provoking opportunity attacks. At the end of this movement, it can make a single weapon attack as part of the same reaction."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you use Action Surge"
+          },
+          "range": {
+            "value": 30,
+            "units": "ft"
+          },
+          "target": {
+            "value": 1,
+            "type": "creature"
+          }
+        },
+        "foundryImg": "icons/skills/movement/arrow-upward-blue.webp"
+      },
+      {
+        "name": "Invigorating Orders",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "Your orders inspire greatness in those who fight alongside you. Whenever you issue an {@subclassFeature Tactical Orders|Fighter||Commander|llfafs|3||Order} to a creature, it has advantage on the first weapon or spell attack roll that it makes within the next minute."
+        ],
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-black-gray.webp"
+      },
+      {
+        "name": "Legendary Commander",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Commander",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "Your ability to inspire others and lead allies into battle rivals the great conquerors and commanders of legend. When you use {@classFeature Action Surge|Fighter||2}, your {@subclassFeature Heroic Surge|Fighter||Commander|llfafs|10} can affect up to two creatures of your choice within 30 feet that can hear you."
+        ],
+        "foundryImg": "icons/equipment/hand/gauntlet-plate-gold.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

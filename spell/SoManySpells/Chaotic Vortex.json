@@ -1,0 +1,245 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Chaotic Vortex|SoManySpells",
+  "id": "Chaotic Vortex|SoManySpells",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Chaotic Vortex"
+  },
+  "mainSource": {
+    "source": "SoManySpells",
+    "page": 8
+  },
+  "allSources": [
+    {
+      "source": "SoManySpells",
+      "page": 8
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Chaotic Vortex",
+    "source": "SoManySpells",
+    "page": 8,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "amount": 90,
+        "type": "feet"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a multicolored bead of glass"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        }
+      }
+    ],
+    "entries": [
+      "You hurl an orb of pure magic at a point you can see within range, where it explodes outward into a 20-foot radius swirl of kaleidoscopic power. When a creature starts its turn within the area or enters it for the first time on its turn, it must succeed on a Dexterity saving throw or be struck by a bolt of chaotic energy. On a failure, it rolls a {@dice d8} on the table below and suffers the resulting effects.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d8}",
+          "Damage",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "Acid",
+            "The target takes {@damage 6d4} acid damage and {@damage 2d4} acid damage at the end of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "Cold",
+            "The target takes {@damage 4d8} cold damage and is {@condition restrained until the end of its next turn}"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "Fire",
+            "The target takes {@damage 5d6} fire damage."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "Lightning",
+            "The target takes {@damage 3d12} lightning damage and can't take reactions until the end of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "Poison",
+            "The target takes {@damage 3d12} poison damage and is {@condition poisoned} until the end of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "Psychic",
+            "The target takes {@damage 3d8} psychic damage and is {@condition stunned} until the end of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 7
+              }
+            },
+            "Thunder",
+            "The target takes {@damage 4d8} thunder damage and falls {@condition prone}."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 8
+              }
+            },
+            "Multiple",
+            "The target is struck by multiple bolts. Roll twice more, rerolling any 8's."
+          ]
+        ]
+      },
+      "At the start of each of your turns, the vortex moves 10 feet in a random horizontal direction. A Large or smaller creature within the vortex that failed its saving throw the prior turn is carried with it."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "feats": [
+      {
+        "name": "Boon of Magic School Mastery",
+        "source": "AU"
+      },
+      {
+        "name": "Boon of Siberys",
+        "source": "EFA"
+      }
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "psychic",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "poisoned",
+      "prone",
+      "restrained",
+      "stunned"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "FMV",
+      "RO",
+      "SGT"
+    ],
+    "html": "You hurl an orb of pure magic at a point you can see within range, where it explodes outward into a 20-foot radius swirl of kaleidoscopic power. When a creature starts its turn within the area or enters it for the first time on its turn, it must succeed on a Dexterity saving throw or be struck by a bolt of chaotic energy. On a failure, it rolls a {@dice d8} on the table below and suffers the resulting effects.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">{@dice d8}</th><th class=\"parser-col-2 text-center\">Damage</th><th class=\"parser-col-10\">Effect</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-2 text-center\">Acid</td><td class=\"parser-col-10\">The target takes {@damage 6d4} acid damage and {@damage 2d4} acid damage at the end of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-2 text-center\">Cold</td><td class=\"parser-col-10\">The target takes {@damage 4d8} cold damage and is {@condition restrained until the end of its next turn|PHB}</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-2 text-center\">Fire</td><td class=\"parser-col-10\">The target takes {@damage 5d6} fire damage.</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-2 text-center\">Lightning</td><td class=\"parser-col-10\">The target takes {@damage 3d12} lightning damage and can't take reactions until the end of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-2 text-center\">Poison</td><td class=\"parser-col-10\">The target takes {@damage 3d12} poison damage and is {@condition poisoned|PHB} until the end of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-2 text-center\">Psychic</td><td class=\"parser-col-10\">The target takes {@damage 3d8} psychic damage and is {@condition stunned|PHB} until the end of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"7\"></td><td class=\"parser-col-2 text-center\">Thunder</td><td class=\"parser-col-10\">The target takes {@damage 4d8} thunder damage and falls {@condition prone|PHB}.</td></tr><tr><td class=\"parser-cell\" data-roll=\"8\"></td><td class=\"parser-col-2 text-center\">Multiple</td><td class=\"parser-col-10\">The target is struck by multiple bolts. Roll twice more, rerolling any 8's.</td></tr></table>\nAt the start of each of your turns, the vortex moves 10 feet in a random horizontal direction. A Large or smaller creature within the vortex that failed its saving throw the prior turn is carried with it."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "feats": "",
+    "areaTags": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison",
+    "psychic",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "poisoned",
+    "prone",
+    "restrained",
+    "stunned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

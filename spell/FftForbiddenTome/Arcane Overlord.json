@@ -1,0 +1,318 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Arcane Overlord|FftForbiddenTome",
+  "id": "Arcane Overlord|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Arcane Overlord"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Arcane Overlord",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You tear away the restraints on your spellcasting and force your magic to operate beyond its normal limits.",
+      "For the duration, you gain the following benefits:",
+      {
+        "type": "list",
+        "items": [
+          "Whenever a spell you cast deals damage, that damage is increased by {@damage 2d10} Force damage. This increase applies each time the spell deals damage.",
+          "When you cast a spell that forces one or more creatures to make a saving throw, choose one creature affected by the spell. That creature has Disadvantage on its first saving throw against that spell.",
+          "When you cast a spell with a casting time of 1 Action, you can cast it as a Bonus Action instead. Once you use this benefit, you can't use it again until the start of your next turn.",
+          "Casting a spell as a Bonus Action through this spell doesn't prevent you from casting another leveled spell during the same turn.",
+          "Your spell attacks ignore half cover and three-quarters cover.",
+          "Your spells ignore Resistance to Force, Necrotic, Psychic, Radiant, Acid, Cold, Fire, Lightning, and Thunder damage.",
+          "If a spell you cast would normally end because you lose Concentration, you can choose for it to remain active until the end of your next turn instead."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unrestricted Casting",
+        "entries": [
+          "Once on each of your turns, when you cast a spell using a spell slot of 5th level or lower, you can cast that spell without expending the spell slot."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The additional damage becomes {@damage 4d10}, and Unrestricted Casting can affect spells of 6th level or lower."
+              ],
+              [
+                "9th",
+                "The additional damage becomes {@damage 8d10}, Unrestricted Casting can affect spells of 7th level or lower, and you can use the Bonus Action casting benefit twice on each of your turns instead of once."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "5afeeef6243834ad",
+        "name": "Arcane Overlord",
+        "type": "utility",
+        "descriptionEntries": [
+          "You tear away the restraints on your spellcasting and force your magic to operate beyond its normal limits.",
+          "For the duration, you gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "Whenever a spell you cast deals damage, that damage is increased by {@damage 2d10} Force damage. This increase applies each time the spell deals damage.",
+              "When you cast a spell that forces one or more creatures to make a saving throw, choose one creature affected by the spell. That creature has Disadvantage on its first saving throw against that spell.",
+              "When you cast a spell with a casting time of 1 Action, you can cast it as a Bonus Action instead. Once you use this benefit, you can't use it again until the start of your next turn.",
+              "Casting a spell as a Bonus Action through this spell doesn't prevent you from casting another leveled spell during the same turn.",
+              "Your spell attacks ignore half cover and three-quarters cover.",
+              "Your spells ignore Resistance to Force, Necrotic, Psychic, Radiant, Acid, Cold, Fire, Lightning, and Thunder damage.",
+              "If a spell you cast would normally end because you lose Concentration, you can choose for it to remain active until the end of your next turn instead."
+            ]
+          },
+          "[[/item activity=a414fc6850f682e1]]{Force {@dice 2d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Empower your spellcasting for the duration with extra Force damage and improved control over spells and enemy saves.",
+          "[[/item activity=a414fc6850f682e1]]{Force {@dice 2d10}}"
+        ]
+      },
+      {
+        "foundryId": "a414fc6850f682e1",
+        "name": "Arcane Overlord — Force 2d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "For the duration, you gain the following benefits: Whenever a spell you cast deals damage, that damage is increased by {@damage 2d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(2 + 2 * min(1,max(0,@scaling.increase - 0)) + 4 * min(1,max(0,@scaling.increase - 1)))d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For the duration, you gain the following benefits: Whenever a spell you cast deals damage, that damage is increased by [[/r 2d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "f385a420f09200d0",
+        "name": "Unrestricted Casting",
+        "type": "utility",
+        "descriptionEntries": [
+          "Once on each of your turns, when you cast a spell using a spell slot of 5th level or lower, you can cast that spell without expending the spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Once on each of your turns, when you cast a spell using a spell slot of 5th level or lower, you can cast that spell without expending the spell slot."
+        ]
+      },
+      {
+        "foundryId": "f416e5235abd2c48",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The additional damage becomes {@damage 4d10}, and Unrestricted Casting can affect spells of 6th level or lower."
+                  ],
+                  [
+                    "9th",
+                    "The additional damage becomes {@damage 8d10}, Unrestricted Casting can affect spells of 7th level or lower, and you can use the Bonus Action casting benefit twice on each of your turns instead of once."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The additional damage becomes 4d10, and Unrestricted Casting can affect spells of 6th level or lower. | 9th; Benefit: The additional damage becomes 8d10, Unrestricted Casting can affect spells of 7th level or lower, and you can use the Bonus Action casting benefit twice on each of your turns instead of once."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Empower your spellcasting for the duration with extra Force damage and improved control over spells and enemy saves."
+      }
+    },
+    "html": "You tear away the restraints on your spellcasting and force your magic to operate beyond its normal limits.\nFor the duration, you gain the following benefits:\n<ul class=\"parser-list parser-list-default\"><li>Whenever a spell you cast deals damage, that damage is increased by {@damage 2d10} Force damage. This increase applies each time the spell deals damage.</li><li>When you cast a spell that forces one or more creatures to make a saving throw, choose one creature affected by the spell. That creature has Disadvantage on its first saving throw against that spell.</li><li>When you cast a spell with a casting time of 1 Action, you can cast it as a Bonus Action instead. Once you use this benefit, you can't use it again until the start of your next turn.</li><li>Casting a spell as a Bonus Action through this spell doesn't prevent you from casting another leveled spell during the same turn.</li><li>Your spell attacks ignore half cover and three-quarters cover.</li><li>Your spells ignore Resistance to Force, Necrotic, Psychic, Radiant, Acid, Cold, Fire, Lightning, and Thunder damage.</li><li>If a spell you cast would normally end because you lose Concentration, you can choose for it to remain active until the end of your next turn instead.</li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unrestricted Casting</div><div class=\"parser-entries-content\">Once on each of your turns, when you cast a spell using a spell slot of 5th level or lower, you can cast that spell without expending the spell slot.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

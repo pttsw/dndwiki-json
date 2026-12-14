@@ -1,0 +1,274 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Staggering Smite (Alternate)|llspell",
+  "id": "Staggering Smite (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": "惊惧斩（变体）",
+    "en": "Staggering Smite (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 278
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Staggering Smite (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 278
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: On Hit|llspell|On hit}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "a melee weapon worth at least 1 sp",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "When you hit with a melee weapon attack you can cause the weapon to pierce both body and mind. This attack deals {@damage 4d6} additional psychic damage, and the target must succeed on a Wisdom saving throw or until the start of its next turn, it has disadvantage on attack rolls and ability checks and it cannot take reactions.",
+      "If your target is an aberration or it can speak telepathically this bonus psychic damage increases by {@damage 1d6}."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th-level or higher, the psychic damage increases by {@scaledamage 4d6;5d6|4-9|1d6} for each spell slot level above 4th."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Cast (Aberration or Telepathic)",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 5,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/skills/melee/strike-axe-energy-pink.webp",
+    "html": "When you hit with a melee weapon attack you can cause the weapon to pierce both body and mind. This attack deals {@damage 4d6} additional psychic damage, and the target must succeed on a Wisdom saving throw or until the start of its next turn, it has disadvantage on attack rolls and ability checks and it cannot take reactions.\nIf your target is an aberration or it can speak telepathically this bonus psychic damage increases by {@damage 1d6}."
+  },
+  "zh": {
+    "name": "惊惧斩（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 278
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：命中时|llspell|命中时}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "一把价值至少 1sp 的近战武器",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "当你以近战武器攻击命中时，你可以令武器同时贯穿躯体与心智。此次攻击造成额外的{@damage 4d6} 点心灵伤害，且目标必须通过一次感知豁免检定，否则直到其下一回合开始，其攻击检定与属性检定具有劣势，且无法进行反应。",
+      "若你的目标为异怪，或其能以心灵感应交谈，则此额外心灵伤害增加{@damage 1d6}。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用五环或更高环阶的法术位施放此法术时，每比四环高一环，此心灵伤害增加{@scaledamage 4d6;5d6|4-9|1d6}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 4,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Cast (Aberration or Telepathic)",
+        "name": "施放（异怪或心灵感应）",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 5,
+              "denomination": 6,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/skills/melee/strike-axe-energy-pink.webp",
+    "ENG_name": "Staggering Smite (Alternate)",
+    "html": "当你以近战武器攻击命中时，你可以令武器同时贯穿躯体与心智。此次攻击造成额外的{@damage 4d6} 点心灵伤害，且目标必须通过一次感知豁免检定，否则直到其下一回合开始，其攻击检定与属性检定具有劣势，且无法进行反应。\n若你的目标为异怪，或其能以心灵感应交谈，则此额外心灵伤害增加{@damage 1d6}。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

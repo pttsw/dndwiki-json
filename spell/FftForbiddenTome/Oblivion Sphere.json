@@ -1,0 +1,450 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Oblivion Sphere|FftForbiddenTome",
+  "id": "Oblivion Sphere|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Oblivion Sphere"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Oblivion Sphere",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You create a 5-foot-diameter sphere of absolute destructive force in an unoccupied space you can see within range. Matter buckles and vanishes wherever the sphere passes. The spell requires no Concentration. When the sphere appears, and once on each of your turns thereafter, you can move it up to 120 feet in any direction. Moving the sphere requires no action. The sphere can pass through creatures, objects, and structures.",
+      {
+        "type": "entries",
+        "name": "Obliteration",
+        "entries": [
+          "The first time on a turn that the sphere enters a creature's space, that creature must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. A creature can be damaged by the sphere only once per turn. Objects and structures automatically fail the saving throw and take maximum damage. If a nonmagical object is reduced to 0 Hit Points by the sphere, it is completely destroyed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Tear Through",
+        "entries": [
+          "Each creature reduced to 0 Hit Points grants one Oblivion Charge for the remaining duration. Each adds {@damage 4d12} damage, without limit: {@damage 20d12} at no Charges, {@damage 24d12} at 1, {@damage 28d12} at 2, and {@damage 32d12} at 3."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unstoppable Path",
+        "entries": [
+          "The sphere ignores Difficult Terrain, physical barriers, nonmagical walls, creatures, and nonmagical objects. A magical barrier created by a spell of 7th level or lower is destroyed when the sphere passes through it if that barrier can normally be destroyed or ended by damage or {@spell Dispel Magic|XPHB}. The sphere doesn't need an open path to move between two points."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Consume Magic",
+        "entries": [
+          "Whenever the sphere passes through the area of a spell or magical effect of 7th level or lower that has a duration longer than Instantaneous, you can end that effect. Each magical effect ended this way grants the sphere one Oblivion Charge."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Final Erasure",
+        "entries": [
+          "At any time while the spell lasts, you can collapse the sphere. This requires no action. Each creature within 30 feet of the sphere must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} Force damage plus {@damage 5d12} for each Oblivion Charge. On a successful save, it takes half as much damage. Afterward, the spell ends. If the duration expires without you collapsing the sphere, Final Erasure occurs automatically."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The sphere's base damage becomes {@damage 35d12} Force, and each Oblivion Charge adds {@damage 8d12} instead of {@damage 4d12}. You can move the sphere up to 300 feet once on each of your turns. Consume Magic can end spells and magical effects of 8th level or lower. Final Erasure deals {@damage 50d12} Force damage plus {@damage 10d12} per Oblivion Charge in a 60-foot radius. At 9th level, damage from this spell ignores Resistance to Force damage, and Force Immunity instead functions as Resistance."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "8e88f0eeeb6cd39b",
+        "name": "Oblivion Sphere",
+        "type": "utility",
+        "descriptionEntries": [
+          "You create a 5-foot-diameter sphere of absolute destructive force in an unoccupied space you can see within range. Matter buckles and vanishes wherever the sphere passes. The spell requires no Concentration. When the sphere appears, and once on each of your turns thereafter, you can move it up to 120 feet in any direction. Moving the sphere requires no action. The sphere can pass through creatures, objects, and structures."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Create a mobile sphere of destructive force for 1 minute without Concentration. Move it through creatures, structures, and eligible magic; consumed creatures and effects strengthen it. Collapse it for a final blast. Use the damage Activities for contact and detonation."
+        ]
+      },
+      {
+        "foundryId": "bd7045651374f0fe",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Oblivion Sphere — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Obliteration",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The first time on a turn that the sphere enters a creature's space, that creature must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. A creature can be damaged by the sphere only once per turn. Objects and structures automatically fail the saving throw and take maximum damage. If a nonmagical object is reduced to 0 Hit Points by the sphere, it is completely destroyed.",
+                    "[[/item activity=c9b4aa01cdd3fa17]]{Constitution Save} · [[/item activity=e22db59e9e115cb4]]{Force {@dice 20d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Tear Through",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each creature reduced to 0 Hit Points grants one Oblivion Charge for the remaining duration. Each adds {@damage 4d12} damage, without limit: {@damage 20d12} at no Charges, {@damage 24d12} at 1, {@damage 28d12} at 2, and {@damage 32d12} at 3."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Unstoppable Path",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The sphere ignores Difficult Terrain, physical barriers, nonmagical walls, creatures, and nonmagical objects. A magical barrier created by a spell of 7th level or lower is destroyed when the sphere passes through it if that barrier can normally be destroyed or ended by damage or {@spell Dispel Magic|XPHB}. The sphere doesn't need an open path to move between two points."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Consume Magic",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever the sphere passes through the area of a spell or magical effect of 7th level or lower that has a duration longer than Instantaneous, you can end that effect. Each magical effect ended this way grants the sphere one Oblivion Charge."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Oblivion Sphere. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "c9b4aa01cdd3fa17",
+        "name": "Obliteration — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "The first time on a turn that the sphere enters a creature's space, that creature must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. A creature can be damaged by the sphere only once per turn. Objects and structures automatically fail the saving throw and take maximum damage. If a nonmagical object is reduced to 0 Hit Points by the sphere, it is completely destroyed."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first time on a turn that the sphere enters a creature's space, that creature must make a Constitution saving throw. On a failed save, it takes [[/r 20d12]] Force damage. On a successful save, it takes half as much damage. A creature can be damaged by the sphere only once per turn."
+        ]
+      },
+      {
+        "foundryId": "e22db59e9e115cb4",
+        "name": "Obliteration — Force 20d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 20d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 20d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "4b70b37358fdf568",
+        "name": "Final Erasure",
+        "type": "save",
+        "descriptionEntries": [
+          "At any time while the spell lasts, you can collapse the sphere. This requires no action. Each creature within 30 feet of the sphere must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} Force damage plus {@damage 5d12} for each Oblivion Charge. On a successful save, it takes half as much damage. Afterward, the spell ends. If the duration expires without you collapsing the sphere, Final Erasure occurs automatically."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "30d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "At any time while the spell lasts, you can collapse the sphere. This requires no action. Each creature within 30 feet of the sphere must make a Constitution saving throw. On a failed save, a creature takes [[/r 30d12]] Force damage plus [[/r 5d12]] for each Oblivion Charge."
+        ]
+      },
+      {
+        "foundryId": "5637418884364c87",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The sphere's base damage becomes {@damage 35d12} Force, and each Oblivion Charge adds {@damage 8d12} instead of {@damage 4d12}. You can move the sphere up to 300 feet once on each of your turns. Consume Magic can end spells and magical effects of 8th level or lower. Final Erasure deals {@damage 50d12} Force damage plus {@damage 10d12} per Oblivion Charge in a 60-foot radius. At 9th level, damage from this spell ignores Resistance to Force damage, and Force Immunity instead functions as Resistance."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The sphere's base damage becomes [[/r 35d12]] Force, and each Oblivion Charge adds [[/r 8d12]] instead of [[/r 4d12]]. You can move the sphere up to 300 feet once on each of your turns. Consume Magic can end spells and magical effects of 8th level or lower. Final Erasure deals [[/r 50d12]] Force damage plus [[/r 10d12]] per Oblivion Charge in a 60-foot radius."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Create a mobile sphere of destructive force for 1 minute without Concentration. Move it through creatures, structures, and eligible magic; consumed creatures and effects strengthen it. Collapse it for a final blast. Use the damage Activities for contact and detonation."
+      }
+    },
+    "html": "You create a 5-foot-diameter sphere of absolute destructive force in an unoccupied space you can see within range. Matter buckles and vanishes wherever the sphere passes. The spell requires no Concentration. When the sphere appears, and once on each of your turns thereafter, you can move it up to 120 feet in any direction. Moving the sphere requires no action. The sphere can pass through creatures, objects, and structures.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Obliteration</div><div class=\"parser-entries-content\">The first time on a turn that the sphere enters a creature's space, that creature must make a Constitution saving throw. On a failed save, it takes {@damage 20d12} Force damage. On a successful save, it takes half as much damage. A creature can be damaged by the sphere only once per turn. Objects and structures automatically fail the saving throw and take maximum damage. If a nonmagical object is reduced to 0 Hit Points by the sphere, it is completely destroyed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Tear Through</div><div class=\"parser-entries-content\">Each creature reduced to 0 Hit Points grants one Oblivion Charge for the remaining duration. Each adds {@damage 4d12} damage, without limit: {@damage 20d12} at no Charges, {@damage 24d12} at 1, {@damage 28d12} at 2, and {@damage 32d12} at 3.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unstoppable Path</div><div class=\"parser-entries-content\">The sphere ignores Difficult Terrain, physical barriers, nonmagical walls, creatures, and nonmagical objects. A magical barrier created by a spell of 7th level or lower is destroyed when the sphere passes through it if that barrier can normally be destroyed or ended by damage or {@spell Dispel Magic|XPHB}. The sphere doesn't need an open path to move between two points.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Consume Magic</div><div class=\"parser-entries-content\">Whenever the sphere passes through the area of a spell or magical effect of 7th level or lower that has a duration longer than Instantaneous, you can end that effect. Each magical effect ended this way grants the sphere one Oblivion Charge.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Final Erasure</div><div class=\"parser-entries-content\">At any time while the spell lasts, you can collapse the sphere. This requires no action. Each creature within 30 feet of the sphere must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} Force damage plus {@damage 5d12} for each Oblivion Charge. On a successful save, it takes half as much damage. Afterward, the spell ends. If the duration expires without you collapsing the sphere, Final Erasure occurs automatically.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,206 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Chaotic Vitality|KPDM",
+  "id": "Chaotic Vitality|KPDM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Chaotic Vitality"
+  },
+  "mainSource": {
+    "source": "KPDM",
+    "page": 183
+  },
+  "allSources": [
+    {
+      "source": "KPDM",
+      "page": 183
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Chaotic Vitality",
+    "source": "KPDM",
+    "page": 183,
+    "subschools": [
+      "chaos"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "Make a melee spell attack against a creature that has a number of Hit Dice no greater than your level and has at least 1 hit point. On a hit, you conjure pulsating waves of chaotic energy within the creature and yourself. After a brief moment that seems to last forever, your hit point total changes, as does the creature's. Roll a {@dice d100} and increase or decrease the number rolled by any number up to your spellcasting level, then find the result on the Hit Point Flux table. Apply that result both to yourself and the target creature. Any hit points gained beyond a creature's normal maximum are temporary hit points that last for 1 round per caster level.",
+      {
+        "type": "table",
+        "caption": "Hit Point Flux",
+        "colLabels": [
+          "{@dice d100}",
+          "HP for both creatures"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 9
+              }
+            },
+            "0"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 10,
+                "max": 39
+              }
+            },
+            "1"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 40,
+                "max": 69
+              }
+            },
+            "25 percent of total"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 70,
+                "max": 84
+              }
+            },
+            "50 percent of total"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 85,
+                "max": 94
+              }
+            },
+            "75 percent of total"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 95,
+                "max": 99
+              }
+            },
+            "100 percent of total"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 100
+              }
+            },
+            "200 percent of total, and both creatures gain the effect of a {@spell haste} spell that lasts for 1 round per caster level"
+          ]
+        ]
+      },
+      "For example, a 3rd-level spellcaster who currently has 17 of her maximum 30 hit points casts chaotic vitality on a creature with 54 hit points and rolls a 75 on the Hit Point Flux table. The two creatures have a combined total of 71 hit points. A result of 75 indicates that both creatures get 50 percent of the total, so the spellcaster and the target end up with 35 hit points each. In the spellcaster's case, 5 of those hit points are temporary and will last for 3 rounds."
+    ],
+    "entriesHigherLevel": [
+      {
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 3rd level or higher, the maximum Hit Dice of the affected creature increases by 2 for each slot level above 2nd."
+        ],
+        "type": "entries"
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "spellAttack": [
+      "M"
+    ],
+    "miscTags": [
+      "HL",
+      "THP"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "html": "Make a melee spell attack against a creature that has a number of Hit Dice no greater than your level and has at least 1 hit point. On a hit, you conjure pulsating waves of chaotic energy within the creature and yourself. After a brief moment that seems to last forever, your hit point total changes, as does the creature's. Roll a {@dice d100} and increase or decrease the number rolled by any number up to your spellcasting level, then find the result on the Hit Point Flux table. Apply that result both to yourself and the target creature. Any hit points gained beyond a creature's normal maximum are temporary hit points that last for 1 round per caster level.\n<table class=\"wiki-table\"><caption>Hit Point Flux</caption><tr><th class=\"parser-col-1 text-center\">{@dice d100}</th><th class=\"parser-col-11\">HP for both creatures</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">0</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">1</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">25 percent of total</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">50 percent of total</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">75 percent of total</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">100 percent of total</td></tr><tr><td class=\"parser-cell\" data-roll=\"100\"></td><td class=\"parser-col-11\">200 percent of total, and both creatures gain the effect of a {@spell haste|PHB} spell that lasts for 1 round per caster level</td></tr></table>\nFor example, a 3rd-level spellcaster who currently has 17 of her maximum 30 hit points casts chaotic vitality on a creature with 54 hit points and rolls a 75 on the Hit Point Flux table. The two creatures have a combined total of 71 hit points. A result of 75 indicates that both creatures get 50 percent of the total, so the spellcaster and the target end up with 35 hit points each. In the spellcaster's case, 5 of those hit points are temporary and will last for 3 rounds."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "subschools": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "spellAttack": "",
+    "miscTags": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "M"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

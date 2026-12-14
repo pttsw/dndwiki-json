@@ -1,0 +1,262 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Elemental Blade|llspell",
+  "id": "Elemental Blade|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "C",
+  "displayName": {
+    "zh": "元素之刃",
+    "en": "Elemental Blade"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Elemental Blade",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a charred wooden hilt"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 10,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You evoke an elemental blade in a free hand, choosing one of the following damage types: acid, cold, fire, lightning, poison, or thunder. The elemental blade appears as if it were made of the chosen element, and lasts for the duration. If you let go of the blade, it disappears, but you can evoke the blade again as a bonus action without expending a spell slot.",
+      "Whenever you would make a melee attack, you can make a melee spell attack with the elemental blade against a target within your reach. On hit, it takes damage of the chosen type equal to {@damage 2d6} + your spellcasting modifier.",
+      "While in your hand, the blade sheds bright light in a 10-foot radius and dim light an additional 10 feet beyond that."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 4th level or higher, the damage increases by {@scaledamage 2d6|2,4,6,8|1d6} for every two slot levels above 2nd."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "thunder"
+    ],
+    "miscTags": [
+      "LGT",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility"
+      },
+      {
+        "name": "Attack",
+        "type": "attack",
+        "attack.type.value": "melee",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "@mod",
+            "types": [
+              "acid",
+              "cold",
+              "fire",
+              "lightning",
+              "poison",
+              "thunder"
+            ],
+            "scaling.mode": "half"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-broad-serrated-blue.webp",
+    "html": "You evoke an elemental blade in a free hand, choosing one of the following damage types: acid, cold, fire, lightning, poison, or thunder. The elemental blade appears as if it were made of the chosen element, and lasts for the duration. If you let go of the blade, it disappears, but you can evoke the blade again as a bonus action without expending a spell slot.\nWhenever you would make a melee attack, you can make a melee spell attack with the elemental blade against a target within your reach. On hit, it takes damage of the chosen type equal to {@damage 2d6} + your spellcasting modifier.\nWhile in your hand, the blade sheds bright light in a 10-foot radius and dim light an additional 10 feet beyond that."
+  },
+  "zh": {
+    "name": "元素之刃",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一根烧焦的木柄"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 10,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你在一只空闲的手上唤出一把元素之刃，并从以下伤害类型中选择一种：强酸、寒冷、火焰、闪电、毒素或雷鸣。元素之刃会呈现出由你所选元素构成的外观，并持续至法术结束。如果你放开此刃，它会消失，但你可以以附赠动作再次唤出元素之刃，而无需消耗法术位。",
+      "每当你进行近战攻击时，你可以改用元素之刃进行一次近战法术攻击，目标为触及范围内的一个生物。命中时，它受到等于{@damage 2d6}加上你的施法调整值的所选类型伤害。",
+      "当此刃持握于你手中时，它会发出半径 10 尺的明亮光照，以及额外 10 尺的微光光照。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用四环或更高法术位施放此法术时，法术位每比二环高两环，伤害便增加{@scaledamage 2d6|2,4,6,8|1d6}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "thunder"
+    ],
+    "miscTags": [
+      "LGT",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "utility"
+      },
+      {
+        "ENG_name": "Attack",
+        "name": "攻击",
+        "type": "attack",
+        "attack.type.value": "melee",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "bonus": "@mod",
+            "types": [
+              "acid",
+              "cold",
+              "fire",
+              "lightning",
+              "poison",
+              "thunder"
+            ],
+            "scaling.mode": "half"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-broad-serrated-blue.webp",
+    "ENG_name": "Elemental Blade",
+    "html": "你在一只空闲的手上唤出一把元素之刃，并从以下伤害类型中选择一种：强酸、寒冷、火焰、闪电、毒素或雷鸣。元素之刃会呈现出由你所选元素构成的外观，并持续至法术结束。如果你放开此刃，它会消失，但你可以以附赠动作再次唤出元素之刃，而无需消耗法术位。\n每当你进行近战攻击时，你可以改用元素之刃进行一次近战法术攻击，目标为触及范围内的一个生物。命中时，它受到等于{@damage 2d6}加上你的施法调整值的所选类型伤害。\n当此刃持握于你手中时，它会发出半径 10 尺的明亮光照，以及额外 10 尺的微光光照。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

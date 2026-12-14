@@ -1,0 +1,127 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Shield Barrier|ArtesExtra",
+  "id": "Shield Barrier|ArtesExtra",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Shield Barrier"
+  },
+  "mainSource": {
+    "source": "ArtesExtra",
+    "page": 1
+  },
+  "allSources": [
+    {
+      "source": "ArtesExtra",
+      "page": 1
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Shield Barrier",
+    "source": "ArtesExtra",
+    "page": 1,
+    "time": [
+      {
+        "number": 1,
+        "unit": "attack"
+      }
+    ],
+    "range": {
+      "type": "radius",
+      "distance": {
+        "type": "feet",
+        "amount": 5
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a shield"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You channel magic through your shield, projecting a defensive barrier around you. The barrier is a 5-foot sphere centered on you and moves with you until the beginning of your next turn. The barrier protect the creatures inside the sphere by reducing the next damage roll they would take by {@dice 1d4} + your arte ability modifier, after which the barrier fade.",
+      "If your shield is magic, add its bonus to AC to this arte's damage reduction roll.",
+      "This arte's damage reduction increases by {@dice 1d4} when you reach 5th level ({@damage 2d4}), 11th level ({@damage 3d4}), and 17th level ({@damage 4d4}).",
+      "At 11th level, the barrier can affect two damage rolls before fading."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "damage reduction",
+        "scaling": {
+          "1": "1d4 + {{spellcasting_mod}}",
+          "5": "2d4 + {{spellcasting_mod}}",
+          "11": "3d4 + {{spellcasting_mod}}",
+          "17": "4d4 + {{spellcasting_mod}}"
+        }
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "activation.cost": "1",
+      "activation.type": "special",
+      "ability": "str",
+      "target.value": "5",
+      "target.units": "ft",
+      "target.type": "creature",
+      "range.value": "5",
+      "range.units": "ft",
+      "scaling.mode": "none",
+      "damage.parts": [
+        [
+          "@mod + (floor(((@details.level + @details.spellLevel) + 1) / 6) +1)d4[damage reduction]",
+          "0"
+        ]
+      ]
+    },
+    "foundryImg": "icons/magic/defensive/barrier-shield-dome-blue-purple.webp",
+    "html": "You channel magic through your shield, projecting a defensive barrier around you. The barrier is a 5-foot sphere centered on you and moves with you until the beginning of your next turn. The barrier protect the creatures inside the sphere by reducing the next damage roll they would take by {@dice 1d4} + your arte ability modifier, after which the barrier fade.\nIf your shield is magic, add its bonus to AC to this arte's damage reduction roll.\nThis arte's damage reduction increases by {@dice 1d4} when you reach 5th level ({@damage 2d4}), 11th level ({@damage 3d4}), and 17th level ({@damage 4d4}).\nAt 11th level, the barrier can affect two damage rolls before fading."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

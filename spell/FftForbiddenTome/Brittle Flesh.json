@@ -1,0 +1,614 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Brittle Flesh|FftForbiddenTome",
+  "id": "Brittle Flesh|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Brittle Flesh"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Brittle Flesh",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity"
+    ],
+    "damageInflict": [
+      "force",
+      "piercing"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "entries": [
+      "{@i Even the strongest body has a breaking point.}",
+      "{@i Flesh turns translucent, and bones become fragile crystal.}",
+      "{@i One more strike is all it takes to shatter perfection.}",
+      "You transform a creature's physical body into fragile, glasslike material. Choose one creature you can see within range. The target must make a Constitution saving throw.",
+      "{@b Failed Save.} The creature takes {@damage 8d8} Force damage, and its body becomes translucent and brittle for the duration.",
+      {
+        "type": "entries",
+        "name": "While Transformed",
+        "entries": [
+          "{@b Physical Vulnerability.} The creature has Vulnerability to Bludgeoning, Piercing, and Slashing damage. Its Resistance to these damage types is suppressed, and any Immunity it has to them becomes Resistance instead.",
+          "{@b Shattered Recovery.} The creature cannot regain Hit Points while transformed.",
+          "{@b Splintering Body.} Whenever the creature takes Bludgeoning, Piercing, or Slashing damage, razor-sharp fragments burst from its body. Each creature of your choice within 10 feet of it, other than the transformed creature, must make a Dexterity saving throw, taking {@damage 3d8} Piercing damage on a failed save or half as much on a successful one. This burst can occur once per turn for each transformed creature."
+        ]
+      },
+      "The transformation does not prevent the creature from moving, speaking, attacking, casting spells, or using its normal abilities.",
+      "At the end of each of its turns, the creature repeats the Constitution saving throw, ending the transformation on a success.",
+      "{@b Successful Save.} The creature takes half as much Force damage and is not transformed."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, you can transform additional creatures, and its damage and splintering effects increase.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Initial Damage",
+              "Splinter Damage",
+              "Splinter Radius",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "6th",
+                "1",
+                "8d8 Force",
+                "3d8 Piercing",
+                "10 ft.",
+                "1 minute"
+              ],
+              [
+                "7th",
+                "2",
+                "10d8 Force",
+                "4d8 Piercing",
+                "10 ft.",
+                "2 minutes"
+              ],
+              [
+                "8th",
+                "3",
+                "12d8 Force",
+                "5d8 Piercing",
+                "15 ft.",
+                "4 minutes"
+              ],
+              [
+                "9th",
+                "5",
+                "16d8 Force",
+                "7d8 Piercing",
+                "20 ft.",
+                "8 minutes"
+              ]
+            ]
+          },
+          "Each target makes its own Constitution saving throw. The initial damage is Force, and the splinter damage is Piercing. All transformed targets suffer Physical Vulnerability and Shattered Recovery independently. Each target can generate its own splinter burst once per turn."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "b93a7fd25b4b491d",
+        "name": "Brittle Flesh — Cast (CON Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one creature you can see within 120 feet (2/3/5 targets at 7th/8th/9th level). Each target makes a Constitution saving throw. Failure: 8d8 Force damage at 6th level (10d8/12d8/16d8 at 7th/8th/9th) and a glasslike transformation for 1/2/4/8 minutes, respectively. Success: half damage and no transformation.",
+          "While transformed, the creature has Vulnerability to Bludgeoning, Piercing, and Slashing damage. Existing Resistance to these damage types is suppressed; Immunity becomes Resistance instead. It cannot regain Hit Points. When it takes Bludgeoning, Piercing, or Slashing damage, Splintering Body may burst once per turn: a Dexterity save for chosen other creatures nearby (3d8/4d8/5d8/7d8 Piercing; 10/10/15/20-ft radius). The target repeats the Constitution save at the end of each turn, ending the transformation on a success."
+        ],
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within 120 feet (2/3/5 targets at 7th/8th/9th level). Failure: 8d8 Force damage at 6th level (10d8/12d8/16d8 at 7th/8th/9th) and a glasslike transformation for 1/2/4/8 minutes, respectively. Existing Resistance to these damage types is suppressed; Immunity becomes Resistance instead. When it takes Bludgeoning, Piercing, or Slashing damage, Splintering Body may burst once per turn: a Dexterity save for chosen other creatures nearby (3d8/4d8/5d8/7d8 Piercing; 10/10/15/20-ft radius)."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 2*@scaling.increase + 2*max(0,@scaling.increase - 2))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1 + @scaling.increase + max(0,@scaling.increase - 2)",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1 + @scaling.increase + max(0,@scaling.increase - 1) + 2*max(0,@scaling.increase - 2)",
+          "override": true,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "foundryId": "2cfff06cd3024cfe",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "cb3dadd0288842ba",
+        "name": "Brittle Flesh — Repeat CON Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of each transformed creature's turn, it repeats the Constitution saving throw, ending its transformation on a success. This saving throw deals no damage."
+        ],
+        "descriptionEntriesChat": [
+          "This saving throw deals no damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "e0513f1501fc43b3",
+        "name": "Splintering Body — 6th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 6th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 10 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 3d8 Piercing damage on a failure or half on a success. The transformed creature does not take damage from its own burst."
+        ],
+        "descriptionEntriesChat": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 6th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 10 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 3d8 Piercing damage on a failure or half on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "10",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "7411cb2c0a92495f",
+        "name": "Splintering Body — 7th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 7th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 10 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 4d8 Piercing damage on a failure or half on a success. The transformed creature does not take damage from its own burst."
+        ],
+        "descriptionEntriesChat": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 7th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 10 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 4d8 Piercing damage on a failure or half on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "10",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "79e4f021bbcf49c2",
+        "name": "Splintering Body — 8th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 8th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 15 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 5d8 Piercing damage on a failure or half on a success. The transformed creature does not take damage from its own burst."
+        ],
+        "descriptionEntriesChat": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 8th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 15 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 5d8 Piercing damage on a failure or half on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "15",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "3a91247ac15243e9",
+        "name": "Splintering Body — 9th-Level",
+        "type": "save",
+        "descriptionEntries": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 9th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 20 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 7d8 Piercing damage on a failure or half on a success. The transformed creature does not take damage from its own burst."
+        ],
+        "descriptionEntriesChat": [
+          "Use only for a creature transformed by Brittle Flesh cast using a 9th-level Spell Slot. Whenever that creature takes Bludgeoning, Piercing, or Slashing damage, up to once per turn, razor-sharp fragments burst from it. Each creature of your choice within 20 feet of the transformed creature, excluding that creature, makes a Dexterity saving throw: 7d8 Piercing damage on a failure or half on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "piercing"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "2cfff06cd3024cfe",
+        "name": "Brittle Flesh — Glasslike Body",
+        "descriptionEntries": [
+          "Apply only to a target that fails the initial Constitution save. The target is Vulnerable to Bludgeoning, Piercing, and Slashing damage; its existing Resistance to those damage types is suppressed, and any Immunity to them becomes Resistance instead. The target cannot regain Hit Points. It can move, speak, attack, and cast spells normally.",
+          "When the affected creature takes Bludgeoning, Piercing, or Slashing damage, it causes a Splintering Body burst no more than once per turn. At the end of each of its turns, it repeats the Constitution save, ending this transformation on success. Lasts 1/2/4/8 minutes at 6th/7th/8th/9th level. Existing Resistances and Immunities, suppression of healing, upcast expiration, and once-per-turn splinter triggers require adjudication."
+        ],
+        "changes": [
+          {
+            "key": "system.traits.dv.value",
+            "mode": 2,
+            "value": "bludgeoning"
+          },
+          {
+            "key": "system.traits.dv.value",
+            "mode": 2,
+            "value": "piercing"
+          },
+          {
+            "key": "system.traits.dv.value",
+            "mode": 2,
+            "value": "slashing"
+          }
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Force a Constitution save against Force damage and brittle flesh. A failed save makes the target susceptible to the specified physical damage types."
+      }
+    },
+    "html": "{@i Even the strongest body has a breaking point.}\n{@i Flesh turns translucent, and bones become fragile crystal.}\n{@i One more strike is all it takes to shatter perfection.}\nYou transform a creature's physical body into fragile, glasslike material. Choose one creature you can see within range. The target must make a Constitution saving throw.\n{@b Failed Save.} The creature takes {@damage 8d8} Force damage, and its body becomes translucent and brittle for the duration.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">While Transformed</div><div class=\"parser-entries-content\">{@b Physical Vulnerability.} The creature has Vulnerability to Bludgeoning, Piercing, and Slashing damage. Its Resistance to these damage types is suppressed, and any Immunity it has to them becomes Resistance instead.{@b Shattered Recovery.} The creature cannot regain Hit Points while transformed.{@b Splintering Body.} Whenever the creature takes Bludgeoning, Piercing, or Slashing damage, razor-sharp fragments burst from its body. Each creature of your choice within 10 feet of it, other than the transformed creature, must make a Dexterity saving throw, taking {@damage 3d8} Piercing damage on a failed save or half as much on a successful one. This burst can occur once per turn for each transformed creature.</div></div>\nThe transformation does not prevent the creature from moving, speaking, attacking, casting spells, or using its normal abilities.\nAt the end of each of its turns, the creature repeats the Constitution saving throw, ending the transformation on a success.\n{@b Successful Save.} The creature takes half as much Force damage and is not transformed."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "areaTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force",
+    "piercing"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

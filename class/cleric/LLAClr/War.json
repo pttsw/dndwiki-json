@@ -1,0 +1,421 @@
+{
+  "dataType": "class",
+  "uid": "class_War|LLAClr",
+  "id": "War|LLAClr",
+  "Rules2024": false,
+  "displayName": {
+    "zh": "战争",
+    "en": "War"
+  },
+  "mainSource": {
+    "source": "LLAClr",
+    "page": 6
+  },
+  "allSources": [
+    {
+      "source": "LLAClr",
+      "page": 6
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "战争",
+    "shortName": "战争",
+    "className": "替代牧师",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "神恩（变体）|llspell",
+            "虔诚护盾|PHB"
+          ],
+          "3": [
+            "印记斩（变体）|llspell",
+            "灵体武器|PHB"
+          ],
+          "5": [
+            "万箭齐发（变体）|llspell",
+            "十字军披风|PHB"
+          ],
+          "7": [
+            "行动自如|PHB",
+            "信仰守卫|PHB"
+          ],
+          "9": [
+            "神圣武器|xge",
+            "钢风斩（变体）|llspell"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "神恩（变体）|llspell",
+      "虔诚护盾",
+      "印记斩（变体）|llspell",
+      "灵体武器",
+      "万箭齐发（变体）|llspell",
+      "十字军披风",
+      "行动自如",
+      "信仰守卫",
+      "神圣武器|xge",
+      "钢风斩（变体）|llspell"
+    ],
+    "subclassFeatures": [
+      {
+        "ENG_name": "War Domain",
+        "name": "战争领域",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "伟大宇宙斗争中各个阵营的神祇都会将战争领域授予其牧师。有些神祇命其战士坚守护卫无辜者，另一些则要求他们以此圣力去征服与降服。有些战争牧师成为伟大的英雄，另一些则沦为令人畏惧的军阀。"
+        ]
+      },
+      {
+        "ENG_name": "War Domain Spells",
+        "name": "战争领域法术",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2级战争领域特性}",
+          " 你始终准备着某些法术，其对应的牧师等级见下表。这些法术对你而言视为牧师法术，但不计入你每日可以准备的法术：",
+          {
+            "type": "table",
+            "caption": "战争法术",
+            "colLabels": [
+              "替代牧师等级",
+              "法术"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "2 级",
+                "{@spell 神恩（变体）|llspell}、{@spell 虔诚护盾|PHB}"
+              ],
+              [
+                "3 级",
+                "{@spell 印记斩（变体）|llspell}、{@spell 灵体武器|PHB}"
+              ],
+              [
+                "5 级",
+                "{@spell 万箭齐发（变体）|llspell}、{@spell 十字军披风|PHB}"
+              ],
+              [
+                "7 级",
+                "{@spell 行动自如|PHB}、{@spell 信仰守卫|PHB}"
+              ],
+              [
+                "9 级",
+                "{@spell 神圣武器|xge}、{@spell 钢风斩（变体）|llspell}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/sundries/books/book-worn-purple.webp"
+      },
+      {
+        "ENG_name": "Celestial Armory",
+        "name": "天界武库",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2级战争领域特性}",
+          "你可以通过武器引导你战争神祇的力量。对你而言，任何你拥有熟练项的近战武器都可作为你牧师法术与特性的圣徽。",
+          "你还可以自神祇的武库唤下力量。你可以施展{@spell 神恩（变体）|llspell}或{@spell 虔诚护盾|PHB}法术（1 环、以自己为目标）而无需消耗法术位，次数等于你的感知调整值（最少一次），并在完成一次长休后恢复所有使用次数。"
+        ],
+        "foundrySystem": {
+          "uses": {
+            "max": "max(1, @abilities.wis.mod)",
+            "per": "lr"
+          },
+          "uses.recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "foundryImg": "icons/weapons/swords/sword-gold-holy.webp"
+      },
+      {
+        "ENG_name": "Divine Strike",
+        "name": "神圣打击",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3级战争领域特性}",
+          "你将战争神祇的神圣意志注入你的打击。当你以祝圣武器攻击失手时，你可以引导神力，在你的攻击掷骰上加上你的牧师等级，或许能将失手的攻击化为命中。",
+          "从 6 级开始，当 30 尺内一个你能看见的生物以武器攻击失手时，你可以用反应使用此引导神力，在其掷骰上赋予同样的加值。"
+        ],
+        "foundryImg": "icons/skills/targeting/target-strike-triple-blue.webp"
+      },
+      {
+        "ENG_name": "Blessed Fortitude",
+        "name": "受祝坚韧",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3级战争领域特性}",
+          " 你可以用神祇的圣力加固你的魔法。当你施展一个需要专注的领域法术时，你可以引导神力来加固该法术。在其持续时间内，你的专注不会因受到伤害而被打破。"
+        ],
+        "foundryImg": "icons/magic/defensive/shield-barrier-deflect-teal.webp"
+      },
+      {
+        "ENG_name": "War Magic",
+        "name": "战争魔法",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6级战争领域特性}",
+          "你对战争的虔诚让你能将法术与钢铁交织。当你用你的动作施展一个牧师法术时，你可以用一个附赠动作进行一次近战武器攻击。"
+        ],
+        "foundryImg": "icons/magic/fire/dagger-rune-enchant-flame-strong-blue.webp"
+      },
+      {
+        "ENG_name": "Paragon of War",
+        "name": "战争典范",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "战争",
+        "subclassSource": "LLAClr",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "{@i 18级战争领域特性}",
+          "你被标记为战争本身的神圣勇士。每当你采取攻击动作时，你可以进行两次攻击而非一次。此外，当你用你的动作采取疾行或撤离动作时，你可以在该回合用一个附赠动作进行一次近战武器攻击。",
+          "最后，你获得来自武器攻击的所有钝击、穿刺和挥砍伤害的抗性。"
+        ],
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-purple.webp"
+      }
+    ],
+    "ENG_name": "War"
+  },
+  "en": {
+    "name": "War",
+    "shortName": "War",
+    "className": "Alternate Cleric",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "divine favor (alternate)|llspell",
+            "shield of faith|PHB"
+          ],
+          "3": [
+            "branding smite (alternate)|llspell",
+            "spiritual weapon|PHB"
+          ],
+          "5": [
+            "conjure volley (alternate)|llspell",
+            "crusader's mantle|PHB"
+          ],
+          "7": [
+            "freedom of movement|PHB",
+            "guardian of faith|PHB"
+          ],
+          "9": [
+            "holy weapon|xge",
+            "steel wind strike (alternate)|llspell"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "divine favor (alternate)|llspell",
+      "shield of faith",
+      "branding smite (alternate)|llspell",
+      "spiritual weapon",
+      "conjure volley (alternate)|llspell",
+      "crusader's mantle",
+      "freedom of movement",
+      "guardian of faith",
+      "holy weapon|xge",
+      "steel wind strike (alternate)|llspell"
+    ],
+    "subclassFeatures": [
+      {
+        "name": "War Domain",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "Deities of all alignments in the great cosmic struggle bestow the War Domain on their Clerics. Some charge their soldiers to stand in defense of the innocent, while others demand they use this divine power to conquer and subdue. Some Clerics of War become great heroes, and others feared warlords."
+        ]
+      },
+      {
+        "name": "War Domain Spells",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level War feature}",
+          " You always have certain spells prepared at the Cleric levels in the table below. The spells count as Cleric spells for you, but they don't count against the spells you can prepare each day: ",
+          {
+            "type": "table",
+            "caption": "War Spells",
+            "colLabels": [
+              "Alternate Cleric Level",
+              "Spells"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "2nd",
+                "{@spell divine favor (alternate)|llspell}, {@spell shield of faith|PHB}"
+              ],
+              [
+                "3rd",
+                "{@spell branding smite (alternate)|llspell}, {@spell spiritual weapon|PHB}"
+              ],
+              [
+                "5th",
+                "{@spell conjure volley (alternate)|llspell}, {@spell crusader's mantle|PHB}"
+              ],
+              [
+                "7th",
+                "{@spell freedom of movement|PHB}, {@spell guardian of faith|PHB}"
+              ],
+              [
+                "9th",
+                "{@spell holy weapon|xge}, {@spell steel wind strike (alternate)|llspell}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/sundries/books/book-worn-purple.webp"
+      },
+      {
+        "name": "Celestial Armory",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level War feature}",
+          "You can channel the power of your deity of War through your weapons. For you, any melee weapon you are proficient with counts as a Holy Symbol for your Cleric spells and features.",
+          "You can also call down power from your deity's armory. You can cast the {@spell divine favor (alternate)|llspell} or the {@spell shield of faith|PHB} spell at 1st-level, targeting yourself, without expending a spell slot a number of times equal to your Wisdom modifier (minimum of once), and you regain all uses when you complete a long rest."
+        ],
+        "foundrySystem": {
+          "uses": {
+            "max": "max(1, @abilities.wis.mod)",
+            "per": "lr"
+          },
+          "uses.recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "foundryImg": "icons/weapons/swords/sword-gold-holy.webp"
+      },
+      {
+        "name": "Divine Strike",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3rd-level War feature}",
+          "You infuse your strikes with the divine intent of a War deity. When you miss with a Consecrated Weapon attack, you can Channel Divinity to add your Cleric level to your attack roll, possibly turning your missed attack into a hit.",
+          "Beginning at 6th level, you can use this Channel Divinity as a reaction when a creature you can see within 30 feet misses with a weapon attack, granting it the same bonus to its roll."
+        ],
+        "foundryImg": "icons/skills/targeting/target-strike-triple-blue.webp"
+      },
+      {
+        "name": "Blessed Fortitude",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3rd-level War feature}",
+          " You can fortify your magic with the divine power of your deity. When you cast a Domain Spell which requires concentration, you can Channel Divinity to fortify that spell. For its duration, your concentration cannot be broken by taking damage."
+        ],
+        "foundryImg": "icons/magic/defensive/shield-barrier-deflect-teal.webp"
+      },
+      {
+        "name": "War Magic",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6th-level War feature}",
+          "Your devotion to warfare allows you to weave spell and steel together. When you use your action to Cast a Cleric Spell, you can make one melee weapon attack as a bonus action."
+        ],
+        "foundryImg": "icons/magic/fire/dagger-rune-enchant-flame-strong-blue.webp"
+      },
+      {
+        "name": "Paragon of War",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "War",
+        "subclassSource": "LLAClr",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "{@i 18th-level War feature}",
+          "You are marked as a divine champion of war itself. Whenever you take the Attack action, you can make two attacks instead of one. Moreover, when you use your action to take the Dash or Disengage action, you can make one melee weapon attack as a bonus action on that turn.",
+          "Finally, you gain Resistance to all bludgeoning, piercing, and slashing damage from weapon attacks."
+        ],
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-purple.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Alternate Cleric|LLAClr",
+    "fork": 1
+  }
+}

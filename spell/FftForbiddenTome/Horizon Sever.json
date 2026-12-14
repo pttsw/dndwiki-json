@@ -1,0 +1,366 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Horizon Sever|FftForbiddenTome",
+  "id": "Horizon Sever|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Horizon Sever"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Horizon Sever",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 500
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You draw a single line through space and sever everything caught along it. Choose two points you can see within range that are no more than 500 feet apart. A razor-thin wave of destructive force travels along a 20-foot-wide, 100-foot-high line between those points. Each creature in the line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 32d12} Force damage. On a successful save, it takes half as much damage.",
+      "The severing wave passes through creatures, objects, structures, and nonmagical barriers. Cover provides no benefit against the spell. Objects and structures automatically fail the saving throw and take maximum damage.",
+      {
+        "type": "entries",
+        "name": "Deep Severance",
+        "entries": [
+          "A creature that fails its saving throw by 5 or more is Deeply Severed until the end of your next turn. While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional {@damage 4d12} Force damage. This additional damage can occur once per turn. If the creature fails the save by 10 or more, the additional damage becomes {@damage 8d12} instead."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sundering Matter",
+        "entries": [
+          "Any nonmagical object or section of a structure reduced to 0 Hit Points by this spell is cleanly cut apart along the path of the wave. The spell can cut through walls, towers, ships, bridges, fortifications, and similar structures rather than merely damaging their outer surface. Magical barriers created by spells of 7th level or lower that intersect the wave are immediately ended if they can normally be ended by {@spell Dispel Magic|XPHB}."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The two endpoints can be up to 1 mile apart, and the wave becomes 40 feet wide and 300 feet high. The damage becomes {@damage 50d12} Force damage. Deep Severance deals an additional {@damage 8d12} once per turn, or {@damage 16d12} if the target failed the initial saving throw by 10 or more. At 9th level, the spell ignores Resistance to Force damage, Force Immunity instead functions as Resistance, and magical barriers created by spells of 8th level or lower can be severed."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "dd3da5b5646c022e",
+        "name": "Horizon Sever",
+        "type": "utility",
+        "descriptionEntries": [
+          "You draw a single line through space and sever everything caught along it. Choose two points you can see within range that are no more than 500 feet apart. A razor-thin wave of destructive force travels along a 20-foot-wide, 100-foot-high line between those points. Each creature in the line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 32d12} Force damage. On a successful save, it takes half as much damage.",
+          "The severing wave passes through creatures, objects, structures, and nonmagical barriers. Cover provides no benefit against the spell. Objects and structures automatically fail the saving throw and take maximum damage.",
+          "[[/item activity=c266694aa5c5d32c]]{Dexterity Save} · [[/item activity=6b47cd278d59229b]]{Force {@dice 32d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Cut a destructive line between two visible points up to 500 feet apart. Creatures along its 20-foot-wide, 100-foot-high path make Dexterity saves.",
+          "[[/item activity=c266694aa5c5d32c]]{Dexterity Save} · [[/item activity=6b47cd278d59229b]]{Force {@dice 32d12}}"
+        ]
+      },
+      {
+        "foundryId": "c266694aa5c5d32c",
+        "name": "Horizon Sever — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You draw a single line through space and sever everything caught along it. Choose two points you can see within range that are no more than 500 feet apart. A razor-thin wave of destructive force travels along a 20-foot-wide, 100-foot-high line between those points. Each creature in the line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 32d12} Force damage. On a successful save, it takes half as much damage.",
+          "The severing wave passes through creatures, objects, structures, and nonmagical barriers. Cover provides no benefit against the spell. Objects and structures automatically fail the saving throw and take maximum damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "32d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Choose two points you can see within range that are no more than 500 feet apart. A razor-thin wave of destructive force travels along a 20-foot-wide, 100-foot-high line between those points. Each creature in the line must make a Dexterity saving throw. On a failed save, a creature takes [[/r 32d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "6b47cd278d59229b",
+        "name": "Horizon Sever — Force 32d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 32d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "32d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 32d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "c37de2cf0563b5e5",
+        "name": "Deep Severance",
+        "type": "utility",
+        "descriptionEntries": [
+          "A creature that fails its saving throw by 5 or more is Deeply Severed until the end of your next turn. While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional {@damage 4d12} Force damage. This additional damage can occur once per turn. If the creature fails the save by 10 or more, the additional damage becomes {@damage 8d12} instead.",
+          "[[/item activity=21d6a33fd28c360f]]{Force {@dice 4d12}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "A creature that fails its saving throw by 5 or more is Deeply Severed until the end of your next turn. While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional [[/r 4d12]] Force damage. This additional damage can occur once per turn.",
+          "[[/item activity=21d6a33fd28c360f]]{Force {@dice 4d12}}"
+        ]
+      },
+      {
+        "foundryId": "21d6a33fd28c360f",
+        "name": "Deep Severance — Force 4d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional {@damage 4d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional [[/r 4d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "d0ab7a4b40d5d882",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The two endpoints can be up to 1 mile apart, and the wave becomes 40 feet wide and 300 feet high. The damage becomes {@damage 50d12} Force damage. Deep Severance deals an additional {@damage 8d12} once per turn, or {@damage 16d12} if the target failed the initial saving throw by 10 or more. At 9th level, the spell ignores Resistance to Force damage, Force Immunity instead functions as Resistance, and magical barriers created by spells of 8th level or lower can be severed."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The two endpoints can be up to 1 mile apart, and the wave becomes 40 feet wide and 300 feet high. The damage becomes [[/r 50d12]] Force damage. Deep Severance deals an additional [[/r 8d12]] once per turn, or [[/r 16d12]] if the target failed the initial saving throw by 10 or more."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Cut a destructive line between two visible points up to 500 feet apart. Creatures along its 20-foot-wide, 100-foot-high path make Dexterity saves."
+      }
+    },
+    "html": "You draw a single line through space and sever everything caught along it. Choose two points you can see within range that are no more than 500 feet apart. A razor-thin wave of destructive force travels along a 20-foot-wide, 100-foot-high line between those points. Each creature in the line must make a Dexterity saving throw. On a failed save, a creature takes {@damage 32d12} Force damage. On a successful save, it takes half as much damage.\nThe severing wave passes through creatures, objects, structures, and nonmagical barriers. Cover provides no benefit against the spell. Objects and structures automatically fail the saving throw and take maximum damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Deep Severance</div><div class=\"parser-entries-content\">A creature that fails its saving throw by 5 or more is Deeply Severed until the end of your next turn. While Deeply Severed, the creature can't regain Hit Points, its Speed is halved, and whenever it takes damage from another source, it takes an additional {@damage 4d12} Force damage. This additional damage can occur once per turn. If the creature fails the save by 10 or more, the additional damage becomes {@damage 8d12} instead.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sundering Matter</div><div class=\"parser-entries-content\">Any nonmagical object or section of a structure reduced to 0 Hit Points by this spell is cleanly cut apart along the path of the wave. The spell can cut through walls, towers, ships, bridges, fortifications, and similar structures rather than merely damaging their outer surface. Magical barriers created by spells of 7th level or lower that intersect the wave are immediately ended if they can normally be ended by {@spell Dispel Magic|XPHB}.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,572 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Blood Echo|FftForbiddenTome",
+  "id": "Blood Echo|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Blood Echo"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Blood Echo",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i One wound is all it takes.}",
+      "{@i Blood remembers what flesh has forgotten.}",
+      "{@i And the pain of one shall become the pain of many.}",
+      "You inflict a supernatural wound upon one creature you can see within range. The target must make a Constitution saving throw, taking {@damage 8d8} Necrotic damage on a failed save or half as much on a successful one.",
+      "The wound immediately resonates with other creatures of the same creature type as the original target within 60 feet of it. Each of those creatures must make a Constitution saving throw, taking {@damage 6d8} Necrotic damage on a failed save or half as much on a successful one.",
+      "You can exclude any number of creatures from this effect when you cast the spell. The original target cannot be excluded. A creature can take damage only once from a single casting of this spell.",
+      "The echo manifests as identical glowing wounds briefly appearing across every affected creature before vanishing."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 6 or higher, the damage and range of the echo increase.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Initial Damage",
+              "Echo Damage",
+              "Echo Radius"
+            ],
+            "rows": [
+              [
+                "5th",
+                "8d8",
+                "6d8",
+                "60 ft."
+              ],
+              [
+                "6th",
+                "10d8",
+                "8d8",
+                "90 ft."
+              ],
+              [
+                "7th",
+                "12d8",
+                "10d8",
+                "120 ft."
+              ],
+              [
+                "8th",
+                "14d8",
+                "12d8",
+                "300 ft."
+              ],
+              [
+                "9th",
+                "18d8",
+                "16d8",
+                "1 mile"
+              ]
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-3 text-center"
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "fedb7beeab99cd0f",
+        "name": "Blood Echo — Initial Wound",
+        "type": "save",
+        "descriptionEntries": [
+          "As an Action, choose one creature you can see within 120 feet. It makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much on a successful one. At higher slot levels, the initial damage scales as shown in the spell table.",
+          "After resolving this save, use the separate Echo activity matching the slot level used, centered on the original target. The Echo affects creatures of the same creature type as the original target within its radius, excluding the original target and any other creatures you choose."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 2 * @scaling.increase + 2 * max(0,@scaling.increase - 3))d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose one creature you can see within 120 feet. It makes a Constitution saving throw, taking 8d8 Necrotic damage on a failed save or half as much on a successful one. The Echo affects creatures of the same creature type as the original target within its radius, excluding the original target and any other creatures you choose."
+        ]
+      },
+      {
+        "foundryId": "618a8b275d0d7de2",
+        "name": "Blood Echo — Echo (5th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity only after casting Blood Echo with a 5th-level spell slot. Center the 60-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 6d8 Necrotic damage on a failure or half as much on a success. The caster can exclude any number of creatures, but cannot exclude the original target from the spell's primary damage. Do not include the original target in this Echo roll. This activity does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after casting Blood Echo with a 5th-level spell slot. Center the 60-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 6d8 Necrotic damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "20c89c515784112f",
+        "name": "Blood Echo — Echo (6th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity only after casting Blood Echo with a 6th-level spell slot. Center the 90-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 8d8 Necrotic damage on a failure or half as much on a success. The caster can exclude any number of creatures, but cannot exclude the original target from the spell's primary damage. Do not include the original target in this Echo roll. This activity does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "90",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after casting Blood Echo with a 6th-level spell slot. Center the 90-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 8d8 Necrotic damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "5e2538eb29feb51f",
+        "name": "Blood Echo — Echo (7th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity only after casting Blood Echo with a 7th-level spell slot. Center the 120-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 10d8 Necrotic damage on a failure or half as much on a success. The caster can exclude any number of creatures, but cannot exclude the original target from the spell's primary damage. Do not include the original target in this Echo roll. This activity does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "120",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after casting Blood Echo with a 7th-level spell slot. Center the 120-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 10d8 Necrotic damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "9c04ecf8a3bf64d9",
+        "name": "Blood Echo — Echo (8th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity only after casting Blood Echo with a 8th-level spell slot. Center the 300-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 12d8 Necrotic damage on a failure or half as much on a success. The caster can exclude any number of creatures, but cannot exclude the original target from the spell's primary damage. Do not include the original target in this Echo roll. This activity does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "300",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after casting Blood Echo with a 8th-level spell slot. Center the 300-foot-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 12d8 Necrotic damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "20dbe89ba553e000",
+        "name": "Blood Echo — Echo (9th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity only after casting Blood Echo with a 9th-level spell slot. Center the 1-mile-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 16d8 Necrotic damage on a failure or half as much on a success. The caster can exclude any number of creatures, but cannot exclude the original target from the spell's primary damage. Do not include the original target in this Echo roll. This activity does not expend another spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5280",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity only after casting Blood Echo with a 9th-level spell slot. Center the 1-mile-radius Sphere on the original target, not the caster. Every other creature of the original target's creature type within the Sphere makes a Constitution saving throw, taking 16d8 Necrotic damage on a failure or half as much on a success."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You inflict a supernatural wound upon one creature you can see within range. The target must make a Constitution saving throw, taking [[/r 8d8]] Necrotic damage on a failed save or half as much on a successful one. The wound immediately resonates with other creatures of the same creature type as the original target within 60 feet of it."
+      }
+    },
+    "html": "{@i One wound is all it takes.}\n{@i Blood remembers what flesh has forgotten.}\n{@i And the pain of one shall become the pain of many.}\nYou inflict a supernatural wound upon one creature you can see within range. The target must make a Constitution saving throw, taking {@damage 8d8} Necrotic damage on a failed save or half as much on a successful one.\nThe wound immediately resonates with other creatures of the same creature type as the original target within 60 feet of it. Each of those creatures must make a Constitution saving throw, taking {@damage 6d8} Necrotic damage on a failed save or half as much on a successful one.\nYou can exclude any number of creatures from this effect when you cast the spell. The original target cannot be excluded. A creature can take damage only once from a single casting of this spell.\nThe echo manifests as identical glowing wounds briefly appearing across every affected creature before vanishing."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

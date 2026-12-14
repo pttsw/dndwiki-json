@@ -1,0 +1,302 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Warden's Grasp|FftForbiddenTome",
+  "id": "Warden's Grasp|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Warden's Grasp"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Warden's Grasp",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "A hand of condensed force strikes with precision or steadies the world within its grasp.",
+      {
+        "type": "entries",
+        "name": "Strike",
+        "entries": [
+          "Make a ranged spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage. Immediately after the attack, you can move one unattended object weighing 10 pounds or less that is within 10 feet of the target up to 10 feet."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Manifest Hand",
+        "entries": [
+          "Instead of making the attack, manifest a spectral hand at a point within range for the duration. It can support up to 30 pounds. As a Bonus Action, you can move the hand up to 30 feet and have it perform a simple physical task such as handle an object, brace something, carry a light object, hold a rope, or relay an item. As a Reaction, you can command the hand to catch a falling unattended object or willing creature within 5 feet of it, provided its weight limit isn't exceeded.",
+          "You can also use the hand to shove or hold fast a light unattended object when physically reasonable. You can reform a destroyed or dismissed hand as a Bonus Action while the spell lasts."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "Strike damage increases by {@damage 1d12} at levels 5, 11, and 17. The hand's weight capacity becomes 100 pounds at level 5, 300 pounds at level 11, and 1,000 pounds at level 17."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "c975ff1a73a0ba89",
+        "name": "Warden's Grasp",
+        "type": "utility",
+        "descriptionEntries": [
+          "Make a ranged spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage. Immediately after the attack, you can move one unattended object weighing 10 pounds or less that is within 10 feet of the target up to 10 feet.",
+          "[[/item activity=e550c550a25ab564]]{Attack} · [[/item activity=3a2c65f26b3b2062]]{Force {@dice 1d12}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Strike with magical force and use the spell's grasp to manipulate nearby objects or support a small load.",
+          "[[/item activity=e550c550a25ab564]]{Attack} · [[/item activity=3a2c65f26b3b2062]]{Force {@dice 1d12}}"
+        ]
+      },
+      {
+        "foundryId": "e550c550a25ab564",
+        "name": "Strike — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "Make a ranged spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage. Immediately after the attack, you can move one unattended object weighing 10 pounds or less that is within 10 feet of the target up to 10 feet."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature within range. On a hit, it takes [[/r 1d12]] Force damage. Immediately after the attack, you can move one unattended object weighing 10 pounds or less that is within 10 feet of the target up to 10 feet."
+        ]
+      },
+      {
+        "foundryId": "3a2c65f26b3b2062",
+        "name": "Strike — Force 1d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, it takes {@damage 1d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, it takes [[/r 1d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "34e1d9bca0b8799a",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Warden's Grasp — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Manifest Hand",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Instead of making the attack, manifest a spectral hand at a point within range for the duration. It can support up to 30 pounds. As a Bonus Action, you can move the hand up to 30 feet and have it perform a simple physical task such as handle an object, brace something, carry a light object, hold a rope, or relay an item. As a Reaction, you can command the hand to catch a falling unattended object or willing creature within 5 feet of it, provided its weight limit isn't exceeded.",
+                    "You can also use the hand to shove or hold fast a light unattended object when physically reasonable. You can reform a destroyed or dismissed hand as a Bonus Action while the spell lasts."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Cantrip Upgrade",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Strike damage increases by {@damage 1d12} at levels 5, 11, and 17. The hand's weight capacity becomes 100 pounds at level 5, 300 pounds at level 11, and 1,000 pounds at level 17."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Warden's Grasp. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Strike with magical force and use the spell's grasp to manipulate nearby objects or support a small load."
+      }
+    },
+    "html": "A hand of condensed force strikes with precision or steadies the world within its grasp.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Strike</div><div class=\"parser-entries-content\">Make a ranged spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage. Immediately after the attack, you can move one unattended object weighing 10 pounds or less that is within 10 feet of the target up to 10 feet.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Manifest Hand</div><div class=\"parser-entries-content\">Instead of making the attack, manifest a spectral hand at a point within range for the duration. It can support up to 30 pounds. As a Bonus Action, you can move the hand up to 30 feet and have it perform a simple physical task such as handle an object, brace something, carry a light object, hold a rope, or relay an item. As a Reaction, you can command the hand to catch a falling unattended object or willing creature within 5 feet of it, provided its weight limit isn't exceeded.You can also use the hand to shove or hold fast a light unattended object when physically reasonable. You can reform a destroyed or dismissed hand as a Bonus Action while the spell lasts.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">Strike damage increases by {@damage 1d12} at levels 5, 11, and 17. The hand's weight capacity becomes 100 pounds at level 5, 300 pounds at level 11, and 1,000 pounds at level 17.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

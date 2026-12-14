@@ -1,0 +1,222 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Rainbow Spear|BoLS",
+  "id": "Rainbow Spear|BoLS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Rainbow Spear"
+  },
+  "mainSource": {
+    "source": "BoLS",
+    "page": 97
+  },
+  "allSources": [
+    {
+      "source": "BoLS",
+      "page": 97
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Rainbow Spear",
+    "source": "BoLS",
+    "page": 97,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You create three spears of varying colors and throw them at one or more creatures within 30 feet. Spears can be thrown at the same target or at different targets. Make a ranged spell attack for each spear. If it hits, roll {@dice 1d8} to determine its effect.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d8}",
+          "Color",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-2",
+          "col-9"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 2
+              }
+            },
+            "Red",
+            "{@damage 4d6} fire damage"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "Orange",
+            "{@damage 4d6} acid damage"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "Yellow",
+            "{@damage 2d6} cold damage and speed reduced by 10 feet (Constitution save negates speed loss)"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "Green",
+            "{@damage 2d6} poison damage and {@condition poisoned} (Constitution save negates condition)"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "Blue",
+            "{@damage 4d6} lightning damage"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 7
+              }
+            },
+            "Indigo",
+            "{@damage 2d6} thunder damage and {@condition stunned} (Constitution save negates stun)"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 8
+              }
+            },
+            "Violet",
+            "{@damage 4d6} thunder damage"
+          ]
+        ]
+      },
+      "Effects beyond damage are negated by a successful Constitution saving throw. If the saving throw fails, the creature can repeat the saving throw at the end of each of its turns; a successful save ends the effect."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "For each two spell slots used higher than 4th level, you gain one additional spear. If you spend 2 sorcery points when you cast this spell, you can choose the effect of each spear instead of rolling."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "poisoned",
+      "stunned"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "html": "You create three spears of varying colors and throw them at one or more creatures within 30 feet. Spears can be thrown at the same target or at different targets. Make a ranged spell attack for each spear. If it hits, roll {@dice 1d8} to determine its effect.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">{@dice d8}</th><th class=\"parser-col-2\">Color</th><th class=\"parser-col-9\">Effect</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-2\">Red</td><td class=\"parser-col-9\">{@damage 4d6} fire damage</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-2\">Orange</td><td class=\"parser-col-9\">{@damage 4d6} acid damage</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-2\">Yellow</td><td class=\"parser-col-9\">{@damage 2d6} cold damage and speed reduced by 10 feet (Constitution save negates speed loss)</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-2\">Green</td><td class=\"parser-col-9\">{@damage 2d6} poison damage and {@condition poisoned|PHB} (Constitution save negates condition)</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-2\">Blue</td><td class=\"parser-col-9\">{@damage 4d6} lightning damage</td></tr><tr><td class=\"parser-cell\" data-roll=\"7\"></td><td class=\"parser-col-2\">Indigo</td><td class=\"parser-col-9\">{@damage 2d6} thunder damage and {@condition stunned|PHB} (Constitution save negates stun)</td></tr><tr><td class=\"parser-cell\" data-roll=\"8\"></td><td class=\"parser-col-2\">Violet</td><td class=\"parser-col-9\">{@damage 4d6} thunder damage</td></tr></table>\nEffects beyond damage are negated by a successful Constitution saving throw. If the saving throw fails, the creature can repeat the saving throw at the end of each of its turns; a successful save ends the effect."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "spellAttack": "",
+    "savingThrow": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "poisoned",
+    "stunned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

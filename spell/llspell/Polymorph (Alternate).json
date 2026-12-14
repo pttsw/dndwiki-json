@@ -1,0 +1,352 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Polymorph (Alternate)|llspell",
+  "id": "Polymorph (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "T",
+  "displayName": {
+    "zh": "变形术（变体）",
+    "en": "Polymorph (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 266
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Polymorph (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 266
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a caterpillar cocoon"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 10,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You attempt to transform a creature you can see within range into a Beast using the rules below. An unwilling target makes a Charisma saving throw to resist this effect. Shapechangers automatically succeed on this saving throw.",
+      {
+        "type": "entries",
+        "name": "Form",
+        "entries": [
+          "The new form can be any living Beast you have seen before. Creatures can only be transformed into a Beast with a CR equal to (or lower then) half its level or CR."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The creature's game statistics are replaced by those of the Beast. However, while transformed, it retains its alignment, personality, its {@u Hit Points}, and Charisma score."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Actions",
+        "entries": [
+          "The creature can only take the actions that would be available to that Beast. It cannot speak, cast spells, or take any actions that require hands or speech."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Equipment",
+        "entries": [
+          "Its clothing, weapons, armor, and objects it is holding meld into the new form. However, it can't activate, use, wield, or otherwise benefit from any of its equipment."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Reverting",
+        "entries": [
+          "The creature instantly reverts to its true form if it is reduced to 0 hit points. It can also repeat this Charisma saving throw at the end of each of its turns, reverting to its true form on a successful save."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell with a slot of 5th-level or higher, you can target one additional creature for each slot level above 4th. You can choose the Beast that you transform each target into individually."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "cha"
+        ],
+        "damage.onSave": "none"
+      },
+      {
+        "name": "Transform",
+        "type": "transform",
+        "consumption.spellSlot": false,
+        "transform": {
+          "preset": "polymorph",
+          "customize": true
+        },
+        "settings.keep": [
+          "cha",
+          "hp"
+        ],
+        "profiles": [
+          {
+            "types": [
+              "beast"
+            ]
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": "@item.level - 3"
+    },
+    "foundryImg": "icons/creatures/amphibians/bullfrog-glowing-green.webp",
+    "html": "You attempt to transform a creature you can see within range into a Beast using the rules below. An unwilling target makes a Charisma saving throw to resist this effect. Shapechangers automatically succeed on this saving throw.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Form</div><div class=\"parser-entries-content\">The new form can be any living Beast you have seen before. Creatures can only be transformed into a Beast with a CR equal to (or lower then) half its level or CR.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The creature's game statistics are replaced by those of the Beast. However, while transformed, it retains its alignment, personality, its {@u Hit Points}, and Charisma score.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Actions</div><div class=\"parser-entries-content\">The creature can only take the actions that would be available to that Beast. It cannot speak, cast spells, or take any actions that require hands or speech.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Equipment</div><div class=\"parser-entries-content\">Its clothing, weapons, armor, and objects it is holding meld into the new form. However, it can't activate, use, wield, or otherwise benefit from any of its equipment.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reverting</div><div class=\"parser-entries-content\">The creature instantly reverts to its true form if it is reduced to 0 hit points. It can also repeat this Charisma saving throw at the end of each of its turns, reverting to its true form on a successful save.</div></div>"
+  },
+  "zh": {
+    "name": "变形术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 266
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一枚毛毛虫茧"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 10,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你尝试使用以下规则将一头你能看见的、处于射程内的生物变形为一头野兽。非自愿的目标可以进行一次魅力豁免检定以抵抗此效应。变形生物自动通过此豁免检定。",
+      {
+        "ENG_name": "Form",
+        "type": "entries",
+        "name": "形态",
+        "entries": [
+          "新形态可以是你曾见过的任意活体野兽。生物只能被变形为挑战等级等于（或低于）其等级或挑战等级一半的野兽。"
+        ]
+      },
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "该生物的游戏数据被野兽的数据取代。不过，在变形期间，它保留其阵营、性格、{@u 生命值}以及魅力属性值。"
+        ]
+      },
+      {
+        "ENG_name": "Actions",
+        "type": "entries",
+        "name": "动作",
+        "entries": [
+          "该生物只能采取该野兽可用的动作。它不能说话、施法，或采取任何需要手部或言语的动作。"
+        ]
+      },
+      {
+        "ENG_name": "Equipment",
+        "type": "entries",
+        "name": "装备",
+        "entries": [
+          "其衣物、武器、护甲以及持有的物件会融入新形态。不过，它无法启动、使用、挥舞或以其他方式从其任何装备中获益。"
+        ]
+      },
+      {
+        "ENG_name": "Reverting",
+        "type": "entries",
+        "name": "变回原形",
+        "entries": [
+          "该生物的生命值降至 0 时会立即变回其真实形态。它也可以在其每回合结束时重复此次魅力豁免检定，豁免成功则变回其真实形态。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用五环或更高的法术位施放此法术时，每比四环高一环，就可以额外以一名生物为目标。你可以为每个目标分别选择将其变形成的野兽。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "cha"
+        ],
+        "damage.onSave": "none"
+      },
+      {
+        "ENG_name": "Transform",
+        "name": "变形",
+        "type": "transform",
+        "consumption.spellSlot": false,
+        "transform": {
+          "preset": "polymorph",
+          "customize": true
+        },
+        "settings.keep": [
+          "cha",
+          "hp"
+        ],
+        "profiles": [
+          {
+            "types": [
+              "beast"
+            ]
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": "@item.level - 3"
+    },
+    "foundryImg": "icons/creatures/amphibians/bullfrog-glowing-green.webp",
+    "ENG_name": "Polymorph (Alternate)",
+    "html": "你尝试使用以下规则将一头你能看见的、处于射程内的生物变形为一头野兽。非自愿的目标可以进行一次魅力豁免检定以抵抗此效应。变形生物自动通过此豁免检定。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">形态</div><div class=\"parser-entries-eng-name\">Form</div><div class=\"parser-entries-content\">新形态可以是你曾见过的任意活体野兽。生物只能被变形为挑战等级等于（或低于）其等级或挑战等级一半的野兽。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">该生物的游戏数据被野兽的数据取代。不过，在变形期间，它保留其阵营、性格、{@u 生命值}以及魅力属性值。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">动作</div><div class=\"parser-entries-eng-name\">Actions</div><div class=\"parser-entries-content\">该生物只能采取该野兽可用的动作。它不能说话、施法，或采取任何需要手部或言语的动作。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">装备</div><div class=\"parser-entries-eng-name\">Equipment</div><div class=\"parser-entries-content\">其衣物、武器、护甲以及持有的物件会融入新形态。不过，它无法启动、使用、挥舞或以其他方式从其任何装备中获益。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">变回原形</div><div class=\"parser-entries-eng-name\">Reverting</div><div class=\"parser-entries-content\">该生物的生命值降至 0 时会立即变回其真实形态。它也可以在其每回合结束时重复此次魅力豁免检定，豁免成功则变回其真实形态。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

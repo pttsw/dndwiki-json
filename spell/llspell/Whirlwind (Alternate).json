@@ -1,0 +1,394 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Whirlwind (Alternate)|llspell",
+  "id": "Whirlwind (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "T",
+  "displayName": {
+    "zh": "旋风术（变体）",
+    "en": "Whirlwind (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "XGE",
+      "page": 171
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Whirlwind (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 171
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 300,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": "a single leaf or piece of straw"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You magically transmute the winds in the area to conjure a powerful tornado under your control. This whirlwind appears as a 10-foot radius, 50-foot high cylinder centered on a point you can see in range. With subsequent actions, you can move the whirlwind up to 30 feet in any direction along the ground.",
+      "The whirlwind sucks up any Medium or smaller objects that aren't being worn or carried or otherwise secured when they enter its space for the first time.",
+      "Any creature that enters the whirlwind's space must make a Strength saving throw. They take {@damage 10d6} thunder damage on a failure, and half as much on a successful save. Any Large or smaller creature that fails its saving throw is also sucked into the Whirlwind and {@condition Restrained} in it. Each creature can only be forced to make this saving throw once per turn.",
+      "Restrained creatures move with the Whirlwind, and at the start of each of its turns it is Restrained within it, it takes {@damage 2d6} thunder damage and moves 10 feet up within the whirlwind. When a creature moves beyond the top of the whirlwind, it is thrown 60 feet in a random direction and lands {@condition Prone}.",
+      "As an action, any Restrained creature can make a Strength check against your Spell save DC. On a successful check, it is thrown from whirlwind 60 feet in a direction of its choice."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 8th-level or higher, the whirlwind is 10 feet taller and it deals an additional {@scaledamage 10d6;2d6|7-9|2d6} thunder damage every time it deals damage for each slot level above 7th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "conditionInflict": [
+      "prone",
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "FMV",
+      "OBJ",
+      "SGT"
+    ],
+    "areaTags": [
+      "Y"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "str"
+        ],
+        "damage.parts": [
+          {
+            "number": 10,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Damage",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnStart"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "name": "Check",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target": {
+        "affects.type": "creatureOrObject",
+        "template.height": "10 * @item.level - 20"
+      }
+    },
+    "foundryImg": "icons/magic/air/wind-tornado-funnel-blue-grey.webp",
+    "html": "You magically transmute the winds in the area to conjure a powerful tornado under your control. This whirlwind appears as a 10-foot radius, 50-foot high cylinder centered on a point you can see in range. With subsequent actions, you can move the whirlwind up to 30 feet in any direction along the ground.\nThe whirlwind sucks up any Medium or smaller objects that aren't being worn or carried or otherwise secured when they enter its space for the first time.\nAny creature that enters the whirlwind's space must make a Strength saving throw. They take {@damage 10d6} thunder damage on a failure, and half as much on a successful save. Any Large or smaller creature that fails its saving throw is also sucked into the Whirlwind and {@condition Restrained|PHB} in it. Each creature can only be forced to make this saving throw once per turn.\nRestrained creatures move with the Whirlwind, and at the start of each of its turns it is Restrained within it, it takes {@damage 2d6} thunder damage and moves 10 feet up within the whirlwind. When a creature moves beyond the top of the whirlwind, it is thrown 60 feet in a random direction and lands {@condition Prone|PHB}.\nAs an action, any Restrained creature can make a Strength check against your Spell save DC. On a successful check, it is thrown from whirlwind 60 feet in a direction of its choice."
+  },
+  "zh": {
+    "name": "旋风术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 171
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 300,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": "一片叶子或一根稻草"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你以魔法转化区域内的风，咒唤出一个受你控制的强大龙卷风。此旋风呈现为半径 10 尺、高 50 尺的圆柱体，以射程内你可见的一点为中心。在后续的动作中，你可以使旋风沿地面向任意方向移动至多 30 尺。",
+      "中型或更小的物件在未被穿戴、携带或以其他方式固定的情况下，首次进入旋风的空间时会被卷入其中。",
+      "任何进入旋风空间的生物必须进行一次力量豁免检定：失败者受到{@damage 10d6} 点雷鸣伤害，成功者只受一半伤害。任何大型或更小的生物若豁免失败，还会被吸入旋风并被{@condition 束缚}其中。每个生物每回合最多被强制进行一次此豁免检定。",
+      "被束缚的生物随旋风移动，且在其于旋风中受束缚的每个回合开始时，受到{@damage 2d6} 点雷鸣伤害，并在旋风内向上移动 10 尺。当生物越过旋风顶端后，它会沿随机方向被抛出 60 尺并{@condition 倒地}。",
+      "作为动作，任何被束缚的生物可以进行一次力量检定，对抗你的法术豁免 DC。检定成功者会沿自选方向被抛出旋风 60 尺。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用八环或更高环阶的法术位施放此法术时，每比七环高一环，旋风增高 10 尺，且其每次造成伤害时额外造成{@scaledamage 10d6;2d6|7-9|2d6} 点雷鸣伤害。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "conditionInflict": [
+      "prone",
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "FMV",
+      "OBJ",
+      "SGT"
+    ],
+    "areaTags": [
+      "Y"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "str"
+        ],
+        "damage.parts": [
+          {
+            "number": 10,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "ENG_name": "Damage",
+        "name": "伤害",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnStart"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "damage.parts": [
+          {
+            "number": 2,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling": {
+              "mode": "whole",
+              "number": 2
+            }
+          }
+        ]
+      },
+      {
+        "ENG_name": "Check",
+        "name": "检定",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target.override": true,
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target": {
+        "affects.type": "creatureOrObject",
+        "template.height": "10 * @item.level - 20"
+      }
+    },
+    "foundryImg": "icons/magic/air/wind-tornado-funnel-blue-grey.webp",
+    "ENG_name": "Whirlwind (Alternate)",
+    "html": "你以魔法转化区域内的风，咒唤出一个受你控制的强大龙卷风。此旋风呈现为半径 10 尺、高 50 尺的圆柱体，以射程内你可见的一点为中心。在后续的动作中，你可以使旋风沿地面向任意方向移动至多 30 尺。\n中型或更小的物件在未被穿戴、携带或以其他方式固定的情况下，首次进入旋风的空间时会被卷入其中。\n任何进入旋风空间的生物必须进行一次力量豁免检定：失败者受到{@damage 10d6} 点雷鸣伤害，成功者只受一半伤害。任何大型或更小的生物若豁免失败，还会被吸入旋风并被{@condition 束缚|PHB}其中。每个生物每回合最多被强制进行一次此豁免检定。\n被束缚的生物随旋风移动，且在其于旋风中受束缚的每个回合开始时，受到{@damage 2d6} 点雷鸣伤害，并在旋风内向上移动 10 尺。当生物越过旋风顶端后，它会沿随机方向被抛出 60 尺并{@condition 倒地|PHB}。\n作为动作，任何被束缚的生物可以进行一次力量检定，对抗你的法术豁免 DC。检定成功者会沿自选方向被抛出旋风 60 尺。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "strength"
+  ],
+  "damageInflict": [
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone",
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

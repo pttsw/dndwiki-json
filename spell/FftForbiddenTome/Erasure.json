@@ -1,0 +1,335 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Erasure|FftForbiddenTome",
+  "id": "Erasure|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Erasure"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Erasure",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You impose a single command upon matter: cease. Choose up to eight creatures or objects you can see within range. Each creature must make a Constitution saving throw. On a failed save, a target takes {@damage 18d12 + 40} Force damage. On a successful save, it takes half as much damage. Objects automatically fail the saving throw and take maximum damage.",
+      {
+        "type": "entries",
+        "name": "Total Erasure",
+        "entries": [
+          "If this spell reduces a creature to 0 Hit Points, its body is completely disintegrated, leaving behind only magic items and Artifacts it was carrying. If this spell reduces a nonmagical object or structure to 0 Hit Points, that target is completely erased. A creature disintegrated by this spell can be restored to life only by magic capable of restoring a creature without requiring its original body."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unmaking",
+        "entries": [
+          "Damage from Erasure ignores Resistance to Force damage. A creature immune to Force damage instead has Resistance to this spell. Additionally, each target affected by the spell has one spell or magical effect of your choice of 7th level or lower currently affecting it immediately ended. You can choose a different effect for each target."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Focused Erasure",
+        "entries": [
+          "Instead of choosing multiple targets, you can choose one creature or object. If you do, the target takes {@damage 36d12 + 80} Force damage on a failed save, or half as much on a successful one. If the target fails the saving throw by 5 or more, the damage becomes {@damage 48d12 + 80} instead."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "You can target up to twelve creatures or objects. The normal damage becomes {@damage 30d12 + 60} Force damage per target. Focused Erasure instead deals {@damage 60d12 + 120} Force damage, or {@damage 80d12 + 120} if the target fails its saving throw by 5 or more. At 9th level, the spell ignores both Resistance and Immunity to Force damage; Unmaking can end magical effects of 8th level or lower; and a creature disintegrated by this spell can't be restored to life by a spell or magical effect of 8th level or lower."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "9cd04bfd2dfd505f",
+        "name": "Erasure",
+        "type": "save",
+        "descriptionEntries": [
+          "You impose a single command upon matter: cease. Choose up to eight creatures or objects you can see within range. Each creature must make a Constitution saving throw. On a failed save, a target takes {@damage 18d12 + 40} Force damage. On a successful save, it takes half as much damage. Objects automatically fail the saving throw and take maximum damage."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12 + 40"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Choose up to eight creatures or objects you can see within range. Each creature must make a Constitution saving throw. On a failed save, a target takes [[/r 18d12 + 40]] Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "ac9a2fc2f35c7966",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Erasure — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Unmaking",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Damage from Erasure ignores Resistance to Force damage. A creature immune to Force damage instead has Resistance to this spell. Additionally, each target affected by the spell has one spell or magical effect of your choice of 7th level or lower currently affecting it immediately ended. You can choose a different effect for each target."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Focused Erasure",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Instead of choosing multiple targets, you can choose one creature or object. If you do, the target takes {@damage 36d12 + 80} Force damage on a failed save, or half as much on a successful one. If the target fails the saving throw by 5 or more, the damage becomes {@damage 48d12 + 80} instead.",
+                    "[[/item activity=7599ca3617f5dc02]]{Force {@dice 36d12 + 80}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Erasure. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "7599ca3617f5dc02",
+        "name": "Focused Erasure — Force 36d12 + 80",
+        "type": "damage",
+        "descriptionEntries": [
+          "If you do, the target takes {@damage 36d12 + 80} Force damage on a failed save, or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "36d12 + 80"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If you do, the target takes [[/r 36d12 + 80]] Force damage on a failed save, or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "52c5f8ed3f285d60",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "You can target up to twelve creatures or objects. The normal damage becomes {@damage 30d12 + 60} Force damage per target. Focused Erasure instead deals {@damage 60d12 + 120} Force damage, or {@damage 80d12 + 120} if the target fails its saving throw by 5 or more. At 9th level, the spell ignores both Resistance and Immunity to Force damage; Unmaking can end magical effects of 8th level or lower; and a creature disintegrated by this spell can't be restored to life by a spell or magical effect of 8th level or lower."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can target up to twelve creatures or objects. The normal damage becomes [[/r 30d12 + 60]] Force damage per target. Focused Erasure instead deals [[/r 60d12 + 120]] Force damage, or [[/r 80d12 + 120]] if the target fails its saving throw by 5 or more."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose up to eight creatures or objects you can see within range. Each creature must make a Constitution saving throw. On a failed save, a target takes [[/r 18d12 + 40]] Force damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You impose a single command upon matter: cease. Choose up to eight creatures or objects you can see within range. Each creature must make a Constitution saving throw. On a failed save, a target takes {@damage 18d12 + 40} Force damage. On a successful save, it takes half as much damage. Objects automatically fail the saving throw and take maximum damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Total Erasure</div><div class=\"parser-entries-content\">If this spell reduces a creature to 0 Hit Points, its body is completely disintegrated, leaving behind only magic items and Artifacts it was carrying. If this spell reduces a nonmagical object or structure to 0 Hit Points, that target is completely erased. A creature disintegrated by this spell can be restored to life only by magic capable of restoring a creature without requiring its original body.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unmaking</div><div class=\"parser-entries-content\">Damage from Erasure ignores Resistance to Force damage. A creature immune to Force damage instead has Resistance to this spell. Additionally, each target affected by the spell has one spell or magical effect of your choice of 7th level or lower currently affecting it immediately ended. You can choose a different effect for each target.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Focused Erasure</div><div class=\"parser-entries-content\">Instead of choosing multiple targets, you can choose one creature or object. If you do, the target takes {@damage 36d12 + 80} Force damage on a failed save, or half as much on a successful one. If the target fails the saving throw by 5 or more, the damage becomes {@damage 48d12 + 80} instead.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,270 @@
+{
+  "dataType": "class",
+  "uid": "class_Circle of the Stars|ASRT",
+  "id": "Circle of the Stars|ASRT",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Circle of the Stars"
+  },
+  "mainSource": {
+    "source": "ASRT",
+    "page": 88
+  },
+  "allSources": [
+    {
+      "source": "ASRT",
+      "page": 88
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "edition": "",
+    "additionalSpells": "",
+    "subclassFeatures": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Circle of the Stars",
+    "shortName": "Stars",
+    "className": "Druid",
+    "edition": "one",
+    "additionalSpells": [
+      {
+        "known": {
+          "3": [
+            "guidance|xphb#c"
+          ]
+        },
+        "prepared": {
+          "3": [
+            "guiding bolt|xphb"
+          ]
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Circle of the Stars",
+        "source": "ASRT",
+        "page": 88,
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "ASRT",
+        "level": 3,
+        "entries": [
+          "{@i Harness Secrets Hidden in Constellations}",
+          "The Circle of the Stars has tracked heavenly patterns since time immemorial, discovering secrets hidden amid the constellations. By understanding these secrets, the Druids of this circle seek to harness the powers of the cosmos."
+        ]
+      },
+      {
+        "name": "Star Map",
+        "source": "XPHB",
+        "page": 88,
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "XPHB",
+        "level": 3,
+        "header": 1,
+        "entries": [
+          "You've created a star chart as part of your heavenly studies. It is a Tiny object, and you can use it as a {@variantrule Spellcasting Focus|XPHB} for your Druid spells. You determine its form by rolling on the Star Map table or by choosing one.",
+          "While holding the map, you have the {@spell Guidance|XPHB} and {@spell Guiding Bolt|XPHB} spells prepared, and you can cast {@spell Guiding Bolt|XPHB} without expending a spell slot. You can cast it in that way a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}.",
+          "If you lose the map, you can perform a 1-hour ceremony to magically create a replacement. This ceremony can be performed during a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}, and it destroys the previous map.",
+          {
+            "type": "table",
+            "caption": "Star Map",
+            "colLabels": [
+              "{@dice 1d6}",
+              "Map Form"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "A scroll bearing depictions of constellations"
+              ],
+              [
+                "2",
+                "A stone tablet with fine holes drilled through it"
+              ],
+              [
+                "3",
+                "An owlbear hide tooled with stellar symbols"
+              ],
+              [
+                "4",
+                "A collection of maps bound in an ebony cover"
+              ],
+              [
+                "5",
+                "A crystal engraved with starry patterns"
+              ],
+              [
+                "6",
+                "A glass disk etched with constellations"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Starry Form",
+        "source": "ASRT",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "ASRT",
+        "level": 3,
+        "activities": [
+          {
+            "name": "Consume Wild Shape",
+            "type": "utility",
+            "activation": {
+              "type": "bonus"
+            },
+            "consumption": {
+              "targets": [
+                {
+                  "type": "itemUses",
+                  "value": "1",
+                  "target": {
+                    "prop": "classFeature",
+                    "uid": "Wild Shape|Druid|XPHB|2"
+                  }
+                }
+              ]
+            },
+            "target": {
+              "affects": {
+                "type": "self"
+              }
+            },
+            "effects": [
+              {
+                "foundryId": "starryForm"
+              }
+            ]
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "starryForm",
+            "disabled": true,
+            "transfer": true,
+            "duration": {
+              "seconds": 600
+            },
+            "description": "Your form sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet."
+          }
+        ],
+        "migrationVersion": 3,
+        "entries": [
+          {
+            "type": "homebrew",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Blink Dog",
+                "entries": [
+                  "A constellation of a {@creature Blink Dog|MM} appears on you. When you activate this form and as a {@variantrule Bonus Action|XPHB} on your subsequent turns while it lasts, you can {@variantrule Teleportation|XPHB|Teleport} up to 20 feet to an unoccupied space."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Girallon",
+                "entries": [
+                  "A constellation of a {@creature Girallon|MPMM} appears on you, with two additional ethereal arms extending from your torso. When you activate this form and as a {@variantrule Bonus Action|XPHB} on your subsequent turns while it lasts, you can make a melee spell attack with your additional limbs targeting one creature within 5 feet of yourself. On a hit, the attack deals Radiant damage equal to {@dice 1d8} plus your Wisdom modifier."
+                ]
+              }
+            ]
+          }
+        ],
+        "_isCopy": true
+      },
+      {
+        "name": "Cosmic Omen",
+        "source": "XPHB",
+        "page": 89,
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "XPHB",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "Whenever you finish a {@variantrule Long Rest|XPHB}, you can consult your Star Map for omens and roll a die. Until you finish your next {@variantrule Long Rest|XPHB}, you gain access to a special {@variantrule Reaction|XPHB} based on whether you rolled an even or an odd number on the die:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Weal (even)",
+                "entries": [
+                  "Whenever a creature you can see within 30 feet of you is about to make a {@variantrule D20 Test|XPHB}, you can take a {@variantrule Reaction|XPHB} to roll {@dice 1d6} and add the number rolled to the total."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Woe (odd)",
+                "entries": [
+                  "Whenever a creature you can see within 30 feet of you is about to make a {@variantrule D20 Test|XPHB}, you can take a {@variantrule Reaction|XPHB} to roll {@dice 1d6} and subtract the number rolled from the total."
+                ]
+              }
+            ]
+          },
+          "You can use this {@variantrule Reaction|XPHB} a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+        ]
+      },
+      {
+        "name": "Twinkling Constellations",
+        "source": "ASRT",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "ASRT",
+        "level": 10,
+        "page": 89,
+        "header": 2,
+        "entries": [
+          "The constellations of your Starry Form improve. The {@damage 1d8} of the Archer and the Chalice becomes {@damage 2d8}, and while the Dragon is active, you have a {@variantrule Fly Speed|XPHB} of 20 feet and can hover.",
+          "Moreover, at the start of each of your turns while in your Starry Form, you can change which constellation glimmers on your body.",
+          {
+            "type": "homebrew",
+            "entries": [
+              "While the {@creature Girallon|MPMM} is active you can make two melee spell attacks as a {@variantrule Bonus Action|XPHB} rather than one. When you use the {@variantrule Teleportation|XPHB} feature of the {@creature Blink Dog|MM} you can bring one willing creature with you, if the creature is unwilling it must make a Constitution save against your Spell Save DC."
+            ]
+          }
+        ],
+        "_isCopy": true
+      },
+      {
+        "name": "Full of Stars",
+        "source": "XPHB",
+        "page": 89,
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Stars",
+        "subclassSource": "XPHB",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "While in your Starry Form, you become partially incorporeal, giving you {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage."
+        ]
+      }
+    ],
+    "hasFluffImages": true
+  },
+  "superiorfork": {
+    "superior": "Druid|XPHB",
+    "fork": 1
+  }
+}

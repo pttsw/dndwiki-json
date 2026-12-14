@@ -1,0 +1,277 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Gust Barrier|HumblewoodCampaignSetting",
+  "id": "Gust Barrier|HumblewoodCampaignSetting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "V",
+  "hasFluffImages": true,
+  "displayName": {
+    "zh": "尘风屏障",
+    "en": "Gust Barrier"
+  },
+  "mainSource": {
+    "source": "HumblewoodCampaignSetting",
+    "page": 50
+  },
+  "allSources": [
+    {
+      "source": "HumblewoodCampaignSetting",
+      "page": 50
+    },
+    {
+      "source": "HumblewoodTales",
+      "page": 251
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Gust Barrier",
+    "source": "HumblewoodCampaignSetting",
+    "page": 50,
+    "otherSources": [
+      {
+        "source": "HumblewoodTales",
+        "page": 251
+      }
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You spread your arms wide, allowing yourself to become enveloped by the air around you. Until the end of your next turn, any ranged attack against you is made with disadvantage.",
+      "Melee attackers who successfully hit you must make a Constitution saving throw against your spell save DC. On a failure, the attacker is flung away from you up to 10 feet and is knocked {@condition prone}."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "prone"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility",
+        "effects": [
+          {
+            "foundryId": "HWCSGBBar"
+          }
+        ]
+      },
+      {
+        "save.ability": [
+          "con"
+        ],
+        "type": "save",
+        "activation": {
+          "type": "special",
+          "condition": "When you are hit with a melee attack while the spell is active",
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "HWCSGBBar",
+        "name": "Gust Barrier",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.grants.disadvantage.attack.rsak",
+            "mode": "CUSTOM",
+            "value": 1
+          },
+          {
+            "key": "flags.midi-qol.grants.disadvantage.attack.rwak",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "html": "You spread your arms wide, allowing yourself to become enveloped by the air around you. Until the end of your next turn, any ranged attack against you is made with disadvantage.\nMelee attackers who successfully hit you must make a Constitution saving throw against your spell save DC. On a failure, the attacker is flung away from you up to 10 feet and is knocked {@condition prone|PHB}."
+  },
+  "zh": {
+    "name": "尘风屏障",
+    "source": "HumblewoodCampaignSetting",
+    "page": 50,
+    "otherSources": [
+      {
+        "source": "HumblewoodTales",
+        "page": 251
+      }
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "你张开双臂，让周围的气流将自己包裹。直到你的下个回合结束前，任何针对你的远程攻击检定都具有劣势。",
+      "以近战攻击命中你的攻击者必须进行一次对抗你法术豁免DC的体质豁免。豁免失败者被掷离你至多10尺，并被击{@condition 倒地}。"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Bard",
+          "name": "吟游诗人",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "prone"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施法",
+        "effects": [
+          {
+            "foundryId": "HWCSGBBar"
+          }
+        ],
+        "type": "utility"
+      },
+      {
+        "activation": {
+          "type": "special",
+          "condition": "当你被近战攻击命中且该法术处于激活状态时",
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save.ability": [
+          "con"
+        ],
+        "type": "save"
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Gust Barrier",
+        "name": "尘风屏障",
+        "foundryId": "HWCSGBBar",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "flags.midi-qol.grants.disadvantage.attack.rsak",
+            "mode": "CUSTOM",
+            "value": 1
+          },
+          {
+            "key": "flags.midi-qol.grants.disadvantage.attack.rwak",
+            "mode": "CUSTOM",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Gust Barrier",
+    "html": "你张开双臂，让周围的气流将自己包裹。直到你的下个回合结束前，任何针对你的远程攻击检定都具有劣势。\n以近战攻击命中你的攻击者必须进行一次对抗你法术豁免DC的体质豁免。豁免失败者被掷离你至多10尺，并被击{@condition 倒地|PHB}。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

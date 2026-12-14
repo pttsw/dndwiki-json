@@ -1,0 +1,135 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Shield Slam|Artes",
+  "id": "Shield Slam|Artes",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Shield Slam"
+  },
+  "mainSource": {
+    "source": "Artes",
+    "page": 8
+  },
+  "allSources": [
+    {
+      "source": "Artes",
+      "page": 8
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Shield Slam",
+    "source": "Artes",
+    "page": 8,
+    "time": [
+      {
+        "number": 1,
+        "unit": "attack"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 5
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a shield"
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You focus power into your shield and deliver a decisive attack with it that leaves you in the perfect position to respond to a counterattack. Make a melee weapon attack with your shield against one creature within range. On a hit, your attack deals {@damage 1d6} bludgeoning damage + your arte ability modifier and the target has disadvantage on its next attack roll against you until the end of its next turn.",
+      "If your shield is magic, add its bonus to AC to this arte's attack and damage roll.",
+      "This arte's damage increases by {@dice 1d6} when you reach 5th level ({@damage 2d6}), 11th level ({@damage 3d6}), and 17th level ({@damage 4d6})."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "bludgeoning damage",
+        "scaling": {
+          "1": "1d6 + {{spellcasting_mod}}",
+          "5": "2d6 + {{spellcasting_mod}}",
+          "11": "3d6 + {{spellcasting_mod}}",
+          "17": "4d6 + {{spellcasting_mod}}"
+        }
+      }
+    ],
+    "damageInflict": [
+      "bludgeoning"
+    ],
+    "spellAttack": [
+      "M"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "activation.cost": "1",
+      "activation.type": "special",
+      "actionType": "mwak",
+      "ability": "str",
+      "scaling.mode": "none",
+      "target.value": "1",
+      "target.units": "0",
+      "target.type": "creature",
+      "range.value": "5",
+      "range.units": "ft",
+      "damage.parts": [
+        [
+          "@mod + (floor(((@details.level + @details.spellLevel) + 1) / 6) +1)d6",
+          "bludgeoning"
+        ]
+      ]
+    },
+    "foundryImg": "icons/skills/melee/shield-block-bash-yellow.webp",
+    "html": "You focus power into your shield and deliver a decisive attack with it that leaves you in the perfect position to respond to a counterattack. Make a melee weapon attack with your shield against one creature within range. On a hit, your attack deals {@damage 1d6} bludgeoning damage + your arte ability modifier and the target has disadvantage on its next attack roll against you until the end of its next turn.\nIf your shield is magic, add its bonus to AC to this arte's attack and damage roll.\nThis arte's damage increases by {@dice 1d6} when you reach 5th level ({@damage 2d6}), 11th level ({@damage 3d6}), and 17th level ({@damage 4d6})."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "damageInflict": "",
+    "spellAttack": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "M"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "bludgeoning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

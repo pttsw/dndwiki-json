@@ -1,0 +1,155 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Spectral Phalanx|Artes",
+  "id": "Spectral Phalanx|Artes",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Spectral Phalanx"
+  },
+  "mainSource": {
+    "source": "Artes",
+    "page": 19
+  },
+  "allSources": [
+    {
+      "source": "Artes",
+      "page": 19
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Spectral Phalanx",
+    "source": "Artes",
+    "page": 19,
+    "subschools": [
+      "Grand"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "radius",
+      "distance": {
+        "type": "feet",
+        "amount": 5
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a weapon"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You create spectral copies of a weapon you hold that whirl around you and attack in tandem with you. When a hostile creature enters the area for the first time on a turn or starts its turn there, it takes {@damage 2d6} force damage.",
+      "The first time you hit with a melee weapon attack on your turn while this grand arte is active, you deal an additional {@damage 2d6} force damage to your target.",
+      "This grand arte's damage increases by {@dice 1d6} when you reach 9th level ({@damage 3d6}), and again at 13th ({@damage 4d6}) and 17th ({@damage 5d6})."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "force damage",
+        "scaling": {
+          "5": "2d6",
+          "9": "3d6",
+          "13": "4d6",
+          "17": "5d6"
+        }
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "target.value": "5",
+      "target.units": "ft",
+      "target.type": "creature",
+      "save.scaling": "str",
+      "scaling.mode": "none",
+      "damage.parts": [
+        [
+          "2d6 + (floor((@details.level - 5) / 4))d6",
+          "force"
+        ]
+      ],
+      "uses.max": "1",
+      "uses.per": "sr",
+      "uses.value": "1"
+    },
+    "foundryEffects": [
+      {
+        "name": "Spectral Phalanx",
+        "changes": [
+          {
+            "key": "data.bonuses.mwak.damage",
+            "mode": "ADD",
+            "value": "2d6"
+          },
+          {
+            "key": "data.bonuses.rwak.damage",
+            "mode": "ADD",
+            "value": "2d6"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/light/swords-light-glowing-white.webp",
+    "html": "You create spectral copies of a weapon you hold that whirl around you and attack in tandem with you. When a hostile creature enters the area for the first time on a turn or starts its turn there, it takes {@damage 2d6} force damage.\nThe first time you hit with a melee weapon attack on your turn while this grand arte is active, you deal an additional {@damage 2d6} force damage to your target.\nThis grand arte's damage increases by {@dice 1d6} when you reach 9th level ({@damage 3d6}), and again at 13th ({@damage 4d6}) and 17th ({@damage 5d6})."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "subschools": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,305 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ethereal Anchor|llspell",
+  "id": "Ethereal Anchor|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "V",
+  "displayName": {
+    "zh": "以太之锚",
+    "en": "Ethereal Anchor"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ethereal Anchor",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a silver nail"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You hurl a bolt of pure spirit at a creature within range. Make a ranged spell attack against your target. On hit, it takes {@damage 3d6} radiant damage and for the duration, its speed is reduced to 0 as it is pinned in place by the spiritual bolt. As an action, any creature can make a Strength ability check against your Spell save DC, ending this spell's effects on a success."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd level or higher, the radiant damage increases by {@scaledamage 3d6|1-9|1d6} for each slot level above 1st."
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 3,
+            "denomination": 6,
+            "types": [
+              "radiant"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA0001"
+          }
+        ]
+      },
+      {
+        "name": "Check",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Anchored",
+        "foundryId": "LLCSEffectEA0001",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "OVERRIDE",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/control/debuff-energy-snare-blue.webp",
+    "html": "You hurl a bolt of pure spirit at a creature within range. Make a ranged spell attack against your target. On hit, it takes {@damage 3d6} radiant damage and for the duration, its speed is reduced to 0 as it is pinned in place by the spiritual bolt. As an action, any creature can make a Strength ability check against your Spell save DC, ending this spell's effects on a success."
+  },
+  "zh": {
+    "name": "以太之锚",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一枚银钉"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你向射程内的一名生物投掷一道纯粹精魄构成的飞矢。对你的目标进行一次远程法术攻击。命中时，它受到 {@damage 3d6} 点光耀伤害，并且在法术持续时间内，其速度降为 0，如同被该精魄飞矢钉在原地。任何生物可以使用一个动作，对抗你的法术豁免 DC 进行一次力量属性检定，成功则终止此法术的效应。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高环阶的法术位施展该法术时，光耀伤害每高一环增加 {@scaledamage 3d6|1-9|1d6}。"
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 3,
+            "denomination": 6,
+            "types": [
+              "radiant"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA0001"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Check",
+        "name": "检定",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Anchored",
+        "name": "锚定",
+        "foundryId": "LLCSEffectEA0001",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "OVERRIDE",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/control/debuff-energy-snare-blue.webp",
+    "ENG_name": "Ethereal Anchor",
+    "html": "你向射程内的一名生物投掷一道纯粹精魄构成的飞矢。对你的目标进行一次远程法术攻击。命中时，它受到 {@damage 3d6} 点光耀伤害，并且在法术持续时间内，其速度降为 0，如同被该精魄飞矢钉在原地。任何生物可以使用一个动作，对抗你的法术豁免 DC 进行一次力量属性检定，成功则终止此法术的效应。"
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [
+    "strength"
+  ],
+  "damageInflict": [
+    "radiant"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

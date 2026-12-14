@@ -1,0 +1,469 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Arcane Cataclysm|FftForbiddenTome",
+  "id": "Arcane Cataclysm|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Arcane Cataclysm"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Arcane Cataclysm",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You force raw magic into a violent collapse and detonate it at a point you can see within range.",
+      "Each creature in a 30-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 10d12} Force damage and suffers one of the following effects of your choice:",
+      {
+        "type": "list",
+        "items": [
+          "It is knocked Prone.",
+          "It is pushed up to 30 feet directly away from the center of the sphere.",
+          "It can't take Reactions until the end of its next turn.",
+          "Its Speed is halved until the end of its next turn."
+        ]
+      },
+      "On a successful save, the creature takes half as much damage and suffers none of the additional effects. Objects and structures in the area take the spell's full damage automatically.",
+      {
+        "type": "entries",
+        "name": "Arcane Collapse",
+        "entries": [
+          "Any spell or magical effect whose area overlaps the sphere and whose level is lower than the spell slot used to cast Arcane Cataclysm immediately ends, provided it is an effect that could normally be ended by {@spell Dispel Magic|XPHB}."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The damage increases to {@damage 20d12}, and you can choose two additional effects instead of one."
+              ],
+              [
+                "9th",
+                "The damage increases to {@damage 40d12}, and you can choose all four additional effects for creatures that fail the saving throw."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "0f0f245dc0e77aca",
+        "name": "Arcane Cataclysm",
+        "type": "utility",
+        "descriptionEntries": [
+          "You force raw magic into a violent collapse and detonate it at a point you can see within range.",
+          "Each creature in a 30-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 10d12} Force damage and suffers one of the following effects of your choice:",
+          {
+            "type": "list",
+            "items": [
+              "It is knocked Prone.",
+              "It is pushed up to 30 feet directly away from the center of the sphere.",
+              "It can't take Reactions until the end of its next turn.",
+              "Its Speed is halved until the end of its next turn."
+            ]
+          },
+          "On a successful save, the creature takes half as much damage and suffers none of the additional effects. Objects and structures in the area take the spell's full damage automatically.",
+          "[[/item activity=638c325454d721c5]]{Constitution Save} · [[/item activity=ad2340564922c3e0]]{Force {@dice 10d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Detonate magic in a 30-foot-radius Sphere. Creatures make Constitution saves against 10d12 Force damage and your selected additional disruptive effect.",
+          "[[/item activity=638c325454d721c5]]{Constitution Save} · [[/item activity=ad2340564922c3e0]]{Force {@dice 10d12}}"
+        ]
+      },
+      {
+        "foundryId": "638c325454d721c5",
+        "name": "Arcane Cataclysm — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You force raw magic into a violent collapse and detonate it at a point you can see within range.",
+          "Each creature in a 30-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 10d12} Force damage and suffers one of the following effects of your choice:",
+          {
+            "type": "list",
+            "items": [
+              "It is knocked Prone.",
+              "It is pushed up to 30 feet directly away from the center of the sphere.",
+              "It can't take Reactions until the end of its next turn.",
+              "Its Speed is halved until the end of its next turn."
+            ]
+          },
+          "On a successful save, the creature takes half as much damage and suffers none of the additional effects. Objects and structures in the area take the spell's full damage automatically."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(10 + 10 * min(1,max(0,@scaling.increase - 0)) + 20 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "You force raw magic into a violent collapse and detonate it at a point you can see within range. Each creature in a 30-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 10d12]] Force damage and suffers one of the following effects of your choice: It is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "ad2340564922c3e0",
+        "name": "Arcane Cataclysm — Force 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 10d12} Force damage and suffers one of the following effects of your choice: It is knocked Prone."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(10 + 10 * min(1,max(0,@scaling.increase - 0)) + 20 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 10d12]] Force damage and suffers one of the following effects of your choice: It is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "e6e13449468fd45c",
+        "name": "Arcane Collapse",
+        "type": "utility",
+        "descriptionEntries": [
+          "Any spell or magical effect whose area overlaps the sphere and whose level is lower than the spell slot used to cast Arcane Cataclysm immediately ends, provided it is an effect that could normally be ended by {@spell Dispel Magic|XPHB}."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Any spell or magical effect whose area overlaps the sphere and whose level is lower than the spell slot used to cast Arcane Cataclysm immediately ends, provided it is an effect that could normally be ended by Dispel Magic."
+        ]
+      },
+      {
+        "foundryId": "f309d9284d9202ff",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The damage increases to {@damage 20d12}, and you can choose two additional effects instead of one."
+                  ],
+                  [
+                    "9th",
+                    "The damage increases to {@damage 40d12}, and you can choose all four additional effects for creatures that fail the saving throw."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The damage increases to 20d12, and you can choose two additional effects instead of one. | 9th; Benefit: The damage increases to 40d12, and you can choose all four additional effects for creatures that fail the saving throw."
+        ]
+      },
+      {
+        "foundryId": "5442d929aaa6f3a6",
+        "name": "Failed Save — Choose Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "After a creature fails the saving throw, apply Prone only if you choose it as the additional effect."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "9e74754d25a19856"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "After a creature fails the saving throw, apply Prone only if you choose it as the additional effect."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "9e74754d25a19856",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "After a creature fails the saving throw, apply Prone only if you choose it as the additional effect."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Detonate magic in a 30-foot-radius Sphere. Creatures make Constitution saves against 10d12 Force damage and your selected additional disruptive effect."
+      }
+    },
+    "html": "You force raw magic into a violent collapse and detonate it at a point you can see within range.\nEach creature in a 30-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 10d12} Force damage and suffers one of the following effects of your choice:\n<ul class=\"parser-list parser-list-default\"><li>It is knocked Prone.</li><li>It is pushed up to 30 feet directly away from the center of the sphere.</li><li>It can't take Reactions until the end of its next turn.</li><li>Its Speed is halved until the end of its next turn.</li></ul>\nOn a successful save, the creature takes half as much damage and suffers none of the additional effects. Objects and structures in the area take the spell's full damage automatically.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Arcane Collapse</div><div class=\"parser-entries-content\">Any spell or magical effect whose area overlaps the sphere and whose level is lower than the spell slot used to cast Arcane Cataclysm immediately ends, provided it is an effect that could normally be ended by {@spell Dispel Magic|XPHB}.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

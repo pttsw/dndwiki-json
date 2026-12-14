@@ -1,0 +1,310 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Gravity Nail|FftForbiddenTome",
+  "id": "Gravity Nail|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Gravity Nail"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Gravity Nail",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": "a melee weapon worth at least 1 SP"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "Your strike pins gravity around its target, making every step heavier.",
+      {
+        "type": "entries",
+        "name": "Gravity Zone",
+        "entries": [
+          "As part of casting this spell, make one melee attack with the weapon used in the spell's casting against a creature within reach. On a hit, the target suffers the weapon attack's normal effects, and a 10-foot-radius Gravity Zone appears centered on the target until the start of your next turn.",
+          {
+            "type": "list",
+            "items": [
+              "The area is Difficult Terrain for hostile creatures.",
+              "The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes {@damage 1d8} Force damage.",
+              "A hostile creature can't benefit from a Flying Speed while in the zone unless it can hover.",
+              "Forced movement affecting a hostile creature in the zone is reduced by 10 feet, to a minimum of 0 feet."
+            ]
+          },
+          "The zone moves with the target."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "At character level 5, the weapon attack deals an extra {@damage 1d8} Force damage, and the movement damage becomes {@damage 2d8}. At character level 11, the extra weapon damage becomes {@damage 2d8}, the movement damage becomes {@damage 3d8}, and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved.",
+          "At character level 17, the extra weapon damage becomes {@damage 3d8}, the movement damage becomes {@damage 4d8}, and a hostile creature that starts its turn in the zone must succeed on a Strength saving throw against your spell save DC or have its Speed reduced to 0 until the start of its next turn."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "9169b2b352b87768",
+        "name": "Gravity Nail",
+        "type": "utility",
+        "descriptionEntries": [
+          "As part of casting this spell, make one melee attack with the weapon used in the spell's casting against a creature within reach. On a hit, the target suffers the weapon attack's normal effects, and a 10-foot-radius Gravity Zone appears centered on the target until the start of your next turn.",
+          {
+            "type": "list",
+            "items": [
+              "The area is Difficult Terrain for hostile creatures.",
+              "The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes {@damage 1d8} Force damage.",
+              "A hostile creature can't benefit from a Flying Speed while in the zone unless it can hover.",
+              "Forced movement affecting a hostile creature in the zone is reduced by 10 feet, to a minimum of 0 feet."
+            ]
+          },
+          "The zone moves with the target.",
+          "[[/item activity=c6ce4159b15991de]]{Force {@dice 1d8}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "As part of casting this spell, make one melee attack with the weapon used in the spell's casting against a creature within reach. On a hit, the target suffers the weapon attack's normal effects, and a 10-foot-radius Gravity Zone appears centered on the target until the start of your next turn. The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes [[/r 1d8]] Force damage.",
+          "[[/item activity=c6ce4159b15991de]]{Force {@dice 1d8}}"
+        ]
+      },
+      {
+        "foundryId": "c6ce4159b15991de",
+        "name": "Gravity Zone — Force 1d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes {@damage 1d8} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes [[/r 1d8]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "8555349dd22d2ee3",
+        "name": "Cantrip Upgrade",
+        "type": "utility",
+        "descriptionEntries": [
+          "At character level 5, the weapon attack deals an extra {@damage 1d8} Force damage, and the movement damage becomes {@damage 2d8}. At character level 11, the extra weapon damage becomes {@damage 2d8}, the movement damage becomes {@damage 3d8}, and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved.",
+          "At character level 17, the extra weapon damage becomes {@damage 3d8}, the movement damage becomes {@damage 4d8}, and a hostile creature that starts its turn in the zone must succeed on a Strength saving throw against your spell save DC or have its Speed reduced to 0 until the start of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "At character level 5, the weapon attack deals an extra [[/r 1d8]] Force damage, and the movement damage becomes [[/r 2d8]]. At character level 11, the extra weapon damage becomes [[/r 2d8]], the movement damage becomes [[/r 3d8]], and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved."
+        ]
+      },
+      {
+        "foundryId": "b35166a99f93b11a",
+        "name": "Additional Weapon Damage",
+        "type": "damage",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Cantrip Upgrade",
+            "entries": [
+              "At character level 5, the weapon attack deals an extra {@damage 1d8} Force damage, and the movement damage becomes {@damage 2d8}. At character level 11, the extra weapon damage becomes {@damage 2d8}, the movement damage becomes {@damage 3d8}, and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved.",
+              "At character level 17, the extra weapon damage becomes {@damage 3d8}, the movement damage becomes {@damage 4d8}, and a hostile creature that starts its turn in the zone must succeed on a Strength saving throw against your spell save DC or have its Speed reduced to 0 until the start of its next turn."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "visibility": {
+          "level": {
+            "min": 5
+          },
+          "identifier": ""
+        },
+        "damage": {
+          "critical": {
+            "allow": true
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(floor((@details.level + 1) / 6))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "At character level 5, the weapon attack deals an extra [[/r 1d8]] Force damage, and the movement damage becomes [[/r 2d8]]. At character level 11, the extra weapon damage becomes [[/r 2d8]], the movement damage becomes [[/r 3d8]], and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "As part of casting this spell, make one melee attack with the weapon used in the spell's casting against a creature within reach. On a hit, the target suffers the weapon attack's normal effects, and a 10-foot-radius Gravity Zone appears centered on the target until the start of your next turn. The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes [[/r 1d8]] Force damage."
+      }
+    },
+    "html": "Your strike pins gravity around its target, making every step heavier.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Gravity Zone</div><div class=\"parser-entries-content\">As part of casting this spell, make one melee attack with the weapon used in the spell's casting against a creature within reach. On a hit, the target suffers the weapon attack's normal effects, and a 10-foot-radius Gravity Zone appears centered on the target until the start of your next turn.<ul class=\"parser-list parser-list-default\"><li>The area is Difficult Terrain for hostile creatures.</li><li>The first time on a turn that a hostile creature willingly moves 5 feet or more within the zone, it takes {@damage 1d8} Force damage.</li><li>A hostile creature can't benefit from a Flying Speed while in the zone unless it can hover.</li><li>Forced movement affecting a hostile creature in the zone is reduced by 10 feet, to a minimum of 0 feet.</li></ul>The zone moves with the target.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">At character level 5, the weapon attack deals an extra {@damage 1d8} Force damage, and the movement damage becomes {@damage 2d8}. At character level 11, the extra weapon damage becomes {@damage 2d8}, the movement damage becomes {@damage 3d8}, and hostile creatures in the zone have Disadvantage on ability checks and saving throws made to resist being Grappled, Shoved, or moved.At character level 17, the extra weapon damage becomes {@damage 3d8}, the movement damage becomes {@damage 4d8}, and a hostile creature that starts its turn in the zone must succeed on a Strength saving throw against your spell save DC or have its Speed reduced to 0 until the start of its next turn.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

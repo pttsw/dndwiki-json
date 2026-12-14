@@ -1,0 +1,214 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Disjointed*|Yastah",
+  "id": "Disjointed*|Yastah",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Disjointed*"
+  },
+  "mainSource": {
+    "source": "Yastah",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "Yastah",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Disjointed*",
+    "source": "Yastah",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "When an opponent makes a physical attack against you, or casts a spell that targets only you, you can use your reaction to cause a twitch, or a spasm in that creature, causing their attempt to potentially go horribly wrong. Roll a {@dice D100} and get the correct correspondance below.",
+      {
+        "type": "table",
+        "caption": "Disjointed Physical Attack Behaviour",
+        "colLabels": [
+          "{@dice d100}",
+          "Behavior"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 25
+              }
+            },
+            "Nothing happens, attack continues as normal."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 26,
+                "max": 50
+              }
+            },
+            "Attack barely misses you, might hit someone within 5 feet of you. Roll another {@dice d100}, 0-50 hits someone within 5ft, 51-100 does not)."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 51,
+                "max": 75
+              }
+            },
+            "Attack hits one of the creature's allies.  If no allies are in range, the attack just misses."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 76,
+                "max": 100
+              }
+            },
+            "A Attack hits target creature, spasm causes target to hurt itself."
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Disjointed Spell Attack Behaviour",
+        "colLabels": [
+          "{@dice d100}",
+          "Behavior"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 25
+              }
+            },
+            "Unable to interrupt the spell."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 26,
+                "max": 50
+              }
+            },
+            "Spell is interrupted, if it is a -to hit- spell, may hit an ally within 5ft of you. (Roll another {@dice d100}, 0-50 hits an ally, 51-100 does not)."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 51,
+                "max": 75
+              }
+            },
+            "Spell targets one of the creature's allies instead."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 76,
+                "max": 100
+              }
+            },
+            "Spell explodes, Roll off of the magic surge table."
+          ]
+        ]
+      },
+      "If you have the reactionary feat, you may NOT use this reaction more than once, regardless."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "Yastah"
+        },
+        {
+          "name": "Wizard",
+          "source": "Yastah"
+        }
+      ],
+      "fromClassListVariant": [
+        {
+          "name": "Warlock",
+          "source": "Yastah",
+          "definedInSource": "UAClassFeatureVariants"
+        }
+      ]
+    },
+    "savingThrow": [
+      "charisma"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "html": "When an opponent makes a physical attack against you, or casts a spell that targets only you, you can use your reaction to cause a twitch, or a spasm in that creature, causing their attempt to potentially go horribly wrong. Roll a {@dice D100} and get the correct correspondance below.\n<table class=\"wiki-table\"><caption>Disjointed Physical Attack Behaviour</caption><tr><th class=\"parser-col-2 text-center\">{@dice d100}</th><th class=\"parser-col-10\">Behavior</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Nothing happens, attack continues as normal.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Attack barely misses you, might hit someone within 5 feet of you. Roll another {@dice d100}, 0-50 hits someone within 5ft, 51-100 does not).</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Attack hits one of the creature's allies.  If no allies are in range, the attack just misses.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">A Attack hits target creature, spasm causes target to hurt itself.</td></tr></table>\n<table class=\"wiki-table\"><caption>Disjointed Spell Attack Behaviour</caption><tr><th class=\"parser-col-2 text-center\">{@dice d100}</th><th class=\"parser-col-10\">Behavior</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Unable to interrupt the spell.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Spell is interrupted, if it is a -to hit- spell, may hit an ally within 5ft of you. (Roll another {@dice d100}, 0-50 hits an ally, 51-100 does not).</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Spell targets one of the creature's allies instead.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">Spell explodes, Roll off of the magic surge table.</td></tr></table>\nIf you have the reactionary feat, you may NOT use this reaction more than once, regardless."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

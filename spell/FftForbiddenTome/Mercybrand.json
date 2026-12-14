@@ -1,0 +1,520 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mercybrand|FftForbiddenTome",
+  "id": "Mercybrand|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Mercybrand"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mercybrand",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "A radiant brand promises judgment or mercy, awaiting the moment you spend it.",
+      {
+        "type": "entries",
+        "name": "Judgment",
+        "entries": [
+          "Make a ranged spell attack against one creature in range. On a hit, it takes {@damage 1d12} Radiant damage and bears your Mercybrand until the start of your next turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Mercy",
+        "entries": [
+          "Instead of attacking, you can place a Mercybrand on one willing creature in range for the duration."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Use a Mercybrand",
+        "entries": [
+          "You can use a brand you placed in one of the following ways:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Guard.} When the branded creature takes damage, you can take a Reaction to end the brand and reduce the damage by {@dice 1d8} + your spellcasting ability modifier.",
+              "{@b Rally.} As a Bonus Action, end the brand. The creature gains {@dice 1d6} Temporary Hit Points.",
+              "{@b Beacon.} You always know the direction of a branded creature while it is within 1 mile of you, and you know if it reaches 0 Hit Points.",
+              "{@b Signal.} You can cause the brand to glow, dim, or pulse in a simple pattern without using an action.",
+              "{@b Transfer.} As a Bonus Action, move the brand to a willing creature within 5 feet of the branded creature."
+            ]
+          },
+          "You can have Mercybrands on multiple creatures, but a creature can bear only one Mercybrand from you at a time."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "Judgment damage increases by {@damage 1d12} at levels 5, 11, and 17. Guard's reduction and Rally's Temporary Hit Points each gain one additional die of their listed size at those levels."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Paladin",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "2b4f06309d62f87d",
+        "name": "Mercybrand",
+        "type": "utility",
+        "descriptionEntries": [
+          "Make a ranged spell attack against one creature in range. On a hit, it takes {@damage 1d12} Radiant damage and bears your Mercybrand until the start of your next turn.",
+          "[[/item activity=df8b9e6266ceb274]]{Attack} · [[/item activity=5135a0e596c165eb]]{Radiant {@dice 1d12}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Make a Radiant spell attack and mark the target, or place the mark on a willing creature without attacking. Use the brand's available protective or support effects.",
+          "[[/item activity=df8b9e6266ceb274]]{Attack} · [[/item activity=5135a0e596c165eb]]{Radiant {@dice 1d12}}"
+        ]
+      },
+      {
+        "foundryId": "df8b9e6266ceb274",
+        "name": "Judgment — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "Make a ranged spell attack against one creature in range. On a hit, it takes {@damage 1d12} Radiant damage and bears your Mercybrand until the start of your next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature in range. On a hit, it takes [[/r 1d12]] Radiant damage and bears your Mercybrand until the start of your next turn."
+        ]
+      },
+      {
+        "foundryId": "5135a0e596c165eb",
+        "name": "Judgment — Radiant 1d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, it takes {@damage 1d12} Radiant damage and bears your Mercybrand until the start of your next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, it takes [[/r 1d12]] Radiant damage and bears your Mercybrand until the start of your next turn."
+        ]
+      },
+      {
+        "foundryId": "9ee0523ec14de96a",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Mercybrand — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Mercy",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Instead of attacking, you can place a Mercybrand on one willing creature in range for the duration."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Use a Mercybrand",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "You can use a brand you placed in one of the following ways:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "{@b Guard.} When the branded creature takes damage, you can take a Reaction to end the brand and reduce the damage by {@dice 1d8} + your spellcasting ability modifier.",
+                        "{@b Rally.} As a Bonus Action, end the brand. The creature gains {@dice 1d6} Temporary Hit Points.",
+                        "{@b Beacon.} You always know the direction of a branded creature while it is within 1 mile of you, and you know if it reaches 0 Hit Points.",
+                        "{@b Signal.} You can cause the brand to glow, dim, or pulse in a simple pattern without using an action.",
+                        "{@b Transfer.} As a Bonus Action, move the brand to a willing creature within 5 feet of the branded creature."
+                      ]
+                    },
+                    "You can have Mercybrands on multiple creatures, but a creature can bear only one Mercybrand from you at a time.",
+                    "[[/item activity=3fb9fdac32e2e2a0]]{{@dice 1d6}}",
+                    "[[/item activity=596e22065523f0b9]]{Guard}",
+                    "[[/item activity=e0925b27a75a3671]]{Rally}",
+                    "[[/item activity=9e076decb9b8fed2]]{Signal}",
+                    "[[/item activity=17fd14d59f88249a]]{Transfer}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Cantrip Upgrade",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Judgment damage increases by {@damage 1d12} at levels 5, 11, and 17. Guard's reduction and Rally's Temporary Hit Points each gain one additional die of their listed size at those levels."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Mercybrand. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "3fb9fdac32e2e2a0",
+        "name": "Use a Mercybrand — 1d6",
+        "type": "utility",
+        "descriptionEntries": [
+          "The creature gains {@dice 1d6} Temporary Hit Points."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "Use a Mercybrand",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "The creature gains [[/r 1d6]] Temporary Hit Points."
+        ]
+      },
+      {
+        "foundryId": "596e22065523f0b9",
+        "name": "Use a Mercybrand — Guard",
+        "type": "utility",
+        "descriptionEntries": [
+          "When the branded creature takes damage, you can take a Reaction to end the brand and reduce the damage by {@dice 1d8} + your spellcasting ability modifier."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "reaction",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When the branded creature takes damage, you can take a Reaction to end the brand and reduce the damage by [[/r 1d8]] + your spellcasting ability modifier."
+        ]
+      },
+      {
+        "foundryId": "e0925b27a75a3671",
+        "name": "Use a Mercybrand — Rally",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, end the brand. The creature gains {@dice 1d6} Temporary Hit Points.",
+          "[[/item activity=7c0cef755ea3a7f9]]{{@dice 1d6}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The creature gains [[/r 1d6]] Temporary Hit Points.",
+          "[[/item activity=7c0cef755ea3a7f9]]{{@dice 1d6}}"
+        ]
+      },
+      {
+        "foundryId": "7c0cef755ea3a7f9",
+        "name": "Use a Mercybrand — Rally — 1d6",
+        "type": "utility",
+        "descriptionEntries": [
+          "The creature gains {@dice 1d6} Temporary Hit Points."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "1d6",
+          "name": "Use a Mercybrand — Rally",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "The creature gains [[/r 1d6]] Temporary Hit Points."
+        ]
+      },
+      {
+        "foundryId": "9e076decb9b8fed2",
+        "name": "Use a Mercybrand — Signal",
+        "type": "utility",
+        "descriptionEntries": [
+          "You can cause the brand to glow, dim, or pulse in a simple pattern without using an action."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can cause the brand to glow, dim, or pulse in a simple pattern without using an action."
+        ]
+      },
+      {
+        "foundryId": "17fd14d59f88249a",
+        "name": "Use a Mercybrand — Transfer",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, move the brand to a willing creature within 5 feet of the branded creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "As a Bonus Action, move the brand to a willing creature within 5 feet of the branded creature."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a Radiant spell attack and mark the target, or place the mark on a willing creature without attacking. Use the brand's available protective or support effects."
+      }
+    },
+    "html": "A radiant brand promises judgment or mercy, awaiting the moment you spend it.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Judgment</div><div class=\"parser-entries-content\">Make a ranged spell attack against one creature in range. On a hit, it takes {@damage 1d12} Radiant damage and bears your Mercybrand until the start of your next turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Mercy</div><div class=\"parser-entries-content\">Instead of attacking, you can place a Mercybrand on one willing creature in range for the duration.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Use a Mercybrand</div><div class=\"parser-entries-content\">You can use a brand you placed in one of the following ways:<ul class=\"parser-list parser-list-default\"><li>{@b Guard.} When the branded creature takes damage, you can take a Reaction to end the brand and reduce the damage by {@dice 1d8} + your spellcasting ability modifier.</li><li>{@b Rally.} As a Bonus Action, end the brand. The creature gains {@dice 1d6} Temporary Hit Points.</li><li>{@b Beacon.} You always know the direction of a branded creature while it is within 1 mile of you, and you know if it reaches 0 Hit Points.</li><li>{@b Signal.} You can cause the brand to glow, dim, or pulse in a simple pattern without using an action.</li><li>{@b Transfer.} As a Bonus Action, move the brand to a willing creature within 5 feet of the branded creature.</li></ul>You can have Mercybrands on multiple creatures, but a creature can bear only one Mercybrand from you at a time.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">Judgment damage increases by {@damage 1d12} at levels 5, 11, and 17. Guard's reduction and Rally's Temporary Hit Points each gain one additional die of their listed size at those levels.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,315 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Prismatic Wall|GaldeveerTanksandFlanks",
+  "id": "Prismatic Wall|GaldeveerTanksandFlanks",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "A",
+  "displayName": {
+    "zh": "虹光法墙",
+    "en": "Prismatic Wall"
+  },
+  "mainSource": {
+    "source": "GaldeveerTanksandFlanks",
+    "page": "Revised Spells"
+  },
+  "allSources": [
+    {
+      "source": "GaldeveerTanksandFlanks",
+      "page": "Revised Spells"
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Prismatic Wall",
+    "source": "GaldeveerTanksandFlanks",
+    "page": "Revised Spells",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        }
+      }
+    ],
+    "entries": [
+      "A shimmering, multicolored plane of light forms a vertical opaque wall—up to 90 feet long, 30 feet high, and 1 inch thick—centered on a point within range. Alternatively, you shape the wall into a globe up to 30 feet in diameter centered on a point within range. The wall lasts for the duration. If you position the wall in a space occupied by a creature, the spell ends instantly without effect.",
+      "The wall sheds {@variantrule Bright Light|XPHB} within 100 feet and {@variantrule Dim Light|XPHB} for an additional 100 feet. You and creatures you designate when you cast the spell can pass through and be near the wall without harm. Whenever another creature that can see the wall moves is within 20 feet of it, it must succeed on a Constitution saving throw or have the {@condition Blinded|XPHB} condition for 1 minute. After a creature makes this saving throw it does not need to do so again until the start of its next turn.",
+      "The wall consists of seven layers, each with a different color. When a creature reaches into or passes through the wall, it does so one layer at a time through all the layers. Each layer forces the creature to make a Dexterity saving throw or be affected by that layer's properties as described in the Prismatic Layers table. After a creature makes a saving throw for a layer, it does not need to make a saving throw for that layer again until the start of its next turn.",
+      "The wall, which has AC 10, can be destroyed one layer at a time, in order from red to violet, by means specific to each layer. If a layer is destroyed, it is gone for the duration. {@spell Antimagic Field|XPHB} has no effect on the wall, and {@spell Dispel Magic|XPHB} can affect only the violet layer.",
+      {
+        "type": "table",
+        "caption": "Prismatic Layers",
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "colLabels": [
+          "Order",
+          "Effects"
+        ],
+        "rows": [
+          [
+            "1",
+            "{@b Red.} {@i Failed Save:} {@damage 12d6} Fire damage. {@i Successful Save:} Half as much damage. {@i Additional Effects}: Nonmagical ranged attacks can't pass through this layer, which is destroyed if it takes at least 25 Cold damage."
+          ],
+          [
+            "2",
+            "{@b Orange.} {@i Failed Save:} {@damage 12d6} Acid damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} Magical ranged attacks can't pass through this layer, which is destroyed by a strong wind (such as the one created by {@spell Gust of Wind|XPHB})."
+          ],
+          [
+            "3",
+            "{@b Yellow.} {@i Failed Save:} {@damage 12d6} Lightning damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} The layer is destroyed if it takes at least 60 Force damage."
+          ],
+          [
+            "4",
+            "{@b Green.} {@i Failed Save:} {@damage 12d6} Poison damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} A {@spell Passwall|XPHB} spell, or another spell of equal or greater level that can open a portal on a solid surface, destroys this layer."
+          ],
+          [
+            "5",
+            "{@b Blue.} {@i Failed Save:} {@damage 12d6} Cold damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} The layer is destroyed if it takes at least 25 Fire damage."
+          ],
+          [
+            "6",
+            "{@b Indigo.} {@i Failed Save:} The target has the {@condition Restrained|XPHB} condition and makes a Constitution saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the {@condition Petrified|XPHB} condition until it is freed by an effect like the {@spell Greater Restoration|XPHB} spell. The successes and failures needn't be consecutive; keep track of both until the target collects three of a kind. {@i Additional Effects:} Spells can't be cast through this layer, which is destroyed by {@variantrule Bright Light|XPHB} shed by the {@spell Daylight|XPHB} spell."
+          ],
+          [
+            "7",
+            "{@b Violet.} {@i Failed Save:} The target has the {@condition Blinded|XPHB} condition and makes a Wisdom saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM's choice). {@i Additional Effects:} This layer is destroyed by {@spell Dispel Magic|XPHB}."
+          ]
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "force",
+      "lightning",
+      "poison"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "petrified",
+      "restrained"
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity",
+      "wisdom"
+    ],
+    "miscTags": [
+      "LGT",
+      "PRM"
+    ],
+    "areaTags": [
+      "W"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "XPHB"
+          },
+          "subclass": {
+            "name": "Arcana Domain",
+            "shortName": "Arcana",
+            "source": "SCAG"
+          }
+        }
+      ]
+    },
+    "html": "A shimmering, multicolored plane of light forms a vertical opaque wall—up to 90 feet long, 30 feet high, and 1 inch thick—centered on a point within range. Alternatively, you shape the wall into a globe up to 30 feet in diameter centered on a point within range. The wall lasts for the duration. If you position the wall in a space occupied by a creature, the spell ends instantly without effect.\nThe wall sheds {@variantrule Bright Light|XPHB} within 100 feet and {@variantrule Dim Light|XPHB} for an additional 100 feet. You and creatures you designate when you cast the spell can pass through and be near the wall without harm. Whenever another creature that can see the wall moves is within 20 feet of it, it must succeed on a Constitution saving throw or have the {@condition Blinded|XPHB} condition for 1 minute. After a creature makes this saving throw it does not need to do so again until the start of its next turn.\nThe wall consists of seven layers, each with a different color. When a creature reaches into or passes through the wall, it does so one layer at a time through all the layers. Each layer forces the creature to make a Dexterity saving throw or be affected by that layer's properties as described in the Prismatic Layers table. After a creature makes a saving throw for a layer, it does not need to make a saving throw for that layer again until the start of its next turn.\nThe wall, which has AC 10, can be destroyed one layer at a time, in order from red to violet, by means specific to each layer. If a layer is destroyed, it is gone for the duration. {@spell Antimagic Field|XPHB} has no effect on the wall, and {@spell Dispel Magic|XPHB} can affect only the violet layer.\n<table class=\"wiki-table\"><caption>Prismatic Layers</caption><tr><th class=\"parser-col-2 text-center\">Order</th><th class=\"parser-col-10\">Effects</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">{@b Red.} {@i Failed Save:} {@damage 12d6} Fire damage. {@i Successful Save:} Half as much damage. {@i Additional Effects}: Nonmagical ranged attacks can't pass through this layer, which is destroyed if it takes at least 25 Cold damage.</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">{@b Orange.} {@i Failed Save:} {@damage 12d6} Acid damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} Magical ranged attacks can't pass through this layer, which is destroyed by a strong wind (such as the one created by {@spell Gust of Wind|XPHB}).</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">{@b Yellow.} {@i Failed Save:} {@damage 12d6} Lightning damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} The layer is destroyed if it takes at least 60 Force damage.</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">{@b Green.} {@i Failed Save:} {@damage 12d6} Poison damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} A {@spell Passwall|XPHB} spell, or another spell of equal or greater level that can open a portal on a solid surface, destroys this layer.</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">{@b Blue.} {@i Failed Save:} {@damage 12d6} Cold damage. {@i Successful Save:} Half as much damage. {@i Additional Effects:} The layer is destroyed if it takes at least 25 Fire damage.</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">{@b Indigo.} {@i Failed Save:} The target has the {@condition Restrained|XPHB} condition and makes a Constitution saving throw at the end of each of its turns. If it successfully saves three times, the condition ends. If it fails three times, it has the {@condition Petrified|XPHB} condition until it is freed by an effect like the {@spell Greater Restoration|XPHB} spell. The successes and failures needn't be consecutive; keep track of both until the target collects three of a kind. {@i Additional Effects:} Spells can't be cast through this layer, which is destroyed by {@variantrule Bright Light|XPHB} shed by the {@spell Daylight|XPHB} spell.</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">{@b Violet.} {@i Failed Save:} The target has the {@condition Blinded|XPHB} condition and makes a Wisdom saving throw at the start of your next turn. On a successful save, the condition ends. On a failed save, the condition ends, and the creature teleports to another plane of existence (DM's choice). {@i Additional Effects:} This layer is destroyed by {@spell Dispel Magic|XPHB}.</td></tr></table>"
+  },
+  "zh": {
+    "name": "虹光法墙",
+    "source": "GaldeveerTanksandFlanks",
+    "page": "Revised Spells",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        }
+      }
+    ],
+    "entries": [
+      "一面闪烁的多彩光面在施法距离内一点为中心处形成一道不透明的垂直法墙——至多长 90 尺、高 30 尺、厚 1 寸。或者，你可以将法墙塑造成一个以施法距离内一点为中心、直径至多 30 尺的球体。法墙在持续时间内一直存在。如果你指定法墙生成的空间已被生物占据，则法术立即结束且不产生任何效应。",
+      "法墙发出 100 尺内的{@variantrule 明亮光照|XPHB}，以及其外 100 尺的{@variantrule 微光光照|XPHB}。你与你在施法时指定的生物可以穿过法墙或停留在法墙附近而不受伤害。其他能看见法墙的生物位于其 20 尺内时，必须通过一次体质豁免，否则陷入{@condition 目盲|XPHB}状态，持续 1 分钟。生物进行过此豁免后，直到其下个回合开始为止无需再次进行。",
+      "法墙由七层组成，每层都有不同颜色。生物试图进入或穿过法墙时，将逐层穿过法墙所有的光层。其每穿过一层就必须进行一次敏捷豁免，豁免失败则受虹光光层表中所述特性影响。生物对某一层进行过豁免后，直到其下个回合开始为止无需对该层再次进行豁免。",
+      "法墙的 AC 为 10，可以按红到紫的顺序一次一层地以各层特定的方式被摧毁。某个光层一旦被摧毁，则其在法术持续时间内保持被摧毁状态。{@spell 反魔法场|XPHB}无法对法墙生效，{@spell 解除魔法|XPHB}只对紫层有效。",
+      {
+        "type": "table",
+        "caption": "虹光光层",
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "colLabels": [
+          "秩序",
+          "效应"
+        ],
+        "rows": [
+          [
+            "1",
+            "{@b 红色。}{@i 豁免失败：}{@damage 12d6}火焰伤害。{@i 豁免成功：}半伤。{@i 额外效应}：非魔法远程攻击无法穿过此层，此层受到累计 25 点寒冷伤害后被摧毁。"
+          ],
+          [
+            "2",
+            "{@b 橙色。}{@i 豁免失败：}{@damage 12d6}强酸伤害。{@i 豁免成功：}半伤。{@i 额外效应：}魔法远程攻击无法穿过此层，此层受强风（如{@spell 造风术|XPHB}创造的风）吹袭后被摧毁。"
+          ],
+          [
+            "3",
+            "{@b 黄色。}{@i 豁免失败：}{@damage 12d6}闪电伤害。{@i 豁免成功：}半伤。{@i 额外效应：}此层受到累计 60 点力场伤害后被摧毁。"
+          ],
+          [
+            "4",
+            "{@b 绿色。} {@i 豁免失败：} {@damage 12d6}毒素伤害。{@i 豁免成功：} 半伤。{@i 额外效应：} 此层受{@spell 穿墙术|XPHB}影响，或者其他相同或更高环阶法术在固态表面开口的效应影响时被摧毁。"
+          ],
+          [
+            "5",
+            "{@b 蓝色。} {@i 豁免失败：} 承受{@damage 12d6}寒冷伤害。{@i 豁免成功：} 半伤。{@i 额外效应：} 此层受到累计 25 点火焰伤害后被摧毁。"
+          ],
+          [
+            "6",
+            "{@b 靛色。}{@i 豁免失败：}目标陷入{@condition 束缚|XPHB}状态，且其每个回合结束进行一次体质豁免。在累计三次豁免成功后，状态终止。在累计三次豁免失败后，该生物被转化为石头陷入{@condition 石化|XPHB}状态，直到此状态被{@spell 高等复原术|XPHB}或类似效应解除为止。成功或失败的检定不需要连续；只要记录各情况的次数直至其中一方累计三次为止。{@i 额外效应：}法术无法穿过此层，此层受到{@spell 昼明术|XPHB}的{@variantrule 明亮光照|XPHB}照射后被摧毁。"
+          ],
+          [
+            "7",
+            "{@b 紫色。} {@i 豁免失败：} 目标陷入{@condition 目盲|XPHB}状态且在下一个你的回合开始时需要再进行一次感知豁免。若豁免成功，状态终止。若豁免失败，状态终止，且该生物会被传送到另一个存在位面（由 DM 选择）。{@i 额外效应：}此层受{@spell 解除魔法|XPHB}解除后被摧毁。"
+          ]
+        ]
+      }
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "force",
+      "lightning",
+      "poison"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "petrified",
+      "restrained"
+    ],
+    "savingThrow": [
+      "constitution",
+      "dexterity",
+      "wisdom"
+    ],
+    "miscTags": [
+      "LGT",
+      "PRM"
+    ],
+    "areaTags": [
+      "W"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "吟游诗人",
+          "ENG_name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "法师",
+          "ENG_name": "Wizard",
+          "source": "XPHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "牧师",
+            "ENG_name": "Cleric",
+            "source": "XPHB"
+          },
+          "subclass": {
+            "name": "奥秘领域",
+            "ENG_name": "Arcana Domain",
+            "shortName": "奥秘",
+            "source": "SCAG"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Prismatic Wall",
+    "html": "一面闪烁的多彩光面在施法距离内一点为中心处形成一道不透明的垂直法墙——至多长 90 尺、高 30 尺、厚 1 寸。或者，你可以将法墙塑造成一个以施法距离内一点为中心、直径至多 30 尺的球体。法墙在持续时间内一直存在。如果你指定法墙生成的空间已被生物占据，则法术立即结束且不产生任何效应。\n法墙发出 100 尺内的{@variantrule 明亮光照|XPHB}，以及其外 100 尺的{@variantrule 微光光照|XPHB}。你与你在施法时指定的生物可以穿过法墙或停留在法墙附近而不受伤害。其他能看见法墙的生物位于其 20 尺内时，必须通过一次体质豁免，否则陷入{@condition 目盲|XPHB}状态，持续 1 分钟。生物进行过此豁免后，直到其下个回合开始为止无需再次进行。\n法墙由七层组成，每层都有不同颜色。生物试图进入或穿过法墙时，将逐层穿过法墙所有的光层。其每穿过一层就必须进行一次敏捷豁免，豁免失败则受虹光光层表中所述特性影响。生物对某一层进行过豁免后，直到其下个回合开始为止无需对该层再次进行豁免。\n法墙的 AC 为 10，可以按红到紫的顺序一次一层地以各层特定的方式被摧毁。某个光层一旦被摧毁，则其在法术持续时间内保持被摧毁状态。{@spell 反魔法场|XPHB}无法对法墙生效，{@spell 解除魔法|XPHB}只对紫层有效。\n<table class=\"wiki-table\"><caption>虹光光层</caption><tr><th class=\"parser-col-2 text-center\">秩序</th><th class=\"parser-col-10\">效应</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">{@b 红色。}{@i 豁免失败：}{@damage 12d6}火焰伤害。{@i 豁免成功：}半伤。{@i 额外效应}：非魔法远程攻击无法穿过此层，此层受到累计 25 点寒冷伤害后被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">{@b 橙色。}{@i 豁免失败：}{@damage 12d6}强酸伤害。{@i 豁免成功：}半伤。{@i 额外效应：}魔法远程攻击无法穿过此层，此层受强风（如{@spell 造风术|XPHB}创造的风）吹袭后被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">{@b 黄色。}{@i 豁免失败：}{@damage 12d6}闪电伤害。{@i 豁免成功：}半伤。{@i 额外效应：}此层受到累计 60 点力场伤害后被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">{@b 绿色。} {@i 豁免失败：} {@damage 12d6}毒素伤害。{@i 豁免成功：} 半伤。{@i 额外效应：} 此层受{@spell 穿墙术|XPHB}影响，或者其他相同或更高环阶法术在固态表面开口的效应影响时被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">{@b 蓝色。} {@i 豁免失败：} 承受{@damage 12d6}寒冷伤害。{@i 豁免成功：} 半伤。{@i 额外效应：} 此层受到累计 25 点火焰伤害后被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">{@b 靛色。}{@i 豁免失败：}目标陷入{@condition 束缚|XPHB}状态，且其每个回合结束进行一次体质豁免。在累计三次豁免成功后，状态终止。在累计三次豁免失败后，该生物被转化为石头陷入{@condition 石化|XPHB}状态，直到此状态被{@spell 高等复原术|XPHB}或类似效应解除为止。成功或失败的检定不需要连续；只要记录各情况的次数直至其中一方累计三次为止。{@i 额外效应：}法术无法穿过此层，此层受到{@spell 昼明术|XPHB}的{@variantrule 明亮光照|XPHB}照射后被摧毁。</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">{@b 紫色。} {@i 豁免失败：} 目标陷入{@condition 目盲|XPHB}状态且在下一个你的回合开始时需要再进行一次感知豁免。若豁免成功，状态终止。若豁免失败，状态终止，且该生物会被传送到另一个存在位面（由 DM 选择）。{@i 额外效应：}此层受{@spell 解除魔法|XPHB}解除后被摧毁。</td></tr></table>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "force",
+    "lightning",
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "blinded",
+    "petrified",
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

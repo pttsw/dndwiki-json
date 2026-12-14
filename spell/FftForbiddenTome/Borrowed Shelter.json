@@ -1,0 +1,305 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Borrowed Shelter|FftForbiddenTome",
+  "id": "Borrowed Shelter|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Borrowed Shelter"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Borrowed Shelter",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "Your shelter shifts between defenses, answering danger with the protection the moment requires.",
+      {
+        "type": "entries",
+        "name": "Choose a Shelter",
+        "entries": [
+          "Choose one willing creature you can see within range and choose one of the following shelters:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Bulwark.} The target gains a +2 bonus to AC.",
+              "{@b Endurance.} Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. The target gains Resistance to the chosen damage type.",
+              "{@b Steady Mind.} The target has Advantage on Intelligence, Wisdom, and Charisma saving throws.",
+              "{@b Sure Body.} The target has Advantage on Strength, Dexterity, and Constitution saving throws.",
+              "{@b Covering Veil.} The target has Half Cover against ranged attacks and effects that originate more than 10 feet away from it."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Reweave",
+        "entries": [
+          "As a Bonus Action, you can change the shelter affecting one target of the spell to another option."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Emergency Shift",
+        "entries": [
+          "When a target of the spell is hit by an attack or fails a saving throw, you can take a Reaction to change that target's shelter before the triggering attack or saving throw is resolved. The new shelter applies to the triggering event if relevant."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Paladin",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "You can target one additional willing creature for each slot level above 2. Each target can have a different shelter. Reweave and Emergency Shift affect only one target at a time."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "35aa53045688d274",
+        "name": "Borrowed Shelter",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one willing creature you can see within range and choose one of the following shelters:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Bulwark.} The target gains a +2 bonus to AC.",
+              "{@b Endurance.} Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. The target gains Resistance to the chosen damage type.",
+              "{@b Steady Mind.} The target has Advantage on Intelligence, Wisdom, and Charisma saving throws.",
+              "{@b Sure Body.} The target has Advantage on Strength, Dexterity, and Constitution saving throws.",
+              "{@b Covering Veil.} The target has Half Cover against ranged attacks and effects that originate more than 10 feet away from it."
+            ]
+          },
+          "[[/item activity=9f8a32279af445c9]]{Endurance}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Protect a willing creature with your chosen shelter. Select the defensive mode appropriate to the danger and apply its benefits for the duration.",
+          "[[/item activity=9f8a32279af445c9]]{Endurance}"
+        ]
+      },
+      {
+        "foundryId": "9f8a32279af445c9",
+        "name": "Choose a Shelter — Endurance",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. The target gains Resistance to the chosen damage type."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. The target gains Resistance to the chosen damage type."
+        ]
+      },
+      {
+        "foundryId": "f3598de2137dadf2",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Borrowed Shelter — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Reweave",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "As a Bonus Action, you can change the shelter affecting one target of the spell to another option."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Emergency Shift",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When a target of the spell is hit by an attack or fails a saving throw, you can take a Reaction to change that target's shelter before the triggering attack or saving throw is resolved. The new shelter applies to the triggering event if relevant."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Borrowed Shelter. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "975549959e0365cd",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "You can target one additional willing creature for each slot level above 2. Each target can have a different shelter. Reweave and Emergency Shift affect only one target at a time."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can target one additional willing creature for each slot level above 2. Each target can have a different shelter."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Protect a willing creature with your chosen shelter. Select the defensive mode appropriate to the danger and apply its benefits for the duration."
+      }
+    },
+    "html": "Your shelter shifts between defenses, answering danger with the protection the moment requires.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Choose a Shelter</div><div class=\"parser-entries-content\">Choose one willing creature you can see within range and choose one of the following shelters:<ul class=\"parser-list parser-list-default\"><li>{@b Bulwark.} The target gains a +2 bonus to AC.</li><li>{@b Endurance.} Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. The target gains Resistance to the chosen damage type.</li><li>{@b Steady Mind.} The target has Advantage on Intelligence, Wisdom, and Charisma saving throws.</li><li>{@b Sure Body.} The target has Advantage on Strength, Dexterity, and Constitution saving throws.</li><li>{@b Covering Veil.} The target has Half Cover against ranged attacks and effects that originate more than 10 feet away from it.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reweave</div><div class=\"parser-entries-content\">As a Bonus Action, you can change the shelter affecting one target of the spell to another option.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Emergency Shift</div><div class=\"parser-entries-content\">When a target of the spell is hit by an attack or fails a saving throw, you can take a Reaction to change that target's shelter before the triggering attack or saving throw is resolved. The new shelter applies to the triggering event if relevant.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

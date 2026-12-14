@@ -1,0 +1,201 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Prismatic Shield|SoManySpells",
+  "id": "Prismatic Shield|SoManySpells",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Prismatic Shield"
+  },
+  "mainSource": {
+    "source": "SoManySpells",
+    "page": 24
+  },
+  "allSources": [
+    {
+      "source": "SoManySpells",
+      "page": 24
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Prismatic Shield",
+    "source": "SoManySpells",
+    "page": 24,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "concentration": true,
+        "duration": {
+          "amount": 10,
+          "type": "minute"
+        }
+      }
+    ],
+    "entries": [
+      "You cloak yourself in swirling, chaotic energies. At the start of each of your turns, roll {@dice 1d6} to determine the shield's dominant energy.",
+      "You gain resistance to all five damage types, and immunity to damage of the shield's dominant damage type. When a creature damages you with a melee attack, it is subject to the following effect, determined by the shield's dominant type:",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d6}",
+          "Damage Type",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "Acid",
+            "It takes {@damage 2d4} acid damage, and the next attack against it is made with advantage."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "Cold",
+            "It must make a Constitution saving throw or become {@condition restrained} until the start of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "Fire",
+            "It takes {@damage 1d6} fire damage."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "Lightning",
+            "It takes {@damage 1d12} lightning damage and becomes {@condition shocked|KT-CLL} until the end of its next turn, halving its speed and taking away its reaction."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "Poison",
+            "It must succeed on a Constitution saving throw or become {@condition poisoned} until the end of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "Choose one of 1-5",
+            "—"
+          ]
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        }
+      ]
+    },
+    "feats": [
+      {
+        "name": "Boon of Magic School Mastery",
+        "source": "AU"
+      },
+      {
+        "name": "Boon of Siberys",
+        "source": "EFA"
+      }
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "poison"
+    ],
+    "miscTags": [
+      "ADV",
+      "RO",
+      "SGT"
+    ],
+    "html": "You cloak yourself in swirling, chaotic energies. At the start of each of your turns, roll {@dice 1d6} to determine the shield's dominant energy.\nYou gain resistance to all five damage types, and immunity to damage of the shield's dominant damage type. When a creature damages you with a melee attack, it is subject to the following effect, determined by the shield's dominant type:\n<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">{@dice d6}</th><th class=\"parser-col-2 text-center\">Damage Type</th><th class=\"parser-col-10\">Effect</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-2 text-center\">Acid</td><td class=\"parser-col-10\">It takes {@damage 2d4} acid damage, and the next attack against it is made with advantage.</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-2 text-center\">Cold</td><td class=\"parser-col-10\">It must make a Constitution saving throw or become {@condition restrained|PHB} until the start of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-2 text-center\">Fire</td><td class=\"parser-col-10\">It takes {@damage 1d6} fire damage.</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-2 text-center\">Lightning</td><td class=\"parser-col-10\">It takes {@damage 1d12} lightning damage and becomes {@condition shocked|KT-CLL} until the end of its next turn, halving its speed and taking away its reaction.</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-2 text-center\">Poison</td><td class=\"parser-col-10\">It must succeed on a Constitution saving throw or become {@condition poisoned|PHB} until the end of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-2 text-center\">Choose one of 1-5</td><td class=\"parser-col-10\">—</td></tr></table>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "feats": "",
+    "areaTags": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

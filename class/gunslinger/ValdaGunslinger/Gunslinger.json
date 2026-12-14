@@ -1,0 +1,1266 @@
+{
+  "dataType": "class",
+  "uid": "class_Gunslinger|ValdaGunslinger",
+  "id": "Gunslinger|ValdaGunslinger",
+  "Rules2024": false,
+  "edition": "one",
+  "primaryAbility": [
+    {
+      "dex": true
+    }
+  ],
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "dex",
+    "cha"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "foundryImg": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/ValdaGunslinger/Gunslinger-icon.webp",
+  "displayName": {
+    "zh": "铳士",
+    "en": "Gunslinger"
+  },
+  "mainSource": {
+    "source": "ValdaGunslinger",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ValdaGunslinger",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "铳士",
+    "featProgression": [
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "category": [
+          "FS"
+        ],
+        "progression": {
+          "1": 1
+        }
+      },
+      {
+        "ENG_name": "Epic Boon",
+        "name": "传奇恩惠",
+        "category": [
+          "EB"
+        ],
+        "progression": {
+          "19": 1
+        }
+      }
+    ],
+    "startingProficiencies": {
+      "armor": [
+        "light"
+      ],
+      "weapons": [
+        "simple",
+        "{@filter 军用远程武器|items|type=军用武器;远程武器}"
+      ],
+      "weaponProficiencies": [
+        {
+          "simple": true,
+          "all": {
+            "fromFilter": "type=军用武器;远程武器"
+          }
+        }
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ],
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "deception",
+              "insight",
+              "intimidation",
+              "perception",
+              "persuasion",
+              "sleight of hand",
+              "stealth"
+            ],
+            "count": 2
+          }
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "defaultData": [
+        {
+          "A": [
+            {
+              "item": "皮甲|xphb"
+            },
+            {
+              "item": "匕首|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "左轮枪|ValdaGunslinger"
+            },
+            {
+              "item": "弹丸|ValdaGunslinger",
+              "quantity": 50
+            },
+            {
+              "item": "探索套组|xphb"
+            },
+            {
+              "value": 1100
+            }
+          ],
+          "B": [
+            {
+              "value": 17500
+            }
+          ]
+        }
+      ],
+      "entries": [
+        "{@i 选择A或B：} (A) {@item 皮甲|XPHB}, 2 {@item 匕首|XPHB|匕首}, {@item 左轮枪|ValdaGunslinger}, 50 {@item 弹丸|ValdaGunslinger}, {@item 探索套组|XPHB}, 以及11 GP；或者(B) 175 GP"
+      ]
+    },
+    "multiclassing": {
+      "proficienciesGained": {
+        "weapons": [
+          "{@filter 军用远程武器|items|type=远程武器}"
+        ],
+        "weaponProficiencies": [
+          {
+            "all": {
+              "fromFilter": "type=远程武器"
+            }
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "风险骰",
+          "武器精通"
+        ],
+        "rows": [
+          [
+            "-",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "3"
+          ],
+          [
+            "{@dice 4d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "你获得一项你选择的{@filter 战斗风格专长|feats|category=FS}。若你选择了一项要求你单手或双手持握近战武器的专长（如{@feat 巨武器战斗|XPHB}），你可以在持握远程武器时使用该专长。",
+          "每当你获得一个铳士等级时，你可以将所选的专长替换为不同的{@filter 战斗风格专长|feats|category=FS}。"
+        ]
+      },
+      {
+        "ENG_name": "Quick Draw",
+        "name": "快速拔枪",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "你善于在他人反应前就拔枪射击，获得以下增益。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Initiative",
+                "name": "先攻",
+                "type": "entries",
+                "entries": [
+                  "你能够进行有{@variantrule 优势|XPHB}的{@variantrule 先攻|XPHB}掷骰。"
+                ]
+              },
+              {
+                "ENG_name": "Double Draw",
+                "name": "双重拔枪",
+                "type": "entries",
+                "entries": [
+                  "拔出或入鞘武器时，你可以同时拔出或入鞘两把不具有{@itemProperty 2H|XPHB|双手}词条的武器，而非通常情况下的一把。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Weapon Mastery",
+        "name": "武器精通",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "你对武器的训练使你能够运用两种自选的{@filter 简易|items|type=简易武器}或{@filter 军用远程武器|items|type=远程武器}的精通词条。每当你完成一次{@variantrule 长休|XPHB}时，你可以演练武器技巧来改变你所选择的其中一个武器类型。",
+          "当你到达特定的铳士等级时，你还可以使用更多种类武器的精通词条，详见铳士特性表中武器精通一栏。"
+        ]
+      },
+      {
+        "ENG_name": "Critical Shot",
+        "name": "夺命重弹",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 2,
+        "entries": [
+          "你使用远程武器的攻击检定可以在{@dice d20}掷出19或20时触发{@variantrule 重击|XPHB}。",
+          "在铳士9级时，你的远程武器攻击检定掷骰18-20时触发{@variantrule 重击|XPHB}。在铳士17级时，他们掷骰17-20时触发{@variantrule 重击|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Risk",
+        "name": "风险",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 2,
+        "entries": [
+          "你可以借助名为风险骰的特殊骰子，施展令人难以置信的大胆壮举。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Risk Dice",
+                "name": "风险骰",
+                "type": "entries",
+                "entries": [
+                  "你具有四枚d8风险骰。每当你使用风险骰时，其被消耗。当你完成{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}时，重获所有已消耗的风险骰。你的风险骰将变动，且其可用数量会增多，如铳士特性表中风险骰一列所示。"
+                ]
+              },
+              {
+                "ENG_name": "Maneuvers",
+                "name": "战技",
+                "type": "entries",
+                "entries": [
+                  "你可以消耗风险骰来施展战技。你的战技选项详见后文的职业描述。"
+                ]
+              },
+              {
+                "ENG_name": "Saving Throws",
+                "name": "豁免检定",
+                "type": "entries",
+                "entries": [
+                  "若某个战技要求豁免检定，其DC等于8加你的敏捷调整值和{@variantrule 熟练|XPHB|熟练加值}。"
+                ]
+              }
+            ]
+          },
+          {
+            "ENG_name": "Maneuver Options",
+            "name": "战技选项",
+            "type": "entries",
+            "entries": [
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "咬紧牙关|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "盲射|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "翻滚闪避|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "擦掠弹|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "牛仔精神|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "千钧一发|ValdaGunslinger"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Gunslinger Subclass",
+        "name": "铳士子职",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 3,
+        "entries": [
+          "你获得一项你选择的铳士子职。子职是一种特化，在特定的铳士等级给予你对应的独特能力。此后你将获得你所选的子职所有能力——只要其所需等级不超过你的铳士等级。"
+        ],
+        "classFeature": "铳士子职|铳士|ValdaGunslinger|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 4,
+        "entries": [
+          "你获得{@feat 属性值提升|XPHB}专长或其它你满足条件的{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 5,
+        "entries": [
+          "当你在自己的回合执行{@action 攻击|XPHB}动作时，你可以发动两次攻击而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Gut Shot",
+        "name": "破脏弹",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 5,
+        "entries": [
+          "每当你使用武器的远程攻击对一名不超过大型的生物造成{@variantrule 重击|XPHB}时，枪弹将嵌入目标的体内。1分钟内或在其以剥离枪弹替换其的其中一次攻击时提前结束，目标的{@variantrule 速度|XPHB}减半且其攻击检定具有{@variantrule 劣势|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Subclass Feature",
+        "name": "子职特性",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 6,
+        "entries": [
+          "你获得一个铳士子职特性。"
+        ],
+        "classFeature": "子职特性|铳士|ValdaGunslinger|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Evasion",
+        "name": "反射闪避",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 7,
+        "entries": [
+          "当你受到一个允许你进行敏捷豁免来只承受一半伤害的效应影响时，你在豁免成功时不受伤害，豁免失败时只承受一半伤害。",
+          "如果你处于{@condition 失能|XPHB}状态，则你无法从此特性中受益。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 8,
+        "entries": [
+          "你获得{@feat 属性值提升|XPHB}专长或其它你满足条件的{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Critical Shot",
+        "name": "夺命重弹",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 9,
+        "entries": [
+          "你使用远程武器的攻击检定可以在{@dice d20}掷出18、19或20时触发{@variantrule 重击|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Subclass Feature",
+        "name": "子职特性",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 10,
+        "entries": [
+          "你获得一个铳士子职特性。"
+        ],
+        "classFeature": "子职特性|铳士|ValdaGunslinger|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Overkill",
+        "name": "斩尽杀绝",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 11,
+        "entries": [
+          "当你使用远程武器造成伤害，且掷骰中未加入你的属性调整值时，你将你的属性调整值加入伤害掷骰。若你已将属性调整值加入伤害掷骰，目标额外受到{@damage 1d8}伤害，伤害类型为武器的伤害类型。",
+          "请注意，具有{@itemProperty GC:VSS-F|ValdaGunslinger|枪械}词条的武器不会将你的属性调整值加入伤害掷骰。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 12,
+        "entries": [
+          "你获得{@feat 属性值提升|XPHB}专长或其它你满足条件的{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Cheat Death",
+        "name": "幸免于难",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 13,
+        "entries": [
+          "当你的{@variantrule 生命值|XPHB}降至0且未立即死亡时，你可以改为降至1{@variantrule 生命值|XPHB|生命值}，并恢复等于你铳士等级的数值的{@variantrule 生命值|XPHB}。",
+          "此特性一经使用，直至完成{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}你都无法再次使用。"
+        ]
+      },
+      {
+        "ENG_name": "Subclass Feature",
+        "name": "子职特性",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 14,
+        "entries": [
+          "你获得一个铳士子职特性。"
+        ],
+        "classFeature": "子职特性|铳士|ValdaGunslinger|14",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Dire Gambit",
+        "name": "极险决策",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 15,
+        "entries": [
+          "每当你投掷{@variantrule 先攻|XPHB}或造成{@variantrule 重击|XPHB}时，你重获一枚消耗的{@classFeature 风险|铳士|ValdaGunslinger|2|ValdaGunslinger|风险骰}。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 16,
+        "entries": [
+          "你获得{@feat 属性值提升|XPHB}专长或其它你满足条件的{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Critical Shot",
+        "name": "夺命重弹",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 17,
+        "entries": [
+          "你使用远程武器的攻击检定在{@dice d20}中掷出17-20时即可造成{@variantrule 重击|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Deft Maneuver",
+        "name": "灵巧战技",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 18,
+        "entries": [
+          "你获得一个特殊的额外{@variantrule 附赠动作|XPHB}，每个你的回合可以使用一次。你只能使用这个特殊的{@variantrule 附赠动作|XPHB}来施展战技。"
+        ]
+      },
+      {
+        "ENG_name": "Epic Boon",
+        "name": "传奇恩惠",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 19,
+        "entries": [
+          "你获得一项{@filter 传奇恩惠专长|feats|category=EB}或其他一项你选择的适用的专长。推荐选择{@feat 无敌攻势之恩惠|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Headshot",
+        "name": "爆头",
+        "source": "ValdaGunslinger",
+        "className": "铳士",
+        "classSource": "ValdaGunslinger",
+        "level": 20,
+        "entries": [
+          "当你使用远程武器对一名生物造成{@variantrule 重击|XPHB}时，你可以选择将其爆头。若该生物的{@variantrule 生命值|XPHB}低于100，其死亡。否则其额外受到{@damage 10d10}伤害，伤害类型为武器的伤害类型。",
+          "此特性一经使用，直至完成{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}你都无法再次使用。你也可以消耗三枚{@classFeature 风险|铳士|ValdaGunslinger|2|ValdaGunslinger|风险骰}（无需动作）来重置此特性的使用权。"
+        ]
+      }
+    ],
+    "subclassTitle": "子职特性",
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "critical-shot",
+          "type": "number",
+          "scale": {
+            "3": {
+              "value": 19
+            },
+            "9": {
+              "value": 18
+            },
+            "17": {
+              "value": 17
+            }
+          }
+        },
+        "title": "夺命重弹"
+      },
+      {
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "risk-dice",
+          "type": "dice",
+          "scale": {
+            "2": {
+              "number": 4,
+              "faces": 8
+            },
+            "6": {
+              "number": 5,
+              "faces": 8
+            },
+            "10": {
+              "number": 5,
+              "faces": 10
+            },
+            "14": {
+              "number": 6,
+              "faces": 10
+            },
+            "18": {
+              "number": 6,
+              "faces": 12
+            }
+          }
+        },
+        "title": "风险骰"
+      }
+    ],
+    "ENG_name": "Gunslinger"
+  },
+  "en": {
+    "name": "Gunslinger",
+    "featProgression": [
+      {
+        "name": "Fighting Style",
+        "category": [
+          "FS"
+        ],
+        "progression": {
+          "1": 1
+        }
+      },
+      {
+        "name": "Epic Boon",
+        "category": [
+          "EB"
+        ],
+        "progression": {
+          "19": 1
+        }
+      }
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "deception",
+              "insight",
+              "intimidation",
+              "perception",
+              "persuasion",
+              "sleight of hand",
+              "stealth"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@filter Martial Ranged weapons|items|type=martial weapon;ranged weapon}"
+      ],
+      "weaponProficiencies": [
+        {
+          "simple": true,
+          "all": {
+            "fromFilter": "type=martial weapon;ranged weapon"
+          }
+        }
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "defaultData": [
+        {
+          "A": [
+            {
+              "item": "leather armor|xphb"
+            },
+            {
+              "item": "dagger|xphb",
+              "quantity": 2
+            },
+            {
+              "item": "revolver|valdagunslinger"
+            },
+            {
+              "item": "bullet|valdagunslinger",
+              "quantity": 50
+            },
+            {
+              "item": "explorer's pack|xphb"
+            },
+            {
+              "value": 1100
+            }
+          ],
+          "B": [
+            {
+              "value": 17500
+            }
+          ]
+        }
+      ],
+      "entries": [
+        "{@i Choose A or B:} (A) {@item Leather Armor|XPHB}, 2 {@item Dagger|XPHB|Daggers}, {@item Revolver|ValdaGunslinger}, 50 {@item Bullet|ValdaGunslinger}, {@item Explorer's Pack|XPHB}, and 11 GP; or (B) 175 GP"
+      ]
+    },
+    "multiclassing": {
+      "proficienciesGained": {
+        "weapons": [
+          "{@filter Martial Ranged weapons|items|type=ranged weapon}"
+        ],
+        "weaponProficiencies": [
+          {
+            "all": {
+              "fromFilter": "type=ranged weapon"
+            }
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Risk Dice",
+          "Weapon Mastery"
+        ],
+        "rows": [
+          [
+            "-",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "2"
+          ],
+          [
+            "{@dice 4d8}",
+            "3"
+          ],
+          [
+            "{@dice 4d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d8}",
+            "3"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 5d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d10}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ],
+          [
+            "{@dice 6d12}",
+            "4"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Fighting Style",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "You gain a {@filter Fighting Style feat|feats|category=FS} of your choice. If you choose a feat, such as {@feat Great Weapon Fighting|XPHB}, that requires you to hold a Melee weapon in one or two hands, you can use that feat with Ranged weapons.",
+          "Whenever you gain a Gunslinger level, you can replace the feat you chose with a different {@filter Fighting Style feat|feats|category=FS}."
+        ]
+      },
+      {
+        "name": "Quick Draw",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "You're adept at drawing and firing before others have time to react, granting you the following benefits.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Initiative",
+                "entries": [
+                  "You have {@variantrule Advantage|XPHB} on {@variantrule Initiative|XPHB} rolls."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Double Draw",
+                "entries": [
+                  "You can draw or stow two weapons that lack {@itemProperty 2H|XPHB|Two-Handed} when you would normally be able to draw or stow only one."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Weapon Mastery",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 1,
+        "entries": [
+          "Your training with weapons allows you to use the mastery properties of two kinds of {@filter Simple|items|type=simple weapon} or {@filter Martial Ranged weapons|items|type=ranged weapon} of your choice. Whenever you finish a {@variantrule Long Rest|XPHB}, you can practice weapon drills and change one of those weapon choices.",
+          "When you reach certain Gunslinger levels, you gain the ability to use the mastery properties of more kinds of weapons, as shown in the Weapon Mastery column of the Gunslinger Features table."
+        ]
+      },
+      {
+        "name": "Critical Shot",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 2,
+        "entries": [
+          "Your attack rolls with Ranged weapons can score a {@variantrule Critical Hit|XPHB} on a roll of 19 or 20 on the {@dice d20}.",
+          "At Gunslinger level 9, your attack rolls with Ranged weapons score a {@variantrule Critical Hit|XPHB} on a roll of 18-20. At Gunslinger level 17, they score a {@variantrule Critical Hit|XPHB} on a roll of 17-20."
+        ]
+      },
+      {
+        "name": "Risk",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 2,
+        "entries": [
+          "You can perform incredible feats of daring fueled by special dice called Risk Dice.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Risk Dice",
+                "entries": [
+                  "You have four Risk Dice, which are d8s. A Risk Die is expended when you use it. You regain all expended Risk Dice when you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}. Your Risk Die changes and more Risk Dice become available as shown on the Risk Dice column of the Gunslinger Features table."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Maneuvers",
+                "entries": [
+                  "You can expend Risk Dice to perform maneuvers. Your maneuver options are detailed later in the class description."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Saving Throws",
+                "entries": [
+                  "If a maneuver requires a saving throw, the DC equals 8 plus your Dexterity modifier and {@variantrule Proficiency|XPHB|Proficiency Bonus}."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Maneuver Options",
+            "entries": [
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Bite the Bullet|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Blindfire|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Dodge Roll|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Grazing Shot|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Maverick Spirit|ValdaGunslinger"
+                  },
+                  {
+                    "type": "refOptionalfeature",
+                    "optionalfeature": "Skin of Your Teeth|ValdaGunslinger"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gunslinger Subclass",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 3,
+        "entries": [
+          "You gain a Gunslinger subclass of your choice. A subclass is a specialization that grants you features at certain Gunslinger levels. For the rest of your career, you gain each of your subclass's features that are of your Gunslinger level or lower."
+        ],
+        "classFeature": "Gunslinger Subclass|Gunslinger|ValdaGunslinger|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Gunslinger Subclass"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 4,
+        "entries": [
+          "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 5,
+        "entries": [
+          "You can attack twice instead of once whenever you take the {@action Attack|XPHB} action on your turn."
+        ]
+      },
+      {
+        "name": "Gut Shot",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 5,
+        "entries": [
+          "Whenever you score a {@variantrule Critical Hit|XPHB} against a Large or smaller creature with a ranged attack using a weapon, the projectile lodges itself in the target. For 1 minute or until the target replaces one of its attacks with dislodging the projectile, its {@variantrule Speed|XPHB} is halved and it has {@variantrule Disadvantage|XPHB} on attack rolls."
+        ]
+      },
+      {
+        "name": "Subclass Feature",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 6,
+        "entries": [
+          "You gain a feature from your Gunslinger Subclass."
+        ],
+        "classFeature": "Subclass Feature|Gunslinger|ValdaGunslinger|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Subclass Feature"
+      },
+      {
+        "name": "Evasion",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 7,
+        "entries": [
+          "When you're subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw and only half damage if you fail.",
+          "You don't benefit from this feature if you have the {@condition Incapacitated|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 8,
+        "entries": [
+          "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+        ]
+      },
+      {
+        "name": "Critical Shot",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 9,
+        "entries": [
+          "Your attack rolls with Ranged weapons can score a {@variantrule Critical Hit|XPHB} on a roll of 18, 19, or 20 on the {@dice d20}."
+        ]
+      },
+      {
+        "name": "Subclass Feature",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 10,
+        "entries": [
+          "You gain a feature from your Gunslinger Subclass."
+        ],
+        "classFeature": "Subclass Feature|Gunslinger|ValdaGunslinger|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Subclass Feature"
+      },
+      {
+        "name": "Overkill",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 11,
+        "entries": [
+          "When you deal damage with a Ranged weapon that doesn't add your ability modifier to the roll, you add your ability modifier nonetheless. If you already add your modifier to the damage roll, the target takes an extra {@damage 1d8} damage of the weapon's type.",
+          "Note that weapons that have the {@itemProperty GC:VSS-F|ValdaGunslinger|Firearm} property don't add your ability modifier to damage rolls."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 12,
+        "entries": [
+          "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+        ]
+      },
+      {
+        "name": "Cheat Death",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 13,
+        "entries": [
+          "When you are reduced to 0 {@variantrule Hit Points|XPHB} and not killed outright, you can drop to 1 {@variantrule Hit Points|XPHB|Hit Point} instead, and you regain a number of {@variantrule Hit Points|XPHB} equal to your Gunslinger level.",
+          "Once you use this feature, you can't use it again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+        ]
+      },
+      {
+        "name": "Subclass Feature",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 14,
+        "entries": [
+          "You gain a feature from your Gunslinger Subclass."
+        ],
+        "classFeature": "Subclass Feature|Gunslinger|ValdaGunslinger|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Subclass Feature"
+      },
+      {
+        "name": "Dire Gambit",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 15,
+        "entries": [
+          "Whenever you roll {@variantrule Initiative|XPHB} or score a {@variantrule Critical Hit|XPHB}, you regain one expended {@classFeature Risk|Gunslinger|ValdaGunslinger|2|ValdaGunslinger|Risk Die}."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 16,
+        "entries": [
+          "You gain the {@feat Ability Score Improvement|XPHB} feat or another {@5etools feat|feats.html} of your choice for which you qualify."
+        ]
+      },
+      {
+        "name": "Critical Shot",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 17,
+        "entries": [
+          "Your attack rolls with Ranged weapons can score a {@variantrule Critical Hit|XPHB} on a roll of 17-20 on the {@dice d20}."
+        ]
+      },
+      {
+        "name": "Deft Maneuver",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 18,
+        "entries": [
+          "You gain a special additional {@variantrule Bonus Action|XPHB} that you can take once on each of your turns. You can take this special {@variantrule Bonus Action|XPHB} only to use a maneuver."
+        ]
+      },
+      {
+        "name": "Epic Boon",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 19,
+        "entries": [
+          "You gain an {@filter Epic Boon feat|feats|category=EB} or another feat of your choice for which you qualify. {@feat Boon of Irresistible Offense|XPHB} is recommended."
+        ]
+      },
+      {
+        "name": "Headshot",
+        "source": "ValdaGunslinger",
+        "className": "Gunslinger",
+        "classSource": "ValdaGunslinger",
+        "level": 20,
+        "entries": [
+          "When you score a {@variantrule Critical Hit|XPHB} against a creature using a Ranged weapon, you can choose for it to be a Headshot. If the creature has less than 100 {@variantrule Hit Points|XPHB}, it dies. Otherwise, it takes an extra {@damage 10d10} damage of the weapon's type.",
+          "Once you use this feature, you can't use it again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}. You can also restore your use of it by expending three {@classFeature Risk|Gunslinger|ValdaGunslinger|2|ValdaGunslinger|Risk Dice} (no action required)."
+        ]
+      }
+    ],
+    "subclassTitle": "Subclass Feature",
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "critical-shot",
+          "type": "number",
+          "scale": {
+            "3": {
+              "value": 19
+            },
+            "9": {
+              "value": 18
+            },
+            "17": {
+              "value": 17
+            }
+          }
+        },
+        "title": "Critical Shot"
+      },
+      {
+        "type": "ScaleValue",
+        "configuration": {
+          "identifier": "risk-dice",
+          "type": "dice",
+          "scale": {
+            "2": {
+              "number": 4,
+              "faces": 8
+            },
+            "6": {
+              "number": 5,
+              "faces": 8
+            },
+            "10": {
+              "number": 5,
+              "faces": 10
+            },
+            "14": {
+              "number": 6,
+              "faces": 10
+            },
+            "18": {
+              "number": 6,
+              "faces": 12
+            }
+          }
+        },
+        "title": "Risk Dice"
+      }
+    ]
+  },
+  "classes": [
+    "Pistolero|ValdaPlayerPack2"
+  ]
+}

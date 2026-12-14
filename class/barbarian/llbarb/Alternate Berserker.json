@@ -1,0 +1,150 @@
+{
+  "dataType": "class",
+  "uid": "class_Alternate Berserker|llbarb",
+  "id": "Alternate Berserker|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Alternate Berserker"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Alternate Berserker",
+    "shortName": "Alternate Berserker",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Alternate Berserker",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "The savage warriors known as berserkers live for the chaos of battle. For these Barbarians, their Rage is a manifestation of their lust for violence and destruction. Often found on the front lines of battle, berserkers only feel fully alive when they are risking life and limb to test their might against their foes."
+        ]
+      },
+      {
+        "name": "Frenzied Rage",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Your fury surpasses that of even other Barbarians. When you {@classFeature Rage|Barbarian||1}, you can enter a Frenzied Rage. For the duration of a Frenzied Rage you can make a melee weapon attack as a bonus action on each turn, including the bonus action you used to enter your Frenzied Rage.",
+          "You can use this feature once with no negative effects, but for each additional time you do so before you finish a long rest, you suffer 1 level of {@condition exhaustion|PHB} at the end of that Rage."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": null,
+            "type": "special",
+            "condition": "When you Rage"
+          }
+        },
+        "foundryImg": "icons/creatures/abilities/mouth-teeth-sharp.webp"
+      },
+      {
+        "name": "Mindless Rage",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "You give yourself over completely to your Rage. While {@classFeature Rage|Barbarian||1||Raging}, you immune to the {@condition charmed|PHB} and {@condition frightened|PHB} conditions. If you are charmed or frightened when you enter a Rage, the effect is suspended for the duration of that Rage.",
+          "Moreover, while you are in a {@subclassFeature Frenzied Rage|Barbarian||Alternate Berserker|llbarb|3}, you can ignore the effects of any levels of {@condition exhaustion|PHB} you currently have."
+        ],
+        "foundryImg": "icons/equipment/head/mask-carved-wood-white.webp"
+      },
+      {
+        "name": "Menacing Presence",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Your menacing presence strikes fear into the hearts of your foes. As a bonus action, you can and force a creature within 30 feet that can see or hear you to make a Wisdom saving throw (DC equals 8 + your proficiency bonus + your Strength modifier). On a failed save, the creature is {@condition frightened|PHB} of you for one minute. It can repeat the saving throw at the end of each of its turns, ending the effect on a success.",
+          "If a creature succeeds on its saving throw against this feature, it is immune to this effect for the next 24 hours.",
+          "You can use this feature a number of times equal to you Constitution modifier (minimum of once), and you regain all of your expended uses each time you finish a long rest."
+        ],
+        "foundrySystem": {
+          "duration": {
+            "value": 1,
+            "units": "minute"
+          },
+          "range": {
+            "value": 30,
+            "units": "ft"
+          },
+          "save.scaling": "str",
+          "uses.max": "@abilities.con.mod"
+        },
+        "foundryImg": "icons/magic/control/hypnosis-mesmerism-eye.webp"
+      },
+      {
+        "name": "Primal Restoration",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You can draw on the spark of fury within you to restore your stamina. Each time you finish a short rest, you can choose to reduce your current level of {@condition exhaustion|PHB} by 1.",
+          "Once you use this feature to reduce your exhaustion level you must finish a long rest before you can do so again."
+        ],
+        "foundrySystem": {
+          "activation.condition": "Each time you finish a short rest",
+          "uses.per": "lr"
+        },
+        "foundryImg": "icons/magic/life/ankh-shadow-green.webp"
+      },
+      {
+        "name": "Furious Retaliation",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Berserker",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "Your fury knows no bounds. When you take damage from a creature you can see, you can use your reaction to make a single melee or thrown weapon attack against that creature. You can make this reaction attack as a {@classFeature Reckless Attack|Barbarian||2}."
+        ],
+        "foundryImg": "icons/skills/melee/strike-axe-red.webp"
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-broad-serrated-blue.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

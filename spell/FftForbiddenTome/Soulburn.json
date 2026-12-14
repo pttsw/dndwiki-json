@@ -1,0 +1,329 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Soulburn|FftForbiddenTome",
+  "id": "Soulburn|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Soulburn"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Soulburn",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "radiant",
+      "necrotic"
+    ],
+    "entries": [
+      "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes {@damage 24d12} Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Burn the Soul",
+        "entries": [
+          "On a failed save, the target's Hit Point Maximum is reduced by an amount equal to half the damage it actually takes from this spell. On a successful save, its Hit Point Maximum is reduced by an amount equal to one-quarter of the damage it actually takes instead. This reduction lasts until the creature finishes a Long Rest. If this reduction lowers the creature's Hit Point Maximum to 0, it dies."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Inextinguishable Wound",
+        "entries": [
+          "Until the start of your next turn, the target can't regain Hit Points, can't gain Temporary Hit Points, and Regeneration and similar effects don't restore Hit Points. During that time, an effect that would restore the target to Hit Points after it is reduced to 0 doesn't function."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Soulfire",
+        "entries": [
+          "This spell ignores Resistance to the chosen damage type. If the target is immune to that damage type, it instead has Resistance to this spell. If the target has no soul or equivalent vital essence, Soulburn still functions normally by consuming whatever supernatural or biological force sustains the creature."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The damage becomes {@damage 40d12}. On a failed save, the target's Hit Point Maximum is reduced by an amount equal to the full damage it actually takes from this spell. On a successful save, the reduction equals half the damage taken. The reduction lasts until removed by {@spell Wish|XPHB}, Divine Intervention, or similarly powerful magic. At 9th level, this spell ignores both Resistance and Immunity to the chosen damage type.",
+          "If the spell reduces the target to 0 Hit Points, the target can't be restored to life by a spell or magical effect of 8th level or lower for 24 hours."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "484b69f9bc7c4b45",
+        "name": "Soulburn",
+        "type": "utility",
+        "descriptionEntries": [
+          "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes {@damage 24d12} Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage.",
+          "[[/item activity=d1b770df2278d9bf]]{Constitution Save} · [[/item activity=9045ef725a2f30d8]]{Radiant {@dice 24d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes [[/r 24d12]] Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage.",
+          "[[/item activity=d1b770df2278d9bf]]{Constitution Save} · [[/item activity=9045ef725a2f30d8]]{Radiant {@dice 24d12}}"
+        ]
+      },
+      {
+        "foundryId": "d1b770df2278d9bf",
+        "name": "Soulburn — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes {@damage 24d12} Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes [[/r 24d12]] Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "9045ef725a2f30d8",
+        "name": "Soulburn — Radiant 24d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 24d12} Radiant or Necrotic damage (your choice when you cast the spell)."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 24d12]] Radiant or Necrotic damage (your choice when you cast the spell)."
+        ]
+      },
+      {
+        "foundryId": "a445de650ca940a1",
+        "name": "Inextinguishable Wound",
+        "type": "utility",
+        "descriptionEntries": [
+          "Until the start of your next turn, the target can't regain Hit Points, can't gain Temporary Hit Points, and Regeneration and similar effects don't restore Hit Points. During that time, an effect that would restore the target to Hit Points after it is reduced to 0 doesn't function."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Until the start of your next turn, the target can't regain Hit Points, can't gain Temporary Hit Points, and Regeneration and similar effects don't restore Hit Points. During that time, an effect that would restore the target to Hit Points after it is reduced to 0 doesn't function."
+        ]
+      },
+      {
+        "foundryId": "ec64f8d210229e5a",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The damage becomes {@damage 40d12}. On a failed save, the target's Hit Point Maximum is reduced by an amount equal to the full damage it actually takes from this spell. On a successful save, the reduction equals half the damage taken. The reduction lasts until removed by {@spell Wish|XPHB}, Divine Intervention, or similarly powerful magic. At 9th level, this spell ignores both Resistance and Immunity to the chosen damage type.",
+              "If the spell reduces the target to 0 Hit Points, the target can't be restored to life by a spell or magical effect of 8th level or lower for 24 hours."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The damage becomes [[/r 40d12]]. On a failed save, the target's Hit Point Maximum is reduced by an amount equal to the full damage it actually takes from this spell. On a successful save, the reduction equals half the damage taken. The reduction lasts until removed by Wish, Divine Intervention, or similarly powerful magic."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes [[/r 24d12]] Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You ignite the vital essence of one creature you can see within range, burning through flesh, spirit, and the creature's capacity to sustain itself. The target must make a Constitution saving throw. On a failed save, it takes {@damage 24d12} Radiant or Necrotic damage (your choice when you cast the spell). On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Burn the Soul</div><div class=\"parser-entries-content\">On a failed save, the target's Hit Point Maximum is reduced by an amount equal to half the damage it actually takes from this spell. On a successful save, its Hit Point Maximum is reduced by an amount equal to one-quarter of the damage it actually takes instead. This reduction lasts until the creature finishes a Long Rest. If this reduction lowers the creature's Hit Point Maximum to 0, it dies.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Inextinguishable Wound</div><div class=\"parser-entries-content\">Until the start of your next turn, the target can't regain Hit Points, can't gain Temporary Hit Points, and Regeneration and similar effects don't restore Hit Points. During that time, an effect that would restore the target to Hit Points after it is reduced to 0 doesn't function.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Soulfire</div><div class=\"parser-entries-content\">This spell ignores Resistance to the chosen damage type. If the target is immune to that damage type, it instead has Resistance to this spell. If the target has no soul or equivalent vital essence, Soulburn still functions normally by consuming whatever supernatural or biological force sustains the creature.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant",
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

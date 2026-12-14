@@ -1,0 +1,209 @@
+{
+  "dataType": "class",
+  "uid": "class_Alternate Battlerager|llbarb",
+  "id": "Alternate Battlerager|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Alternate Battlerager"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Alternate Battlerager",
+    "shortName": "Alternate Battlerager",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Alternate Battlerager",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "The Path of the Battlerager was originally published in the {@book Sword Coast Adventurer's Guide|SCAG}, and is widely accepted as an underwhelming subclass for the Barbarian. The Alternate Battlerager presented here is an attempt to bring this Primal Path up to par with the other official barbarian subclasses.",
+          {
+            "type": "inset",
+            "name": "Optional Rule: Dwarves Only",
+            "entries": [
+              "In some settings, only dwarves can train to become Battleragers - known as {@i Kuldjarghs} in {@language Dwarvish|PHB}. The GM can elect to use this restriction depending on the setting and cultures present in the game world."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Savage Smith",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "toolProficiencies": [
+          {
+            "smith's tools": true
+          }
+        ],
+        "entries": [
+          "You are a student of both forge and fury, and have gained the skills necessary to maintain your unique {@subclassFeature Spiked Armor|Barbarian||Alternate Battlerager|llbarb|3}. You gain proficiency with {@item smith's tools|phb}, and have advantage on any smith's tools checks you make related to armor."
+        ],
+        "foundryImg": "icons/tools/smithing/anvil.webp"
+      },
+      {
+        "name": "Spiked Armor",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "You have learned to modify your armor so you can use it as a weapon. Over the course of an hour, which can be during a short or long rest, you can use {@item smith's tools|phb} to affix spikes to a set of armor, turning it into Spiked Armor. Spiked Armor has the following properties, but only when worn by you:",
+          {
+            "type": "list",
+            "items": [
+              "It counts as a martial melee weapon with a reach of 5 feet, and on hit, a Spiked Armor attack deals piercing damage equal to {@damage 1d4} + your Strength modifier.",
+              "While you are {@classFeature Rage|Barbarian||1||Raging}, you can use a bonus action on your turn to make a single Spiked Armor attack.",
+              "When you successfully initiate a {@action grapple|PHB}, the grappled creature also takes {@damage 1d4} piercing damage."
+            ]
+          },
+          "At certain levels, the of your Spiked Armor increases: at 5th level ({@damage 1d6}), 11th level ({@damage 1d8}), and 17th level ({@damage 1d12})."
+        ],
+        "foundrySystem": {
+          "damage.parts": [
+            [
+              "@scale.alternate-battlerager.spiked-armor",
+              "piercing"
+            ]
+          ]
+        },
+        "foundryImg": "icons/equipment/shoulder/pauldron-spiked-bone.webp"
+      },
+      {
+        "name": "Reckless Abandon",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "The thrill and danger of battle ignite your fighting spirit. Once per turn when you make a {@classFeature Reckless Attack|Barbarian||2} while {@classFeature Rage|Barbarian||1||Raging}, you gain temporary hit points equal to your Constitution modifier (minimum of 1). If any of these temporary hit points remain when your Rage ends, the immediately dissipate.",
+          "In addition, you can turn magical armor into {@subclassFeature Spiked Armor|Barbarian||Alternate Battlerager|llbarb|3}."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "Once per turn when you make a Reckless Attack while Raging"
+          },
+          "damage.parts": [
+            [
+              "max(1, @abilities.con.mod)",
+              "temphp"
+            ]
+          ]
+        },
+        "foundryImg": "icons/skills/melee/strike-spear-red.webp"
+      },
+      {
+        "name": "Battlerager Charge",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Your battle fury compels you to throw yourself into danger. You can take the {@action Dash|PHB} action as a bonus action while {@classFeature Rage|Barbarian||1||Raging}."
+        ],
+        "foundrySystem": {
+          "activation.condition": "While Raging"
+        },
+        "foundryImg": "icons/skills/melee/strike-sword-slashing-red.webp"
+      },
+      {
+        "name": "Spiked Retribution",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Alternate Battlerager",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "When a creature hits you with a melee attack while you are {@classFeature Rage|Barbarian||1||Raging} and wearing your {@subclassFeature Spiked Armor|Barbarian||Alternate Battlerager|llbarb|3}, it takes piercing damage equal to your Strength modifier.",
+          "If you are conscious, you can use your reaction to replace this damage with the damage from a Spiked Armor attack."
+        ],
+        "foundrySystem": {
+          "ability": "str",
+          "damage.parts": [
+            [
+              "@mod",
+              "piercing"
+            ],
+            [
+              "@scale.alternate-battlerager.spiked-armor",
+              "piercing"
+            ]
+          ]
+        },
+        "foundryImg": "icons/skills/melee/spear-tips-quintuple-orange.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Spiked Armor Damage",
+        "configuration": {
+          "identifier": "spiked-armor",
+          "type": "dice",
+          "scale": {
+            "3": {
+              "n": 1,
+              "die": 4
+            },
+            "5": {
+              "n": 1,
+              "die": 6
+            },
+            "7": {
+              "n": 1,
+              "die": 2
+            },
+            "11": {
+              "n": 1,
+              "die": 8
+            }
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/skills/trades/academics-book-study-runes.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ensnaring Strike (Alternate)|llspell",
+  "id": "Ensnaring Strike (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "C",
+  "displayName": {
+    "zh": "诱捕打击（变体）",
+    "en": "Ensnaring Strike (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 237
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ensnaring Strike (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 237
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Ranger",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: On Hit|llspell|On hit}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "a weapon worth at least 1 sp",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "When you hit a creature with a weapon attack, you can cause the point of impact to explode with a writhing mass of thorny vines. The target must succeed on a Strength saving throw or be {@condition restrained} by the vines until the spell ends. Creatures that are Large or larger have advantage on this saving throw.",
+      "The restrained creature takes {@damage 1d6} piercing damage at the start of each of its turns. The restrained creature, or another creature within 5 feet, can use its action to make a Strength check against your Spell save DC, freeing it on a success."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd-level or higher, the damage it takes at the start of each turn increases by {@scaledamage 1d6|1-9|1d6} for each slot level above 1st."
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "damageInflict": [
+      "piercing"
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "str"
+        ]
+      },
+      {
+        "name": "Damage",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnStart"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "name": "Check",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/magic/nature/root-vine-hand-strike.webp",
+    "html": "When you hit a creature with a weapon attack, you can cause the point of impact to explode with a writhing mass of thorny vines. The target must succeed on a Strength saving throw or be {@condition restrained|PHB} by the vines until the spell ends. Creatures that are Large or larger have advantage on this saving throw.\nThe restrained creature takes {@damage 1d6} piercing damage at the start of each of its turns. The restrained creature, or another creature within 5 feet, can use its action to make a Strength check against your Spell save DC, freeing it on a success."
+  },
+  "zh": {
+    "name": "诱捕打击（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 237
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Ranger",
+          "name": "游侠",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：命中时|llspell|命中时}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "一把价值至少 1sp 的武器",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "当你以武器攻击命中一个生物时，你可以使冲击点爆发出一团扭曲的荆棘藤蔓。目标必须通过一次力量豁免，否则将被藤蔓 {@condition 束缚}，直至法术结束。大型或更大的生物在此豁免上具有优势。",
+      "被束缚的生物在其每回合开始时受到{@damage 1d6} 点穿刺伤害。被束缚的生物，或 5 尺内的另一生物，可以使用其动作进行一次力量检定，对抗你的法术豁免 DC，成功则将其解放。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高法术位施放此法术时，其每回合开始时造成的伤害每高于一环一环增加 {@scaledamage 1d6|1-9|1d6}。"
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "damageInflict": [
+      "piercing"
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "str"
+        ]
+      },
+      {
+        "ENG_name": "Damage",
+        "name": "伤害",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "turnStart"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Check",
+        "name": "检定",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        },
+        "consumption.spellSlot": false,
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "range": {
+          "override": true,
+          "value": 5,
+          "units": "ft"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/magic/nature/root-vine-hand-strike.webp",
+    "ENG_name": "Ensnaring Strike (Alternate)",
+    "html": "当你以武器攻击命中一个生物时，你可以使冲击点爆发出一团扭曲的荆棘藤蔓。目标必须通过一次力量豁免，否则将被藤蔓 {@condition 束缚|PHB}，直至法术结束。大型或更大的生物在此豁免上具有优势。\n被束缚的生物在其每回合开始时受到{@damage 1d6} 点穿刺伤害。被束缚的生物，或 5 尺内的另一生物，可以使用其动作进行一次力量检定，对抗你的法术豁免 DC，成功则将其解放。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "strength"
+  ],
+  "damageInflict": [
+    "piercing"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

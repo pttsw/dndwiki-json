@@ -1,0 +1,243 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Titan|llbarb",
+  "id": "Path of the Titan|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Titan"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Titan",
+    "shortName": "Titan",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Titan",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Some Barbarians draw their Rage from their ancestry. Those who walk the Path of the Titan fuel their Rage with the giant blood that flows in their veins. While some Titanic warriors are direct descendants of giants, some are unaware of their heritage until it manifests with their Rage. Unusually tall or strong for their race, mortals with giant blood in their veins are fairly obvious once you know the signs to look for."
+        ]
+      },
+      {
+        "name": "Fury of the Titans",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "The fury of your Rage draws out the ancient power of your bloodline. When you {@classFeature Rage|Barbarian||1}, you gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "If there is room, you can choose to grow by one size category for the duration of that Rage. For example, you grow from Medium to Large. Your physical size doubles in all dimensions, and your weight is multiplied by eight.",
+              "Your melee and thrown weapon attacks deal bonus damage depending on your current size: Medium ({@damage 1d4}), Large ({@damage 1d6}), Huge ({@damage 1d12}), and Gargantuan ({@damage 2d12})."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "damage.parts": [
+            [
+              "1d4",
+              ""
+            ],
+            [
+              "1d6",
+              ""
+            ],
+            [
+              "1d12",
+              ""
+            ],
+            [
+              "2d12",
+              ""
+            ]
+          ]
+        },
+        "foundryImg": "icons/creatures/abilities/mouth-teeth-fire-orange.webp"
+      },
+      {
+        "name": "Giant Bloodline",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "resist": [
+          {
+            "choose": {
+              "from": [
+                "bludgeoning",
+                "psychic",
+                "cold",
+                "fire",
+                "thunder",
+                "lightning"
+              ]
+            }
+          }
+        ],
+        "entries": [
+          "Whether by magic or ancestry, you bear the power of giants. Choose the option below that best fits the type of giant whose power resides in you. This choice will affect features you gain later from this Path. You gain resistance to the damage type associated with that giant. This choice is permanent and can't be changed short of a {@spell wish|PHB} or the magic of elder giants.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Giant",
+              "Element"
+            ],
+            "colStyles": [
+              "col-4 text-center",
+              "col-8 text-center"
+            ],
+            "rows": [
+              [
+                "Hill",
+                "Bludgeoning"
+              ],
+              [
+                "Stone",
+                "Psychic"
+              ],
+              [
+                "Frost",
+                "Cold"
+              ],
+              [
+                "Fire",
+                "Fire"
+              ],
+              [
+                "Cloud",
+                "Thunder"
+              ],
+              [
+                "Storm",
+                "Lightning"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/silhouette-hold-change-blue.webp"
+      },
+      {
+        "name": "Titanic Vitality",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "Your Rage draws out an ever-increasing amount of resilience from the power that flows in your blood. When you {@classFeature Rage|Barbarian||1}, you gain temporary hit points equal to your Barbarian level."
+        ],
+        "foundrySystem": {
+          "activation.condition": "When you Rage",
+          "damage.parts": [
+            [
+              "@classes.barbarian.levels",
+              "temphp"
+            ]
+          ]
+        },
+        "foundryImg": "icons/magic/control/silhouette-hold-beam-blue.webp"
+      },
+      {
+        "name": "Awakened Bloodline",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "The power of your blood is apparent at all times. You gain the features below that correspond to your Giant Bloodline:",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Hill Giant|Barbarian|PHB|Titan|llbarb|10"
+              },
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Stone Giant|Barbarian|PHB|Titan|llbarb|10"
+              },
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Frost Giant|Barbarian|PHB|Titan|llbarb|10"
+              },
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Fire Giant|Barbarian|PHB|Titan|llbarb|10"
+              },
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Cloud Giant|Barbarian|PHB|Titan|llbarb|10"
+              },
+              {
+                "type": "refSubclassFeature",
+                "subclassFeature": "Storm Giant|Barbarian|PHB|Titan|llbarb|10"
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/silhouette-hold-change-green.webp"
+      },
+      {
+        "name": "Titanic Wrath",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Titan",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You can strike with the power of a true giant. When you take the {@action Attack|PHB} action while {@classFeature Rage|Barbarian||1||Raging}, you can focus all your power into one strike. You make one attack for this action, even if you have a feature that lets you make more then one attack. On hit, it becomes a critical hit, regardless of your attack roll.",
+          "You can use this ability a number of times equal to your Constitution modifier (minimum of once) and you regain all expended uses when you finish a long rest."
+        ],
+        "foundrySystem": {
+          "activation.condition": "When you take the Attack action while Raging",
+          "uses.max": "max(1, @abilities.con.mod)"
+        },
+        "foundryImg": "icons/creatures/abilities/mouth-teeth-fire-orange.webp"
+      }
+    ],
+    "foundryImg": "icons/creatures/magical/humanoid-giant-forest-blue.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

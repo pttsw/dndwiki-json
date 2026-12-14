@@ -1,0 +1,134 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Sword as Shield|Artes",
+  "id": "Sword as Shield|Artes",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Sword as Shield"
+  },
+  "mainSource": {
+    "source": "Artes",
+    "page": 10
+  },
+  "allSources": [
+    {
+      "source": "Artes",
+      "page": 10
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Sword as Shield",
+    "source": "Artes",
+    "page": 10,
+    "time": [
+      {
+        "number": 1,
+        "unit": "attack"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a melee weapon"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "As you strike, your weapon leaves behind a trail of short-lived spectral copies that move on their own to block attacks. Make a melee weapon attack as part of using this arte. On a hit, the target suffers the weapon attack's normal effects and you deal an additional {@damage 1d4} damage of the weapon's type, and you gain temporary hit points equal to the additional damage + your arte ability modifier (minimum 1). These temporary hit points last until the end of your next turn.",
+      "This arte's damage increases by {@dice 1d4} when you reach 5th level ({@damage 2d4}), 11th level ({@damage 3d4}), and 17th level ({@damage 4d4})."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "bonus hit points",
+        "scaling": {
+          "1": "1d4 + {{spellcasting_mod}}",
+          "5": "2d4 + {{spellcasting_mod}}",
+          "11": "3d4 + {{spellcasting_mod}}",
+          "17": "4d4 + {{spellcasting_mod}}"
+        }
+      },
+      {
+        "label": "weapon damage",
+        "scaling": {
+          "1": "1d4",
+          "5": "2d4",
+          "11": "3d4",
+          "17": "4d4"
+        }
+      }
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL",
+      "THP"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "activation.cost": "1",
+      "activation.type": "special",
+      "target.value": "1",
+      "target.units": "0",
+      "target.type": "creature",
+      "ability": "str",
+      "scaling.mode": "none",
+      "damage.parts": [
+        [
+          "(floor(((@details.level + @details.spellLevel) + 1) / 6) + 1)d4[weapon's type]",
+          "0"
+        ]
+      ],
+      "formula": "@mod[+damage as bonus hit points]"
+    },
+    "foundryImg": "icons/skills/melee/swords-triple-orange.webp",
+    "html": "As you strike, your weapon leaves behind a trail of short-lived spectral copies that move on their own to block attacks. Make a melee weapon attack as part of using this arte. On a hit, the target suffers the weapon attack's normal effects and you deal an additional {@damage 1d4} damage of the weapon's type, and you gain temporary hit points equal to the additional damage + your arte ability modifier (minimum 1). These temporary hit points last until the end of your next turn.\nThis arte's damage increases by {@dice 1d4} when you reach 5th level ({@damage 2d4}), 11th level ({@damage 3d4}), and 17th level ({@damage 4d4})."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

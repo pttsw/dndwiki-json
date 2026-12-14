@@ -1,0 +1,1034 @@
+{
+  "dataType": "class",
+  "uid": "class_Noble|Noble",
+  "id": "Noble|Noble",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 6
+  },
+  "proficiency": [
+    "wis",
+    "cha"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "贵族",
+    "en": "Noble"
+  },
+  "mainSource": {
+    "source": "Noble",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "Noble",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "贵族",
+    "startingProficiencies": {
+      "weapons": [
+        "自选的一种简易武器"
+      ],
+      "tools": [
+        "自选的两种乐器"
+      ],
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "history",
+              "insight",
+              "intimidation",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "performance",
+              "persuasion",
+              "religion"
+            ],
+            "count": 3
+          }
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）任意简易近战武器，或（b）任意简易远程武器和 20 发弹药",
+        "（a）一件自选的{@filter 乐器|items|rarity=none|type=乐器}，或（b）一本传说典籍",
+        "（a）一匹{@item 乘用马|PHB}、一副{@item 乘用鞍座|PHB}和一套{@item 辔具|PHB}，或（b）一头{@item 驴|PHB}、一副{@item 驮役鞍座|PHB}和一辆{@item 二轮货车|PHB}，或（c）{@item 獒犬|PHB|一对獒犬}",
+        "（a）一个{@item 外交套组|PHB}，或（b）一个{@item 学者套组|PHB}",
+        "一套{@item 高档服装|PHB}和一枚{@item 玺戒|PHB}。"
+      ],
+      "defaultData": [
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "instrumentMusical"
+            }
+          ],
+          "b": []
+        },
+        {
+          "a": [
+            "乘用马|PHB",
+            "乘用鞍座|PHB"
+          ],
+          "b": [
+            "驴|PHB",
+            "驮役鞍座|PHB",
+            "二轮货车|PHB"
+          ],
+          "c": [
+            "獒犬|PHB"
+          ]
+        },
+        {
+          "a": [
+            "外交套组|PHB"
+          ],
+          "b": [
+            "学者套组|PHB"
+          ]
+        },
+        {
+          "_": [
+            "高档服装|PHB",
+            "玺戒|PHB"
+          ]
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "ENG_name": "Attendant",
+        "name": "随从",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "在 1 级时，总有一名随从陪伴在你身边，照料你希望其处理的一切事务。随从在你生活中的角色因人而异。依据你所选择的贵族血统，你的随从可能改变或执行某些特定行动。你的随从始终伴随你左右，尽其所能服从你的命令，但只有在与你的安危直接相关时才会让自己涉险。一旦你的随从死亡，只要你通过正当途径去请求、招募或强令，你的贵族家族或其他来源会在一个月内为你补上一名新随从。",
+          "你的随从与你同种族，性别由你选择，但不具备任何与其种族特性相称的出众特质。他们熟练轻甲和匕首。随从在你的先攻轮到其回合，但除非你下令，否则他们不会采取动作。在你的回合，你可以口头命令其移动（不需要你消耗动作）。你可以用一个动作口头命令其采取{@action 攻击}、{@action 疾走}、{@action 撤离}、{@action 回避}或{@action 协助}动作。",
+          {
+            "type": "statblockInline",
+            "dataType": "monster",
+            "data": {
+              "ENG_name": "Attendant",
+              "name": "随从",
+              "source": "Noble",
+              "size": [
+                "M"
+              ],
+              "type": {
+                "type": "humanoid",
+                "tags": [
+                  "任意种族"
+                ]
+              },
+              "alignment": [
+                "A"
+              ],
+              "ac": [
+                {
+                  "ac": 14,
+                  "from": [
+                    "{@item 镶钉皮甲|PHB|皮革}"
+                  ]
+                }
+              ],
+              "hp": {
+                "average": 12,
+                "formula": "2d8 + 2"
+              },
+              "speed": {
+                "walk": 30
+              },
+              "cr": "0",
+              "str": 10,
+              "dex": 15,
+              "con": 12,
+              "int": 12,
+              "wis": 13,
+              "cha": 14,
+              "skill": {
+                "perception": "+2"
+              },
+              "passive": 13,
+              "languages": [
+                "通用语",
+                "一种你能说的语言"
+              ],
+              "action": [
+                {
+                  "ENG_name": "Dagger",
+                  "name": "匕首",
+                  "entries": [
+                    "{@atk mw} {@hit 4}命中，触及 5 尺，单一目标。命中：5（{@damage 1d4 + 2}）点穿刺伤害。"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "ENG_name": "Encouraging Words",
+        "name": "鼓舞之言",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "同样在 1 级时，你可以用言语提振盟友的士气。你获得一个生命值池，可用于赋予盟友临时生命值，其数值等于你的贵族等级×5。你用一个动作鼓舞{@homebrew 10|5}尺内的一名盟友，并依你的选择灌输其中一部分或全部临时生命值。由于这些鼓舞之言需要亲近传递，你必须身处盟友 10 尺以内。若盟友当前生命值不足 1 点，你便无法以这种方式给予其临时生命值。你不能对自身使用鼓舞之言。鼓舞之言的生命值池会在长休后完全补充。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage",
+        "name": "贵族血统",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "最后，在 1 级时，选择一个贵族血统，它决定你的贵族教养领域、专精方向或传承于你的传统。你的贵族血统，本质上就是使你成为独特一类贵族的东西。例如，战争血统专注于战斗、武器与战争中的领导。你可以从以下血统中选择：交涉血统、神话血统或战争血统。你在 1 级、3 级、5 级、7 级、{@homebrew 11级、}14 级和{@homebrew 18级|17级}时基于你的贵族血统获得职业特性。"
+        ],
+        "classFeature": "贵族血统|贵族|Noble|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Charismatic Armor",
+        "name": "魅力护甲",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 2,
+        "entries": [
+          "在 2 级时，你纯粹的存在便散发出魅力的光环，令大多数生物难以击中你。你的护甲等级永远至少等于 10 + 你的敏捷调整值 + 你的魅力调整值，即使你当前已通过其他途径拥有其他护甲等级也是如此。你的魅力护甲不会因佩戴盾牌或护甲而提升数值，但可以因佩戴魔法物品而提升。对魅惑状态免疫或对抗魅惑状态具有优势的生物，在你使用此护甲等级时对你的攻击检定具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Majesty Score",
+        "name": "威严值",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 2,
+        "entries": [
+          "在 2 级时，你获得一个威严值，用以表达你对他人的影响力。当你完成一次短休或长休时，根据你的魅力调整值掷 1d4。将此结果结合下述威严值表的加值或减值，来构成你的威严值。在特定等级（见贵族职业表），无论你的威严值掷出多少，都不能低于某个数值。任何抵抗使用你威严值的职业特性的豁免检定{@homebrew 使用|等同于 8 + 你的熟练加值 +}你的魅力调整值。",
+          {
+            "ENG_name": "Majesty",
+            "type": "abilityDc",
+            "name": "威严",
+            "attributes": [
+              "cha"
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "威严值表",
+            "colLabels": [
+              "加值/减值",
+              "情况"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "+4",
+                "你身处你的贵族家族或头衔具有影响力的地区。"
+              ],
+              [
+                "+2",
+                "你身处贵族家族或贵族头衔普遍受到重视的地区。"
+              ],
+              [
+                "+1",
+                "与你同行者（你的随从除外）将你的头衔或贵族身份视为具有影响力或值得敬重。"
+              ],
+              [
+                "-3",
+                "你身处贵族家族或头衔不受尊重、不被重视或不获尊荣的地区。"
+              ],
+              [
+                "-2",
+                "与你同行者（你的随从除外）认为你的头衔或贵族身份无甚影响力、不值得敬重。"
+              ],
+              [
+                "+/-",
+                "DM 可以依其认为必要的各种情况（类似上述情形）调整加值或减值。"
+              ]
+            ]
+          },
+          {
+            "type": "entries",
+            "entries": [
+              "你可以用你的威严值做到以下几点：",
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "ENG_name": "Affecting Persona",
+                    "type": "entries",
+                    "name": "气度感化",
+                    "entries": [
+                      "你可以降低你的威严值，以类似以下任一法术的方式影响他人，但此效果并非魔法：{@spell 安定心神|PHB}（1 点）、{@spell 命令术}（1 点）和{@spell 暗示术}（2 点）。因此，若你的威严值为 12 并使用了安定心神，则在你能重掷威严值之前，你的威严值为 10。所需的唯一法术成分是言语成分。除此之外，将该法术照常处理，只是它是非魔法效果且无需专注。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Bolstered Spirits",
+                    "type": "entries",
+                    "name": "振奋精神",
+                    "entries": [
+                      "你可以用你的鼓舞之言职业特性来治疗盟友，而非灌输临时生命值。只有当你的威严值等于或高于 14 时才能如此做。除非生物当前生命值至少为 1 点，否则你无法以这种方式治疗它。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Persuasive Aristocrat",
+                    "type": "entries",
+                    "name": "雄辩贵族",
+                    "entries": [
+                      "每当你进行{@skill 游说}或{@skill 欺瞒}检定时，只要你的威严值等于或高于 6，你的检定结果就永远不会低于你的威严值。"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Uncanny Presence",
+                    "type": "entries",
+                    "name": "神妙威仪",
+                    "entries": [
+                      "作为一个附赠动作，或作为对被攻击指定为目标时的反应，你可以将你的威严值降低 4，使你的护甲等级等于你的魅力值 + 1d4。此护甲等级持续到你下一回合结束。对魅惑状态免疫或抵抗魅惑状态具有优势的生物，攻击此护甲等级时具有优势。"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 4,
+        "entries": [
+          "在 4 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 5,
+        "entries": [
+          "在 5 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|5",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 7,
+        "entries": [
+          "在 7 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Sublime Majesty",
+        "name": "崇高威严",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 9,
+        "entries": [
+          "在 9 级时，若你感到自己的影响力动摇，可以重申你的贵族本色。若你的威严值低于你的魅力值，你可以用一个附赠动作掷 1d4 并加到你的威严值上。在你必须进行一次短休或长休才能再次如此做之前，你只能这样做一次。"
+        ]
+      },
+      {
+        "ENG_name": "Majesty Score (minimum 10)",
+        "name": "威严值（最低 10）",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 10,
+        "entries": [
+          "在 10 级时，当你掷威严值时，其最低为 10。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 11,
+        "entries": [
+          "在 11 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|11",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 12,
+        "entries": [
+          "在 12 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Majesty Score (minimum 14)",
+        "name": "威严值（最低 14）",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 13,
+        "entries": [
+          "在 13 级时，当你掷威严值时，其最低为 14。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 14,
+        "entries": [
+          "在 14 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|14",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Charisma Score Increase",
+        "name": "魅力值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 15,
+        "entries": [
+          "在 15 级时，你对魅力的运用已炉火纯青，能将其发挥到超越寻常生物的地步。你的魅力值提升 2 点，上限为 22。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 16,
+        "entries": [
+          "在 16 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Majesty Score (minimum 16)",
+        "name": "威严值（最低 16）",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 17,
+        "entries": [
+          "在 17 级时，当你掷威严值时，其最低为 16。"
+        ]
+      },
+      {
+        "ENG_name": "Noble Lineage Feature",
+        "name": "贵族血统特性",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 18,
+        "entries": [
+          "在 18 级时，你从你的贵族血统获得另一个特性。"
+        ],
+        "classFeature": "贵族血统特性|贵族|Noble|18",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 19,
+        "entries": [
+          "在 19 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，使用此特性不能将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Charisma Score Increase",
+        "name": "魅力值提升",
+        "source": "Noble",
+        "className": "贵族",
+        "classSource": "Noble",
+        "level": 20,
+        "entries": [
+          "在 20 级时，你的魅力值再次提升 2 点，上限为 24。"
+        ]
+      }
+    ],
+    "subclassTitle": "贵族血统",
+    "ENG_name": "Noble"
+  },
+  "en": {
+    "name": "Noble",
+    "startingProficiencies": {
+      "weapons": [
+        "One simple weapon of your choice"
+      ],
+      "tools": [
+        "Two instruments of your choice"
+      ],
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "history",
+              "insight",
+              "intimidation",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "performance",
+              "persuasion",
+              "religion"
+            ],
+            "count": 3
+          }
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) any simple melee weapon or (b) any simple ranged weapon and 20 pieces of ammunition",
+        "(a) a {@filter musical instrument|items|rarity=none|type=instrument} of your choice or (b) a book of lore",
+        "(a) a {@item riding horse|PHB}, {@item riding saddle|PHB}, and {@item bit and bridle|PHB} or (b) a {@item donkey|PHB}, {@item pack saddle|PHB}, and {@item cart|PHB} or (c) a {@item mastiff|PHB|pair of mastiffs}",
+        "(a) a {@item diplomat's pack|PHB} or (b) a {@item scholar's pack|PHB}",
+        "a set of {@item fine clothes|PHB} and a {@item signet ring|PHB}."
+      ],
+      "defaultData": [
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "instrumentMusical"
+            }
+          ],
+          "b": []
+        },
+        {
+          "a": [
+            "riding horse|PHB",
+            "riding saddle|PHB"
+          ],
+          "b": [
+            "donkey|PHB",
+            "pack saddle|PHB",
+            "cart|PHB"
+          ],
+          "c": [
+            "mastiff|PHB"
+          ]
+        },
+        {
+          "a": [
+            "diplomat's pack|PHB"
+          ],
+          "b": [
+            "scholar's pack|PHB"
+          ]
+        },
+        {
+          "_": [
+            "fine clothes|PHB",
+            "signet ring|PHB"
+          ]
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "name": "Attendant",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "At 1st level, you are always accompanied by an attendant to take care of all tasks you desire him or her to take care of. Your attendant's role in your life could vary. Based on your chosen noble lineage, your attendant may alter or perform certain actions. Your attendant is always with you, obeys your commands to the best of their ability, but will only put themselves at risk when it is directly related to your wellbeing. Should your attendant ever die, you recieve another within one month's time from your noble house or from some other source, assuming you take to the proper channels to request, recruit, or demand one.",
+          "Your attendant is of your race, a gender of your choice, but lack any exceptionalities that befit them racial traits. They are proficient in light armor and daggers. Attendants take their turn on your initiative, though they don't take an action unless you command them to. On your turn, you can verbally command them where to move (no action required by you). You can use an action to verbally command them to take the {@action Attack}, {@action Dash}, {@action Disengage}, {@action Dodge}, or {@action Help} action.",
+          {
+            "type": "statblockInline",
+            "statblockType": "monster",
+            "statblockData": {
+              "name": "Attendant",
+              "source": "Noble",
+              "size": [
+                "M"
+              ],
+              "type": {
+                "type": "humanoid",
+                "tags": [
+                  "any race"
+                ]
+              },
+              "alignment": [
+                "A"
+              ],
+              "ac": [
+                {
+                  "ac": 14,
+                  "from": [
+                    "{@item Studded Leather Armor|PHB|leather}"
+                  ]
+                }
+              ],
+              "hp": {
+                "average": 12,
+                "formula": "2d8 + 2"
+              },
+              "speed": {
+                "walk": 30
+              },
+              "cr": "0",
+              "str": 10,
+              "dex": 15,
+              "con": 12,
+              "int": 12,
+              "wis": 13,
+              "cha": 14,
+              "skill": {
+                "perception": "+2"
+              },
+              "passive": 13,
+              "languages": [
+                "Common",
+                "one language that you can speak"
+              ],
+              "action": [
+                {
+                  "name": "Dagger",
+                  "entries": [
+                    "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. Hit: 5 ({@damage 1d4 + 2}) piercing damage."
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Encouraging Words",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "Also at 1st level, you may use your words to bolster morale in your allies. You gain a pool of hit points that you can use to impart temporary hit points to an ally, equal to your levels in noble x 5. As an action, you encourage an ally within {@homebrew 10|5} feet of yourself and instill a portion of the temporary hit points or all of it, at your choice. You must be within 10 feet of an ally, due to the intimacy of these encouraging words. You cannot give an ally temporary hit points in this way if they do not already have at least 1 hit point. You cannot use your encouraging words on yourself. Your pool of hit points for encouraging words fully replenish after a long rest."
+        ]
+      },
+      {
+        "name": "Noble Lineage",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 1,
+        "entries": [
+          "And finally, at 1st level, choose a noble lineage that decides your area of noble upbringing, specialty focus, or traditions that were passed down on you. Your noble lineage is, essentially, that which makes you a unique type of noble. The Lineage of Warfare, for example, focuses on combat, weapons, and leadership in warfare. You may choose between: Lineage of Diplomacy, Lineage of Myth, or Lineage of Warfare. You gain class features based on your noble lineage at 1st, 3rd, 5th, 7th, {@homebrew 11th,} 14th, and {@homebrew 18th|17th} level."
+        ],
+        "classFeature": "Noble Lineage|Noble|Noble|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage"
+      },
+      {
+        "name": "Charismatic Armor",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 2,
+        "entries": [
+          "At 2nd level, your mere presence exudes a charismatic aura that is difficult to strike to most creatures. You always have an armor class that is at least equal to 10 + your Dexterity Modifier + your Charisma modifier, even if you currently have another armor class from other means. Your charismatic armor cannot increase in value by wearing shields or armor, but can from wearing magical items. Creatures who are immune to being charmed or who have advantage against the charmed condition have advantange to attack rolls against you when using this armor class."
+        ]
+      },
+      {
+        "name": "Majesty Score",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you gain a majesty score that you use to express your influence on others. When you finish a short or long rest, roll 1d4 per your Charisma modifier. Use this result, applying bonuses or penalties based on the Majesty Score Table below, to formulate your majesty score. At certain levels (see the Noble class table), no matter what you roll for your majesty score, it cannot be less than a certain amount. Any saving throw to resist a class feature using your majesty score {@homebrew uses|is equal to 8 + your Proficiency bonus +} your Charisma modifier.",
+          {
+            "type": "abilityDc",
+            "name": "Majesty",
+            "attributes": [
+              "cha"
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Majesty Score Table",
+            "colLabels": [
+              "Bonus/Penalty",
+              "Curcumstance"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "+4",
+                "You are in a region where your noble house or title is considered influential."
+              ],
+              [
+                "+2",
+                "You are in a region where noble houses or aristocratic titles are considered influential."
+              ],
+              [
+                "+1",
+                "You are travelling with individuals (other than your attendants) who consider your title or nobility as influential or worthy of respect."
+              ],
+              [
+                "-3",
+                "You are in a region where noble houses or titles are not respected, valued, or honored."
+              ],
+              [
+                "-2",
+                "You are travelling with individuals (other than your attendants) who consider your title or nobility as something that is not very influential or worthy of respect."
+              ],
+              [
+                "+/-",
+                "Your DM may vary bonuses or penalties based on various circumstances they deem necessary similar to the above situations."
+              ]
+            ]
+          },
+          {
+            "type": "entries",
+            "entries": [
+              "You may use your majesty score to do the following:",
+              {
+                "type": "options",
+                "entries": [
+                  {
+                    "type": "entries",
+                    "name": "Affecting Persona",
+                    "entries": [
+                      "You may reduce your majesty score to affect others in a fashion similiar to any of the following spells, except the effect is non-magical: {@spell calm emotions|PHB} (1 point), {@spell command} (1 point), and {@spell suggestion} (2 points). Thus if you had a majesty score of 12 and you used calm emotions you would have a majesty score of 10 until you could reroll your majesty score. The only components required is a verbal component. Otherwise, treat the spell as normal except it is a non-magical effect and requiring no concentration."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Bolstered Spirits",
+                    "entries": [
+                      "You may use your Encouraging Words class feature to heal your allies, instead of instilling temporary hit points. You can only do so when your majesty score equals 14 or greater. You cannot heal a creature in this way unless they have at least 1 hit point."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Persuasive Aristocrat",
+                    "entries": [
+                      "Whenever you roll a {@skill persuasion} or {@skill deception} check, your result can never be lower than your majesty score so long as your majesty score equals 6 or higher."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Uncanny Presence",
+                    "entries": [
+                      "As a bonus action or reaction to being targetted by an attack, you may reduce your majesty score by 4 to have an armor class equal to your Charisma score + 1d4. This armor class lasts until the end of your next turn. Creatures immune to or who have advantage to resisting the charmed condition roll attacks against this armor class with advantage."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 3,
+        "entries": [
+          "At the 3rd level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 4,
+        "entries": [
+          "At the 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 5,
+        "entries": [
+          "At the 5th level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|5",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 6,
+        "entries": [
+          "At the 6th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 7,
+        "entries": [
+          "At the 7th level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 8,
+        "entries": [
+          "At the 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Sublime Majesty",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 9,
+        "entries": [
+          "At 9th level, you may reassert your noble self if you feel your influence wavering. If your majesty score is below your Charisma score, you may use a bonus action to roll 1d4 to add to your majesty score. You may do so once before you must take a short or long rest to do so again."
+        ]
+      },
+      {
+        "name": "Majesty Score (minimum 10)",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 10,
+        "entries": [
+          "At the 10th level, when you roll for your Majesty Score, you have a minimum of 10."
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 11,
+        "entries": [
+          "At the 11th level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|11",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 12,
+        "entries": [
+          "At the 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Majesty Score (minimum 14)",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 13,
+        "entries": [
+          "At the 13th level, when you roll for your Majesty Score, you have a minimum of 14."
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 14,
+        "entries": [
+          "At the 14th level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Charisma Score Increase",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 15,
+        "entries": [
+          "At 15th level, you have such experience with utilizing your charisma that you become better equiped to exploit it beyond normal creatures. You gain +2 to your Charisma score to a maximum of 22."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 16,
+        "entries": [
+          "At the 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Majesty Score (minimum 16)",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 17,
+        "entries": [
+          "At the 17th level, when you roll for your Majesty Score, you have a minimum of 16."
+        ]
+      },
+      {
+        "name": "Noble Lineage Feature",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 18,
+        "entries": [
+          "At the 18th level, you gain another feature from your Noble Lineage"
+        ],
+        "classFeature": "Noble Lineage Feature|Noble|Noble|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Noble Lineage Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 19,
+        "entries": [
+          "At the 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Charisma Score Increase",
+        "source": "Noble",
+        "className": "Noble",
+        "classSource": "Noble",
+        "level": 20,
+        "entries": [
+          "At 20th level, your Charisma score increases +2 again to a maximum of 24."
+        ]
+      }
+    ],
+    "subclassTitle": "Noble Lineage"
+  },
+  "classes": [
+    "Lineage of Diplomacy|Noble",
+    "Lineage of Myth|Noble",
+    "Lineage of Warfare|Noble"
+  ]
+}

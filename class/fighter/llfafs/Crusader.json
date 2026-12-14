@@ -1,0 +1,198 @@
+{
+  "dataType": "class",
+  "uid": "class_Crusader|llfafs",
+  "id": "Crusader|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Crusader"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": ""
+  },
+  "en": {
+    "name": "Crusader",
+    "shortName": "Crusader",
+    "className": "Fighter",
+    "subclassFeatures": [
+      {
+        "name": "Crusader",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "Many warriors swear Oaths to gods of battle and war, but not all are blessed with the divine abilities of Paladins or Clerics. Those who fight for the gods without their explicit blessing are known as Crusaders. These zealots stand as champions of divine causes, their fervent belief fueling their battle fury.",
+          "Crusaders serve many gods and causes, but they all have one thing in common; fanatical devotion to what they believe is right. Their belief is forged in the fires of devotion, and a Crusader will snap rather than bend.",
+          {
+            "type": "insetReadaloud",
+            "name": "Optional Rule: Oathbreaker Paladins",
+            "entries": [
+              "Should a Paladin break or forsake their Oath in your game, the Crusader Archetype here can be used to represent a Paladin who has lost their divine power."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Crusader's Ire",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "You mark your foes for divine judgment. As a bonus action, you can Mark a creature within 60 feet as the target of your Crusader's Ire, granting you the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "Once per turn when you miss the creature with a weapon attack, you can immediately make another weapon attack against that creature using the same weapon.",
+              "When the creature is within your reach and casts a spell or makes an attack against a creature other than you, you can use your reaction to make an opportunity attack.",
+              "When the creature forces you to make a saving throw, you can roll a {@dice d6}, and add the result to your saving throw."
+            ]
+          },
+          "Your Mark lasts for 1 minute, or until the Marked creature is slain. Once you Mark a creature in this way you must finish a short or long rest before you can Mark another creature as the target of your Crusader's Ire."
+        ],
+        "foundrySystem": {
+          "activation.condition": "",
+          "range": {
+            "value": 60,
+            "units": "ft"
+          },
+          "target": {
+            "value": 1,
+            "type": "creature"
+          }
+        },
+        "foundryImg": "icons/skills/targeting/target-glowing-yellow.webp"
+      },
+      {
+        "name": "Fanatical Disciple",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "religion": true
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You gain proficiency in {@skill Religion|PHB}, and whenever you make an Intelligence ({@skill Religion|PHB}) check related to the god or cause you serve you add double your proficiency bonus to your roll."
+        ],
+        "foundryImg": "icons/sundries/books/book-symbol-cross-blue.webp"
+      },
+      {
+        "name": "Renewed Fervor",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "header": 2,
+        "consumes": {
+          "name": "Crusader's Ire",
+          "amount": -1
+        },
+        "entries": [
+          "Your fanaticism grants you bursts of fervor in battle. When you use {@classFeature Second Wind|Fighter||1} you regain the use of {@subclassFeature Crusader's Ire|Fighter||Crusader|llfafs|3}.",
+          "In addition, when you Mark a creature as the target of your Crusader's Ire, you can move up to 30 feet toward it as part of the same bonus action without expending your movement."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you use Second Wind"
+          }
+        },
+        "foundryImg": "icons/magic/control/buff-strength-muscle-damage-orange.webp"
+      },
+      {
+        "name": "Zealous Fury",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Your conviction allows you to survive blows that would slay those of lesser faith. When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 hit point instead, instantly making one weapon attack against your attacker.",
+          "Once you use this feature you must finish a short or long rest before you can use it again. If you have no uses left, you can use it again, but you instantly gain a level of exhaustion."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you are reduced to 0 Hit Points but not killed outright"
+          }
+        },
+        "foundryImg": "icons/magic/life/heart-cross-strong-flame-purple-orange.webp"
+      },
+      {
+        "name": "Righteous Judgement",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "You are the arbiter of divine wrath. When you hit the target of {@subclassFeature Crusader's Ire|Fighter||Crusader|llfafs|3} with a weapon attack, you can end the Mark to have your attack to deal maximum damage instead of rolling.",
+          "If the attack reduces the target to 0 hit points you instantly regain the use of {@subclassFeature Crusader's Ire|Fighter||Crusader|llfafs|3}."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you hit the target of Crusader's Ire with a weapon attack"
+          }
+        },
+        "foundryImg": "icons/skills/targeting/target-strike-gray.webp"
+      },
+      {
+        "name": "Legendary Crusader",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Crusader",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "When the target of {@subclassFeature Crusader's Ire|Fighter||Crusader|llfafs|3} target's you with an attack, you can use your reaction to make a single weapon attack against that creature. If you use this reaction after the attack hits you, your weapon attack is made with advantage."
+        ],
+        "foundrySystem": {
+          "cost": 1,
+          "type": "reaction",
+          "condition": "When the target of Crusader's Ire targets you with an attack"
+        },
+        "foundryImg": "icons/skills/melee/weapons-crossed-swords-white-blue.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Tempestuous Blade|llspell",
+  "id": "Tempestuous Blade|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "V",
+  "level": 0,
+  "displayName": {
+    "zh": "暴风之刃",
+    "en": "Tempestuous Blade"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Tempestuous Blade",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": "a simple or martial melee weapon"
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "round"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "As a bonus action, you infuse the melee weapon used in the casting of this spell with electrified magic. Until the start of your next turn, your attacks with that weapon deal lightning damage in place of the weapon's normal damage type.",
+      "Once per casting when you deal lightning damage with this spell, you can infuse your target with an electrical charge until the start of your next turn. If the target uses a reaction of any kind before then, this tempestuous charge is unleashed and it takes {@damage 1d6} lightning damage."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The lightning damage dealt by this spell when the target uses its reaction increases at 5th level ({@damage 1d8}), 11th level ({@damage 1d10}), and 17th level ({@damage 1d12})."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "scalingLevelDice": {
+      "label": "lightning damage",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantTB000"
+          }
+        ],
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "name": "Damage (1d6)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal lightning damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "name": "Damage (1d8)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal lightning damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "name": "Damage (1d10)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal lightning damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "name": "Damage (1d12)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal lightning damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Tempestuous Blade (Alternate)",
+        "foundryId": "LLCSEnchantTB000",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Tempestuous {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "lightning"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-flanged-lightning.webp",
+    "html": "As a bonus action, you infuse the melee weapon used in the casting of this spell with electrified magic. Until the start of your next turn, your attacks with that weapon deal lightning damage in place of the weapon's normal damage type.\nOnce per casting when you deal lightning damage with this spell, you can infuse your target with an electrical charge until the start of your next turn. If the target uses a reaction of any kind before then, this tempestuous charge is unleashed and it takes {@damage 1d6} lightning damage."
+  },
+  "zh": {
+    "name": "暴风之刃",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": "一把简易或军用近战武器"
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "round"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "作为附赠动作，你将施法时使用的近战武器注入带电魔法。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成闪电伤害。",
+      "每次施放本法术时，当你造成闪电伤害，你可以为目标注入一道电气充能，持续至你的下一回合开始。若目标在此期间以任何形式使用了反应，则会释放这道风暴充能，使其受到{@damage 1d6} 点闪电伤害。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当目标使用其反应时，本法术造成的闪电伤害在 5 级（{@damage 1d8}）、11 级（{@damage 1d10}）和 17 级（{@damage 1d12}）时提升。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "scalingLevelDice": {
+      "label": "闪电伤害",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "miscTags": [
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantTB000"
+          }
+        ],
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "ENG_name": "Damage (1d6)",
+        "name": "伤害（1d6）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成闪电伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "ENG_name": "Damage (1d8)",
+        "name": "伤害（1d8）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成闪电伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "ENG_name": "Damage (1d10)",
+        "name": "伤害（1d10）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成闪电伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "ENG_name": "Damage (1d12)",
+        "name": "伤害（1d12）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成闪电伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "lightning"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Tempestuous Blade (Alternate)",
+        "name": "暴风之刃（变体）",
+        "foundryId": "LLCSEnchantTB000",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Tempestuous {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "lightning"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/sword-flanged-lightning.webp",
+    "ENG_name": "Tempestuous Blade",
+    "html": "作为附赠动作，你将施法时使用的近战武器注入带电魔法。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成闪电伤害。\n每次施放本法术时，当你造成闪电伤害，你可以为目标注入一道电气充能，持续至你的下一回合开始。若目标在此期间以任何形式使用了反应，则会释放这道风暴充能，使其受到{@damage 1d6} 点闪电伤害。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

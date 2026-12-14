@@ -1,0 +1,276 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Loaded Fate|FftForbiddenTome",
+  "id": "Loaded Fate|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "D",
+  "displayName": {
+    "zh": null,
+    "en": "Loaded Fate"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Loaded Fate",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when one or more dice are rolled by a creature you can see within 60 feet"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You turn one face of fate toward the light. After the triggering roll, but before its effects resolve, choose one die rolled and replace its result with any number it could normally roll. That number becomes its actual result.",
+      {
+        "type": "entries",
+        "name": "Absolute Die Control",
+        "entries": [
+          "The altered die is treated as though it had naturally rolled the chosen number. Changing a d20 to 20 creates a natural 20, while changing it to 1 creates a natural 1. The altered result can affect Critical Hits, Death Saving Throws, Recharge rolls, random tables, damage rolls, healing rolls, and any other effect that depends on the number actually rolled."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Multiple Dice",
+        "entries": [
+          "If the triggering roll contains multiple dice, you initially control only one of them. You can control additional dice from the same roll. For each additional die beyond the number you can control for free, you take escalating Psychic damage: {@damage 1d10} for the first additional die, {@damage 2d10} for the second, {@damage 3d10} for the third, and so on. This damage can't be reduced or prevented. Each controlled die can be assigned a different result."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Advantage and Disadvantage",
+        "entries": [
+          "If a d20 roll is made with Advantage or Disadvantage, you can alter either die before the final die is selected. If you control both dice, you can choose the result of each separately."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Fortune and Ruin",
+        "entries": [
+          "You aren't required to improve a roll. You can set a die to any legal result, whether that benefits or harms the creature making the roll."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "You can control one additional die for free for each spell slot level above 3. When cast using a level 9 spell slot, you can assign any legal result to any number of dice in the triggering roll without taking Psychic damage for controlling additional dice."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "d7423e04c1644091",
+        "name": "Loaded Fate",
+        "type": "utility",
+        "descriptionEntries": [
+          "You turn one face of fate toward the light. After the triggering roll, but before its effects resolve, choose one die rolled and replace its result with any number it could normally roll. That number becomes its actual result."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "After the triggering roll, but before its effects resolve, choose one die rolled and replace its result with any number it could normally roll. That number becomes its actual result."
+        ]
+      },
+      {
+        "foundryId": "e1cbe168d940d628",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Loaded Fate — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Multiple Dice",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the triggering roll contains multiple dice, you initially control only one of them. You can control additional dice from the same roll. For each additional die beyond the number you can control for free, you take escalating Psychic damage: {@damage 1d10} for the first additional die, {@damage 2d10} for the second, {@damage 3d10} for the third, and so on. This damage can't be reduced or prevented. Each controlled die can be assigned a different result."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Advantage and Disadvantage",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If a d20 roll is made with Advantage or Disadvantage, you can alter either die before the final die is selected. If you control both dice, you can choose the result of each separately."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Fortune and Ruin",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "You aren't required to improve a roll. You can set a die to any legal result, whether that benefits or harms the creature making the roll."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Loaded Fate. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "f3c76a0dbe8b499d",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "You can control one additional die for free for each spell slot level above 3. When cast using a level 9 spell slot, you can assign any legal result to any number of dice in the triggering roll without taking Psychic damage for controlling additional dice."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can control one additional die for free for each spell slot level above 3. When cast using a level 9 spell slot, you can assign any legal result to any number of dice in the triggering roll without taking Psychic damage for controlling additional dice."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "After the triggering roll, but before its effects resolve, choose one die rolled and replace its result with any number it could normally roll. That number becomes its actual result. Changing a d20 to 20 creates a natural 20, while changing it to 1 creates a natural 1. The altered result can affect Critical Hits, Death Saving Throws, Recharge rolls, random tables, damage rolls, healing rolls, and any other effect that depends on the number actually rolled."
+      }
+    },
+    "html": "You turn one face of fate toward the light. After the triggering roll, but before its effects resolve, choose one die rolled and replace its result with any number it could normally roll. That number becomes its actual result.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Absolute Die Control</div><div class=\"parser-entries-content\">The altered die is treated as though it had naturally rolled the chosen number. Changing a d20 to 20 creates a natural 20, while changing it to 1 creates a natural 1. The altered result can affect Critical Hits, Death Saving Throws, Recharge rolls, random tables, damage rolls, healing rolls, and any other effect that depends on the number actually rolled.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Multiple Dice</div><div class=\"parser-entries-content\">If the triggering roll contains multiple dice, you initially control only one of them. You can control additional dice from the same roll. For each additional die beyond the number you can control for free, you take escalating Psychic damage: {@damage 1d10} for the first additional die, {@damage 2d10} for the second, {@damage 3d10} for the third, and so on. This damage can't be reduced or prevented. Each controlled die can be assigned a different result.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Advantage and Disadvantage</div><div class=\"parser-entries-content\">If a d20 roll is made with Advantage or Disadvantage, you can alter either die before the final die is selected. If you control both dice, you can choose the result of each separately.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Fortune and Ruin</div><div class=\"parser-entries-content\">You aren't required to improve a roll. You can set a die to any legal result, whether that benefits or harms the creature making the roll.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

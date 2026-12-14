@@ -1,0 +1,1180 @@
+{
+  "dataType": "class",
+  "uid": "class_Wizard|GCC",
+  "id": "Wizard|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 6
+  },
+  "proficiency": [
+    "int",
+    "wis"
+  ],
+  "displayName": {
+    "zh": "法师",
+    "en": "Wizard"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "法师",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "history",
+              "insight",
+              "investigation",
+              "medicine",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "{@item 匕首|phb|匕首}",
+        "{@item 飞镖|phb|飞镖}",
+        "{@item 投石索|phb|投石索}",
+        "{@item 长棍|phb|长棍}",
+        "{@item 轻弩|phb|轻弩}"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "一本{@item 法术书|phb}。",
+        "（a）一根{@item 长棍|phb}，或（b）一把{@item 匕首|phb}。",
+        "（a）一个{@item 材料包|phb}，或（b）一个{@item 奥术法器|phb}。",
+        "（a）一个{@item 学者套组|phb}，或（b）一个{@item 探索套组|phb}。"
+      ],
+      "goldAlternative": "一本法术书和{@dice 2d4×10|2d4 × 10|起始金币}",
+      "defaultData": [
+        {
+          "_": [
+            "法术书|phb"
+          ]
+        },
+        {
+          "a": [
+            "长棍|phb"
+          ],
+          "b": [
+            "匕首|phb"
+          ]
+        },
+        {
+          "a": [
+            "材料包|phb"
+          ],
+          "b": [
+            "奥术法器|phb"
+          ]
+        },
+        {
+          "a": [
+            "学者套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "entries": [
+        "{@b 奥术传承：}在 3 级时而非 1 级时选择你的奥术传承。",
+        "你不会因兼职而自动获得一本法术书，因此请确保你有办法获取一本。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "已知戏法"
+        ],
+        "rows": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "title": "法术位",
+        "colLabels": [
+          "{@filter 1环|spells|level=1|class=法师}",
+          "{@filter 2环|spells|level=2|class=法师}",
+          "{@filter 3环|spells|level=3|class=法师}",
+          "{@filter 4环|spells|level=4|class=法师}",
+          "{@filter 5环|spells|level=5|class=法师}"
+        ],
+        "rows": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            3,
+            3,
+            2
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Spellscript",
+        "name": "法术符文",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你可以读写{@variantrule 法术符文|GCC}——一种由符文、符号与记法组成的学术语言，法师用它记录奥术知识与法术。",
+          "关于此特性的更多细节，见{@variantrule 法术符文|GCC}一节。"
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你通过对法术书、符文与奥术印记的潜心研习，获得了施展法术的能力。",
+          {
+            "ENG_name": "Spellbook",
+            "name": "法术书",
+            "entries": [
+              "在 1 级时，你拥有一本法术书，可以在其中记录你的已知法术与奥术研究。",
+              "关于你的法术书的更多细节，见{@variantrule 法术书|GCC|法术书}一节。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Cantrips",
+            "name": "戏法",
+            "entries": [
+              "在 1 级时，你从法师法术列表中知晓三个自选戏法。你在更高等级会学到更多自选的法师戏法，如\"法师职业特性\"表中{@i 已知戏法}一列所示。",
+              {
+                "ENG_name": "Memorable:",
+                "name": "易于记忆：",
+                "entries": [
+                  "戏法足够简单，你可以直接记诵——它们无需记录或准备。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Replacing Known Cantrips:",
+                "name": "替换已知戏法：",
+                "entries": [
+                  "当你获得一个法师等级时，你可以选择一个你知晓的法师戏法，并用法师法术列表中的另一个戏法替换它。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spells Known of 1st-level and Higher",
+            "name": "1 环及更高环阶的已知法术",
+            "entries": [
+              "在 1 级时，你从法师法术列表中知晓六个自选的 1 环法术。将这些法术写入你的法术书。",
+              {
+                "ENG_name": "Recorded Knowledge:",
+                "name": "记录的知识：",
+                "entries": [
+                  "1 环及更高环阶的法术太过繁复，凡人心智无法记诵——将这些法术写入你的法术书加以记录。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Learning New Spells:",
+                "name": "学习新法术：",
+                "entries": [
+                  "每当你获得一个法师等级，你可以免费将两个自选的法师法术加入你的法术书。这些法术的环阶必须是你拥有对应法术位的环阶，如\"法师职业特性\"表中所示。"
+                ],
+                "type": "entries"
+              },
+              "此外，你在冒险途中可能发现其他法师法术——例如卷轴上或法术书中。如果你能解读其法术符文，或许可以将它们抄入你自己的法术书。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Preparing Spells",
+            "name": "准备法术",
+            "entries": [
+              "你必须准备你可以施展的法师法术列表，从你已记录的法师法术中进行选择。",
+              {
+                "ENG_name": "Preparing Your Spell List:",
+                "name": "准备你的法术列表：",
+                "entries": [
+                  "从你的法术书中选择数量等于你的智力调整值+你的法师等级（至少一个法术）的法师法术。",
+                  "已准备的法术必须是你拥有对应环阶法术位的法术，且你在准备它们时必须能够查阅法术书中的这些法术。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Changing Your Prepared Spells:",
+                "name": "更改已准备法术：",
+                "entries": [
+                  "当你完成一次长休时，你可以更改你的已准备法术列表。准备一份新的法师法术列表需要时间：列表上每个法术每环阶至少 1 分钟。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Preparing Spells",
+                "type": "inset",
+                "name": "准备法术",
+                "entries": [
+                  {
+                    "ENG_name": "Number of Spells:",
+                    "name": "法术数量：",
+                    "entries": [
+                      "你的智力调整值+你的法师等级（至少一个法术）"
+                    ],
+                    "type": "entries"
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Casting Spells",
+            "name": "施法",
+            "entries": [
+              "\"法师职业特性\"表展示了你可用来施展已准备的 1 环及更高环阶法师法术的法术位数量。",
+              "要施展一个你已准备的法术，你必须消耗一个不低于该法术环阶的法术位。施展法术不会将它从你的已准备法术列表中移除，且当你完成一次长休时，你恢复所有已耗用的法术位。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Ability",
+            "name": "施法属性",
+            "entries": [
+              "智力是你法师法术的施法属性。你施展任何法师法术时，使用你的智力调整值来设定其豁免 DC 或攻击调整值。",
+              {
+                "ENG_name": "Spellcasting Ability",
+                "type": "inset",
+                "name": "施法属性",
+                "entries": [
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityDc",
+                    "name": "法术",
+                    "attributes": [
+                      "int"
+                    ]
+                  },
+                  {
+                    "ENG_name": "Spell",
+                    "type": "abilityAttackMod",
+                    "name": "法术",
+                    "attributes": [
+                      "int"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Ritual Casting",
+            "name": "仪式施法",
+            "entries": [
+              "如果（a）该法术带有仪式标签，且（b）你能在你的法术书中查阅到该法术，你就可以将一个法师法术作为仪式施展。你无需先准备该法术即可将其作为仪式施展。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Spellcasting Focus",
+            "name": "法器",
+            "entries": [
+              "你可以使用你的法术书或奥术法器，作为你法师法术的施法法器。"
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Arcane Versatility",
+            "name": "奥术变通",
+            "entries": [
+              "当你完成一次长休时，你可以选择一个你知晓的法师戏法，并用法师法术列表中的另一个戏法替换它。"
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Arcane Tradition",
+        "name": "奥术传承",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "选择一个{@i 奥术传承}。你在 1 级、3 级、6 级和 10 级时从你的奥术传承处获得特性。",
+          {
+            "ENG_name": "Favored & Clashing Magic",
+            "name": "擅长与相冲魔法",
+            "entries": [
+              "法术被划分为八个传统的奥术力量学派。随着你开始在奥术传承中受训，其中一些学派对你而言变得更易——或更难——学习与掌握。",
+              "在 1 级时，你从你的奥术传承处获得一个{@i 擅长}学派和一个{@i 相冲}学派，并各有一个相关特性。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "奥术传承|法师|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Arcane Recovery",
+        "name": "奥术回想",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "当你完成一次短休时，你可以通过研习法术书恢复部分已耗用的法术位。这些法术位的环阶总和必须等于或低于你的法师等级的一半（向上取整），且每个法术位都不得为 6 环或更高。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Spell Research",
+        "name": "法术研究",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "作为奥术的学生，你能够在闲暇时通过潜心研习、钻研与实验学会新的法师法术。",
+          "关于此特性的更多细节，见{@variantrule 法术研究|GCC}一节。"
+        ]
+      },
+      {
+        "ENG_name": "Arcane Tradition Feature",
+        "name": "奥术传承特性",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的奥术传承处获得一个特性。"
+        ],
+        "classFeature": "奥术传承特性|法师|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Spellscript Savant",
+        "name": "法术符文学者",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "你学会了一门新技术，可以提升你法术符文与法术书写的品质。从下面列出的选项中选择一项。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Greater Spellscript Savant:",
+                "name": "高等法术符文学者：",
+                "entries": [
+                  "在 8 级时，选择一个额外的特性。除非另有说明，你不能多次选择同一特性。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "ENG_name": "Compression",
+                "type": "entries",
+                "name": "压缩",
+                "entries": [
+                  "你学会了在书写中更高效地运用记法。当你书写法术符文时，你可以为每环阶额外花费一小时来压缩你的文本。",
+                  "压缩后的法术符文占用的实体空间为通常的一半（向上取整），并且在计算你法术书的{@i 魔法容量}时，视为其正常环阶的一半（向上取整）。"
+                ]
+              },
+              {
+                "ENG_name": "Encryption",
+                "type": "entries",
+                "name": "加密",
+                "entries": [
+                  "你可以加密你的法术符文，使其他法师在没有你的个人密钥的情况下无法解读。",
+                  "书写新的法术符文时，你可以为每环阶额外花费 1 小时来加密你的文本。",
+                  {
+                    "ENG_name": "Decryption:",
+                    "name": "解密：",
+                    "entries": [
+                      "你无法通过阅读加密的法术符文来准备法术——你必须阅读解密后的副本。解读你自己的加密文本需要为每环阶额外花费 1 小时。"
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "ENG_name": "Physical Cypher:",
+                    "name": "实体密钥：",
+                    "entries": [
+                      "你的加密密钥是一套过于繁复而无法记诵的奥代码与替换规则——它必须写在某处，且你在加密或解密法术符文时必须能够查阅它。"
+                    ],
+                    "type": "entries"
+                  }
+                ]
+              },
+              {
+                "ENG_name": "Potent Glyphs",
+                "type": "entries",
+                "name": "强化符文",
+                "entries": [
+                  "你学会了在书写法术符文时使用更节省成本的记法。计算抄写法术所需花费的金钱时，法术视为比正常低一环。",
+                  "你可以多次选择此选项。"
+                ]
+              },
+              {
+                "ENG_name": "Shorthand",
+                "type": "entries",
+                "name": "速记",
+                "entries": [
+                  "你学会了读写奥术速记。你书写法术符文、解读法术符文以及准备法术所需的时间减半（向上取整）。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Arcane Tradition Feature",
+        "name": "奥术传承特性",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你从你的奥术传承处获得一个特性。"
+        ],
+        "classFeature": "奥术传承特性|法师|GCC|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Signature Spell",
+        "name": "招牌法术",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "从你的法术书中选择一个 1 环法师法术作为你的招牌法术。只要你的招牌法术处于已准备状态，你就可以将它作为 1 环法术施展，而不消耗法术位。",
+          "你可以这样做的次数等于你的智力调整值，且当你完成一次长休后恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Arcane Tradition Feature",
+        "name": "奥术传承特性",
+        "source": "GCC",
+        "className": "法师",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，你从你的奥术传承处获得一个特性。"
+        ],
+        "classFeature": "奥术传承特性|法师|GCC|10",
+        "gainSubclassFeature": true
+      }
+    ],
+    "subclassTitle": "奥术传承",
+    "ENG_name": "Wizard"
+  },
+  "en": {
+    "name": "Wizard",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "history",
+              "insight",
+              "investigation",
+              "medicine",
+              "religion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "{@item dagger|phb|daggers}",
+        "{@item dart|phb|darts}",
+        "{@item sling|phb|slings}",
+        "{@item quarterstaff|phb|quarterstaffs}",
+        "{@item light crossbow|phb|light crossbows}"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "A {@item spellbook|phb}.",
+        "(a) a {@item quarterstaff|phb} or (b) a {@item dagger|phb}.",
+        "(a) {@item component pouch|phb} or (b) an {@item arcane focus|phb}.",
+        "(a) a {@item scholar's pack|phb} or (b) an {@item explorer's pack|phb}."
+      ],
+      "goldAlternative": "a spellbook and {@dice 2d4×10|2d4 × 10|Starting Gold}",
+      "defaultData": [
+        {
+          "_": [
+            "spellbook|phb"
+          ]
+        },
+        {
+          "a": [
+            "quarterstaff|phb"
+          ],
+          "b": [
+            "dagger|phb"
+          ]
+        },
+        {
+          "a": [
+            "component pouch|phb"
+          ],
+          "b": [
+            "arcane focus|phb"
+          ]
+        },
+        {
+          "a": [
+            "scholar's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "int": 13
+      },
+      "entries": [
+        "{@b Arcane Tradition:} Choose your arcane tradition at 3rd-level, not 1st.",
+        "You don't gain a spellbook automatically as a result of multiclassing, so make sure that you have the means to acquire one."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Cantrips Known"
+        ],
+        "rows": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      {
+        "title": "Spell Slots",
+        "colLabels": [
+          "{@filter 1st|spells|level=1|class=Wizard}",
+          "{@filter 2nd|spells|level=2|class=Wizard}",
+          "{@filter 3rd|spells|level=3|class=Wizard}",
+          "{@filter 4th|spells|level=4|class=Wizard}",
+          "{@filter 5th|spells|level=5|class=Wizard}"
+        ],
+        "rows": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            2,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            3,
+            3,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            3,
+            3,
+            2
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Spellscript",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You can read and write {@variantrule Spellscript|GCC}, an academic language of glyphs, symbols, and notations used by wizards to record arcane knowledge and spells.",
+          "See the {@variantrule Spellscript|GCC} section for more details about this feature."
+        ]
+      },
+      {
+        "name": "Spellcasting",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You gain the ability to cast magic spells through careful study of spellbooks, glyphs, and arcane sigils.",
+          {
+            "name": "Spellbook",
+            "entries": [
+              "At 1st-level, you have a spellbook into which you can record your known spells and arcane research.",
+              "See the {@variantrule Spellbooks|GCC|Spellbook} section for more details about your spellbook."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Cantrips",
+            "entries": [
+              "At 1st-level, you know three cantrips of your choice from the wizard spell list. You learn additional wizard cantrips of your choice at higher levels, as shown in the {@i Cantrips Known} column of the Class Features (Wizard) table.",
+              {
+                "name": "Memorable:",
+                "entries": [
+                  "Cantrips are simple enough for you to memorize—they don't need to be recorded or prepared."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Replacing Known Cantrips:",
+                "entries": [
+                  "When you gain a wizard level, you can choose one of the wizard cantrips you know and replace it with a different cantrip from the wizard spell list."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spells Known of 1st-level and Higher",
+            "entries": [
+              "At 1st-level, you know six 1st-level spells of your choice from the wizard spell list. Write these into your spellbook.",
+              {
+                "name": "Recorded Knowledge:",
+                "entries": [
+                  "Spells of 1st-level and higher are too complicated to be memorized by mortal minds—write these spells into your spellbook to keep them recorded."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Learning New Spells:",
+                "entries": [
+                  "Each time you gain a wizard level, you can add two wizard spells of your choice to your spellbook for free. Each of these spells must be of a level for which you have spell slots, as shown in the Class Features (Wizard) table."
+                ],
+                "type": "entries"
+              },
+              "In addition, you may find other wizard spells—such as on scrolls and in spellbooks—on your adventures. If you can decipher their spellscript, you may be able to write them into your own spellbook."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Preparing Spells",
+            "entries": [
+              "You must prepare the list of wizard spells that you can cast, choosing from your list of recorded wizard spells.",
+              {
+                "name": "Preparing Your Spell List:",
+                "entries": [
+                  "Choose a number of wizard spells from your spellbook equal to your Intelligence modifier + your wizard level (minimum of one spell).",
+                  "Prepared spells must be of a level for which you have spell slots, and you must be able to access the spells in your spellbook as you're preparing them."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Changing Your Prepared Spells:",
+                "entries": [
+                  "You can change your list of prepared spells when you finish a long rest. Preparing a new list of wizard spells requires time: at least 1 minute per spell level for each spell on your list."
+                ],
+                "type": "entries"
+              },
+              {
+                "type": "inset",
+                "name": "Preparing Spells",
+                "entries": [
+                  {
+                    "name": "Number of Spells:",
+                    "entries": [
+                      "your Intelligence modifier + your wizard level (minimum of one spell)"
+                    ],
+                    "type": "entries"
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Casting Spells",
+            "entries": [
+              "The Class Features (Wizard) table shows how many spell slots you have to cast your prepared wizard spells of 1st-level and higher.",
+              "To cast one of your prepared spells, you must expend a slot of the spell's level or higher. Casting a spell doesn't remove it from your list of prepared spells, and you regain all expended spell slots when you finish a long rest."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Ability",
+            "entries": [
+              "Intelligence is your spellcasting ability for your wizard spells. Use your Intelligence modifier to set the saving throw DC or attack modifier for any wizard spell you cast.",
+              {
+                "type": "inset",
+                "name": "Spellcasting Ability",
+                "entries": [
+                  {
+                    "type": "abilityDc",
+                    "name": "Spell",
+                    "attributes": [
+                      "int"
+                    ]
+                  },
+                  {
+                    "type": "abilityAttackMod",
+                    "name": "Spell",
+                    "attributes": [
+                      "int"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Ritual Casting",
+            "entries": [
+              "You can cast a wizard spell as a ritual if (a) the spell has the ritual tag and (b) you have access to the spell in your spellbook. You don't need to have a spell prepared first to cast it as a ritual."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Spellcasting Focus",
+            "entries": [
+              "You can use your spellbook or an arcane focus as a spellcasting focus for your wizard spells."
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Arcane Versatility",
+            "entries": [
+              "When you finish a long rest, you can choose one of the wizard cantrips you know and replace it with a different cantrip from the wizard spell list."
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Arcane Tradition",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Choose an {@i Arcane Tradition}. You gain features from your Arcane Tradition at 1st, 3rd, 6th, and 10th-level.",
+          {
+            "name": "Favored & Clashing Magic",
+            "entries": [
+              "Magic spells are categorized into eight traditional schools of arcane power. As you begin to train in your Arcane Tradition, some of these schools become easier—or more difficult—for you to learn and master.",
+              "At 1st-level, you gain one {@i Favored} and one {@i Clashing} school of magic from your Arcane Tradition, with an associated feature for each."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Arcane Tradition|Wizard|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Arcane Tradition"
+      },
+      {
+        "name": "Arcane Recovery",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "When you finish a short rest, you can recover some expended spell slots by studying your spellbook. The spell slots must have a combined level equal to or less than half your wizard level (rounded up), and none of the slots can be 6th-level or higher.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Spell Research",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "As a student of the arcane, you are able to learn new wizard spells in your downtime through careful study, research, and experimentation.",
+          "See the {@variantrule Spell Research|GCC} section for more details about this feature."
+        ]
+      },
+      {
+        "name": "Arcane Tradition Feature",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Arcane Tradition."
+        ],
+        "classFeature": "Arcane Tradition Feature|Wizard|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Arcane Tradition Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Spellscript Savant",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "You have learned a new technique to improve the quality of your spellscript and spell writing. Choose one of the options listed below.",
+          {
+            "entries": [
+              {
+                "name": "Greater Spellscript Savant:",
+                "entries": [
+                  "At 8th-level, choose an additional feature. You can't choose the same feature more than once unless specified otherwise."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Compression",
+                "entries": [
+                  "You have learned how to use notations more efficiently in your writing. When you write spellscript, you can spend one additional hour per spell level to compress your text.",
+                  "Compressed spellscript takes up half as much physical space as it normally would (rounded up) and—when calculating your spellbook's {@i magical capacity}—counts as half its normal spell level (rounded up)."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Encryption",
+                "entries": [
+                  "You can encrypt your spellscript, making it impossible for other wizards to decipher without your personal cypher.",
+                  "When writing new spellscript, you can spend 1 additional hour per spell level to encrypt your text.",
+                  {
+                    "name": "Decryption:",
+                    "entries": [
+                      "You can't prepare a spell by reading from encrypted spellscript—you must read from a decrypted copy. It takes 1 additional hour per spell level to decipher your own encrypted text."
+                    ],
+                    "type": "entries"
+                  },
+                  {
+                    "name": "Physical Cypher:",
+                    "entries": [
+                      "The cypher for your encryption is a set of arcane codes and substitutions too complicated to memorize—it must be written down somewhere, and you must be able to access it when encrypting or decrypting your spellscript."
+                    ],
+                    "type": "entries"
+                  }
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Potent Glyphs",
+                "entries": [
+                  "You have learned how to use cost-effective notations when writing spellscript. Spells count as one level lower than normal when calculating how much gold you must spend to write them.",
+                  "You can choose this option multiple times."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Shorthand",
+                "entries": [
+                  "You have learned how to read and write in arcane shorthand. You can write spellscript, decipher spellscript, and prepare spells in half the usual time (rounded up)."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arcane Tradition Feature",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature from your Arcane Tradition."
+        ],
+        "classFeature": "Arcane Tradition Feature|Wizard|GCC|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Arcane Tradition Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Signature Spell",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "Choose one 1st-level wizard spell from your spellbook to be your Signature Spell. While your signature spell is prepared, you may cast it as 1st-level spell without expending a spell slot.",
+          "You can do this a number of times equal to your Intelligence modifier, and you regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Arcane Tradition Feature",
+        "source": "GCC",
+        "className": "Wizard",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature from your Arcane Tradition."
+        ],
+        "classFeature": "Arcane Tradition Feature|Wizard|GCC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Arcane Tradition Feature"
+      }
+    ],
+    "subclassTitle": "Arcane Tradition"
+  },
+  "classes": [
+    "Chronurgy Magic|AACC",
+    "Graviturgy Magic|AACC",
+    "Hedge Witch|AACC",
+    "School of Abjuration|AACC",
+    "School of Biomancy|AACC",
+    "School of Conjuration|AACC",
+    "School of Divination|AACC",
+    "School of Enchantment|AACC",
+    "School of Evocation|GCC",
+    "School of Illusion|AACC",
+    "School of Necromancy|AACC",
+    "School of Recollection|AACC",
+    "School of Transmutation|AACC",
+    "War Magic|AACC"
+  ]
+}

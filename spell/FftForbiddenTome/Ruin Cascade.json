@@ -1,0 +1,564 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ruin Cascade|FftForbiddenTome",
+  "id": "Ruin Cascade|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Ruin Cascade"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ruin Cascade",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures damaged by the initial eruption or by a Secondary Rupture automatically take the maximum possible damage from that instance.",
+      {
+        "type": "entries",
+        "name": "Secondary Rupture",
+        "entries": [
+          "Whenever a creature or object is reduced to 0 Hit Points or destroyed by this spell, it becomes the center of a Secondary Rupture. Each creature within 15 feet of the rupture must make a Dexterity saving throw. On a failed save, it takes {@damage 6d12} Force damage, or half as much on a successful save. This damage is always equal to half the number of damage dice rolled by the spell's initial eruption.",
+          "Ruptures can trigger further ruptures without limit. A creature can take damage from multiple ruptures in one casting, but only once per individual rupture."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Overwhelming Collapse",
+        "entries": [
+          "If a creature fails its saving throw against the initial eruption by 5 or more, it is also knocked Prone and pushed up to 30 feet directly away from the center of the spell. If it fails that saving throw by 10 or more, it instead takes an additional {@damage 6d12} Force damage."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The initial damage becomes {@damage 18d12}. Each Secondary Rupture deals {@damage 9d12} Force damage, and its radius becomes 20 feet."
+              ],
+              [
+                "9th",
+                "The initial damage becomes {@damage 30d12}. Each Secondary Rupture deals {@damage 15d12} Force damage in a 30-foot radius. Whenever a creature succeeds on a saving throw against this spell, it takes three-quarters of the damage instead of half."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "6cdd8944f2ad038d",
+        "name": "Ruin Cascade",
+        "type": "save",
+        "descriptionEntries": [
+          "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures damaged by the initial eruption or by a Secondary Rupture automatically take the maximum possible damage from that instance.",
+          "[[/item activity=7627eede60da6595]]{Initial Eruption Damage}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes [[/r 12d12]] Force damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=7627eede60da6595]]{Initial Eruption Damage}"
+        ]
+      },
+      {
+        "foundryId": "695df54d719c2693",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Ruin Cascade — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Secondary Rupture",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever a creature or object is reduced to 0 Hit Points or destroyed by this spell, it becomes the center of a Secondary Rupture. Each creature within 15 feet of the rupture must make a Dexterity saving throw. On a failed save, it takes {@damage 6d12} Force damage, or half as much on a successful save. This damage is always equal to half the number of damage dice rolled by the spell's initial eruption.",
+                    "Ruptures can trigger further ruptures without limit. A creature can take damage from multiple ruptures in one casting, but only once per individual rupture.",
+                    "[[/item activity=08bf29915ec57b28]]{Dexterity Save} · [[/item activity=56b85a91c1fb6de3]]{Force {@dice 6d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Overwhelming Collapse",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If a creature fails its saving throw against the initial eruption by 5 or more, it is also knocked Prone and pushed up to 30 feet directly away from the center of the spell. If it fails that saving throw by 10 or more, it instead takes an additional {@damage 6d12} Force damage.",
+                    "[[/item activity=f6158fa32ede7080]]{Force {@dice 6d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Ruin Cascade. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "08bf29915ec57b28",
+        "name": "Secondary Rupture — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Whenever a creature or object is reduced to 0 Hit Points or destroyed by this spell, it becomes the center of a Secondary Rupture. Each creature within 15 feet of the rupture must make a Dexterity saving throw. On a failed save, it takes {@damage 6d12} Force damage, or half as much on a successful save. This damage is always equal to half the number of damage dice rolled by the spell's initial eruption.",
+          "Ruptures can trigger further ruptures without limit. A creature can take damage from multiple ruptures in one casting, but only once per individual rupture."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Whenever a creature or object is reduced to 0 Hit Points or destroyed by this spell, it becomes the center of a Secondary Rupture. Each creature within 15 feet of the rupture must make a Dexterity saving throw. On a failed save, it takes [[/r 6d12]] Force damage, or half as much on a successful save. This damage is always equal to half the number of damage dice rolled by the spell's initial eruption."
+        ]
+      },
+      {
+        "foundryId": "56b85a91c1fb6de3",
+        "name": "Secondary Rupture — Force 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 6d12} Force damage, or half as much on a successful save."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(6 + 3 * min(1,max(0,@scaling.increase - 0)) + 6 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 6d12]] Force damage, or half as much on a successful save."
+        ]
+      },
+      {
+        "foundryId": "f6158fa32ede7080",
+        "name": "Overwhelming Collapse — Force 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If it fails that saving throw by 10 or more, it instead takes an additional {@damage 6d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If it fails that saving throw by 10 or more, it instead takes an additional [[/r 6d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "80ba50e626516c7c",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The initial damage becomes {@damage 18d12}. Each Secondary Rupture deals {@damage 9d12} Force damage, and its radius becomes 20 feet."
+                  ],
+                  [
+                    "9th",
+                    "The initial damage becomes {@damage 30d12}. Each Secondary Rupture deals {@damage 15d12} Force damage in a 30-foot radius. Whenever a creature succeeds on a saving throw against this spell, it takes three-quarters of the damage instead of half."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The initial damage becomes 18d12. Each Secondary Rupture deals 9d12 Force damage, and its radius becomes 20 feet. | 9th; Benefit: The initial damage becomes 30d12. Each Secondary Rupture deals 15d12 Force damage in a 30-foot radius."
+        ]
+      },
+      {
+        "foundryId": "7627eede60da6595",
+        "name": "Initial Eruption Damage",
+        "type": "damage",
+        "descriptionEntries": [
+          "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures damaged by the initial eruption or by a Secondary Rupture automatically take the maximum possible damage from that instance."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(12 + 6 * min(1,max(0,@scaling.increase - 0)) + 12 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes [[/r 12d12]] Force damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "05565c24207e0d6c",
+        "name": "Initial Eruption — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply Prone when the creature fails the initial eruption save by 5 or more, subject to the separate failure-by-10 outcome in Ruin Cascade."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "6203ebdb774bab20"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply Prone when the creature fails the initial eruption save by 5 or more, subject to the separate failure-by-10 outcome in Ruin Cascade."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "6203ebdb774bab20",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "Apply Prone when the creature fails the initial eruption save by 5 or more, subject to the separate failure-by-10 outcome in Ruin Cascade."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes [[/r 12d12]] Force damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You compress destructive arcane force into a point you can see within range, then allow the collapse to propagate through everything caught within it. Each creature in a 30-foot-radius sphere centered on that point must make a Dexterity saving throw. On a failed save, a creature takes {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures damaged by the initial eruption or by a Secondary Rupture automatically take the maximum possible damage from that instance.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Secondary Rupture</div><div class=\"parser-entries-content\">Whenever a creature or object is reduced to 0 Hit Points or destroyed by this spell, it becomes the center of a Secondary Rupture. Each creature within 15 feet of the rupture must make a Dexterity saving throw. On a failed save, it takes {@damage 6d12} Force damage, or half as much on a successful save. This damage is always equal to half the number of damage dice rolled by the spell's initial eruption.Ruptures can trigger further ruptures without limit. A creature can take damage from multiple ruptures in one casting, but only once per individual rupture.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Overwhelming Collapse</div><div class=\"parser-entries-content\">If a creature fails its saving throw against the initial eruption by 5 or more, it is also knocked Prone and pushed up to 30 feet directly away from the center of the spell. If it fails that saving throw by 10 or more, it instead takes an additional {@damage 6d12} Force damage.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

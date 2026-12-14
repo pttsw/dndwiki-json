@@ -1,0 +1,851 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Heavenstorm|FftForbiddenTome",
+  "id": "Heavenstorm|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Heavenstorm"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Heavenstorm",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 1000
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You call down a primordial bolt of lightning and command it to hunt through your enemies faster than thought. Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw.",
+      {
+        "type": "entries",
+        "name": "First Thunder",
+        "entries": [
+          "On a failed save, the target takes {@damage 30d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. Lightning and Thunder Resistance don't apply to this spell. Immunity to either damage type instead functions as Resistance against that portion of the damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Chain of Heaven",
+        "entries": [
+          "After striking the First Target, the lightning leaps to another creature of your choice within 300 feet of the previous target. It can continue jumping in this way to as many as nine additional creatures. Each new target makes a Dexterity saving throw. On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. A creature normally can't be selected more than once."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Return Stroke",
+        "entries": [
+          "After the final creature is struck, the bolt reverses course. Choose up to three creatures already struck by this spell. Each chosen creature is struck again and must make another Dexterity saving throw. On a failed save, it takes {@damage 12d12} Lightning damage plus {@damage 8d12} Thunder damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Focused Tempest",
+        "entries": [
+          "If fewer than ten creatures are available, you can redirect unused jumps into creatures already struck. A creature can receive no more than three total strikes from one casting of Heavenstorm. Each additional strike requires a new saving throw and deals the normal damage for that stage of the spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Conductive Ruin",
+        "entries": [
+          "Whenever a creature fails a saving throw against this spell, it becomes Conductive until the spell finishes resolving. Each time a Conductive creature is struck again by Heavenstorm, it takes an additional {@damage 5d12} Lightning damage. This bonus stacks for repeated strikes."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Thunderbreak",
+        "entries": [
+          "A creature that fails any saving throw against this spell is knocked Prone. If it fails by 5 or more, it is also Stunned until the end of its next turn. Huge and Gargantuan creatures aren't immune to these effects."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Storm Through All Things",
+        "entries": [
+          "The lightning can leap through walls, water, magical darkness, storms, solid terrain, and magical barriers. You don't need to see targets after the First Target, but you must know or perceive that they are present. An effect of 8th level or lower can't ground, absorb, redirect, or terminate the lightning."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Living Conductor",
+        "entries": [
+          "A creature wearing or primarily composed of substantial amounts of metal has Disadvantage on its saving throws against this spell. This includes appropriate Constructs regardless of creature type."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Catastrophic Conduction",
+        "entries": [
+          "If the same creature is struck three times during one casting, after resolving the third strike it takes an additional {@damage 15d12} Lightning damage with no additional saving throw. Its regeneration also stops until the end of its next turn."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "lightning",
+      "thunder"
+    ],
+    "conditionInflict": [
+      "prone",
+      "stunned"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "34fdc961ea5dfe00",
+        "name": "Heavenstorm",
+        "type": "utility",
+        "descriptionEntries": [
+          "You call down a primordial bolt of lightning and command it to hunt through your enemies faster than thought. Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw.",
+          "[[/item activity=b4f12736b5531c6c]]{Dexterity Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw.",
+          "[[/item activity=b4f12736b5531c6c]]{Dexterity Save}"
+        ]
+      },
+      {
+        "foundryId": "b4f12736b5531c6c",
+        "name": "Heavenstorm — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You call down a primordial bolt of lightning and command it to hunt through your enemies faster than thought. Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": [
+          {
+            "foundryId": "9e9427fdfdef27ac",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw."
+        ]
+      },
+      {
+        "foundryId": "ca72de4a6edc7684",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Heavenstorm — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "First Thunder",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "On a failed save, the target takes {@damage 30d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. Lightning and Thunder Resistance don't apply to this spell. Immunity to either damage type instead functions as Resistance against that portion of the damage.",
+                    "[[/item activity=0030fcac3add8208]]{Lightning {@dice 30d12}} · [[/item activity=8ff8cc24ef03291f]]{Thunder {@dice 10d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Chain of Heaven",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After striking the First Target, the lightning leaps to another creature of your choice within 300 feet of the previous target. It can continue jumping in this way to as many as nine additional creatures. Each new target makes a Dexterity saving throw. On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. A creature normally can't be selected more than once.",
+                    "[[/item activity=b8a11887284f802e]]{Dexterity Save} · [[/item activity=9ad87e4c3a6de103]]{Lightning {@dice 20d12}} · [[/item activity=6fee6b6e617de633]]{Thunder {@dice 10d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Return Stroke",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After the final creature is struck, the bolt reverses course. Choose up to three creatures already struck by this spell. Each chosen creature is struck again and must make another Dexterity saving throw. On a failed save, it takes {@damage 12d12} Lightning damage plus {@damage 8d12} Thunder damage. On a successful save, it takes half as much damage.",
+                    "[[/item activity=00b66a84b690ff95]]{Lightning {@dice 12d12}} · [[/item activity=f6e0fda92cf31684]]{Thunder {@dice 8d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Focused Tempest",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If fewer than ten creatures are available, you can redirect unused jumps into creatures already struck. A creature can receive no more than three total strikes from one casting of Heavenstorm. Each additional strike requires a new saving throw and deals the normal damage for that stage of the spell."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Conductive Ruin",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever a creature fails a saving throw against this spell, it becomes Conductive until the spell finishes resolving. Each time a Conductive creature is struck again by Heavenstorm, it takes an additional {@damage 5d12} Lightning damage. This bonus stacks for repeated strikes.",
+                    "[[/item activity=c86dd312e80d9faa]]{Lightning {@dice 5d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Catastrophic Conduction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If the same creature is struck three times during one casting, after resolving the third strike it takes an additional {@damage 15d12} Lightning damage with no additional saving throw. Its regeneration also stops until the end of its next turn.",
+                    "[[/item activity=5ad5075469116bdd]]{Lightning {@dice 15d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Heavenstorm. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "0030fcac3add8208",
+        "name": "First Thunder — Lightning 30d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, the target takes {@damage 30d12} Lightning damage plus {@damage 10d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "30d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, the target takes [[/r 30d12]] Lightning damage plus [[/r 10d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "8ff8cc24ef03291f",
+        "name": "First Thunder — Thunder 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, the target takes {@damage 30d12} Lightning damage plus {@damage 10d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, the target takes [[/r 30d12]] Lightning damage plus [[/r 10d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "b8a11887284f802e",
+        "name": "Chain of Heaven — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "After striking the First Target, the lightning leaps to another creature of your choice within 300 feet of the previous target. It can continue jumping in this way to as many as nine additional creatures. Each new target makes a Dexterity saving throw. On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. A creature normally can't be selected more than once."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "effects": [
+          {
+            "foundryId": "9e9427fdfdef27ac",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "After striking the First Target, the lightning leaps to another creature of your choice within 300 feet of the previous target. It can continue jumping in this way to as many as nine additional creatures. On a failed save, it takes [[/r 20d12]] Lightning damage plus [[/r 10d12]] Thunder damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "9ad87e4c3a6de103",
+        "name": "Chain of Heaven — Lightning 20d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 20d12]] Lightning damage plus [[/r 10d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "6fee6b6e617de633",
+        "name": "Chain of Heaven — Thunder 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 20d12]] Lightning damage plus [[/r 10d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "00b66a84b690ff95",
+        "name": "Return Stroke — Lightning 12d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 12d12} Lightning damage plus {@damage 8d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 12d12]] Lightning damage plus [[/r 8d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "f6e0fda92cf31684",
+        "name": "Return Stroke — Thunder 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 12d12} Lightning damage plus {@damage 8d12} Thunder damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d12"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 12d12]] Lightning damage plus [[/r 8d12]] Thunder damage."
+        ]
+      },
+      {
+        "foundryId": "c86dd312e80d9faa",
+        "name": "Conductive Ruin — Lightning 5d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Each time a Conductive creature is struck again by Heavenstorm, it takes an additional {@damage 5d12} Lightning damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Each time a Conductive creature is struck again by Heavenstorm, it takes an additional [[/r 5d12]] Lightning damage."
+        ]
+      },
+      {
+        "foundryId": "5ad5075469116bdd",
+        "name": "Catastrophic Conduction — Lightning 15d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If the same creature is struck three times during one casting, after resolving the third strike it takes an additional {@damage 15d12} Lightning damage with no additional saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "15d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If the same creature is struck three times during one casting, after resolving the third strike it takes an additional [[/r 15d12]] Lightning damage with no additional saving throw."
+        ]
+      },
+      {
+        "foundryId": "c1ed0dcf1f477716",
+        "name": "Fail by 5+ — Stunned",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply Stunned only when the creature fails a save against Heavenstorm by 5 or more. It lasts until the end of its next turn."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "43f6f9b7c303b7fe"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Apply Stunned only when the creature fails a save against Heavenstorm by 5 or more. It lasts until the end of its next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "9e9427fdfdef27ac",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "A creature that fails a saving throw against Heavenstorm is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "43f6f9b7c303b7fe",
+        "name": "Stunned",
+        "statuses": [
+          "stunned"
+        ],
+        "descriptionEntries": [
+          "Apply Stunned only when the creature fails a save against Heavenstorm by 5 or more. It lasts until the end of its next turn."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw. On a failed save, the target takes [[/r 30d12]] Lightning damage plus [[/r 10d12]] Thunder damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You call down a primordial bolt of lightning and command it to hunt through your enemies faster than thought. Choose one creature you can see within range as the First Target. The First Target must make a Dexterity saving throw.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">First Thunder</div><div class=\"parser-entries-content\">On a failed save, the target takes {@damage 30d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. Lightning and Thunder Resistance don't apply to this spell. Immunity to either damage type instead functions as Resistance against that portion of the damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Chain of Heaven</div><div class=\"parser-entries-content\">After striking the First Target, the lightning leaps to another creature of your choice within 300 feet of the previous target. It can continue jumping in this way to as many as nine additional creatures. Each new target makes a Dexterity saving throw. On a failed save, it takes {@damage 20d12} Lightning damage plus {@damage 10d12} Thunder damage. On a successful save, it takes half as much damage. A creature normally can't be selected more than once.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Return Stroke</div><div class=\"parser-entries-content\">After the final creature is struck, the bolt reverses course. Choose up to three creatures already struck by this spell. Each chosen creature is struck again and must make another Dexterity saving throw. On a failed save, it takes {@damage 12d12} Lightning damage plus {@damage 8d12} Thunder damage. On a successful save, it takes half as much damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Focused Tempest</div><div class=\"parser-entries-content\">If fewer than ten creatures are available, you can redirect unused jumps into creatures already struck. A creature can receive no more than three total strikes from one casting of Heavenstorm. Each additional strike requires a new saving throw and deals the normal damage for that stage of the spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Conductive Ruin</div><div class=\"parser-entries-content\">Whenever a creature fails a saving throw against this spell, it becomes Conductive until the spell finishes resolving. Each time a Conductive creature is struck again by Heavenstorm, it takes an additional {@damage 5d12} Lightning damage. This bonus stacks for repeated strikes.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Thunderbreak</div><div class=\"parser-entries-content\">A creature that fails any saving throw against this spell is knocked Prone. If it fails by 5 or more, it is also Stunned until the end of its next turn. Huge and Gargantuan creatures aren't immune to these effects.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Storm Through All Things</div><div class=\"parser-entries-content\">The lightning can leap through walls, water, magical darkness, storms, solid terrain, and magical barriers. You don't need to see targets after the First Target, but you must know or perceive that they are present. An effect of 8th level or lower can't ground, absorb, redirect, or terminate the lightning.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Living Conductor</div><div class=\"parser-entries-content\">A creature wearing or primarily composed of substantial amounts of metal has Disadvantage on its saving throws against this spell. This includes appropriate Constructs regardless of creature type.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Catastrophic Conduction</div><div class=\"parser-entries-content\">If the same creature is struck three times during one casting, after resolving the third strike it takes an additional {@damage 15d12} Lightning damage with no additional saving throw. Its regeneration also stops until the end of its next turn.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "lightning",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone",
+    "stunned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

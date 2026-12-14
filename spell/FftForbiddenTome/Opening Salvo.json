@@ -1,0 +1,1213 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Opening Salvo|FftForbiddenTome",
+  "id": "Opening Salvo|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Opening Salvo"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Opening Salvo",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take immediately after Initiative is rolled, before the first turn begins"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "conditionInflict": [
+      "prone"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Victory is often decided before the first blade is drawn.}",
+      "{@i One signal sends every weapon into motion.}",
+      "{@i By the time the enemy reacts, the battle has already begun.}",
+      "You unleash a surge of supernatural speed through your allies, allowing them to act before the battle begins.",
+      "Choose up to three other willing creatures within range that can see or hear you.",
+      "Each chosen creature can immediately use its Reaction to move up to 20 feet and perform one of the following:",
+      {
+        "type": "list",
+        "items": [
+          "Make one weapon attack.",
+          "Cast one cantrip with a casting time of an Action.",
+          "Take the Help, Hide, or Utilize action."
+        ]
+      },
+      "The creature can divide its movement before and after the chosen action. This movement doesn't provoke Opportunity Attacks.",
+      "Each participating creature can also take one Bonus Action normally available to it as part of the same Reaction, without expending the Bonus Action of its upcoming turn. Any resources required for that Bonus Action are expended normally.",
+      "{@b Opening Strike.} When a participating creature hits with its weapon attack or deals damage with its cantrip, it deals an additional {@damage 1d8} Force damage to one creature damaged by that attack or cantrip.",
+      "A creature damaged by Opening Strike cannot take Reactions until the end of its first turn.",
+      "{@b Coordinated Assault.} If two or more participating creatures deal damage to the same enemy during this spell, that enemy falls {@condition Prone|XPHB} and its Speed becomes 0 until the end of its first turn.",
+      "{@b Battlefield Readiness.} Each participating creature gains {@dice 2d8} Temporary Hit Points immediately before taking its movement and actions. These Temporary Hit Points last for 1 minute.",
+      "All participating creatures resolve their movement and actions in an order you choose before the first creature's turn begins. The spell doesn't change Initiative order or consume the participants' Actions, Bonus Actions, or movement on their upcoming turns.",
+      "A creature without an available Reaction cannot participate."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, you can affect more allies and strengthen their opening assault.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Allies",
+              "Movement",
+              "Additional Force Damage",
+              "Temporary Hit Points"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "3th",
+                "3",
+                "20 ft.",
+                "1d8",
+                "2d8"
+              ],
+              [
+                "4th",
+                "4",
+                "25 ft.",
+                "2d8",
+                "3d8"
+              ],
+              [
+                "5th",
+                "5",
+                "30 ft.",
+                "3d8",
+                "4d8"
+              ],
+              [
+                "6th",
+                "6",
+                "35 ft.",
+                "4d8",
+                "5d8"
+              ],
+              [
+                "7th",
+                "7",
+                "40 ft.",
+                "5d8",
+                "6d8"
+              ],
+              [
+                "8th",
+                "8",
+                "50 ft.",
+                "6d8",
+                "7d8"
+              ],
+              [
+                "9th",
+                "10",
+                "60 ft.",
+                "8d8",
+                "8d8"
+              ]
+            ]
+          },
+          "All values replace their lower-level counterparts. Each participating creature receives the full benefits of the spell independently."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "191992a94b2c4725",
+        "name": "Opening Salvo — Cast (Pre-Initiative Reaction)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Reaction immediately after Initiative is rolled and before the first turn. Choose up to three other willing creatures within 60 feet that can see or hear you (more with higher-level slots). Each chosen creature must have an available Reaction and uses it to move and take one permitted action plus one normally available Bonus Action.",
+          "Each selected creature can move up to 20 feet (higher slots increase this) split before and after making one weapon attack, casting one Action cantrip, or taking the Help, Hide, or Utilize action. This movement does not provoke Opportunity Attacks. An optional Bonus Action is part of the same Reaction and does not consume the creature's Bonus Action on its next turn; normal costs of the chosen Bonus Action still apply.",
+          "An eligible hit or damaging cantrip deals additional Force damage once to one damaged creature and prevents that creature from taking Reactions through the end of its first turn. If two different participants deal damage to the same enemy, that enemy falls Prone and its Speed becomes 0 until the end of its first turn.",
+          "Each participant also gains Temporary Hit Points before moving or acting; these last 1 minute. Resolve participants in a chosen order. The spell does not change Initiative order or consume their normal next-turn Actions, Bonus Actions, or movement.",
+          "Use the slot-specific Opening Strike and Battlefield Readiness activities to roll the correct bonus Force damage and Temporary Hit Points; they do not consume another spell slot. Apply the condition activities only after the relevant hit/damage conditions have been met."
+        ],
+        "descriptionEntriesChat": [
+          "Choose up to three other willing creatures within 60 feet that can see or hear you (more with higher-level slots). Each chosen creature must have an available Reaction and uses it to move and take one permitted action plus one normally available Bonus Action. Each selected creature can move up to 20 feet (higher slots increase this) split before and after making one weapon attack, casting one Action cantrip, or taking the Help, Hide, or Utilize action."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "Immediately after Initiative is rolled, before the first turn begins"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "3 + @scaling.increase + max(0,@scaling.increase - 5)",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "bb4c8588741d445b",
+        "name": "Opening Strike — 3th-Level Slot (1d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 3th-level slot, deal an additional {@damage 1d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 3th-level slot, deal an additional [[/r 1d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "d54fbe252e1b4290",
+        "name": "Battlefield Readiness — 3th-Level Slot (2d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 3th-level slot gains {@dice 2d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 3th-level slot gains [[/r 2d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "2d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "aca211b85b3d4414",
+        "name": "Opening Strike — 4th-Level Slot (2d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 4th-level slot, deal an additional {@damage 2d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 4th-level slot, deal an additional [[/r 2d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "5634e1dfc5f24152",
+        "name": "Battlefield Readiness — 4th-Level Slot (3d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 4th-level slot gains {@dice 3d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 4th-level slot gains [[/r 3d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "3d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "558bf05b19f24ad7",
+        "name": "Opening Strike — 5th-Level Slot (3d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 5th-level slot, deal an additional {@damage 3d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 5th-level slot, deal an additional [[/r 3d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "14fca422b6d9416b",
+        "name": "Battlefield Readiness — 5th-Level Slot (4d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 5th-level slot gains {@dice 4d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 5th-level slot gains [[/r 4d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "4d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "1487b4c574a743f3",
+        "name": "Opening Strike — 6th-Level Slot (4d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 6th-level slot, deal an additional {@damage 4d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 6th-level slot, deal an additional [[/r 4d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "eb19ee432af94876",
+        "name": "Battlefield Readiness — 6th-Level Slot (5d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 6th-level slot gains {@dice 5d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 6th-level slot gains [[/r 5d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "5d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "dc545e4d994445c0",
+        "name": "Opening Strike — 7th-Level Slot (5d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 7th-level slot, deal an additional {@damage 5d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 7th-level slot, deal an additional [[/r 5d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "5aaeb7748f244521",
+        "name": "Battlefield Readiness — 7th-Level Slot (6d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 7th-level slot gains {@dice 6d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 7th-level slot gains [[/r 6d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "6d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "4cebc97347c34741",
+        "name": "Opening Strike — 8th-Level Slot (6d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 8th-level slot, deal an additional {@damage 6d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 8th-level slot, deal an additional [[/r 6d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "fcf59f56169e4421",
+        "name": "Battlefield Readiness — 8th-Level Slot (7d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 8th-level slot gains {@dice 7d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 8th-level slot gains [[/r 7d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "7d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "7d6c6f8c9e834af8",
+        "name": "Opening Strike — 9th-Level Slot (8d8 Force)",
+        "type": "damage",
+        "descriptionEntries": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 9th-level slot, deal an additional {@damage 8d8} Force damage to one creature damaged by that attack or cantrip. This bonus applies only once per participating creature.",
+          "This is bonus damage added to the triggering attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit.",
+          "The damaged creature cannot take Reactions until the end of its first turn. Use the Opening Strike — No Reactions activity only after confirming actual damage. This roll is part of the original participant's Reaction; it consumes no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "When a participating creature hits with its weapon attack or damages a creature with its cantrip during Opening Salvo cast with a 9th-level slot, deal an additional [[/r 8d8]] Force damage to one creature damaged by that attack or cantrip. Combine this roll with that damage when applying Resistances, Vulnerabilities, and other damage-triggered effects, rather than applying it as an unrelated second hit."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "critical": {
+            "allow": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "9eedf2d83c464a5b",
+        "name": "Battlefield Readiness — 9th-Level Slot (8d8 Temp HP)",
+        "type": "heal",
+        "descriptionEntries": [
+          "Each participating creature in Opening Salvo cast with a 9th-level slot gains {@dice 8d8} Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast.",
+          "Temporary Hit Points do not stack under the normal rules. Remove any remaining Temporary Hit Points from this spell after 1 minute. This roll is part of the original casting and requires no additional Reaction or spell slot."
+        ],
+        "descriptionEntriesChat": [
+          "Each participating creature in Opening Salvo cast with a 9th-level slot gains [[/r 8d8]] Temporary Hit Points immediately before acting. The Temporary Hit Points last for 1 minute. Roll and apply to each participant; use the same spell slot level as the original cast. Temporary Hit Points do not stack under the normal rules."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "healing": {
+          "custom": {
+            "enabled": true,
+            "formula": "8d8"
+          },
+          "types": [
+            "temphp"
+          ],
+          "scaling": {
+            "mode": "",
+            "number": 0
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "3162bdcf3c114953"
+          }
+        ]
+      },
+      {
+        "foundryId": "5836ba886150444f",
+        "name": "Opening Strike — No Reactions (After Damage)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply only after a participating creature actually damages an enemy with an Opening Strike weapon attack or cantrip. The affected enemy cannot take Reactions until the end of its first turn."
+        ],
+        "descriptionEntriesChat": [
+          "The affected enemy cannot take Reactions until the end of its first turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "9acce15867d74426"
+          }
+        ]
+      },
+      {
+        "foundryId": "6133868b374145f0",
+        "name": "Coordinated Assault — Prone and Speed 0",
+        "type": "utility",
+        "descriptionEntries": [
+          "Only if two or more different participating creatures deal damage to the same enemy during this casting, that enemy falls {@condition Prone|XPHB}, and its Speed is 0 until the end of its first turn. The Prone condition otherwise follows its normal rules. Apply to qualifying enemies only."
+        ],
+        "descriptionEntriesChat": [
+          "Only if two or more different participating creatures deal damage to the same enemy during this casting, that enemy falls &Reference[condition=prone], and its Speed is 0 until the end of its first turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "ff49dabf9c1b449e"
+          },
+          {
+            "foundryId": "6d0bb3ec247c4e4b"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "9acce15867d74426",
+        "name": "Opening Strike — No Reactions",
+        "descriptionEntries": [
+          "After a participating creature hits with its weapon attack or damages a creature with its cantrip, that damaged creature cannot take Reactions until the end of its first turn. Apply only to a creature actually damaged by Opening Strike. This is a turn-bound restriction and may need manual expiration."
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "ff49dabf9c1b449e",
+        "name": "Coordinated Assault — Prone",
+        "descriptionEntries": [
+          "If two or more different participating creatures damage the same enemy during this casting, the enemy falls {@condition Prone|XPHB}. Prone lasts according to its normal rules."
+        ],
+        "statuses": [
+          "prone"
+        ]
+      },
+      {
+        "foundryId": "6d0bb3ec247c4e4b",
+        "name": "Coordinated Assault — Speed 0",
+        "descriptionEntries": [
+          "If two or more different participating creatures damage the same enemy during this casting, its Speed becomes 0 until the end of its first turn. Duration in seconds is approximate; correct it manually to the end of its first turn."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0"
+          }
+        ],
+        "duration": {
+          "value": 6,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "3162bdcf3c114953",
+        "name": "Battlefield Readiness — Duration",
+        "descriptionEntries": [
+          "Temporary Hit Points from Opening Salvo last 1 minute and then disappear, including any remaining amount. The Active Effect tracks this expiration; remove the Temporary Hit Points manually if the engine does not remove them on expiry."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Give up to three willing allies an immediate Reaction to move up to 20 feet and perform one of the spell's opening attacks or actions."
+      }
+    },
+    "html": "{@i Victory is often decided before the first blade is drawn.}\n{@i One signal sends every weapon into motion.}\n{@i By the time the enemy reacts, the battle has already begun.}\nYou unleash a surge of supernatural speed through your allies, allowing them to act before the battle begins.\nChoose up to three other willing creatures within range that can see or hear you.\nEach chosen creature can immediately use its Reaction to move up to 20 feet and perform one of the following:\n<ul class=\"parser-list parser-list-default\"><li>Make one weapon attack.</li><li>Cast one cantrip with a casting time of an Action.</li><li>Take the Help, Hide, or Utilize action.</li></ul>\nThe creature can divide its movement before and after the chosen action. This movement doesn't provoke Opportunity Attacks.\nEach participating creature can also take one Bonus Action normally available to it as part of the same Reaction, without expending the Bonus Action of its upcoming turn. Any resources required for that Bonus Action are expended normally.\n{@b Opening Strike.} When a participating creature hits with its weapon attack or deals damage with its cantrip, it deals an additional {@damage 1d8} Force damage to one creature damaged by that attack or cantrip.\nA creature damaged by Opening Strike cannot take Reactions until the end of its first turn.\n{@b Coordinated Assault.} If two or more participating creatures deal damage to the same enemy during this spell, that enemy falls {@condition Prone|XPHB} and its Speed becomes 0 until the end of its first turn.\n{@b Battlefield Readiness.} Each participating creature gains {@dice 2d8} Temporary Hit Points immediately before taking its movement and actions. These Temporary Hit Points last for 1 minute.\nAll participating creatures resolve their movement and actions in an order you choose before the first creature's turn begins. The spell doesn't change Initiative order or consume the participants' Actions, Bonus Actions, or movement on their upcoming turns.\nA creature without an available Reaction cannot participate."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

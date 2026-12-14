@@ -1,0 +1,169 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Eldritch Armor|SpellsThatDontSuck",
+  "id": "Eldritch Armor|SpellsThatDontSuck",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Eldritch Armor"
+  },
+  "mainSource": {
+    "source": "SpellsThatDontSuck",
+    "page": 17
+  },
+  "allSources": [
+    {
+      "source": "SpellsThatDontSuck",
+      "page": 17
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Eldritch Armor",
+    "source": "SpellsThatDontSuck",
+    "page": 17,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a vial of scorpion venom"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "{@b Replaces:} {@spell Armor of Agathys|PHB}",
+      "You protect yourself with an acidic coating that sprays outward when struck. You gain {@dice 1d4 + 4} temporary hit points for the duration. If a creature hits you with a melee attack while you have these temporary hit points, the creature takes {@damage 2d4} acid damage."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd level or higher, both the temporary hit points and the acid damage increase by {@dice 2d4} for each slot, up to a maximum of {@dice 9d4 + 4} temporary hit points and {@damage 10d4} damage at 5th level."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Paladin",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Oath of Conquest",
+            "shortName": "Conquest",
+            "source": "XGE"
+          }
+        }
+      ]
+    },
+    "races": [
+      {
+        "name": "Dwarf (Mark of Warding)",
+        "source": "ERLW",
+        "baseName": "Dwarf",
+        "baseSource": "PHB"
+      },
+      {
+        "name": "Tiefling (Levistus)",
+        "source": "MTF",
+        "baseName": "Tiefling",
+        "baseSource": "PHB"
+      }
+    ],
+    "feats": [
+      {
+        "name": "Divinely Favored",
+        "source": "DSotDQ"
+      },
+      {
+        "name": "Magic Initiate",
+        "source": "PHB"
+      }
+    ],
+    "damageInflict": [
+      "cold"
+    ],
+    "miscTags": [
+      "THP"
+    ],
+    "foundrySystem": {
+      "actionType": "heal",
+      "damage": {
+        "parts": [
+          [
+            "(@item.level - 1) * 1d4 + 4",
+            "temphp"
+          ]
+        ],
+        "versatile": ""
+      },
+      "scaling": {
+        "mode": "level",
+        "formula": "(@item.level - 1) * 2d4"
+      }
+    },
+    "foundryImg": "icons/magic/defensive/shield-barrier-glowing-triangle-green.webp",
+    "html": "{@b Replaces:} {@spell Armor of Agathys|PHB}\nYou protect yourself with an acidic coating that sprays outward when struck. You gain {@dice 1d4 + 4} temporary hit points for the duration. If a creature hits you with a melee attack while you have these temporary hit points, the creature takes {@damage 2d4} acid damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "races": "",
+    "feats": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

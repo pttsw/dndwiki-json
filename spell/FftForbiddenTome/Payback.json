@@ -1,0 +1,385 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Payback|FftForbiddenTome",
+  "id": "Payback|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Payback"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Payback",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when a creature you can see within range damages you or another creature"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Every strike carries a price.}",
+      "{@i Every wound leaves a debt.}",
+      "{@i And some debts are collected immediately.}",
+      "You turn an enemy's destructive power against its owner.",
+      "When a creature you can see within range deals damage to you or another creature within range with an attack or spell, you can intercept that damage before it is applied.",
+      "Roll {@dice 10d12}. Reduce the triggering damage by the total rolled, to a minimum of 0.",
+      "The attacking creature must then make a Constitution saving throw, taking Force damage equal to the amount of damage actually prevented on a failed save, or half as much on a successful one.",
+      "{@b The reflected damage is a separate instance of damage.} It does not affect the original target, and the attacker suffers it even if the original attack or spell would not normally affect the attacker.",
+      "Any damage exceeding the amount prevented is dealt to the original target normally. Other effects of the triggering attack or spell are not prevented unless they depend on damage actually being dealt."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, the amount of damage you can prevent and reflect increases.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Damage Prevented",
+              "Reflected Damage"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-4 text-center",
+              "col-6"
+            ],
+            "rows": [
+              [
+                "6th",
+                "10d12",
+                "Equal to damage prevented"
+              ],
+              [
+                "7th",
+                "13d12",
+                "Equal to damage prevented"
+              ],
+              [
+                "8th",
+                "16d12",
+                "Equal to damage prevented"
+              ],
+              [
+                "9th",
+                "20d12",
+                "Equal to damage prevented"
+              ]
+            ]
+          },
+          "Roll the dice once to determine the maximum damage prevented. The reflected damage equals the actual damage prevented, not the dice total if it exceeds the triggering damage."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "ef7c3bc092e4820c",
+        "name": "Payback — Cast (Reaction)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Reaction: When a creature you can see within 120 feet deals damage to you or another creature within 120 feet with an attack or spell, intercept the triggering damage before it is applied.",
+          "Roll the prevention dice for the spell slot level used. Reduce the triggering damage by the rolled amount, to a minimum of 0. The actual damage prevented cannot exceed the damage that would otherwise be taken.",
+          "The attacker then makes a Constitution saving throw. On a failure, it takes Force damage equal to the damage actually prevented; on a success it takes half as much. Apply that variable damage manually using the actual prevented amount.",
+          "Unprevented damage and effects not dependent on the damage actually dealt resolve normally. The reflected Force damage is a separate instance of damage.",
+          "Prevention rolls: [[/item activity=b1ca01a16cd158ff]] (6th: 10d12), [[/item activity=4cc3a10cd706b717]] (7th: 13d12), [[/item activity=3d05009db98ed240]] (8th: 16d12), [[/item activity=f62f7cff6dd405cc]] (9th: 20d12). Attacker saving throw: [[/item activity=7ce5f0c9dd05b6fe]]."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Reaction: When a creature you can see within 120 feet deals damage to you or another creature within 120 feet with an attack or spell, intercept the triggering damage before it is applied. Roll the prevention dice for the spell slot level used. Reduce the triggering damage by the rolled amount, to a minimum of 0."
+        ]
+      },
+      {
+        "foundryId": "b1ca01a16cd158ff",
+        "name": "Payback — 6th-Level Prevention (10d12)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Use this prevention roll only when Payback was cast using a 6th-level spell slot. Roll {@dice 10d12}. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll.",
+          "The attacker must then make a Constitution saving throw. It takes Force damage equal to the damage actually prevented on a failure or half as much on a success. The reflected damage is separate from the triggering damage and must be applied using the actual prevented amount."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "10d12",
+          "name": "Payback — Prevented Damage Roll",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "Use this prevention roll only when Payback was cast using a 6th-level spell slot. Roll [[/r 10d12]]. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll."
+        ]
+      },
+      {
+        "foundryId": "4cc3a10cd706b717",
+        "name": "Payback — 7th-Level Prevention (13d12)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Use this prevention roll only when Payback was cast using a 7th-level spell slot. Roll {@dice 13d12}. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll.",
+          "The attacker must then make a Constitution saving throw. It takes Force damage equal to the damage actually prevented on a failure or half as much on a success. The reflected damage is separate from the triggering damage and must be applied using the actual prevented amount."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "13d12",
+          "name": "Payback — Prevented Damage Roll",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "Use this prevention roll only when Payback was cast using a 7th-level spell slot. Roll [[/r 13d12]]. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll."
+        ]
+      },
+      {
+        "foundryId": "3d05009db98ed240",
+        "name": "Payback — 8th-Level Prevention (16d12)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Use this prevention roll only when Payback was cast using a 8th-level spell slot. Roll {@dice 16d12}. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll.",
+          "The attacker must then make a Constitution saving throw. It takes Force damage equal to the damage actually prevented on a failure or half as much on a success. The reflected damage is separate from the triggering damage and must be applied using the actual prevented amount."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "16d12",
+          "name": "Payback — Prevented Damage Roll",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "Use this prevention roll only when Payback was cast using a 8th-level spell slot. Roll [[/r 16d12]]. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll."
+        ]
+      },
+      {
+        "foundryId": "f62f7cff6dd405cc",
+        "name": "Payback — 9th-Level Prevention (20d12)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Use this prevention roll only when Payback was cast using a 9th-level spell slot. Roll {@dice 20d12}. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll.",
+          "The attacker must then make a Constitution saving throw. It takes Force damage equal to the damage actually prevented on a failure or half as much on a success. The reflected damage is separate from the triggering damage and must be applied using the actual prevented amount."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "20d12",
+          "name": "Payback — Prevented Damage Roll",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "Use this prevention roll only when Payback was cast using a 9th-level spell slot. Roll [[/r 20d12]]. Reduce the triggering damage by this result, to a minimum of 0. The damage actually prevented equals the lesser of the triggering damage and the result of this roll."
+        ]
+      },
+      {
+        "foundryId": "7ce5f0c9dd05b6fe",
+        "name": "Payback — Attacker Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "After rolling Payback's prevention amount and reducing the triggering damage, the attacking creature makes a Constitution saving throw against your spell save DC.",
+          "On a failed save, the attacker takes Force damage equal to the amount actually prevented. On a successful save, it takes half that much. This is a separate instance of damage from the original attack or spell.",
+          "The reflected amount depends on the incoming damage and prevention roll, so determine the numeric damage first and apply it manually to the attacker. This activity only rolls the Constitution save and does not automatically apply reflected damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After rolling Payback's prevention amount and reducing the triggering damage, the attacking creature makes a Constitution saving throw against your spell save DC. On a failed save, the attacker takes Force damage equal to the amount actually prevented. On a successful save, it takes half that much. The reflected amount depends on the incoming damage and prevention roll, so determine the numeric damage first and apply it manually to the attacker."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "When a creature you can see within range deals damage to you or another creature within range with an attack or spell, you can intercept that damage before it is applied. Roll [[/r 10d12]]. Reduce the triggering damage by the total rolled, to a minimum of 0. The attacking creature must then make a Constitution saving throw, taking Force damage equal to the amount of damage actually prevented on a failed save, or half as much on a successful one."
+      }
+    },
+    "html": "{@i Every strike carries a price.}\n{@i Every wound leaves a debt.}\n{@i And some debts are collected immediately.}\nYou turn an enemy's destructive power against its owner.\nWhen a creature you can see within range deals damage to you or another creature within range with an attack or spell, you can intercept that damage before it is applied.\nRoll {@dice 10d12}. Reduce the triggering damage by the total rolled, to a minimum of 0.\nThe attacking creature must then make a Constitution saving throw, taking Force damage equal to the amount of damage actually prevented on a failed save, or half as much on a successful one.\n{@b The reflected damage is a separate instance of damage.} It does not affect the original target, and the attacker suffers it even if the original attack or spell would not normally affect the attacker.\nAny damage exceeding the amount prevented is dealt to the original target normally. Other effects of the triggering attack or spell are not prevented unless they depend on damage actually being dealt."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

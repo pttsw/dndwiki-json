@@ -1,0 +1,321 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Theft of Nature|FftForbiddenTome",
+  "id": "Theft of Nature|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Theft of Nature"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Theft of Nature",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You tear a thread from another creature's nature, claiming its movement, senses, or resilience.",
+      "Choose one creature you can see within range. You learn which of the properties listed below it possesses, including their types and numerical values. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration:",
+      {
+        "type": "entries",
+        "name": "Movement",
+        "entries": [
+          "Choose the target's Climb, Fly, or Swim Speed. The target loses that speed, and you gain it, including the ability to hover if applicable. If you already have that type of speed, use whichever is higher. A target that loses its Fly Speed falls unless another effect holds it aloft."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Senses",
+        "entries": [
+          "Choose the target's Blindsight, Darkvision, Tremorsense, or Truesight. The target loses that sense, and you gain it with the same range and any associated limitations."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Resistance",
+        "entries": [
+          "Choose one damage type to which the target has Resistance. The target loses that Resistance, and you gain Resistance to that damage type."
+        ]
+      },
+      "You can use a stolen property without possessing the target's anatomy. This spell can't steal a property granted by an Artifact or a spell of level 5 or higher. At the end of each of its turns, the target repeats the Constitution saving throw, ending the spell on a success. When the spell ends, the stolen property returns to the target, and you lose the benefit granted by this spell."
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "You can steal one additional eligible property from the same target for each spell slot level above 4. A single saving throw determines whether all chosen properties are stolen."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "83d1be1c5cda2260",
+        "name": "Theft of Nature",
+        "type": "utility",
+        "descriptionEntries": [
+          "You tear a thread from another creature's nature, claiming its movement, senses, or resilience.",
+          "Choose one creature you can see within range. You learn which of the properties listed below it possesses, including their types and numerical values. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration:",
+          "You can use a stolen property without possessing the target's anatomy. This spell can't steal a property granted by an Artifact or a spell of level 5 or higher. At the end of each of its turns, the target repeats the Constitution saving throw, ending the spell on a success. When the spell ends, the stolen property returns to the target, and you lose the benefit granted by this spell.",
+          "[[/item activity=91dc935af70fedbd]]{Constitution Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration: You can use a stolen property without possessing the target's anatomy.",
+          "[[/item activity=91dc935af70fedbd]]{Constitution Save}"
+        ]
+      },
+      {
+        "foundryId": "91dc935af70fedbd",
+        "name": "Theft of Nature — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You tear a thread from another creature's nature, claiming its movement, senses, or resilience.",
+          "Choose one creature you can see within range. You learn which of the properties listed below it possesses, including their types and numerical values. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration:",
+          "You can use a stolen property without possessing the target's anatomy. This spell can't steal a property granted by an Artifact or a spell of level 5 or higher. At the end of each of its turns, the target repeats the Constitution saving throw, ending the spell on a success. When the spell ends, the stolen property returns to the target, and you lose the benefit granted by this spell."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration: You can use a stolen property without possessing the target's anatomy."
+        ]
+      },
+      {
+        "foundryId": "5915fd7cc7ebcab5",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Theft of Nature — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Movement",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Choose the target's Climb, Fly, or Swim Speed. The target loses that speed, and you gain it, including the ability to hover if applicable. If you already have that type of speed, use whichever is higher. A target that loses its Fly Speed falls unless another effect holds it aloft."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Senses",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Choose the target's Blindsight, Darkvision, Tremorsense, or Truesight. The target loses that sense, and you gain it with the same range and any associated limitations."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Resistance",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Choose one damage type to which the target has Resistance. The target loses that Resistance, and you gain Resistance to that damage type."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Theft of Nature. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "8e4c4b1dd5a1a464",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "You can steal one additional eligible property from the same target for each spell slot level above 4. A single saving throw determines whether all chosen properties are stolen."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can steal one additional eligible property from the same target for each spell slot level above 4."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration: Choose the target's Climb, Fly, or Swim Speed."
+      }
+    },
+    "html": "You tear a thread from another creature's nature, claiming its movement, senses, or resilience.\nChoose one creature you can see within range. You learn which of the properties listed below it possesses, including their types and numerical values. Choose one of those properties. The target must make a Constitution saving throw. On a failed save, you steal the chosen property for the duration:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Movement</div><div class=\"parser-entries-content\">Choose the target's Climb, Fly, or Swim Speed. The target loses that speed, and you gain it, including the ability to hover if applicable. If you already have that type of speed, use whichever is higher. A target that loses its Fly Speed falls unless another effect holds it aloft.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Senses</div><div class=\"parser-entries-content\">Choose the target's Blindsight, Darkvision, Tremorsense, or Truesight. The target loses that sense, and you gain it with the same range and any associated limitations.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Resistance</div><div class=\"parser-entries-content\">Choose one damage type to which the target has Resistance. The target loses that Resistance, and you gain Resistance to that damage type.</div></div>\nYou can use a stolen property without possessing the target's anatomy. This spell can't steal a property granted by an Artifact or a spell of level 5 or higher. At the end of each of its turns, the target repeats the Constitution saving throw, ending the spell on a success. When the spell ends, the stolen property returns to the target, and you lose the benefit granted by this spell."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

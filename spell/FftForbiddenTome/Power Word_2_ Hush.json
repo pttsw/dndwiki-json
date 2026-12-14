@@ -1,0 +1,420 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Hush|FftForbiddenTome",
+  "id": "Power Word: Hush|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Hush"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Hush",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect. If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word steals a thousand voices.}",
+      "{@i No prayer, command, or incantation can escape.}",
+      "{@i Even the mightiest spellcaster must learn to fear silence.}",
+      "You speak a single word that suppresses the voice of one creature you can see within range.",
+      "If the target has 75 Hit Points or fewer, the spell takes effect without an initial saving throw. Otherwise, the target must succeed on a Charisma saving throw or be affected.",
+      {
+        "type": "entries",
+        "name": "Absolute Silence",
+        "entries": [
+          "An affected creature cannot produce vocal sounds, speak, shout, or provide Verbal components for spells and abilities.",
+          "Any spell or ability requiring an audible voice, spoken command, or verbal incantation cannot be used by the creature while affected.",
+          "The creature can still breathe, hear, communicate through writing, gestures, or telepathy, and cast spells that don't require Verbal components.",
+          "The spell affects the creature regardless of its language or whether its voice is produced through conventional vocal anatomy."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Interrupt Spellcasting",
+        "entries": [
+          "When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect.",
+          "If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent.",
+          "If the creature resists Power Word: Hush, its triggering spell proceeds normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Breaking the Silence",
+        "entries": [
+          "At the end of each of its turns, an affected creature can repeat the Charisma saving throw, ending the spell on itself on a success.",
+          "Ending the spell immediately restores the creature's ability to speak and provide Verbal components."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 6 or higher, you can affect one additional creature and increase the Hit Point threshold by 25 for each spell slot level above 5.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "No-Save HP Threshold"
+            ],
+            "rows": [
+              [
+                "5th",
+                "1",
+                "75 HP"
+              ],
+              [
+                "6th",
+                "2",
+                "100 HP"
+              ],
+              [
+                "7th",
+                "3",
+                "125 HP"
+              ],
+              [
+                "8th",
+                "4",
+                "150 HP"
+              ],
+              [
+                "9th",
+                "5",
+                "175 HP"
+              ]
+            ]
+          },
+          "Each target makes its own saving throws when required. When cast as a Reaction, the creature that triggered the spell must be among the targets. Only the triggering creature's spellcasting is interrupted."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Silence a creature's voice and Verbal spell components. Cast as a Reaction to interrupt Verbal spellcasting. Low-HP targets are affected automatically; others make a Charisma save, repeated each turn. Spell Slot | Targets | No-Save HP Threshold; 5th | 1 | 75 HP; 6th | 2 | 100 HP; 7th | 3 | 125 HP; 8th | 4 | 150 HP; 9th | 5 | 175 HP"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "bafb65efe6fb4e17",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "Silence a creature's voice and Verbal spell components. Cast as a Reaction to interrupt Verbal spellcasting. Low-HP targets are affected automatically; others make a Charisma save, repeated each turn."
+        ],
+        "descriptionEntriesChat": [
+          "Silence a creature's voice and Verbal spell components. Cast as a Reaction to interrupt Verbal spellcasting. Low-HP targets are affected automatically; others make a Charisma save, repeated each turn."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "caaacead54f30357",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "724205a6b11a6673",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect. If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent.",
+          "Silence a creature's voice and Verbal spell components. Cast as a Reaction to interrupt Verbal spellcasting. Low-HP targets are affected automatically; others make a Charisma save, repeated each turn."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect. If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect. If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "caaacead54f30357",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "5c330aefd6785a5d",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of each of its turns, an affected creature can repeat the Charisma saving throw, ending the spell on itself on a success.",
+          "Ending the spell immediately restores the creature's ability to speak and provide Verbal components."
+        ],
+        "descriptionEntriesChat": [
+          "At the end of each of its turns, an affected creature can repeat the Charisma saving throw, ending the spell on itself on a success.",
+          "Ending the spell immediately restores the creature's ability to speak and provide Verbal components."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "c662d5189b0db84a",
+        "name": "Apply Automatic Effect",
+        "type": "utility",
+        "descriptionEntries": [
+          "After casting, apply the effect without an initial saving throw only to targets at or below the HP threshold for the slot used. This does not replace the casting cost."
+        ],
+        "descriptionEntriesChat": [
+          "After casting, apply the effect without an initial saving throw only to targets at or below the HP threshold for the slot used. This does not replace the casting cost."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        },
+        "effects": [
+          {
+            "foundryId": "caaacead54f30357",
+            "onSave": false
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "caaacead54f30357",
+        "name": "Absolute Silence",
+        "descriptionEntries": [
+          "Silence a creature's voice and Verbal spell components. Cast as a Reaction to interrupt Verbal spellcasting. Low-HP targets are affected automatically; others make a Charisma save, repeated each turn."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word steals a thousand voices.}\n{@i No prayer, command, or incantation can escape.}\n{@i Even the mightiest spellcaster must learn to fear silence.}\nYou speak a single word that suppresses the voice of one creature you can see within range.\nIf the target has 75 Hit Points or fewer, the spell takes effect without an initial saving throw. Otherwise, the target must succeed on a Charisma saving throw or be affected.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Absolute Silence</div><div class=\"parser-entries-content\">An affected creature cannot produce vocal sounds, speak, shout, or provide Verbal components for spells and abilities.Any spell or ability requiring an audible voice, spoken command, or verbal incantation cannot be used by the creature while affected.The creature can still breathe, hear, communicate through writing, gestures, or telepathy, and cast spells that don't require Verbal components.The spell affects the creature regardless of its language or whether its voice is produced through conventional vocal anatomy.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Interrupt Spellcasting</div><div class=\"parser-entries-content\">When a creature you can see within range begins casting a spell with a Verbal component, you can cast Power Word: Hush as a Reaction before that spell takes effect.If the creature is affected by Power Word: Hush, its triggering spell is interrupted and has no effect. The interrupted spell's spell slot is not expended, but the Action, Bonus Action, or Reaction used to cast it remains spent.If the creature resists Power Word: Hush, its triggering spell proceeds normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Breaking the Silence</div><div class=\"parser-entries-content\">At the end of each of its turns, an affected creature can repeat the Charisma saving throw, ending the spell on itself on a success.Ending the spell immediately restores the creature's ability to speak and provide Verbal components.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

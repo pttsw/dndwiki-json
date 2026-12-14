@@ -1,0 +1,350 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Catastrophic Vector|FftForbiddenTome",
+  "id": "Catastrophic Vector|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Catastrophic Vector"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Catastrophic Vector",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You seize the direction of a creature's momentum and violently rewrite it.",
+      {
+        "type": "entries",
+        "name": "Vector Reversal",
+        "entries": [
+          "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes {@damage 8d12} Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take {@damage 4d12} Bludgeoning damage.",
+          "A creature struck by the hurled target can make a Dexterity saving throw against your spell save DC, taking no collision damage on a successful save and moving to the nearest unoccupied space if necessary. On a successful save, the target takes half as much Force damage and isn't moved."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Massive Impact",
+        "entries": [
+          "If the target is moved at least 30 feet before colliding with a solid surface or creature, increase the collision damage to {@damage 6d12}."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "bludgeoning",
+      "force"
+    ],
+    "savingThrow": [
+      "dexterity",
+      "strength"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 6 or higher, the initial Force damage increases by {@scaledamage 8d12|5-9|2d12} for each slot level above 5."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "49bd605549b22dbb",
+        "name": "Catastrophic Vector",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes {@damage 8d12} Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take {@damage 4d12} Bludgeoning damage.",
+          "A creature struck by the hurled target can make a Dexterity saving throw against your spell save DC, taking no collision damage on a successful save and moving to the nearest unoccupied space if necessary. On a successful save, the target takes half as much Force damage and isn't moved.",
+          "[[/item activity=5d1f36fcfb8a58bc]]{Strength Save} · [[/item activity=8350c9415a4f5fe4]]{Force {@dice 8d12}} · [[/item activity=e9c4bb82fe4b7d44]]{Bludgeoning {@dice 4d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes [[/r 8d12]] Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take [[/r 4d12]] Bludgeoning damage.",
+          "[[/item activity=5d1f36fcfb8a58bc]]{Strength Save} · [[/item activity=8350c9415a4f5fe4]]{Force {@dice 8d12}} · [[/item activity=e9c4bb82fe4b7d44]]{Bludgeoning {@dice 4d12}}"
+        ]
+      },
+      {
+        "foundryId": "5d1f36fcfb8a58bc",
+        "name": "Vector Reversal — Strength Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes {@damage 8d12} Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take {@damage 4d12} Bludgeoning damage.",
+          "A creature struck by the hurled target can make a Dexterity saving throw against your spell save DC, taking no collision damage on a successful save and moving to the nearest unoccupied space if necessary. On a successful save, the target takes half as much Force damage and isn't moved."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes [[/r 8d12]] Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take [[/r 4d12]] Bludgeoning damage."
+        ]
+      },
+      {
+        "foundryId": "8350c9415a4f5fe4",
+        "name": "Vector Reversal — Force 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, the target takes {@damage 8d12} Force damage and is hurled up to 60 feet in a direction of your choice."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 2
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, the target takes [[/r 8d12]] Force damage and is hurled up to 60 feet in a direction of your choice."
+        ]
+      },
+      {
+        "foundryId": "e9c4bb82fe4b7d44",
+        "name": "Vector Reversal — Bludgeoning 4d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take {@damage 4d12} Bludgeoning damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d12"
+              },
+              "types": [
+                "bludgeoning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take [[/r 4d12]] Bludgeoning damage."
+        ]
+      },
+      {
+        "foundryId": "19e603d5a69787e7",
+        "name": "Massive Impact",
+        "type": "utility",
+        "descriptionEntries": [
+          "If the target is moved at least 30 feet before colliding with a solid surface or creature, increase the collision damage to {@damage 6d12}."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "If the target is moved at least 30 feet before colliding with a solid surface or creature, increase the collision damage to [[/r 6d12]]."
+        ]
+      },
+      {
+        "foundryId": "82af50984f9d5ae8",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When you cast this spell using a spell slot of level 6 or higher, the initial Force damage increases by {@scaledamage 8d12|5-9|2d12} for each slot level above 5."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast this spell using a spell slot of level 6 or higher, the initial Force damage increases by 2d12 for each slot level above 5."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes [[/r 8d12]] Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take [[/r 4d12]] Bludgeoning damage."
+      }
+    },
+    "html": "You seize the direction of a creature's momentum and violently rewrite it.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Vector Reversal</div><div class=\"parser-entries-content\">Choose one creature you can see within range. The target must make a Strength saving throw. On a failed save, the target takes {@damage 8d12} Force damage and is hurled up to 60 feet in a direction of your choice. If the target collides with a creature, object, or solid surface before traveling the full distance, it stops and both the target and whatever it collided with take {@damage 4d12} Bludgeoning damage.A creature struck by the hurled target can make a Dexterity saving throw against your spell save DC, taking no collision damage on a successful save and moving to the nearest unoccupied space if necessary. On a successful save, the target takes half as much Force damage and isn't moved.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Massive Impact</div><div class=\"parser-entries-content\">If the target is moved at least 30 feet before colliding with a solid surface or creature, increase the collision damage to {@damage 6d12}.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "bludgeoning",
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity",
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

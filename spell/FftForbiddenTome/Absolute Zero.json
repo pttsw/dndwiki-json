@@ -1,0 +1,591 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Absolute Zero|FftForbiddenTome",
+  "id": "Absolute Zero|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Absolute Zero"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Absolute Zero",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "cold",
+      "force"
+    ],
+    "entries": [
+      "You force a region toward an impossible thermal minimum, freezing matter, motion, and life with supernatural cold. Choose a point you can see within range. A 60-foot-radius sphere centered on that point becomes a zone of absolute cold for the duration. The spell requires no Concentration. When the zone appears, each creature within it must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Cold damage. On a successful save, it takes half as much damage.",
+      "Objects and structures in the area take maximum damage from the spell. A creature that enters the zone for the first time on a turn or starts its turn there must make the saving throw again.",
+      {
+        "type": "entries",
+        "name": "Thermal Collapse",
+        "entries": [
+          "Whenever a creature fails its saving throw against this spell, its Speed becomes 0 until the start of its next turn, it can't take Reactions during that time, and it gains one Frost Mark until the spell ends. For each Frost Mark already on a creature, Absolute Zero deals an additional {@damage 4d12} Cold damage to it. There is no maximum number of Frost Marks a creature can accumulate."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Frozen Solid",
+        "entries": [
+          "If a creature has 3 or more Frost Marks and fails another saving throw against this spell, it becomes encased in supernatural ice. While encased, the creature is Restrained and has Total Cover against effects originating outside the ice. The ice has AC 15 and 50 Hit Points. Damage dealt to the ice doesn't damage the creature inside it. If the ice is destroyed, the creature is freed. If a creature inside the ice fails another saving throw against Absolute Zero, the Cold damage from that instance ignores Resistance to Cold damage.",
+          "At 5 Frost Marks, Immunity to Cold damage instead functions as Resistance against this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Shatter",
+        "entries": [
+          "At any time while the spell lasts, you can cause every creature currently encased in ice by this spell to shatter violently. This requires no action. Each such creature takes {@damage 12d12} Force damage, and its ice is destroyed. For each Frost Mark on that creature beyond the third, this damage increases by {@damage 3d12}. A creature makes no saving throw against this damage. Using Shatter doesn't end Absolute Zero."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The zone's radius becomes 100 feet, and its initial damage becomes {@damage 30d12} Cold damage. Each Frost Mark increases subsequent damage by {@damage 8d12} instead of {@damage 4d12}. Shatter deals {@damage 20d12} Force damage plus {@damage 5d12} for each Frost Mark beyond the third. In addition, Absolute Zero ignores Resistance to Cold damage entirely, and Cold Immunity instead functions as Resistance against the spell."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "ca40106274f5159e",
+        "name": "Absolute Zero",
+        "type": "utility",
+        "descriptionEntries": [
+          "You force a region toward an impossible thermal minimum, freezing matter, motion, and life with supernatural cold. Choose a point you can see within range. A 60-foot-radius sphere centered on that point becomes a zone of absolute cold for the duration. The spell requires no Concentration. When the zone appears, each creature within it must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Cold damage. On a successful save, it takes half as much damage.",
+          "Objects and structures in the area take maximum damage from the spell. A creature that enters the zone for the first time on a turn or starts its turn there must make the saving throw again.",
+          "[[/item activity=33fb70e4dc4d2b70]]{Constitution Save} · [[/item activity=82fe71e754f5c8e4]]{Cold {@dice 18d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Create a 60-foot-radius zone of extreme cold. Creatures in it face Constitution saves against the spell's damage and freezing effects.",
+          "[[/item activity=33fb70e4dc4d2b70]]{Constitution Save} · [[/item activity=82fe71e754f5c8e4]]{Cold {@dice 18d12}}"
+        ]
+      },
+      {
+        "foundryId": "33fb70e4dc4d2b70",
+        "name": "Absolute Zero — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You force a region toward an impossible thermal minimum, freezing matter, motion, and life with supernatural cold. Choose a point you can see within range. A 60-foot-radius sphere centered on that point becomes a zone of absolute cold for the duration. The spell requires no Concentration. When the zone appears, each creature within it must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Cold damage. On a successful save, it takes half as much damage.",
+          "Objects and structures in the area take maximum damage from the spell. A creature that enters the zone for the first time on a turn or starts its turn there must make the saving throw again."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Choose a point you can see within range. A 60-foot-radius sphere centered on that point becomes a zone of absolute cold for the duration. When the zone appears, each creature within it must make a Constitution saving throw. On a failed save, a creature takes [[/r 18d12]] Cold damage."
+        ]
+      },
+      {
+        "foundryId": "82fe71e754f5c8e4",
+        "name": "Absolute Zero — Cold 18d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 18d12} Cold damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d12"
+              },
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 18d12]] Cold damage."
+        ]
+      },
+      {
+        "foundryId": "f27bbed41f2d802d",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Absolute Zero — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Thermal Collapse",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever a creature fails its saving throw against this spell, its Speed becomes 0 until the start of its next turn, it can't take Reactions during that time, and it gains one Frost Mark until the spell ends. For each Frost Mark already on a creature, Absolute Zero deals an additional {@damage 4d12} Cold damage to it. There is no maximum number of Frost Marks a creature can accumulate.",
+                    "[[/item activity=5bde0b323cae1cfb]]{Cold {@dice 4d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Shatter",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "At any time while the spell lasts, you can cause every creature currently encased in ice by this spell to shatter violently. This requires no action. Each such creature takes {@damage 12d12} Force damage, and its ice is destroyed. For each Frost Mark on that creature beyond the third, this damage increases by {@damage 3d12}. A creature makes no saving throw against this damage. Using Shatter doesn't end Absolute Zero.",
+                    "[[/item activity=0b7e2e40238c1c70]]{Force {@dice 12d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Absolute Zero. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "5bde0b323cae1cfb",
+        "name": "Thermal Collapse — Cold 4d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "For each Frost Mark already on a creature, Absolute Zero deals an additional {@damage 4d12} Cold damage to it."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d12"
+              },
+              "types": [
+                "cold"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "For each Frost Mark already on a creature, Absolute Zero deals an additional [[/r 4d12]] Cold damage to it."
+        ]
+      },
+      {
+        "foundryId": "0b7e2e40238c1c70",
+        "name": "Shatter — Force 12d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Each such creature takes {@damage 12d12} Force damage, and its ice is destroyed."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Each such creature takes [[/r 12d12]] Force damage, and its ice is destroyed."
+        ]
+      },
+      {
+        "foundryId": "b000d7e53d1715a1",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The zone's radius becomes 100 feet, and its initial damage becomes {@damage 30d12} Cold damage. Each Frost Mark increases subsequent damage by {@damage 8d12} instead of {@damage 4d12}. Shatter deals {@damage 20d12} Force damage plus {@damage 5d12} for each Frost Mark beyond the third. In addition, Absolute Zero ignores Resistance to Cold damage entirely, and Cold Immunity instead functions as Resistance against the spell."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The zone's radius becomes 100 feet, and its initial damage becomes [[/r 30d12]] Cold damage. Each Frost Mark increases subsequent damage by [[/r 8d12]] instead of [[/r 4d12]]. Shatter deals [[/r 20d12]] Force damage plus [[/r 5d12]] for each Frost Mark beyond the third. In addition, Absolute Zero ignores Resistance to Cold damage entirely, and Cold Immunity instead functions as Resistance against the spell."
+        ]
+      },
+      {
+        "foundryId": "83e1ae516b77a95a",
+        "name": "Encased in Ice",
+        "type": "utility",
+        "descriptionEntries": [
+          "After a creature with at least 3 Frost Marks fails another save against this spell, it is encased in ice and Restrained. It is freed if the ice is destroyed."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "855e690e677970d5"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "After a creature with at least 3 Frost Marks fails another save against this spell, it is encased in ice and Restrained."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "855e690e677970d5",
+        "name": "Restrained",
+        "statuses": [
+          "restrained"
+        ],
+        "descriptionEntries": [
+          "After a creature with at least 3 Frost Marks fails another save against this spell, it is encased in ice and Restrained. It is freed if the ice is destroyed."
+        ]
+      },
+      {
+        "foundryId": "3fd97e2c461ee0af",
+        "name": "Thermal Collapse — Speed 0",
+        "descriptionEntries": [
+          "Thermal Collapse — Speed 0. Applies only when this option succeeds or is chosen; ends at the turn specified by the feature."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Create a 60-foot-radius zone of extreme cold. Creatures in it face Constitution saves against the spell's damage and freezing effects."
+      }
+    },
+    "html": "You force a region toward an impossible thermal minimum, freezing matter, motion, and life with supernatural cold. Choose a point you can see within range. A 60-foot-radius sphere centered on that point becomes a zone of absolute cold for the duration. The spell requires no Concentration. When the zone appears, each creature within it must make a Constitution saving throw. On a failed save, a creature takes {@damage 18d12} Cold damage. On a successful save, it takes half as much damage.\nObjects and structures in the area take maximum damage from the spell. A creature that enters the zone for the first time on a turn or starts its turn there must make the saving throw again.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Thermal Collapse</div><div class=\"parser-entries-content\">Whenever a creature fails its saving throw against this spell, its Speed becomes 0 until the start of its next turn, it can't take Reactions during that time, and it gains one Frost Mark until the spell ends. For each Frost Mark already on a creature, Absolute Zero deals an additional {@damage 4d12} Cold damage to it. There is no maximum number of Frost Marks a creature can accumulate.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Frozen Solid</div><div class=\"parser-entries-content\">If a creature has 3 or more Frost Marks and fails another saving throw against this spell, it becomes encased in supernatural ice. While encased, the creature is Restrained and has Total Cover against effects originating outside the ice. The ice has AC 15 and 50 Hit Points. Damage dealt to the ice doesn't damage the creature inside it. If the ice is destroyed, the creature is freed. If a creature inside the ice fails another saving throw against Absolute Zero, the Cold damage from that instance ignores Resistance to Cold damage.At 5 Frost Marks, Immunity to Cold damage instead functions as Resistance against this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shatter</div><div class=\"parser-entries-content\">At any time while the spell lasts, you can cause every creature currently encased in ice by this spell to shatter violently. This requires no action. Each such creature takes {@damage 12d12} Force damage, and its ice is destroyed. For each Frost Mark on that creature beyond the third, this damage increases by {@damage 3d12}. A creature makes no saving throw against this damage. Using Shatter doesn't end Absolute Zero.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "cold",
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,443 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Hiccup|FftForbiddenTome",
+  "id": "Power Word: Hiccup|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Hiccup"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Hiccup",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word interrupts the rhythm of existence.}",
+      "{@i The body jolts, and space briefly loses its grip.}",
+      "{@i Every hiccup sends its victim somewhere unexpected.}",
+      "Choose one creature you can see within range. The target must succeed on a Constitution saving throw or become afflicted with Magical Hiccups for the duration. A willing creature can choose to fail.",
+      {
+        "type": "entries",
+        "name": "Magical Hiccups",
+        "entries": [
+          "The creature immediately hiccups and teleports 10 feet in a random direction.",
+          "While affected:",
+          {
+            "type": "list",
+            "items": [
+              "Uncontrolled Teleportation. At the start of each of its turns, it hiccups and teleports again.",
+              "Random Destination. Roll {@dice 1d8} to determine one of eight directions. The creature teleports to an unoccupied space up to 10 feet away in that direction. If no valid space exists, it remains in place.",
+              "Sudden Disappearance. This teleportation doesn't provoke Opportunity Attacks and ends a Grapple if the creature moves beyond the grappler's reach.",
+              "Audible Hiccups. Every hiccup produces a distinctive sound audible within 60 feet."
+            ]
+          },
+          "Outside combat, the creature hiccups and teleports once every minute instead."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sudden Hiccup",
+        "entries": [
+          "When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll.",
+          "On a failed Constitution save, the creature immediately hiccups and teleports. If it is no longer a valid target, the triggering attack misses."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Regain Control",
+        "entries": [
+          "The affected creature can repeat its Constitution saving throw at the end of each turn during combat, or once every minute outside combat, ending the spell on a success."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "You can affect one additional creature per spell slot level above 2. The duration also increases.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "2nd",
+                "1",
+                "10 minutes"
+              ],
+              [
+                "3rd",
+                "2",
+                "10 minutes"
+              ],
+              [
+                "4th",
+                "3",
+                "1 hour"
+              ],
+              [
+                "5th",
+                "4",
+                "1 hour"
+              ],
+              [
+                "6th",
+                "5",
+                "8 hours"
+              ],
+              [
+                "7th",
+                "6",
+                "8 hours"
+              ],
+              [
+                "8th",
+                "7",
+                "24 hours"
+              ],
+              [
+                "9th",
+                "8",
+                "24 hours"
+              ]
+            ]
+          },
+          "Each target teleports and makes saving throws independently. When cast as a Reaction, the triggering creature must be among the targets."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn. Spell Slot | Targets | Duration; 2nd | 1 | 10 minutes; 3rd | 2 | 10 minutes; 4th | 3 | 1 hour; 5th | 4 | 1 hour; 6th | 5 | 8 hours; 7th | 6 | 8 hours; 8th | 7 | 24 hours; 9th | 8 | 24 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "06305262a4512e2e",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "600+(3000)*min(1,max(0,@scaling.increase-1))+(25200)*min(1,max(0,@scaling.increase-3))+(57600)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "76bc5de0b6f43d83",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "11c558ab76c3d4bf",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll.",
+          "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "600+(3000)*min(1,max(0,@scaling.increase-1))+(25200)*min(1,max(0,@scaling.increase-3))+(57600)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "76bc5de0b6f43d83",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "0794949de90b1600",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "The affected creature can repeat its Constitution saving throw at the end of each turn during combat, or once every minute outside combat, ending the spell on a success."
+        ],
+        "descriptionEntriesChat": [
+          "The affected creature can repeat its Constitution saving throw at the end of each turn during combat, or once every minute outside combat, ending the spell on a success."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "9dc53b7aa28a61a7",
+        "name": "Hiccup Direction",
+        "type": "utility",
+        "descriptionEntries": [
+          "The creature immediately hiccups and teleports 10 feet in a random direction.",
+          "While affected:",
+          {
+            "type": "list",
+            "items": [
+              "Uncontrolled Teleportation. At the start of each of its turns, it hiccups and teleports again.",
+              "Random Destination. Roll {@dice 1d8} to determine one of eight directions. The creature teleports to an unoccupied space up to 10 feet away in that direction. If no valid space exists, it remains in place.",
+              "Sudden Disappearance. This teleportation doesn't provoke Opportunity Attacks and ends a Grapple if the creature moves beyond the grappler's reach.",
+              "Audible Hiccups. Every hiccup produces a distinctive sound audible within 60 feet."
+            ]
+          },
+          "Outside combat, the creature hiccups and teleports once every minute instead."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "roll": {
+          "prompt": false,
+          "visible": false,
+          "name": "Direction (1–8)",
+          "formula": "1d8"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "76bc5de0b6f43d83",
+        "name": "Magical Hiccups",
+        "descriptionEntries": [
+          "A failed Constitution save causes recurring hiccups that teleport the creature up to 10 feet in a random direction. A Reaction can move an attacked creature out of danger. Repeat the save each turn."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 600,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word interrupts the rhythm of existence.}\n{@i The body jolts, and space briefly loses its grip.}\n{@i Every hiccup sends its victim somewhere unexpected.}\nChoose one creature you can see within range. The target must succeed on a Constitution saving throw or become afflicted with Magical Hiccups for the duration. A willing creature can choose to fail.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Magical Hiccups</div><div class=\"parser-entries-content\">The creature immediately hiccups and teleports 10 feet in a random direction.While affected:<ul class=\"parser-list parser-list-default\"><li>Uncontrolled Teleportation. At the start of each of its turns, it hiccups and teleports again.</li><li>Random Destination. Roll {@dice 1d8} to determine one of eight directions. The creature teleports to an unoccupied space up to 10 feet away in that direction. If no valid space exists, it remains in place.</li><li>Sudden Disappearance. This teleportation doesn't provoke Opportunity Attacks and ends a Grapple if the creature moves beyond the grappler's reach.</li><li>Audible Hiccups. Every hiccup produces a distinctive sound audible within 60 feet.</li></ul>Outside combat, the creature hiccups and teleports once every minute instead.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sudden Hiccup</div><div class=\"parser-entries-content\">When a creature you can see within range becomes the target of an attack, you can cast this spell as a Reaction before the Attack Roll.On a failed Constitution save, the creature immediately hiccups and teleports. If it is no longer a valid target, the triggering attack misses.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Regain Control</div><div class=\"parser-entries-content\">The affected creature can repeat its Constitution saving throw at the end of each turn during combat, or once every minute outside combat, ending the spell on a success.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

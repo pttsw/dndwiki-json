@@ -1,0 +1,341 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Impossible Architecture|FftForbiddenTome",
+  "id": "Impossible Architecture|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "I",
+  "displayName": {
+    "zh": null,
+    "en": "Impossible Architecture"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Impossible Architecture",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "meta": {
+      "ritual": true
+    },
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i An empty sky becomes a staircase.}",
+      "{@i Walls rise where no foundation was ever laid.}",
+      "{@i Imagination becomes something the world can stand upon.}",
+      "You create a physically tangible illusory structure within a 60-foot Cube centered on a point you can see within range.",
+      "The structure can contain walls, floors, bridges, stairs, ramps, doors, and rooms in any arrangement you choose. It can float without supports.",
+      {
+        "type": "entries",
+        "name": "Living Architecture",
+        "entries": [
+          {
+            "type": "list",
+            "items": [
+              "Solid Illusions. The structure supports creatures and objects, blocks movement, and provides cover like real architecture.",
+              "Functional Construction. Doors, stairs, bridges, and other ordinary architectural features function normally.",
+              "Durability. Each 10-foot section has AC 17, 40 Hit Points, and Immunity to Poison and Psychic damage. Destroying a section removes it without damaging other sections directly.",
+              "Impossible Design. The structure can defy gravity and conventional engineering, but cannot create weapons, traps, or magical devices."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Reshape Structure",
+        "entries": [
+          "As a Bonus Action, you can reshape up to a 20-foot Cube of the structure, creating or removing walls, stairs, passages, and other features.",
+          "You cannot form solid material inside an occupied space, directly damage creatures, or forcibly move them with this feature. Removing a supporting surface can cause a creature to fall normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Recognize the Illusion",
+        "entries": [
+          "A creature can use its Action to make an Intelligence (Investigation) check against your Spell Save DC.",
+          "On a success, the structure becomes translucent to that creature, but remains physically solid and fully functional."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ritual Casting",
+        "entries": [
+          "You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Structure Size",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "6th",
+                "60-foot Cube",
+                "1 hour"
+              ],
+              [
+                "7th",
+                "90-foot Cube",
+                "8 hours"
+              ],
+              [
+                "8th",
+                "120-foot Cube",
+                "24 hours"
+              ],
+              [
+                "9th",
+                "150-foot Cube",
+                "7 days"
+              ]
+            ]
+          },
+          "When cast as a Ritual, the spell uses its 6th-level effects."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action. Spell Slot | Structure Size | Duration; 6th | 60-foot Cube | 1 hour; 7th | 90-foot Cube | 8 hours; 8th | 120-foot Cube | 24 hours; 9th | 150-foot Cube | 7 days"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "42cc9791670c1c2f",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action."
+        ],
+        "descriptionEntriesChat": [
+          "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "60+(30)*min(1,max(0,@scaling.increase-0))+(30)*min(1,max(0,@scaling.increase-1))+(30)*min(1,max(0,@scaling.increase-2))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "3600+(25200)*min(1,max(0,@scaling.increase-0))+(57600)*min(1,max(0,@scaling.increase-1))+(518400)*min(1,max(0,@scaling.increase-2))",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "11dcc0b604f25a12",
+        "name": "Cast as Ritual",
+        "type": "utility",
+        "descriptionEntries": [
+          "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action."
+        ],
+        "descriptionEntriesChat": [
+          "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action."
+        ],
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true,
+          "condition": "Normal casting time plus 10 minutes."
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "cube",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "4c997c884ee0fea3",
+        "name": "Reshape Structure",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, you can reshape up to a 20-foot Cube of the structure, creating or removing walls, stairs, passages, and other features.",
+          "You cannot form solid material inside an occupied space, directly damage creatures, or forcibly move them with this feature. Removing a supporting surface can cause a creature to fall normally."
+        ],
+        "descriptionEntriesChat": [
+          "As a Bonus Action, you can reshape up to a 20-foot Cube of the structure, creating or removing walls, stairs, passages, and other features.",
+          "You cannot form solid material inside an occupied space, directly damage creatures, or forcibly move them with this feature. Removing a supporting surface can cause a creature to fall normally."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "3ed952699d46c3d2",
+        "name": "Impossible Architecture",
+        "descriptionEntries": [
+          "Create solid illusory architecture with usable rooms, doors, stairs, and bridges. It supports weight and provides cover; each 10-foot section has AC 17 and 40 HP. Reshape a portion as a Bonus Action."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 3600,
+          "units": "seconds"
+        }
+      }
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "html": "{@i An empty sky becomes a staircase.}\n{@i Walls rise where no foundation was ever laid.}\n{@i Imagination becomes something the world can stand upon.}\nYou create a physically tangible illusory structure within a 60-foot Cube centered on a point you can see within range.\nThe structure can contain walls, floors, bridges, stairs, ramps, doors, and rooms in any arrangement you choose. It can float without supports.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Living Architecture</div><div class=\"parser-entries-content\"><ul class=\"parser-list parser-list-default\"><li>Solid Illusions. The structure supports creatures and objects, blocks movement, and provides cover like real architecture.</li><li>Functional Construction. Doors, stairs, bridges, and other ordinary architectural features function normally.</li><li>Durability. Each 10-foot section has AC 17, 40 Hit Points, and Immunity to Poison and Psychic damage. Destroying a section removes it without damaging other sections directly.</li><li>Impossible Design. The structure can defy gravity and conventional engineering, but cannot create weapons, traps, or magical devices.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reshape Structure</div><div class=\"parser-entries-content\">As a Bonus Action, you can reshape up to a 20-foot Cube of the structure, creating or removing walls, stairs, passages, and other features.You cannot form solid material inside an occupied space, directly damage creatures, or forcibly move them with this feature. Removing a supporting surface can cause a creature to fall normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Recognize the Illusion</div><div class=\"parser-entries-content\">A creature can use its Action to make an Intelligence (Investigation) check against your Spell Save DC.On a success, the structure becomes translucent to that creature, but remains physically solid and fully functional.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ritual Casting</div><div class=\"parser-entries-content\">You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "meta": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

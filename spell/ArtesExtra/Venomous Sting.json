@@ -1,0 +1,139 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Venomous Sting|ArtesExtra",
+  "id": "Venomous Sting|ArtesExtra",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "AR",
+  "displayName": {
+    "zh": null,
+    "en": "Venomous Sting"
+  },
+  "mainSource": {
+    "source": "ArtesExtra",
+    "page": 1
+  },
+  "allSources": [
+    {
+      "source": "ArtesExtra",
+      "page": 1
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Venomous Sting",
+    "source": "ArtesExtra",
+    "page": 1,
+    "time": [
+      {
+        "number": 1,
+        "unit": "attack"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "s": true,
+      "m": {
+        "text": "a weapon"
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 2
+        }
+      }
+    ],
+    "entries": [
+      "A dark green hue from your grip appear to slither toward the end of your weapon as you prepare to strike. Make a weapon attack as part of using this arte. On a hit, the target suffers the weapon's normal effects and the target takes poison damage equal to your arte ability modifier at the end of its next turn.",
+      "This arte's damage increases when you reach certain levels. At 5th level, the poison damage increases to {@damage 1d8} + your arte ability modifier, and the target takes an additional {@damage 1d8} poison damage at the end of its second turn after being affected by this arte. Both damage rolls increase by {@damage 1d8} at 11th level ({@damage 2d8} and {@damage 2d8}) and again at 17th level ({@damage 3d8} and {@damage 3d8})."
+    ],
+    "scalingLevelDice": [
+      {
+        "label": "first poison damage",
+        "scaling": {
+          "1": "{{spellcasting_mod}}",
+          "5": "1d8 + {{spellcasting_mod}}",
+          "11": "2d8 + {{spellcasting_mod}}",
+          "17": "3d8 + {{spellcasting_mod}}"
+        }
+      },
+      {
+        "label": "second poison damage",
+        "scaling": {
+          "5": "1d8",
+          "11": "2d8",
+          "17": "3d8"
+        }
+      }
+    ],
+    "damageInflict": [
+      "poison"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundrySystem": {
+      "preparation.mode": "atwill",
+      "activation.cost": "1",
+      "activation.type": "special",
+      "actionType": "other",
+      "ability": "str",
+      "scaling.mode": "none",
+      "target.value": "1",
+      "target.units": "0",
+      "target.type": "creature",
+      "damage.parts": [
+        [
+          "@mod + (floor(((@details.level + @details.spellLevel) + 1) / 6))d8[first poison damage]",
+          "poison"
+        ]
+      ],
+      "damage.versatile": "(floor(((@details.level + @details.spellLevel) + 1) / 6))d8[second poison damage]"
+    },
+    "foundryImg": "icons/skills/melee/blade-tip-energy-green.webp",
+    "html": "A dark green hue from your grip appear to slither toward the end of your weapon as you prepare to strike. Make a weapon attack as part of using this arte. On a hit, the target suffers the weapon's normal effects and the target takes poison damage equal to your arte ability modifier at the end of its next turn.\nThis arte's damage increases when you reach certain levels. At 5th level, the poison damage increases to {@damage 1d8} + your arte ability modifier, and the target takes an additional {@damage 1d8} poison damage at the end of its second turn after being affected by this arte. Both damage rolls increase by {@damage 1d8} at 11th level ({@damage 2d8} and {@damage 2d8}) and again at 17th level ({@damage 3d8} and {@damage 3d8})."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "scalingLevelDice": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundrySystem": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "poison"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

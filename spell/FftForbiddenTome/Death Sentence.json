@@ -1,0 +1,436 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Death Sentence|FftForbiddenTome",
+  "id": "Death Sentence|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Death Sentence"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Death Sentence",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You designate one creature you can see within range as condemned. The target must make a Constitution saving throw. On a failed save, it becomes Condemned for the duration. On a successful save, it takes {@damage 6d10} Necrotic damage, and the spell ends.",
+      "While Condemned, the target suffers the following effects:",
+      {
+        "type": "list",
+        "items": [
+          "The target can't regain Hit Points.",
+          "It has Disadvantage on Death Saving Throws.",
+          "Whenever you deal damage to it, it takes an additional {@damage 3d10} Necrotic damage. This additional damage can occur only once per turn.",
+          "The first time each round the target is reduced to half its Hit Points or fewer, it must immediately make another Constitution saving throw."
+        ]
+      },
+      "On a failed save against this secondary saving throw, the target takes {@damage 10d10} Necrotic damage. If this damage reduces the target to 50 Hit Points or fewer, you can execute it. If you do, the target immediately drops to 0 Hit Points. A creature that is immune to Necrotic damage can't be executed by this spell, but it can still become Condemned. At the end of each of its turns, the target can repeat the original saving throw, ending the spell on itself on a success."
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The bonus damage becomes {@damage 6d10}, the secondary damage becomes {@damage 20d10}, and the execution threshold becomes 75 Hit Points."
+              ],
+              [
+                "9th",
+                "The bonus damage becomes {@damage 12d10}, the secondary damage becomes {@damage 40d10}, and the execution threshold becomes 100 Hit Points. In addition, the target has Disadvantage on all saving throws it makes against this spell."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "b51f97ddefcde6cc",
+        "name": "Death Sentence",
+        "type": "utility",
+        "descriptionEntries": [
+          "You designate one creature you can see within range as condemned. The target must make a Constitution saving throw. On a failed save, it becomes Condemned for the duration. On a successful save, it takes {@damage 6d10} Necrotic damage, and the spell ends.",
+          "While Condemned, the target suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "The target can't regain Hit Points.",
+              "It has Disadvantage on Death Saving Throws.",
+              "Whenever you deal damage to it, it takes an additional {@damage 3d10} Necrotic damage. This additional damage can occur only once per turn.",
+              "The first time each round the target is reduced to half its Hit Points or fewer, it must immediately make another Constitution saving throw."
+            ]
+          },
+          "On a failed save against this secondary saving throw, the target takes {@damage 10d10} Necrotic damage. If this damage reduces the target to 50 Hit Points or fewer, you can execute it. If you do, the target immediately drops to 0 Hit Points. A creature that is immune to Necrotic damage can't be executed by this spell, but it can still become Condemned. At the end of each of its turns, the target can repeat the original saving throw, ending the spell on itself on a success.",
+          "[[/item activity=ef5ed14a95753f71]]{Constitution Save} · [[/item activity=ed7ca817a7ccb9ca]]{Necrotic {@dice 6d10}} · [[/item activity=4b680536ec965665]]{Necrotic {@dice 3d10}} · [[/item activity=920ce724db0fba9b]]{Necrotic {@dice 10d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Condemn a visible creature with a Constitution save. A failed save subjects it to the spell's escalating lethal effects for the duration.",
+          "[[/item activity=ef5ed14a95753f71]]{Constitution Save} · [[/item activity=ed7ca817a7ccb9ca]]{Necrotic {@dice 6d10}} · [[/item activity=4b680536ec965665]]{Necrotic {@dice 3d10}} · [[/item activity=920ce724db0fba9b]]{Necrotic {@dice 10d10}}"
+        ]
+      },
+      {
+        "foundryId": "ef5ed14a95753f71",
+        "name": "Death Sentence — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You designate one creature you can see within range as condemned. The target must make a Constitution saving throw. On a failed save, it becomes Condemned for the duration. On a successful save, it takes {@damage 6d10} Necrotic damage, and the spell ends.",
+          "While Condemned, the target suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "The target can't regain Hit Points.",
+              "It has Disadvantage on Death Saving Throws.",
+              "Whenever you deal damage to it, it takes an additional {@damage 3d10} Necrotic damage. This additional damage can occur only once per turn.",
+              "The first time each round the target is reduced to half its Hit Points or fewer, it must immediately make another Constitution saving throw."
+            ]
+          },
+          "On a failed save against this secondary saving throw, the target takes {@damage 10d10} Necrotic damage. If this damage reduces the target to 50 Hit Points or fewer, you can execute it. If you do, the target immediately drops to 0 Hit Points. A creature that is immune to Necrotic damage can't be executed by this spell, but it can still become Condemned. At the end of each of its turns, the target can repeat the original saving throw, ending the spell on itself on a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "You designate one creature you can see within range as condemned. The target must make a Constitution saving throw. On a failed save, it becomes Condemned for the duration. On a successful save, it takes [[/r 6d10]] Necrotic damage, and the spell ends."
+        ]
+      },
+      {
+        "foundryId": "ed7ca817a7ccb9ca",
+        "name": "Death Sentence — Necrotic 6d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a successful save, it takes {@damage 6d10} Necrotic damage, and the spell ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a successful save, it takes [[/r 6d10]] Necrotic damage, and the spell ends."
+        ]
+      },
+      {
+        "foundryId": "4b680536ec965665",
+        "name": "Death Sentence — Necrotic 3d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "Whenever you deal damage to it, it takes an additional {@damage 3d10} Necrotic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Whenever you deal damage to it, it takes an additional [[/r 3d10]] Necrotic damage."
+        ]
+      },
+      {
+        "foundryId": "920ce724db0fba9b",
+        "name": "Death Sentence — Necrotic 10d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save against this secondary saving throw, the target takes {@damage 10d10} Necrotic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d10"
+              },
+              "types": [
+                "necrotic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save against this secondary saving throw, the target takes [[/r 10d10]] Necrotic damage."
+        ]
+      },
+      {
+        "foundryId": "da6fee9154b25a5c",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The bonus damage becomes {@damage 6d10}, the secondary damage becomes {@damage 20d10}, and the execution threshold becomes 75 Hit Points."
+                  ],
+                  [
+                    "9th",
+                    "The bonus damage becomes {@damage 12d10}, the secondary damage becomes {@damage 40d10}, and the execution threshold becomes 100 Hit Points. In addition, the target has Disadvantage on all saving throws it makes against this spell."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The bonus damage becomes 6d10, the secondary damage becomes 20d10, and the execution threshold becomes 75 Hit Points. | 9th; Benefit: The bonus damage becomes 12d10, the secondary damage becomes 40d10, and the execution threshold becomes 100 Hit Points. In addition, the target has Disadvantage on all saving throws it makes against this spell."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Condemn a visible creature with a Constitution save. A failed save subjects it to the spell's escalating lethal effects for the duration."
+      }
+    },
+    "html": "You designate one creature you can see within range as condemned. The target must make a Constitution saving throw. On a failed save, it becomes Condemned for the duration. On a successful save, it takes {@damage 6d10} Necrotic damage, and the spell ends.\nWhile Condemned, the target suffers the following effects:\n<ul class=\"parser-list parser-list-default\"><li>The target can't regain Hit Points.</li><li>It has Disadvantage on Death Saving Throws.</li><li>Whenever you deal damage to it, it takes an additional {@damage 3d10} Necrotic damage. This additional damage can occur only once per turn.</li><li>The first time each round the target is reduced to half its Hit Points or fewer, it must immediately make another Constitution saving throw.</li></ul>\nOn a failed save against this secondary saving throw, the target takes {@damage 10d10} Necrotic damage. If this damage reduces the target to 50 Hit Points or fewer, you can execute it. If you do, the target immediately drops to 0 Hit Points. A creature that is immune to Necrotic damage can't be executed by this spell, but it can still become Condemned. At the end of each of its turns, the target can repeat the original saving throw, ending the spell on itself on a success."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

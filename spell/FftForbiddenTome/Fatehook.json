@@ -1,0 +1,235 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Fatehook|FftForbiddenTome",
+  "id": "Fatehook|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "D",
+  "displayName": {
+    "zh": null,
+    "en": "Fatehook"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Fatehook",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when a creature you can see within 30 feet makes an attack roll, ability check, or saving throw"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You hook a loose thread of chance and pull an attempt toward success or failure.",
+      {
+        "type": "entries",
+        "name": "Boon or Bane",
+        "entries": [
+          "Roll {@dice 1d4}. Choose Boon or Bane. With Boon, add the number rolled to the triggering roll. With Bane, subtract it. If you choose Bane against an unwilling creature, that creature can make a Wisdom saving throw. On a success, Fatehook has no effect on its roll."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The die becomes {@dice 1d6} at level 5, {@dice 1d8} at level 11, and {@dice 1d10} at level 17."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "c669fed59adc8bbe",
+        "name": "Fatehook",
+        "type": "utility",
+        "descriptionEntries": [
+          "Roll {@dice 1d4}. Choose Boon or Bane. With Boon, add the number rolled to the triggering roll. With Bane, subtract it. If you choose Bane against an unwilling creature, that creature can make a Wisdom saving throw. On a success, Fatehook has no effect on its roll.",
+          "[[/item activity=f77235f266b3f9b5]]{Wisdom Save} · [[/item activity=439dbed13bc16bbe]]{{@dice 1d4}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Alter the triggering roll by 1d4: Boon adds the die; Bane subtracts it. An unwilling target can resist Bane with a Wisdom save.",
+          "[[/item activity=f77235f266b3f9b5]]{Wisdom Save} · [[/item activity=439dbed13bc16bbe]]{{@dice 1d4}}"
+        ]
+      },
+      {
+        "foundryId": "f77235f266b3f9b5",
+        "name": "Boon or Bane — Wisdom Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Roll {@dice 1d4}. Choose Boon or Bane. With Boon, add the number rolled to the triggering roll. With Bane, subtract it. If you choose Bane against an unwilling creature, that creature can make a Wisdom saving throw. On a success, Fatehook has no effect on its roll."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Roll [[/r 1d4]]. Choose Boon or Bane. With Boon, add the number rolled to the triggering roll. If you choose Bane against an unwilling creature, that creature can make a Wisdom saving throw."
+        ]
+      },
+      {
+        "foundryId": "439dbed13bc16bbe",
+        "name": "Boon or Bane — 1d4",
+        "type": "utility",
+        "descriptionEntries": [
+          "Roll {@dice 1d4}."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "1d(4 + 2 * floor((@details.level + 1) / 6))",
+          "name": "Boon or Bane",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "Roll [[/r 1d4]]."
+        ]
+      },
+      {
+        "foundryId": "a38b75122d5d6e54",
+        "name": "Cantrip Upgrade",
+        "type": "utility",
+        "descriptionEntries": [
+          "The die becomes {@dice 1d6} at level 5, {@dice 1d8} at level 11, and {@dice 1d10} at level 17."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The die becomes [[/r 1d6]] at level 5, [[/r 1d8]] at level 11, and [[/r 1d10]] at level 17."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Alter the triggering roll by 1d4: Boon adds the die; Bane subtracts it. An unwilling target can resist Bane with a Wisdom save."
+      }
+    },
+    "html": "You hook a loose thread of chance and pull an attempt toward success or failure.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Boon or Bane</div><div class=\"parser-entries-content\">Roll {@dice 1d4}. Choose Boon or Bane. With Boon, add the number rolled to the triggering roll. With Bane, subtract it. If you choose Bane against an unwilling creature, that creature can make a Wisdom saving throw. On a success, Fatehook has no effect on its roll.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The die becomes {@dice 1d6} at level 5, {@dice 1d8} at level 11, and {@dice 1d10} at level 17.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,316 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Beckon Air|llspell",
+  "id": "Beckon Air|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "T",
+  "level": 0,
+  "displayName": {
+    "zh": "召气",
+    "en": "Beckon Air"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Beckon Air",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You can manipulate the winds and use them to assault foes. When you cast this spell choose one of the following effects:",
+      {
+        "type": "entries",
+        "name": "Manipulate Air",
+        "entries": [
+          "You manipulate the air in a 5-foot cube within range, creating a small sensory affect such as causing leaves to rustle, shutters to slam shut, or clothing to ripple."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Air Burst",
+        "entries": [
+          "You create a ball of compressed air in your hand and hurl it at a target you can see within range, forcing it to make a Strength saving throw. On a failed save, it takes {@damage 1d6} thunder damage and a Medium or smaller target is knocked back 10 feet away from you in a straight line."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage of this Cantrip and the size target it can knock back increases by {@dice 1d6} at 5th ({@damage 2d6}, Large), 11th ({@damage 3d6}, Huge), and 17th level ({@damage 4d6}, Gargantuan)."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "scalingLevelDice": {
+      "label": "thunder damage",
+      "scaling": {
+        "1": "1d6",
+        "5": "2d6",
+        "11": "3d6",
+        "17": "4d6"
+      }
+    },
+    "savingThrow": [
+      "strength"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "miscTags": [
+      "FMV",
+      "SCL"
+    ],
+    "foundrySystem": {
+      "target.template.type": ""
+    },
+    "foundryActivities": [
+      {
+        "name": "Manipulate Air",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "name": "Air Burst",
+        "type": "save",
+        "save.ability": [
+          "str"
+        ],
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/air/air-smoke-casting.webp",
+    "html": "You can manipulate the winds and use them to assault foes. When you cast this spell choose one of the following effects:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Manipulate Air</div><div class=\"parser-entries-content\">You manipulate the air in a 5-foot cube within range, creating a small sensory affect such as causing leaves to rustle, shutters to slam shut, or clothing to ripple.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Air Burst</div><div class=\"parser-entries-content\">You create a ball of compressed air in your hand and hurl it at a target you can see within range, forcing it to make a Strength saving throw. On a failed save, it takes {@damage 1d6} thunder damage and a Medium or smaller target is knocked back 10 feet away from you in a straight line.</div></div>"
+  },
+  "zh": {
+    "name": "召气",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你可以操控风并用其攻击敌人。施放此法术时，选择下列效应之一：",
+      {
+        "ENG_name": "Manipulate Air",
+        "type": "entries",
+        "name": "操控气",
+        "entries": [
+          "你操控范围内一个 5 尺立方体中的空气，创造出微小的感官效应，例如使树叶沙沙作响、让百叶窗猛然关上或令衣物泛起波纹。"
+        ]
+      },
+      {
+        "ENG_name": "Air Burst",
+        "type": "entries",
+        "name": "气浪",
+        "entries": [
+          "你在手中创造一个压缩空气球，并将其猛投向射程内一个你能看见的目标，迫使其进行一次力量豁免检定。豁免失败时，它受到{@damage 1d6} 点雷鸣伤害，且中型或更小的目标会被你沿直线向后击退 10 尺。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此戏法的伤害以及它能击退的目标体型在 5 级（{@damage 2d6}，大型）、11 级（{@damage 3d6}，巨型）和 17 级（{@damage 4d6}，超巨型）时各提升{@dice 1d6}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "scalingLevelDice": {
+      "label": "雷鸣伤害",
+      "scaling": {
+        "1": "1d6",
+        "5": "2d6",
+        "11": "3d6",
+        "17": "4d6"
+      }
+    },
+    "savingThrow": [
+      "strength"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "miscTags": [
+      "FMV",
+      "SCL"
+    ],
+    "foundrySystem": {
+      "target.template.type": ""
+    },
+    "foundryActivities": [
+      {
+        "ENG_name": "Manipulate Air",
+        "name": "操控气",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "ENG_name": "Air Burst",
+        "name": "气浪",
+        "type": "save",
+        "save.ability": [
+          "str"
+        ],
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/air/air-smoke-casting.webp",
+    "ENG_name": "Beckon Air",
+    "html": "你可以操控风并用其攻击敌人。施放此法术时，选择下列效应之一：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">操控气</div><div class=\"parser-entries-eng-name\">Manipulate Air</div><div class=\"parser-entries-content\">你操控范围内一个 5 尺立方体中的空气，创造出微小的感官效应，例如使树叶沙沙作响、让百叶窗猛然关上或令衣物泛起波纹。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">气浪</div><div class=\"parser-entries-eng-name\">Air Burst</div><div class=\"parser-entries-content\">你在手中创造一个压缩空气球，并将其猛投向射程内一个你能看见的目标，迫使其进行一次力量豁免检定。豁免失败时，它受到{@damage 1d6} 点雷鸣伤害，且中型或更小的目标会被你沿直线向后击退 10 尺。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

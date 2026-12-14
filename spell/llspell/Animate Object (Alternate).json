@@ -1,0 +1,374 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Animate Object (Alternate)|llspell",
+  "id": "Animate Object (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "T",
+  "displayName": {
+    "zh": "活化物件（变体）",
+    "en": "Animate Object (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 213
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Animate Object (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 213
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You infuse one Small or smaller nonmagical object you can see with life, temporarily animating it under your control. For the duration, or until destroyed, it uses the rules below:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The {@creature Animated Object (Alternate) (Tiny/Small)|llspell|Animated Object} uses the stat block below. It uses your Spell save DC, spell slot spent on it (Spell Slot), your Spell Attack Modifier, and your Proficiency Bonus (PB) in several places throughout the stat block.",
+          "If the Animated Object is reduced to 0 hit points, it reverts to its inanimate form and any extra damage carries over."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "While in combat, the Animated Object shares your initiative and acts during your turn. However, unless you command it, the Animated Object remains in its space and it only acts to defend itself. While you are within 500 feet of the Animated Object, you can Telepathically command it with a bonus action, determining how it will act on its turn or to set a general course of action for it (ie: \"defend this door\") until you give it another command."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell with a slot of a higher level, you can animate larger objects, as shown on the table below. The damage dice for its Slam also increase:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Slot Level",
+              "Size",
+              "Damage"
+            ],
+            "colStyles": [
+              "col-4-2 text-center",
+              "col-4-2 text-center",
+              "col-3-6 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "Medium",
+                "{@damage 2d6}"
+              ],
+              [
+                "4th",
+                "Large",
+                "{@damage 2d10}"
+              ],
+              [
+                "5th",
+                "Huge",
+                "{@damage 2d12}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "bonuses": {
+          "ac": "@attributes.spell.dc",
+          "hp": "10 * @item.level"
+        },
+        "match": {
+          "disposition": true,
+          "attacks": true,
+          "proficiency": true
+        },
+        "profiles": [
+          {
+            "uuid": "@creature[Animated Object (Alternate) (Tiny/Small)|llspell]"
+          },
+          {
+            "uuid": "@creature[Animated Object (Alternate) (Medium)|llspell]",
+            "level": {
+              "min": 3
+            }
+          },
+          {
+            "uuid": "@creature[Animated Object (Alternate) (Large)|llspell]",
+            "level": {
+              "min": 4
+            }
+          },
+          {
+            "uuid": "@creature[Animated Object (Alternate) (Huge)|llspell]",
+            "level": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": 1
+    },
+    "foundryImg": "icons/sundries/gaming/chess-pawn-white-pink.webp",
+    "html": "You infuse one Small or smaller nonmagical object you can see with life, temporarily animating it under your control. For the duration, or until destroyed, it uses the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The {@creature Animated Object (Alternate) (Tiny/Small)|llspell|Animated Object} uses the stat block below. It uses your Spell save DC, spell slot spent on it (Spell Slot), your Spell Attack Modifier, and your Proficiency Bonus (PB) in several places throughout the stat block.If the Animated Object is reduced to 0 hit points, it reverts to its inanimate form and any extra damage carries over.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">While in combat, the Animated Object shares your initiative and acts during your turn. However, unless you command it, the Animated Object remains in its space and it only acts to defend itself. While you are within 500 feet of the Animated Object, you can Telepathically command it with a bonus action, determining how it will act on its turn or to set a general course of action for it (ie: \"defend this door\") until you give it another command.</div></div>"
+  },
+  "zh": {
+    "name": "活化物件（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 213
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Bard",
+          "name": "吟游诗人",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你为一件你能看见的小型或更小的非魔法物件注入生命，暂时将其活化并受你控制。在法术持续时间内，或直至被摧毁，它遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "{@creature 活化物件（变体）（微型/小型）|llspell|活化物件}使用下方的数据卡。它在数据卡的多处使用你的法术豁免 DC、为它投入的法术位（法术位）、你的法术攻击调整值和你的熟练加值（PB）。",
+          "如果活化物件的生命值降至 0，它会变回无生命形态，任何额外伤害都会溢出。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "在战斗中，活化物件与你共享先攻，并在你的回合行动。除非你命令它，否则活化物件会留在原地，只进行防御动作。当你在活化物件 500 尺内时，你可以用附赠动作通过心灵感应向它下达命令，决定它在回合中如何行动，或为它设定一个总体行动方针（例如：\"守住这扇门\"），直到你下达新命令。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用更高环阶的法术位施放此法术时，你可以活化更大的物件，如下表所示。其挥击的伤害骰也会增加：",
+          {
+            "type": "table",
+            "colLabels": [
+              "法术位环阶",
+              "体型",
+              "伤害"
+            ],
+            "colStyles": [
+              "col-4-2 text-center",
+              "col-4-2 text-center",
+              "col-3-6 text-center"
+            ],
+            "rows": [
+              [
+                "3 环",
+                "中型",
+                "{@damage 2d6}"
+              ],
+              [
+                "4 环",
+                "大型",
+                "{@damage 2d10}"
+              ],
+              [
+                "5 环",
+                "巨型",
+                "{@damage 2d12}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT",
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "bonuses": {
+          "ac": "@attributes.spell.dc",
+          "hp": "10 * @item.level"
+        },
+        "match": {
+          "disposition": true,
+          "attacks": true,
+          "proficiency": true
+        },
+        "profiles": [
+          {
+            "uuid": "@creature[活化物件（变体）（微型/小型）|llspell]"
+          },
+          {
+            "uuid": "@creature[活化物件（变体）（中型）|llspell]",
+            "level": {
+              "min": 3
+            }
+          },
+          {
+            "uuid": "@creature[活化物件（变体）（大型）|llspell]",
+            "level": {
+              "min": 4
+            }
+          },
+          {
+            "uuid": "@creature[活化物件（变体）（巨型）|llspell]",
+            "level": {
+              "min": 5
+            }
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": 1
+    },
+    "foundryImg": "icons/sundries/gaming/chess-pawn-white-pink.webp",
+    "ENG_name": "Animate Object (Alternate)",
+    "html": "你为一件你能看见的小型或更小的非魔法物件注入生命，暂时将其活化并受你控制。在法术持续时间内，或直至被摧毁，它遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">{@creature 活化物件（变体）（微型/小型）|llspell|活化物件}使用下方的数据卡。它在数据卡的多处使用你的法术豁免 DC、为它投入的法术位（法术位）、你的法术攻击调整值和你的熟练加值（PB）。如果活化物件的生命值降至 0，它会变回无生命形态，任何额外伤害都会溢出。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">在战斗中，活化物件与你共享先攻，并在你的回合行动。除非你命令它，否则活化物件会留在原地，只进行防御动作。当你在活化物件 500 尺内时，你可以用附赠动作通过心灵感应向它下达命令，决定它在回合中如何行动，或为它设定一个总体行动方针（例如：\"守住这扇门\"），直到你下达新命令。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

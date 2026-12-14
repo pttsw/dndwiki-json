@@ -1,0 +1,481 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Elemental Bane (Alternate)|llspell",
+  "id": "Elemental Bane (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "T",
+  "displayName": {
+    "zh": "元素灾厄（变体）",
+    "en": "Elemental Bane (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "XGE",
+      "page": 155
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Elemental Bane (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 155
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Druid",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "Choose one of the following damage types: acid, cold, fire, lightning, poison, or thunder; and one creature within range. It must make Constitution saving throw or be afflicted with an elemental curse, and if it has Resistance to the damage type you chose, it loses it for the duration.",
+      "The first time each turn a cursed creature takes damage of the chosen type, it takes a bonus {@damage 1d6} damage, then it repeats the Constitution saving throw, ending the curse on a success."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell using a spell slot of 4th-level or higher, you can either increase the bonus damage by {@scaledamage 1d6|3-9|1d6}, or target another creature within range, for each spell slot level above 4th. If you target more than one creature, you use the same damage type for all targets of the spell."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "AAD"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Save",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "scaling.mode": "whole"
+            }
+          ]
+        },
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEB00A3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00C3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00F3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00L3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00P3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00T3"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Bane (Acid)",
+        "foundryId": "LLCSEffectEB00A3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-acid"
+          }
+        ]
+      },
+      {
+        "name": "Bane (Cold)",
+        "foundryId": "LLCSEffectEB00C3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-cold"
+          }
+        ]
+      },
+      {
+        "name": "Bane (Fire)",
+        "foundryId": "LLCSEffectEB00F3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-fire"
+          }
+        ]
+      },
+      {
+        "name": "Bane (Lightning)",
+        "foundryId": "LLCSEffectEB00L3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-lightning"
+          }
+        ]
+      },
+      {
+        "name": "Bane (Poison)",
+        "foundryId": "LLCSEffectEB00P3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-poison"
+          }
+        ]
+      },
+      {
+        "name": "Bane (Thunder)",
+        "foundryId": "LLCSEffectEB00T3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-thunder"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/death/skull-fire-white-yellow.webp",
+    "html": "Choose one of the following damage types: acid, cold, fire, lightning, poison, or thunder; and one creature within range. It must make Constitution saving throw or be afflicted with an elemental curse, and if it has Resistance to the damage type you chose, it loses it for the duration.\nThe first time each turn a cursed creature takes damage of the chosen type, it takes a bonus {@damage 1d6} damage, then it repeats the Constitution saving throw, ending the curse on a success."
+  },
+  "zh": {
+    "name": "元素灾厄（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 155
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "选择以下一种伤害类型：强酸、寒冷、火焰、闪电、毒素或雷鸣；以及射程内的一名生物。该生物必须进行一次体质豁免检定，否则将受到元素灾厄的诅咒。如果它对你所选的伤害类型有抗性，它将在法术持续时间内失去该抗性。",
+      "每个回合，受诅生物第一次受到所选类型的伤害时，其将额外受到{@damage 1d6} 点伤害，然后它重复进行一次体质豁免检定，成功则诅咒终止。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "若你使用四环或更高法术位施放此法术，法术位每比四环高一环，你可以使额外伤害增加{@scaledamage 1d6|3-9|1d6}，或者多指定一个射程内的生物为目标。如果你指定了多个目标，则此法术的所有目标使用同一种伤害类型。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "AAD"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Save",
+        "name": "豁免",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "scaling.mode": "whole"
+            }
+          ]
+        },
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEB00A3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00C3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00F3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00L3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00P3"
+          },
+          {
+            "foundryId": "LLCSEffectEB00T3"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Bane (Acid)",
+        "name": "灾厄（强酸）",
+        "foundryId": "LLCSEffectEB00A3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-acid"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Bane (Cold)",
+        "name": "灾厄（寒冷）",
+        "foundryId": "LLCSEffectEB00C3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-cold"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Bane (Fire)",
+        "name": "灾厄（火焰）",
+        "foundryId": "LLCSEffectEB00F3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-fire"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Bane (Lightning)",
+        "name": "灾厄（闪电）",
+        "foundryId": "LLCSEffectEB00L3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-lightning"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Bane (Poison)",
+        "name": "灾厄（毒素）",
+        "foundryId": "LLCSEffectEB00P3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-poison"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Bane (Thunder)",
+        "name": "灾厄（雷鸣）",
+        "foundryId": "LLCSEffectEB00T3",
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "-thunder"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/death/skull-fire-white-yellow.webp",
+    "ENG_name": "Elemental Bane (Alternate)",
+    "html": "选择以下一种伤害类型：强酸、寒冷、火焰、闪电、毒素或雷鸣；以及射程内的一名生物。该生物必须进行一次体质豁免检定，否则将受到元素灾厄的诅咒。如果它对你所选的伤害类型有抗性，它将在法术持续时间内失去该抗性。\n每个回合，受诅生物第一次受到所选类型的伤害时，其将额外受到{@damage 1d6} 点伤害，然后它重复进行一次体质豁免检定，成功则诅咒终止。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

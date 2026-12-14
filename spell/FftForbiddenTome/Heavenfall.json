@@ -1,0 +1,591 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Heavenfall|FftForbiddenTome",
+  "id": "Heavenfall|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Heavenfall"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Heavenfall",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "miles",
+        "amount": 1
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution",
+      "strength"
+    ],
+    "damageInflict": [
+      "radiant",
+      "force",
+      "thunder"
+    ],
+    "entries": [
+      "You designate a point you can see within range and tear open the sky above it. A colossal mass of condensed radiance and arcane force begins descending toward that point. The spell requires no Concentration. The impact occurs at the start of your next turn. Until then, the point of impact is visibly marked by a column of light extending into the sky, and creatures can perceive the descending catastrophe.",
+      {
+        "type": "entries",
+        "name": "Heavenfall Impact",
+        "entries": [
+          "When the spell strikes, every creature in a 60-foot-radius, 100-foot-high cylinder centered on the chosen point must make a Constitution saving throw. On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage. The impact leaves the affected ground shattered and turns it into Difficult Terrain until cleared or repaired."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Epicenter",
+        "entries": [
+          "Creatures within 20 feet of the center suffer the full force of the impact. A creature in this area that fails its saving throw takes an additional {@damage 8d12} Force damage. If it succeeds, it still takes half of this additional damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Shockwave",
+        "entries": [
+          "After the impact, every creature within 120 feet of the center but outside the primary area must make a Strength saving throw. On a failed save, it takes {@damage 6d12} Thunder damage, is pushed 60 feet directly away from the center, and is knocked Prone. On a successful save, it takes half damage and isn't pushed or knocked Prone."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Irrevocable Descent",
+        "entries": [
+          "After casting, you can't cancel the impact. Your movement doesn't redirect it, and it still strikes if you become Incapacitated, Unconscious, leave the plane, or die."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The primary damage becomes {@damage 18d12} Radiant damage plus {@damage 18d12} Force damage, the Epicenter bonus becomes {@damage 12d12} Force damage, and the primary radius becomes 90 feet."
+              ],
+              [
+                "9th",
+                "The primary damage becomes {@damage 30d12} Radiant damage plus {@damage 30d12} Force damage, the Epicenter bonus becomes {@damage 20d12} Force damage, and the primary radius becomes 150 feet. A creature in the Epicenter that fails its saving throw is also Stunned until the end of its next turn. Damage dealt by this version of the spell ignores Resistance to Radiant, Force, and Thunder damage. Immunity to any of those damage types instead functions as Resistance against this spell."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "ea4027d94d8359e7",
+        "name": "Heavenfall",
+        "type": "utility",
+        "descriptionEntries": [
+          "You designate a point you can see within range and tear open the sky above it. A colossal mass of condensed radiance and arcane force begins descending toward that point. The spell requires no Concentration. The impact occurs at the start of your next turn. Until then, the point of impact is visibly marked by a column of light extending into the sky, and creatures can perceive the descending catastrophe."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Mark a point for a descending catastrophe that strikes a large Cylinder. Creatures caught in the impact make Constitution saves against its destructive effects."
+        ]
+      },
+      {
+        "foundryId": "3323273c7820a0ff",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Heavenfall — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Heavenfall Impact",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When the spell strikes, every creature in a 60-foot-radius, 100-foot-high cylinder centered on the chosen point must make a Constitution saving throw. On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage. The impact leaves the affected ground shattered and turns it into Difficult Terrain until cleared or repaired.",
+                    "[[/item activity=bd5e7512be2c673a]]{Constitution Save} · [[/item activity=b77f4088b3a7f109]]{Radiant {@dice 12d12}} · [[/item activity=ebdaf84192cfb56a]]{Force {@dice 12d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Epicenter",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Creatures within 20 feet of the center suffer the full force of the impact. A creature in this area that fails its saving throw takes an additional {@damage 8d12} Force damage. If it succeeds, it still takes half of this additional damage.",
+                    "[[/item activity=3f131a939767bce7]]{Force {@dice 8d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Irrevocable Descent",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "After casting, you can't cancel the impact. Your movement doesn't redirect it, and it still strikes if you become Incapacitated, Unconscious, leave the plane, or die."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Heavenfall. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "bd5e7512be2c673a",
+        "name": "Heavenfall Impact — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "When the spell strikes, every creature in a 60-foot-radius, 100-foot-high cylinder centered on the chosen point must make a Constitution saving throw. On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage. The impact leaves the affected ground shattered and turns it into Difficult Terrain until cleared or repaired."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "When the spell strikes, every creature in a 60-foot-radius, 100-foot-high cylinder centered on the chosen point must make a Constitution saving throw. On a failed save, a creature takes [[/r 12d12]] Radiant damage plus [[/r 12d12]] Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage."
+        ]
+      },
+      {
+        "foundryId": "b77f4088b3a7f109",
+        "name": "Heavenfall Impact — Radiant 12d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(12 + 6 * min(1,max(0,@scaling.increase - 0)) + 12 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 12d12]] Radiant damage plus [[/r 12d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "ebdaf84192cfb56a",
+        "name": "Heavenfall Impact — Force 12d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(12 + 6 * min(1,max(0,@scaling.increase - 0)) + 12 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 12d12]] Radiant damage plus [[/r 12d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "3f131a939767bce7",
+        "name": "Epicenter — Force 8d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "A creature in this area that fails its saving throw takes an additional {@damage 8d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 4 * min(1,max(0,@scaling.increase - 0)) + 8 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "A creature in this area that fails its saving throw takes an additional [[/r 8d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "bdababca0fd87f44",
+        "name": "Shockwave",
+        "type": "save",
+        "descriptionEntries": [
+          "After the impact, every creature within 120 feet of the center but outside the primary area must make a Strength saving throw. On a failed save, it takes {@damage 6d12} Thunder damage, is pushed 60 feet directly away from the center, and is knocked Prone. On a successful save, it takes half damage and isn't pushed or knocked Prone."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d12"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "effects": [
+          {
+            "foundryId": "16f148efa9370fc7",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "After the impact, every creature within 120 feet of the center but outside the primary area must make a Strength saving throw. On a failed save, it takes [[/r 6d12]] Thunder damage, is pushed 60 feet directly away from the center, and is knocked Prone. On a successful save, it takes half damage and isn't pushed or knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "276f5ef4960850d5",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The primary damage becomes {@damage 18d12} Radiant damage plus {@damage 18d12} Force damage, the Epicenter bonus becomes {@damage 12d12} Force damage, and the primary radius becomes 90 feet."
+                  ],
+                  [
+                    "9th",
+                    "The primary damage becomes {@damage 30d12} Radiant damage plus {@damage 30d12} Force damage, the Epicenter bonus becomes {@damage 20d12} Force damage, and the primary radius becomes 150 feet. A creature in the Epicenter that fails its saving throw is also Stunned until the end of its next turn. Damage dealt by this version of the spell ignores Resistance to Radiant, Force, and Thunder damage. Immunity to any of those damage types instead functions as Resistance against this spell."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The primary damage becomes 18d12 Radiant damage plus 18d12 Force damage, the Epicenter bonus becomes 12d12 Force damage, and the primary radius becomes 90 feet. | 9th; Benefit: The primary damage becomes 30d12 Radiant damage plus 30d12 Force damage, the Epicenter bonus becomes 20d12 Force damage, and the primary radius becomes 150 feet."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "16f148efa9370fc7",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "On a failed Strength save against Shockwave, the creature is knocked Prone."
+        ]
+      },
+      {
+        "foundryId": "2ca78fe2637c2b6e",
+        "name": "Stunned",
+        "descriptionEntries": [
+          "Apply only when the corresponding option imposes this condition and its requirements are met. A creature in the Epicenter that fails its saving throw is also Stunned until the end of its next turn."
+        ],
+        "statuses": [
+          "stunned"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Mark a point for a descending catastrophe that strikes a large Cylinder. Creatures caught in the impact make Constitution saves against its destructive effects."
+      }
+    },
+    "html": "You designate a point you can see within range and tear open the sky above it. A colossal mass of condensed radiance and arcane force begins descending toward that point. The spell requires no Concentration. The impact occurs at the start of your next turn. Until then, the point of impact is visibly marked by a column of light extending into the sky, and creatures can perceive the descending catastrophe.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Heavenfall Impact</div><div class=\"parser-entries-content\">When the spell strikes, every creature in a 60-foot-radius, 100-foot-high cylinder centered on the chosen point must make a Constitution saving throw. On a failed save, a creature takes {@damage 12d12} Radiant damage plus {@damage 12d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail the saving throw and take maximum damage. The impact leaves the affected ground shattered and turns it into Difficult Terrain until cleared or repaired.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Epicenter</div><div class=\"parser-entries-content\">Creatures within 20 feet of the center suffer the full force of the impact. A creature in this area that fails its saving throw takes an additional {@damage 8d12} Force damage. If it succeeds, it still takes half of this additional damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shockwave</div><div class=\"parser-entries-content\">After the impact, every creature within 120 feet of the center but outside the primary area must make a Strength saving throw. On a failed save, it takes {@damage 6d12} Thunder damage, is pushed 60 feet directly away from the center, and is knocked Prone. On a successful save, it takes half damage and isn't pushed or knocked Prone.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Irrevocable Descent</div><div class=\"parser-entries-content\">After casting, you can't cancel the impact. Your movement doesn't redirect it, and it still strikes if you become Incapacitated, Unconscious, leave the plane, or die.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant",
+    "force",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution",
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,516 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Elemental Extinction|FftForbiddenTome",
+  "id": "Elemental Extinction|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Elemental Extinction"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Elemental Extinction",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "thunder"
+    ],
+    "entries": [
+      "You unleash an elemental catastrophe powerful enough to overwhelm even creatures naturally adapted to its destruction. Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} damage of the chosen type. On a successful save, it takes half as much damage. Objects and structures in the area automatically fail the saving throw and take maximum damage.",
+      "When you cast the spell, you can choose any number of creatures or objects in the area to be completely unaffected.",
+      {
+        "type": "entries",
+        "name": "Overwhelming Element",
+        "entries": [
+          "Damage from this spell ignores Resistance to the chosen damage type. If a creature is immune to the chosen damage type, that Immunity instead functions as Resistance against this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Elemental Aftermath",
+        "entries": [
+          "The chosen element also leaves an immediate effect throughout the spell's area:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Acid.",
+                "entry": "Nonmagical objects and structures take an additional {@damage 10d12} Acid damage."
+              },
+              {
+                "type": "item",
+                "name": "Cold.",
+                "entry": "Creatures that fail the save have their Speed reduced to 0 until the end of their next turn."
+              },
+              {
+                "type": "item",
+                "name": "Fire.",
+                "entry": "Creatures that fail the save take an additional {@damage 6d12} Fire damage at the start of their next turn."
+              },
+              {
+                "type": "item",
+                "name": "Lightning.",
+                "entry": "Creatures that fail the save can't take Reactions until the end of their next turn and take an additional {@damage 6d12} Lightning damage if they are wearing metal armor or primarily made of metal."
+              },
+              {
+                "type": "item",
+                "name": "Thunder.",
+                "entry": "Creatures that fail the save are pushed up to 60 feet directly away from the center and knocked Prone."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The damage becomes {@damage 50d12}. The radius becomes 100 feet. At 9th level, this spell ignores both Resistance and Immunity to the chosen damage type. In addition, you can choose two damage types when you cast the spell and divide the damage dice between them however you wish, with a minimum of {@damage 10d12} assigned to either type. Both corresponding Elemental Aftermath effects occur."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "7cdc3b50843b00a3",
+        "name": "Elemental Extinction",
+        "type": "utility",
+        "descriptionEntries": [
+          "You unleash an elemental catastrophe powerful enough to overwhelm even creatures naturally adapted to its destruction. Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} damage of the chosen type. On a successful save, it takes half as much damage. Objects and structures in the area automatically fail the saving throw and take maximum damage.",
+          "When you cast the spell, you can choose any number of creatures or objects in the area to be completely unaffected.",
+          "[[/item activity=f393570b5b009f74]]{Constitution Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 30d12]] damage of the chosen type. On a successful save, it takes half as much damage.",
+          "[[/item activity=f393570b5b009f74]]{Constitution Save}"
+        ]
+      },
+      {
+        "foundryId": "f393570b5b009f74",
+        "name": "Elemental Extinction — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You unleash an elemental catastrophe powerful enough to overwhelm even creatures naturally adapted to its destruction. Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} damage of the chosen type. On a successful save, it takes half as much damage. Objects and structures in the area automatically fail the saving throw and take maximum damage.",
+          "When you cast the spell, you can choose any number of creatures or objects in the area to be completely unaffected."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "f173781da91de423",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 30d12]] damage of the chosen type. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "2075c8a3e5991a2e",
+        "name": "Elemental Aftermath",
+        "type": "utility",
+        "descriptionEntries": [
+          "The chosen element also leaves an immediate effect throughout the spell's area:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Acid.",
+                "entry": "Nonmagical objects and structures take an additional {@damage 10d12} Acid damage."
+              },
+              {
+                "type": "item",
+                "name": "Cold.",
+                "entry": "Creatures that fail the save have their Speed reduced to 0 until the end of their next turn."
+              },
+              {
+                "type": "item",
+                "name": "Fire.",
+                "entry": "Creatures that fail the save take an additional {@damage 6d12} Fire damage at the start of their next turn."
+              },
+              {
+                "type": "item",
+                "name": "Lightning.",
+                "entry": "Creatures that fail the save can't take Reactions until the end of their next turn and take an additional {@damage 6d12} Lightning damage if they are wearing metal armor or primarily made of metal."
+              },
+              {
+                "type": "item",
+                "name": "Thunder.",
+                "entry": "Creatures that fail the save are pushed up to 60 feet directly away from the center and knocked Prone."
+              }
+            ]
+          },
+          "[[/item activity=839b17afb037a243]]{Acid {@dice 10d12}} · [[/item activity=d481c0065e8f98c8]]{Fire {@dice 6d12}} · [[/item activity=123bb95f6e4c5e31]]{Lightning {@dice 6d12}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The chosen element also leaves an immediate effect throughout the spell's area: Nonmagical objects and structures take an additional [[/r 10d12]] Acid damage. Creatures that fail the save have their Speed reduced to 0 until the end of their next turn. Creatures that fail the save take an additional [[/r 6d12]] Fire damage at the start of their next turn.",
+          "[[/item activity=839b17afb037a243]]{Acid {@dice 10d12}} · [[/item activity=d481c0065e8f98c8]]{Fire {@dice 6d12}} · [[/item activity=123bb95f6e4c5e31]]{Lightning {@dice 6d12}}"
+        ]
+      },
+      {
+        "foundryId": "839b17afb037a243",
+        "name": "Elemental Aftermath — Acid 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "The chosen element also leaves an immediate effect throughout the spell's area: Nonmagical objects and structures take an additional {@damage 10d12} Acid damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "acid"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The chosen element also leaves an immediate effect throughout the spell's area: Nonmagical objects and structures take an additional [[/r 10d12]] Acid damage."
+        ]
+      },
+      {
+        "foundryId": "d481c0065e8f98c8",
+        "name": "Elemental Aftermath — Fire 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Creatures that fail the save take an additional {@damage 6d12} Fire damage at the start of their next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d12"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Creatures that fail the save take an additional [[/r 6d12]] Fire damage at the start of their next turn."
+        ]
+      },
+      {
+        "foundryId": "123bb95f6e4c5e31",
+        "name": "Elemental Aftermath — Lightning 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Creatures that fail the save can't take Reactions until the end of their next turn and take an additional {@damage 6d12} Lightning damage if they are wearing metal armor or primarily made of metal."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Creatures that fail the save can't take Reactions until the end of their next turn and take an additional [[/r 6d12]] Lightning damage if they are wearing metal armor or primarily made of metal."
+        ]
+      },
+      {
+        "foundryId": "d06844f5d3caa731",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The damage becomes {@damage 50d12}. The radius becomes 100 feet. At 9th level, this spell ignores both Resistance and Immunity to the chosen damage type. In addition, you can choose two damage types when you cast the spell and divide the damage dice between them however you wish, with a minimum of {@damage 10d12} assigned to either type. Both corresponding Elemental Aftermath effects occur."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The damage becomes [[/r 50d12]]. The radius becomes 100 feet. At 9th level, this spell ignores both Resistance and Immunity to the chosen damage type. In addition, you can choose two damage types when you cast the spell and divide the damage dice between them however you wish, with a minimum of [[/r 10d12]] assigned to either type."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "f173781da91de423",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "A creature that fails the saving throw is knocked Prone."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes [[/r 30d12]] damage of the chosen type. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You unleash an elemental catastrophe powerful enough to overwhelm even creatures naturally adapted to its destruction. Choose a point you can see within range and choose Acid, Cold, Fire, Lightning, or Thunder. Each creature of your choice in a 60-foot-radius sphere centered on that point must make a Constitution saving throw. On a failed save, a creature takes {@damage 30d12} damage of the chosen type. On a successful save, it takes half as much damage. Objects and structures in the area automatically fail the saving throw and take maximum damage.\nWhen you cast the spell, you can choose any number of creatures or objects in the area to be completely unaffected.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Overwhelming Element</div><div class=\"parser-entries-content\">Damage from this spell ignores Resistance to the chosen damage type. If a creature is immune to the chosen damage type, that Immunity instead functions as Resistance against this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Elemental Aftermath</div><div class=\"parser-entries-content\">The chosen element also leaves an immediate effect throughout the spell's area:<ul class=\"parser-list parser-list-default\"><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Acid.</span><span class=\"parser-list-item-entry\">Nonmagical objects and structures take an additional {@damage 10d12} Acid damage.</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Cold.</span><span class=\"parser-list-item-entry\">Creatures that fail the save have their Speed reduced to 0 until the end of their next turn.</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Fire.</span><span class=\"parser-list-item-entry\">Creatures that fail the save take an additional {@damage 6d12} Fire damage at the start of their next turn.</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Lightning.</span><span class=\"parser-list-item-entry\">Creatures that fail the save can't take Reactions until the end of their next turn and take an additional {@damage 6d12} Lightning damage if they are wearing metal armor or primarily made of metal.</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Thunder.</span><span class=\"parser-list-item-entry\">Creatures that fail the save are pushed up to 60 feet directly away from the center and knocked Prone.</span></li></ul></div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

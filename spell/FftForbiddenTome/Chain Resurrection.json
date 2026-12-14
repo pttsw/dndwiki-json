@@ -1,0 +1,286 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Chain Resurrection|FftForbiddenTome",
+  "id": "Chain Resurrection|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 9,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Chain Resurrection"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Chain Resurrection",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 10,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "diamond dust worth at least 1,000 gp, which the spell consumes",
+        "cost": 100000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 24
+        }
+      }
+    ],
+    "entries": [
+      "You restore one dead creature to life and leave a portion of the resurrection magic burning inside it, allowing that life to call another dead creature back in turn. Touch the remains of one dead creature. If its soul is willing and able to return, it returns permanently to life with all its Hit Points. The creature must have enough physical remains to identify the body, but the remains don't need to be intact. The spell restores missing vital organs and repairs damage necessary for the creature to live.",
+      "There is no limit on how long the creature has been dead.",
+      {
+        "type": "entries",
+        "name": "Carry the Return",
+        "entries": [
+          "For the next 24 hours, the resurrected creature carries the unused momentum of this spell. Once during that duration, it can touch the remains of another dead creature and spend 10 minutes transferring the magic. No spell slot or Material component is required for this transfer. At the end of the 10 minutes, the second creature returns permanently to life with all its Hit Points if its soul is willing and able to return. The first creature then loses the ability to continue the chain."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "The Chain Continues",
+        "entries": [
+          "A creature restored through Carry the Return gains the same ability. It can therefore restore another dead creature within 24 hours of its own resurrection, passing the chain onward again. There is no inherent maximum number of creatures that can eventually be restored by a single casting. However, at any moment, only the most recently resurrected creature carries the power to continue that chain."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Broken Chain",
+        "entries": [
+          "The chain ends if any of the following occurs:",
+          {
+            "type": "list",
+            "items": [
+              "The current bearer allows its 24-hour window to expire.",
+              "The current bearer dies before passing the resurrection onward.",
+              "The current bearer willingly dismisses the remaining magic.",
+              "A transfer fails because the chosen soul doesn't exist or can't return."
+            ]
+          },
+          "If a soul is merely unwilling, the bearer can choose not to complete the transfer, and the chain isn't lost."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Restored Body",
+        "entries": [
+          "Each returned creature receives a complete body capable of sustaining its life. The spell restores missing vital organs, severed or destroyed limbs, damage caused by decomposition, and ordinary physical injuries that existed when the creature died. If at least a meaningful portion of the corpse remains, the rest of the body can be reconstructed around it.",
+          "If no physical remains survive, the current bearer can instead use an object that belonged personally to that creature during its life. In that case, the spell creates a complete new body for the returning creature."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "What Death Doesn't Restore",
+        "entries": [
+          "Resurrection doesn't replenish resources. A returned creature retains the state of its spell slots, Hit Dice, class resources, limited-use abilities, Magic Item Charges, and similar resources from immediately before it died. Resources already expended remain expended."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Returning Again",
+        "entries": [
+          "A creature previously restored by this spell can be restored by it again after a later death. Being part of one resurrection chain doesn't permanently mark or restrict the creature."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "29e8a7a79565a9be",
+        "name": "Chain Resurrection",
+        "type": "utility",
+        "descriptionEntries": [
+          "You restore one dead creature to life and leave a portion of the resurrection magic burning inside it, allowing that life to call another dead creature back in turn. Touch the remains of one dead creature. If its soul is willing and able to return, it returns permanently to life with all its Hit Points. The creature must have enough physical remains to identify the body, but the remains don't need to be intact. The spell restores missing vital organs and repairs damage necessary for the creature to live.",
+          "There is no limit on how long the creature has been dead."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "You restore one dead creature to life and leave a portion of the resurrection magic burning inside it, allowing that life to call another dead creature back in turn. If its soul is willing and able to return, it returns permanently to life with all its Hit Points. The creature must have enough physical remains to identify the body, but the remains don't need to be intact."
+        ]
+      },
+      {
+        "foundryId": "dce37af3b88dd71f",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Chain Resurrection — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Carry the Return",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "For the next 24 hours, the resurrected creature carries the unused momentum of this spell. Once during that duration, it can touch the remains of another dead creature and spend 10 minutes transferring the magic. No spell slot or Material component is required for this transfer. At the end of the 10 minutes, the second creature returns permanently to life with all its Hit Points if its soul is willing and able to return. The first creature then loses the ability to continue the chain."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "The Chain Continues",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "A creature restored through Carry the Return gains the same ability. It can therefore restore another dead creature within 24 hours of its own resurrection, passing the chain onward again. There is no inherent maximum number of creatures that can eventually be restored by a single casting. However, at any moment, only the most recently resurrected creature carries the power to continue that chain."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Broken Chain",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The chain ends if any of the following occurs:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "The current bearer allows its 24-hour window to expire.",
+                        "The current bearer dies before passing the resurrection onward.",
+                        "The current bearer willingly dismisses the remaining magic.",
+                        "A transfer fails because the chosen soul doesn't exist or can't return."
+                      ]
+                    },
+                    "If a soul is merely unwilling, the bearer can choose not to complete the transfer, and the chain isn't lost."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Restored Body",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each returned creature receives a complete body capable of sustaining its life. The spell restores missing vital organs, severed or destroyed limbs, damage caused by decomposition, and ordinary physical injuries that existed when the creature died. If at least a meaningful portion of the corpse remains, the rest of the body can be reconstructed around it.",
+                    "If no physical remains survive, the current bearer can instead use an object that belonged personally to that creature during its life. In that case, the spell creates a complete new body for the returning creature."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Chain Resurrection. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You restore one dead creature to life and leave a portion of the resurrection magic burning inside it, allowing that life to call another dead creature back in turn. If its soul is willing and able to return, it returns permanently to life with all its Hit Points. The creature must have enough physical remains to identify the body, but the remains don't need to be intact."
+      }
+    },
+    "html": "You restore one dead creature to life and leave a portion of the resurrection magic burning inside it, allowing that life to call another dead creature back in turn. Touch the remains of one dead creature. If its soul is willing and able to return, it returns permanently to life with all its Hit Points. The creature must have enough physical remains to identify the body, but the remains don't need to be intact. The spell restores missing vital organs and repairs damage necessary for the creature to live.\nThere is no limit on how long the creature has been dead.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Carry the Return</div><div class=\"parser-entries-content\">For the next 24 hours, the resurrected creature carries the unused momentum of this spell. Once during that duration, it can touch the remains of another dead creature and spend 10 minutes transferring the magic. No spell slot or Material component is required for this transfer. At the end of the 10 minutes, the second creature returns permanently to life with all its Hit Points if its soul is willing and able to return. The first creature then loses the ability to continue the chain.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">The Chain Continues</div><div class=\"parser-entries-content\">A creature restored through Carry the Return gains the same ability. It can therefore restore another dead creature within 24 hours of its own resurrection, passing the chain onward again. There is no inherent maximum number of creatures that can eventually be restored by a single casting. However, at any moment, only the most recently resurrected creature carries the power to continue that chain.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Broken Chain</div><div class=\"parser-entries-content\">The chain ends if any of the following occurs:<ul class=\"parser-list parser-list-default\"><li>The current bearer allows its 24-hour window to expire.</li><li>The current bearer dies before passing the resurrection onward.</li><li>The current bearer willingly dismisses the remaining magic.</li><li>A transfer fails because the chosen soul doesn't exist or can't return.</li></ul>If a soul is merely unwilling, the bearer can choose not to complete the transfer, and the chain isn't lost.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Restored Body</div><div class=\"parser-entries-content\">Each returned creature receives a complete body capable of sustaining its life. The spell restores missing vital organs, severed or destroyed limbs, damage caused by decomposition, and ordinary physical injuries that existed when the creature died. If at least a meaningful portion of the corpse remains, the rest of the body can be reconstructed around it.If no physical remains survive, the current bearer can instead use an object that belonged personally to that creature during its life. In that case, the spell creates a complete new body for the returning creature.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">What Death Doesn't Restore</div><div class=\"parser-entries-content\">Resurrection doesn't replenish resources. A returned creature retains the state of its spell slots, Hit Dice, class resources, limited-use abilities, Magic Item Charges, and similar resources from immediately before it died. Resources already expended remain expended.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Returning Again</div><div class=\"parser-entries-content\">A creature previously restored by this spell can be restored by it again after a later death. Being part of one resurrection chain doesn't permanently mark or restrict the creature.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

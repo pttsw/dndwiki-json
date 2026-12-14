@@ -1,0 +1,915 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mutual Exclusion|FftForbiddenTome",
+  "id": "Mutual Exclusion|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Mutual Exclusion"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mutual Exclusion",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "miscTags": [
+      "SCL",
+      "UBA"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i Two lives may share the same world.}",
+      "{@i Yet never again shall their paths truly cross.}",
+      "{@i Between them, even violence loses its meaning.}",
+      "Choose two creatures you can see within range. You magically separate their ability to interact with one another. Each unwilling creature must make a Charisma saving throw. If either creature succeeds, the spell has no effect on that pair. On a failed save, or if both creatures are willing, the two creatures become mutually excluded from one another for the duration.",
+      {
+        "type": "entries",
+        "name": "Mutual Exclusion",
+        "entries": [
+          "While affected, the creatures cannot directly affect one another through physical interaction, attacks, spells, or abilities.",
+          {
+            "type": "list",
+            "items": [
+              "{@b Attacks and Damage.} Attacks made by either creature against the other automatically miss. Neither creature can directly damage the other, regardless of the damage type or source.",
+              "{@b Spells and Abilities.} Neither creature can target the other with spells or abilities. If one creates an area of effect, the other is unaffected by it, even while standing inside that area.",
+              "{@b Healing and Conditions.} Neither creature can restore the other's Hit Points, grant it Temporary Hit Points, impose conditions on it, or apply beneficial or harmful effects to it.",
+              "{@b Physical Separation.} The creatures cannot touch, Grapple, Shove, restrain, or physically obstruct one another. They can move through each other's spaces, but cannot willingly end their movement in the same space."
+            ]
+          },
+          "An attempted interaction prevented by this spell fails to affect the other creature. Any Action, Reaction, spell slot, charge, or other resource spent on the attempt is still expended normally.",
+          "The creatures can still see, hear, communicate with, and remember one another. They can interact with other creatures and the environment normally. This spell does not remove effects already affecting either creature when it is cast, but prevents new applications of those effects between them. Indirect environmental consequences, such as the collapse of an ordinary structure, can still affect either creature normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Changing the Pair",
+        "entries": [
+          "As a Bonus Action while the spell lasts, you can replace one member of an affected pair with another creature you can see within range.",
+          "An unwilling replacement must make a Charisma saving throw. On a failed save, it becomes mutually excluded from the remaining creature, and the former member is released. On a successful save, the original pair remains unchanged.",
+          "A creature can belong to more than one pair if this spell affects multiple pairs."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ending the Exclusion",
+        "entries": [
+          "At the end of each of its turns, an unwilling affected creature can repeat the Charisma saving throw, ending the exclusion for its pair on a success.",
+          "Each pair is independent. Ending one pair does not affect any other pairs created by the spell. The spell ends for all affected pairs when your Concentration ends."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, you can create additional pairs and extend the duration.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Maximum Pairs",
+              "Total Creatures*",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "1",
+                "2",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "2",
+                "4",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "3",
+                "6",
+                "10 minutes"
+              ],
+              [
+                "6th",
+                "4",
+                "8",
+                "10 minutes"
+              ],
+              [
+                "7th",
+                "5",
+                "10",
+                "1 hour"
+              ],
+              [
+                "8th",
+                "7",
+                "14",
+                "1 hour"
+              ],
+              [
+                "9th",
+                "10",
+                "20",
+                "8 hours"
+              ]
+            ]
+          },
+          "*The maximum number of distinct creatures assumes no creature appears in more than one pair. Each pair follows the normal rules independently. You may include the same creature in multiple pairs, but no pair can contain the same creature twice."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "dbefff9d73ad59b5",
+        "name": "Mutual Exclusion — Cast (Charisma Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one pair of creatures within 90 feet of you, or additional pairs according to the slot-level table. Each unwilling creature makes a Charisma saving throw. If either member succeeds, that pair is not affected. A willing creature does not save.",
+          "On successful creation, neither creature may directly attack, damage, target, heal, apply conditions, or physically interact with the other. An area effect from one member cannot affect the other. Apply the corresponding Pair effect to both members only after establishing the pair."
+        ],
+        "descriptionEntriesChat": [
+          "Choose pairs within 90 feet. Each unwilling member must fail a Charisma save or the pair is unaffected. Use Pair Tracking only for successfully established pairs."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2+2*min(4,@scaling.increase)+4*min(1,max(0,@scaling.increase-4))+6*min(1,max(0,@scaling.increase-5))",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1+9*min(1,max(0,@scaling.increase-1))+50*min(1,max(0,@scaling.increase-3))+420*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "be5d8e85d7ee2a5d",
+        "name": "Mutual Exclusion — Changing the Pair",
+        "type": "save",
+        "descriptionEntries": [
+          "Replace one member of an affected pair with a new creature within 90 feet. The unwilling replacement makes a Charisma saving throw. Failure: the new creature joins the pair and the former member is released. Success: the original pair is unchanged."
+        ],
+        "descriptionEntriesChat": [
+          "Replace one member of a pair. An unwilling replacement makes a Charisma save; the original pair remains on success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "9e584489dc76dd97",
+        "name": "Mutual Exclusion — Repeat Charisma Save",
+        "type": "save",
+        "descriptionEntries": [
+          "At the end of its turn an unwilling affected creature may repeat the Charisma saving throw, ending that specific pair on success. Ending one pair does not end other pairs."
+        ],
+        "descriptionEntriesChat": [
+          "At the end of its turn the creature may make a Charisma save; on success, remove this pair from both members."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "8da3e57edd8cf234",
+        "name": "Mutual Exclusion — Apply Pair 1",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 1 fail their Charisma saving throws, or consent, apply the Pair 1 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 1: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "438dbdef2e84ba4a"
+          }
+        ]
+      },
+      {
+        "foundryId": "0ab23b11800b9e4c",
+        "name": "Mutual Exclusion — Apply Pair 2",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 2 fail their Charisma saving throws, or consent, apply the Pair 2 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 2: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "5d4d5b5fd08fd080"
+          }
+        ]
+      },
+      {
+        "foundryId": "86031be537084b12",
+        "name": "Mutual Exclusion — Apply Pair 3",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 3 fail their Charisma saving throws, or consent, apply the Pair 3 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 3: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "d259a9fd9b183509"
+          }
+        ]
+      },
+      {
+        "foundryId": "149f3fdf192b4ffd",
+        "name": "Mutual Exclusion — Apply Pair 4",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 4 fail their Charisma saving throws, or consent, apply the Pair 4 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 4: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "841e14718a5a82fc"
+          }
+        ]
+      },
+      {
+        "foundryId": "12feeabdc640a2c6",
+        "name": "Mutual Exclusion — Apply Pair 5",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 5 fail their Charisma saving throws, or consent, apply the Pair 5 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 5: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "7f42b7118e4ccdaf"
+          }
+        ]
+      },
+      {
+        "foundryId": "052aa0918d668263",
+        "name": "Mutual Exclusion — Apply Pair 6",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 6 fail their Charisma saving throws, or consent, apply the Pair 6 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 6: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "40edc99f18f32b13"
+          }
+        ]
+      },
+      {
+        "foundryId": "91514ba5d7f03abb",
+        "name": "Mutual Exclusion — Apply Pair 7",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 7 fail their Charisma saving throws, or consent, apply the Pair 7 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 7: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "8cb69f9b056b9c30"
+          }
+        ]
+      },
+      {
+        "foundryId": "a8a53353ff0153f1",
+        "name": "Mutual Exclusion — Apply Pair 8",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 8 fail their Charisma saving throws, or consent, apply the Pair 8 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 8: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "dbe7d9d8bd2cb653"
+          }
+        ]
+      },
+      {
+        "foundryId": "01202231939d90ba",
+        "name": "Mutual Exclusion — Apply Pair 9",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 9 fail their Charisma saving throws, or consent, apply the Pair 9 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 9: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "e879e9757175e901"
+          }
+        ]
+      },
+      {
+        "foundryId": "dd17e34817d2210c",
+        "name": "Mutual Exclusion — Apply Pair 10",
+        "type": "utility",
+        "descriptionEntries": [
+          "After both unwilling members of Pair 10 fail their Charisma saving throws, or consent, apply the Pair 10 effect to both members. The pair prevents direct interactions between only those two creatures; remove both copies when this pair ends."
+        ],
+        "descriptionEntriesChat": [
+          "Pair 10: after a valid pair is established, apply its effect to both members; remove both copies when the pair ends."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "2",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "f6c7b72bd7b9308f"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "438dbdef2e84ba4a",
+        "name": "Mutual Exclusion — Pair 1",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 1. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "5d4d5b5fd08fd080",
+        "name": "Mutual Exclusion — Pair 2",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 2. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "d259a9fd9b183509",
+        "name": "Mutual Exclusion — Pair 3",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 3. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "841e14718a5a82fc",
+        "name": "Mutual Exclusion — Pair 4",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 4. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "7f42b7118e4ccdaf",
+        "name": "Mutual Exclusion — Pair 5",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 5. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "40edc99f18f32b13",
+        "name": "Mutual Exclusion — Pair 6",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 6. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "8cb69f9b056b9c30",
+        "name": "Mutual Exclusion — Pair 7",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 7. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "dbe7d9d8bd2cb653",
+        "name": "Mutual Exclusion — Pair 8",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 8. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "e879e9757175e901",
+        "name": "Mutual Exclusion — Pair 9",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 9. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "f6c7b72bd7b9308f",
+        "name": "Mutual Exclusion — Pair 10",
+        "descriptionEntries": [
+          "Track the two creatures belonging to Pair 10. Apply this effect to both creatures only after the pair is successfully created: each unwilling creature must fail its Charisma saving throw, or be willing.",
+          "The paired creatures cannot directly affect each other through attacks, damage, healing, conditions, spells, abilities, or physical contact. Their areas of effect do not affect each other. They can still interact with others and cause indirect environmental consequences. This effect is pair-specific, not universal.",
+          "Remove this pair effect from both creatures when either succeeds on an end-of-turn Charisma saving throw, the pair is replaced, or the spell ends. Higher-level spell-slot durations must be tracked according to the spell table."
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Create pairs of creatures that cannot directly affect each other. Each unwilling creature makes a Charisma save; if either member succeeds, the pair fails. Change one member of a pair as a Bonus Action. A creature can belong to several independent pairs. Higher-level slots grant more pairs and duration."
+      }
+    },
+    "html": "{@i Two lives may share the same world.}\n{@i Yet never again shall their paths truly cross.}\n{@i Between them, even violence loses its meaning.}\nChoose two creatures you can see within range. You magically separate their ability to interact with one another. Each unwilling creature must make a Charisma saving throw. If either creature succeeds, the spell has no effect on that pair. On a failed save, or if both creatures are willing, the two creatures become mutually excluded from one another for the duration.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Mutual Exclusion</div><div class=\"parser-entries-content\">While affected, the creatures cannot directly affect one another through physical interaction, attacks, spells, or abilities.<ul class=\"parser-list parser-list-default\"><li>{@b Attacks and Damage.} Attacks made by either creature against the other automatically miss. Neither creature can directly damage the other, regardless of the damage type or source.</li><li>{@b Spells and Abilities.} Neither creature can target the other with spells or abilities. If one creates an area of effect, the other is unaffected by it, even while standing inside that area.</li><li>{@b Healing and Conditions.} Neither creature can restore the other's Hit Points, grant it Temporary Hit Points, impose conditions on it, or apply beneficial or harmful effects to it.</li><li>{@b Physical Separation.} The creatures cannot touch, Grapple, Shove, restrain, or physically obstruct one another. They can move through each other's spaces, but cannot willingly end their movement in the same space.</li></ul>An attempted interaction prevented by this spell fails to affect the other creature. Any Action, Reaction, spell slot, charge, or other resource spent on the attempt is still expended normally.The creatures can still see, hear, communicate with, and remember one another. They can interact with other creatures and the environment normally. This spell does not remove effects already affecting either creature when it is cast, but prevents new applications of those effects between them. Indirect environmental consequences, such as the collapse of an ordinary structure, can still affect either creature normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Changing the Pair</div><div class=\"parser-entries-content\">As a Bonus Action while the spell lasts, you can replace one member of an affected pair with another creature you can see within range.An unwilling replacement must make a Charisma saving throw. On a failed save, it becomes mutually excluded from the remaining creature, and the former member is released. On a successful save, the original pair remains unchanged.A creature can belong to more than one pair if this spell affects multiple pairs.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ending the Exclusion</div><div class=\"parser-entries-content\">At the end of each of its turns, an unwilling affected creature can repeat the Charisma saving throw, ending the exclusion for its pair on a success.Each pair is independent. Ending one pair does not affect any other pairs created by the spell. The spell ends for all affected pairs when your Concentration ends.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

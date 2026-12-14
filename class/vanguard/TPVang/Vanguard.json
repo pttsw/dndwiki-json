@@ -1,0 +1,435 @@
+{
+  "dataType": "class",
+  "uid": "class_Vanguard|TPVang",
+  "id": "Vanguard|TPVang",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Vanguard"
+  },
+  "mainSource": {
+    "source": "TPVang",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TPVang",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Vanguard",
+    "hd": {
+      "number": 1,
+      "faces": 12
+    },
+    "proficiency": [
+      "str",
+      "con"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "athletics": true
+        },
+        {
+          "choose": {
+            "from": [
+              "history",
+              "intimidation",
+              "perception",
+              "religion",
+              "survival"
+            ],
+            "count": 1
+          }
+        }
+      ],
+      "weapons": [
+        "simple melee weapons"
+      ],
+      "tools": [
+        "none"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item shield|PHB} or (b) a {@item towershield|TPVang}",
+        "(a) an {@item explorer's pack|PHB|} or (b) a {@item soldier's pack|TPVang}",
+        "{@item chain mail|PHB} and a {@item shield|PHB}"
+      ],
+      "goldAlternative": "{@dice 5d4 × 10|5d4 × 10|Starting Gold}"
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13,
+        "con": 13
+      },
+      "proficienciesGained": {
+        "armor": [
+          "light",
+          "medium",
+          "heavy",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "heavy": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "name": "Shield-Bearer",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 1,
+        "entries": [
+          "You prioritize protection above all else, specializing in defensive combat with shields.",
+          {
+            "type": "entries",
+            "name": "Dual-Shields",
+            "entries": [
+              "You can benefit from wielding two {@item shield|PHB|shields} at the same time. If you do, the AC bonus of the second shield is halved, and you can use a bonus action on your turn to try and shove a creature."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Towershield",
+            "entries": [
+              "While you are wielding a {@item towershield|TPVang}, you can use a bonus action to take on a wide stance, providing half cover to creatures of your choice within 5 feet of you until the start of your next turn or until you doff the shield."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Guard",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 1,
+        "entries": [
+          "In battle, you stand guard over your allies, ready to be their aegis. If you take the {@action Ready} action to move up to your speed, you can try to {@action shove} a creature during the same reaction.",
+          "Additionally, if a creature provokes an opportunity attack from you, you can try to {@action shove} it instead."
+        ]
+      },
+      {
+        "name": "Fortitude",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 2,
+        "entries": [
+          "While wearing {@filter heavy armor|items|type=heavy armor}, you are a walking bastion of unbreakable poise, granting you the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "Any bludgeoning, piercing, or slashing damage you take is reduced by an amount equal to half your vanguard level.",
+              "You count as being one size larger (minimum Large) when making Strength-based ability checks and Strength saving throws. You also have advantage on Strength checks you make against Medium and smaller targets.",
+              "If you succeed in shoving a target that is your size or smaller, you can push it up to 10 feet away from you, or push the target up to 5 feet away from you and knock it {@condition prone}."
+            ]
+          },
+          {
+            "type": "inset",
+            "entries": [
+              "This restriction is not intended to punish traits that restrict characters from heavy armor, such as Shell Defense. Allow these players to choose if the trait counts as heavy armor for the purpose of this feature."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rampant Charge",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 2,
+        "entries": [
+          "You can throw caution to the wind to break enemy lines. If you move at least 10 feet in a straight line, you can choose to charge in a straight line for the rest of the move. If you move into the space of another creature during the charge, you can try to shove it. If you successfully shove it, you push it ahead of you for the rest of your move.",
+          "The charge ends early if you lose a contest to shove a creature or if you push a creature into a structure. Any creatures pushed into a structure take bludgeoning damage equal to {@dice 2d6} + your Strength modifier.",
+          "When you charge, attack rolls against you have advantage until the start of your next turn."
+        ]
+      },
+      {
+        "name": "Vanguardian Mandate",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you choose a mandate that embodies the tactics you employ in defending others. Your choice grants you features at 3rd, 6th, 10th, and 14th levels"
+        ],
+        "classFeature": "Vanguardian Mandate|Vanguard|TPVang|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Vanguardian Mandate"
+      },
+      {
+        "name": "Lock Down",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 3,
+        "entries": [
+          "If you successfully shove a creature, you can choose to reduce its speed to 0 until the end of the current turn, rather than push it or knock it {@condition prone}."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Bolstered Vitality",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 4,
+        "entries": [
+          "When you finish a long rest, you regain all of your Hit Dice rather than half."
+        ]
+      },
+      {
+        "name": "Ever Ready",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 5,
+        "entries": [
+          "While you're not {@condition incapacitated} or surprised, no effect can prevent you from using your reaction, and you can take up to two reactions per round, but only one per turn. This second reaction can be used to move up to your speed and potentially try to shove a creature if you took the Ready action during your last turn, in addition to the reactions you can normally take."
+        ]
+      },
+      {
+        "name": "Vanguardian Mandate feature",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain one feature granted by your Vanguardian Mandate."
+        ],
+        "classFeature": "Vanguardian Mandate feature|Vanguard|TPVang|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Vanguardian Mandate feature"
+      },
+      {
+        "name": "Stalwart Vigilance",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 7,
+        "entries": [
+          "You have a heightened awareness for threats that grants you advantage on initiative rolls and a +5 bonus to your passive Perception while you're not {@condition blinded}, {@condition deafened}, or {@condition incapacitated}."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Fearless",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 9,
+        "entries": [
+          "You have advantage on saving throws to avoid or end being {@condition frightened}, and you can't be {@condition frightened} by any creature whose Strength score is lower than yours."
+        ]
+      },
+      {
+        "name": "Tireless",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 9,
+        "entries": [
+          "As an action, you can give yourself a number of temporary hit points equal to {@dice 1d8} + your Constitution modifier (minimum of 1 temporary hit point). You can use this action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.",
+          "In addition, whenever you finish a short rest, your {@condition exhaustion} level, if any, is decreased by 1."
+        ]
+      },
+      {
+        "name": "Vanguardian Mandate feature",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain one feature granted by your Vanguardian Mandate."
+        ],
+        "classFeature": "Vanguardian Mandate feature|Vanguard|TPVang|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Vanguardian Mandate feature"
+      },
+      {
+        "name": "Muster for Battle",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 11,
+        "entries": [
+          "You can take the {@action Ready} action when you roll initiative (no action required)."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Power Through",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 13,
+        "entries": [
+          "When you are subjected to an effect that you can see that requires you to make a Dexterity saving throw, you can use your Constitution modifier in place of your Dexterity modifier if you aren't {@condition incapacitated}.",
+          "Further, when you succeed on a saving throw against an effect that deals damage, you reduce the damage you take from the effect by half."
+        ]
+      },
+      {
+        "name": "Vanguardian Mandate feature",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain one feature granted by your Vanguardian Mandate."
+        ],
+        "classFeature": "Vanguardian Mandate feature|Vanguard|TPVang|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Vanguardian Mandate feature"
+      },
+      {
+        "name": "Behemoth Might",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 15,
+        "entries": [
+          "You count as being two size larger (minimum Huge) when making Strength-based ability checks and Strength saving throws. You also have advantage on Strength checks you make against Large and smaller targets.",
+          "Additionally, you ignore the two-handed property of {@item towershield|TPVang|towershields}.",
+          {
+            "type": "inset",
+            "entries": [
+              "Two instances of half cover do not stack or provide additional cover."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Force of Will",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 17,
+        "entries": [
+          "If you try to shove a creature and lose the contest, you can choose to shove it as if you had won.",
+          "Once you use this feature, you can't do so again until you finish a short or long rest."
+        ]
+      },
+      {
+        "name": "Towering Colossus",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 18,
+        "entries": [
+          "Your Constitution score increases by 4. Your maximum for that score is now 24.",
+          "Additionally, while your feet are firmly planted on the ground, you can't be moved or teleported against your will by any means short of a {@spell wish} spell."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Indestructible",
+        "source": "TPVang",
+        "className": "Vanguard",
+        "classSource": "TPVang",
+        "level": 20,
+        "entries": [
+          "While wearing heavy armor, you are immune to bludgeoning, piercing, and slashing damage dealt by other creatures (their attacks, spells, and other effects) that does not kill you outright."
+        ]
+      }
+    ],
+    "subclassTitle": "Vanguardian Mandate",
+    "hasFluff": true
+  },
+  "classes": [
+    "Ardent|TPVang",
+    "Dreadlord|TPVang",
+    "Juggernaut|TPVang",
+    "Rimeguard|TPVang",
+    "Templar|TPVang",
+    "Vexator|TPVang"
+  ]
+}

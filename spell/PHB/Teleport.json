@@ -1,0 +1,402 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Teleport|PHB",
+  "id": "Teleport|PHB",
+  "Rules2024": false,
+  "basicRules": true,
+  "referenceSources": [
+    "AitFR-FCD",
+    "BGDIA",
+    "CM",
+    "CoA",
+    "CoS",
+    "CRCotN",
+    "IMR",
+    "KftGV",
+    "OotA",
+    "OoW",
+    "RoT",
+    "RtG",
+    "SCC-ARiR",
+    "SKT",
+    "TftYP-DiT",
+    "ToA",
+    "ToFW",
+    "VEoR",
+    "WDH",
+    "WDMM"
+  ],
+  "level": 7,
+  "school": "C",
+  "translator": "不全书",
+  "displayName": {
+    "zh": "传送术",
+    "en": "Teleport"
+  },
+  "mainSource": {
+    "source": "PHB",
+    "page": 281
+  },
+  "allSources": [
+    {
+      "source": "PHB",
+      "page": 281
+    },
+    {
+      "source": "XPHB",
+      "page": 0
+    },
+    {
+      "source": "XPHB",
+      "page": 331
+    }
+  ],
+  "relatedVersions": [
+    "Teleport|XPHB"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Teleport|XPHB"
+  ],
+  "en": {
+    "name": "Teleport",
+    "source": "PHB",
+    "page": 281,
+    "srd": true,
+    "reprintedAs": [
+      "Teleport|XPHB"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 10
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "This spell instantly transports you and up to eight willing creatures of your choice that you can see within range, or a single object that you can see within range, to a destination you select. If you target an object, it must be able to fit entirely inside a 10-foot cube, and it can't be held or carried by an unwilling creature.",
+      "The destination you choose must be known to you, and it must be on the same plane of existence as you. Your familiarity with the destination determines whether you arrive there successfully. The DM rolls {@dice d100} and consults the table.",
+      {
+        "type": "table",
+        "caption": "Teleportation",
+        "colLabels": [
+          "Familiarity",
+          "Mishap",
+          "Similar Area",
+          "Off Target",
+          "On Target"
+        ],
+        "colStyles": [
+          "col-8",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap"
+        ],
+        "rows": [
+          [
+            "Permanent circle",
+            "—",
+            "—",
+            "—",
+            "01–100"
+          ],
+          [
+            "Associated object",
+            "—",
+            "—",
+            "—",
+            "01–100"
+          ],
+          [
+            "Very familiar",
+            "01–05",
+            "06–13",
+            "14–24",
+            "25–100"
+          ],
+          [
+            "Seen casually",
+            "01–33",
+            "34–43",
+            "44–53",
+            "54–100"
+          ],
+          [
+            "Viewed once",
+            "01–43",
+            "44–53",
+            "54–73",
+            "74–100"
+          ],
+          [
+            "Description",
+            "01–43",
+            "44–53",
+            "54–73",
+            "74–100"
+          ],
+          [
+            "False destination",
+            "01–50",
+            "51–100",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Familiarity",
+        "entries": [
+          "\"Permanent circle\" means a permanent teleportation circle whose sigil sequence you know. \"Associated object\" means that you possess an object taken from the desired destination within the last six months, such as a book from a wizard's library, bed linen from a royal suite, or a chunk of marble from a lich's secret tomb."
+        ]
+      },
+      "\"Very familiar\" is a place you have been very often, a place you have carefully studied, or a place you can see when you cast the spell. \"Seen casually\" is someplace you have seen more than once but with which you aren't very familiar. \"Viewed once\" is a place you have seen once, possibly using magic. \"Description\" is a place whose location and appearance you know through someone else's description, perhaps from a map.",
+      "\"False destination\" is a place that doesn't exist. Perhaps you tried to scry an enemy's sanctum but instead viewed an illusion, or you are attempting to teleport to a familiar location that no longer exists.",
+      {
+        "type": "entries",
+        "name": "On Target",
+        "entries": [
+          "You and your group (or the target object) appear where you want to."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Off Target",
+        "entries": [
+          "You and your group (or the target object) appear a random distance away from the destination in a random direction. Distance off target is {@dice 1d10 × 1d10} percent of the distance that was to be traveled. For example, if you tried to travel 120 miles, landed off target, and rolled a 5 and 3 on the two {@dice d10}s, then you would be off target by 15 percent, or 18 miles. The DM determines the direction off target randomly by rolling a {@dice d8} and designating 1 as north, 2 as northeast, 3 as east, and so on around the points of the compass. If you were teleporting to a coastal city and wound up 18 miles out at sea, you could be in trouble."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Similar Area",
+        "entries": [
+          "You and your group (or the target object) wind up in a different area that's visually or thematically similar to the target area. If you are heading for your home laboratory, for example, you might wind up in another wizard's laboratory or in an alchemical supply shop that has many of the same tools and implements as your laboratory. Generally, you appear in the closest similar place, but since the spell has no range limit, you could conceivably wind up anywhere on the plane."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Mishap",
+        "entries": [
+          "The spell's unpredictable magic results in a difficult journey. Each teleporting creature (or the target object) takes {@damage 3d10} force damage, and the DM rerolls on the table to see where you wind up (multiple mishaps can occur, dealing damage each time)."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "OBJ",
+      "RO",
+      "SGT",
+      "TP",
+      "WLT"
+    ],
+    "areaTags": [
+      "MT"
+    ],
+    "html": "This spell instantly transports you and up to eight willing creatures of your choice that you can see within range, or a single object that you can see within range, to a destination you select. If you target an object, it must be able to fit entirely inside a 10-foot cube, and it can't be held or carried by an unwilling creature.\nThe destination you choose must be known to you, and it must be on the same plane of existence as you. Your familiarity with the destination determines whether you arrive there successfully. The DM rolls {@dice d100} and consults the table.\n<table class=\"wiki-table\"><caption>Teleportation</caption><tr><th class=\"parser-col-8\">Familiarity</th><th class=\"parser-col-1 text-center no-wrap\">Mishap</th><th class=\"parser-col-1 text-center no-wrap\">Similar Area</th><th class=\"parser-col-1 text-center no-wrap\">Off Target</th><th class=\"parser-col-1 text-center no-wrap\">On Target</th></tr><tr><td class=\"parser-col-8\">Permanent circle</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">01–100</td></tr><tr><td class=\"parser-col-8\">Associated object</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">01–100</td></tr><tr><td class=\"parser-col-8\">Very familiar</td><td class=\"parser-col-1 text-center no-wrap\">01–05</td><td class=\"parser-col-1 text-center no-wrap\">06–13</td><td class=\"parser-col-1 text-center no-wrap\">14–24</td><td class=\"parser-col-1 text-center no-wrap\">25–100</td></tr><tr><td class=\"parser-col-8\">Seen casually</td><td class=\"parser-col-1 text-center no-wrap\">01–33</td><td class=\"parser-col-1 text-center no-wrap\">34–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–100</td></tr><tr><td class=\"parser-col-8\">Viewed once</td><td class=\"parser-col-1 text-center no-wrap\">01–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–73</td><td class=\"parser-col-1 text-center no-wrap\">74–100</td></tr><tr><td class=\"parser-col-8\">Description</td><td class=\"parser-col-1 text-center no-wrap\">01–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–73</td><td class=\"parser-col-1 text-center no-wrap\">74–100</td></tr><tr><td class=\"parser-col-8\">False destination</td><td class=\"parser-col-1 text-center no-wrap\">01–50</td><td class=\"parser-col-1 text-center no-wrap\">51–100</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td></tr></table>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Familiarity</div><div class=\"parser-entries-content\">\"Permanent circle\" means a permanent teleportation circle whose sigil sequence you know. \"Associated object\" means that you possess an object taken from the desired destination within the last six months, such as a book from a wizard's library, bed linen from a royal suite, or a chunk of marble from a lich's secret tomb.</div></div>\n\"Very familiar\" is a place you have been very often, a place you have carefully studied, or a place you can see when you cast the spell. \"Seen casually\" is someplace you have seen more than once but with which you aren't very familiar. \"Viewed once\" is a place you have seen once, possibly using magic. \"Description\" is a place whose location and appearance you know through someone else's description, perhaps from a map.\n\"False destination\" is a place that doesn't exist. Perhaps you tried to scry an enemy's sanctum but instead viewed an illusion, or you are attempting to teleport to a familiar location that no longer exists.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">On Target</div><div class=\"parser-entries-content\">You and your group (or the target object) appear where you want to.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Off Target</div><div class=\"parser-entries-content\">You and your group (or the target object) appear a random distance away from the destination in a random direction. Distance off target is {@dice 1d10 × 1d10} percent of the distance that was to be traveled. For example, if you tried to travel 120 miles, landed off target, and rolled a 5 and 3 on the two {@dice d10}s, then you would be off target by 15 percent, or 18 miles. The DM determines the direction off target randomly by rolling a {@dice d8} and designating 1 as north, 2 as northeast, 3 as east, and so on around the points of the compass. If you were teleporting to a coastal city and wound up 18 miles out at sea, you could be in trouble.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Similar Area</div><div class=\"parser-entries-content\">You and your group (or the target object) wind up in a different area that's visually or thematically similar to the target area. If you are heading for your home laboratory, for example, you might wind up in another wizard's laboratory or in an alchemical supply shop that has many of the same tools and implements as your laboratory. Generally, you appear in the closest similar place, but since the spell has no range limit, you could conceivably wind up anywhere on the plane.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Mishap</div><div class=\"parser-entries-content\">The spell's unpredictable magic results in a difficult journey. Each teleporting creature (or the target object) takes {@damage 3d10} force damage, and the DM rerolls on the table to see where you wind up (multiple mishaps can occur, dealing damage each time).</div></div>"
+  },
+  "zh": {
+    "name": "传送术",
+    "source": "PHB",
+    "page": 281,
+    "srd": true,
+    "reprintedAs": [
+      "传送术|XPHB"
+    ],
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 10
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "该法术将你以及施法距离内你能看见的至多八个自愿生物，或者施法距离内你能看见的一个物件传送到你指定的某处地点。如果你指定一个物件作为法术目标，则该物件必须能被整个放进一个边长 10 尺的立方体中，且必须没有被一个非自愿生物所着装或携带。",
+      "你只能指定你知道的地点作为传送目的地，而目的地必须与你位于同一个存在位面中。你对目的地的熟悉程度决定你是否能成功抵达。DM 可以掷一个 {@dice d100} 并查阅下表。",
+      {
+        "type": "table",
+        "caption": "传送",
+        "colLabels": [
+          "熟悉程度",
+          "遇难",
+          "相似区域",
+          "偏离地点",
+          "顺利抵达"
+        ],
+        "colStyles": [
+          "col-8",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap",
+          "col-1 text-center no-wrap"
+        ],
+        "rows": [
+          [
+            "永久法阵",
+            "—",
+            "—",
+            "—",
+            "01–100"
+          ],
+          [
+            "相关物件",
+            "—",
+            "—",
+            "—",
+            "01–100"
+          ],
+          [
+            "非常熟悉",
+            "01–05",
+            "06–13",
+            "14–24",
+            "25–100"
+          ],
+          [
+            "偶尔见过",
+            "01–33",
+            "34–43",
+            "44–53",
+            "54–100"
+          ],
+          [
+            "见过一次",
+            "01–43",
+            "44–53",
+            "54–73",
+            "74–100"
+          ],
+          [
+            "描述",
+            "01–43",
+            "44–53",
+            "54–73",
+            "74–100"
+          ],
+          [
+            "查无此地",
+            "01–50",
+            "51–100",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      {
+        "ENG_name": "Familiarity",
+        "name": "熟悉程度",
+        "type": "entries",
+        "entries": [
+          "\"永久法阵\"指你知道某永久传送法阵的相关符文序列。\"相关物件\"指你持有一件在过去六个月内从目标地点取来的物件，例如某个法师图书馆内的一本书，某个皇家卧室里床上的亚麻线或某巫妖陵墓里的一块大理石。"
+        ]
+      },
+      "\"非常熟悉\"指的是你常去的地方，你仔细研究过的地方，或是你在施展该法术时能看见的地方。\"偶尔见过\"指你见过几次的地方，但你不是很熟悉。\"见过一次\"指你只见过一次的地方，包括通过魔法看到的地点。\"听过描述\"指一个你从别人那里听来位置和外观的地点，比如从地图上看来的地点。",
+      "\"查无此地\"指根本不存在的地点。也许你尝试探知敌人的密室但看到的只是幻象，或者是一个你曾经熟悉但如今已不再存在的地点。",
+      {
+        "ENG_name": "On Target",
+        "name": "顺利抵达",
+        "type": "entries",
+        "entries": [
+          "你和你的队伍（或目标物件）出现在你意料中的地点。"
+        ]
+      },
+      {
+        "ENG_name": "Off Target",
+        "name": "偏离地点",
+        "type": "entries",
+        "entries": [
+          "你和你的队伍（或目标物件）出现在目的地随机方向上随机距离的一点。距离误差等于原定移动距离×{@dice 1d10 × 1d10}×1%。例如，假设你尝试移动 120 里而不幸偏离目标，并且在掷距离误差时两个 {@dice d10} 投出了 5 和 3，那么你的传送距离误差是原定移动距离的 15%，也就是 18 里。DM 通过掷一次 {@dice d8} 来判误差出现在目的地的哪个方向。1 为正北，2 为东北，3 为正东，依此类推。如果你们想要传送到一个海滨城市但却出现在离岸 18 里远的海上，那你们可有麻烦了。"
+        ]
+      },
+      {
+        "ENG_name": "Similar Area",
+        "name": "相似区域",
+        "type": "entries",
+        "entries": [
+          "你和你的队伍（或目标物件）出现在一个和目的地外观或氛围相似的不同地点。例如，如果你想回你自己的研究室去，则你可能会误打误撞出现在其他法师的研究室里，或是一个陈设有许多和你的研究室里相似工具的炼金用品店。通常你会出现在离目的地最近的相似地区，但由于该法术没有距离限制，你有可能会出现在同一个位面上的任何地点。"
+        ]
+      },
+      {
+        "ENG_name": "Mishap",
+        "name": "遇难",
+        "type": "entries",
+        "entries": [
+          "该法术的意外魔法效果导致这次旅行特别艰难。尝试传送的所有生物（或目标物件）受到 {@damage 3d10} 点力场伤害，随后 DM 重投 d100 并查阅上表来决定你们出现在哪里（你们可能再次遇难，而每次遇难都要承受该伤害）。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "OBJ",
+      "RO",
+      "SGT",
+      "TP",
+      "WLT"
+    ],
+    "areaTags": [
+      "MT"
+    ],
+    "ENG_name": "Teleport",
+    "html": "该法术将你以及施法距离内你能看见的至多八个自愿生物，或者施法距离内你能看见的一个物件传送到你指定的某处地点。如果你指定一个物件作为法术目标，则该物件必须能被整个放进一个边长 10 尺的立方体中，且必须没有被一个非自愿生物所着装或携带。\n你只能指定你知道的地点作为传送目的地，而目的地必须与你位于同一个存在位面中。你对目的地的熟悉程度决定你是否能成功抵达。DM 可以掷一个 {@dice d100} 并查阅下表。\n<table class=\"wiki-table\"><caption>传送</caption><tr><th class=\"parser-col-8\">熟悉程度</th><th class=\"parser-col-1 text-center no-wrap\">遇难</th><th class=\"parser-col-1 text-center no-wrap\">相似区域</th><th class=\"parser-col-1 text-center no-wrap\">偏离地点</th><th class=\"parser-col-1 text-center no-wrap\">顺利抵达</th></tr><tr><td class=\"parser-col-8\">永久法阵</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">01–100</td></tr><tr><td class=\"parser-col-8\">相关物件</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">01–100</td></tr><tr><td class=\"parser-col-8\">非常熟悉</td><td class=\"parser-col-1 text-center no-wrap\">01–05</td><td class=\"parser-col-1 text-center no-wrap\">06–13</td><td class=\"parser-col-1 text-center no-wrap\">14–24</td><td class=\"parser-col-1 text-center no-wrap\">25–100</td></tr><tr><td class=\"parser-col-8\">偶尔见过</td><td class=\"parser-col-1 text-center no-wrap\">01–33</td><td class=\"parser-col-1 text-center no-wrap\">34–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–100</td></tr><tr><td class=\"parser-col-8\">见过一次</td><td class=\"parser-col-1 text-center no-wrap\">01–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–73</td><td class=\"parser-col-1 text-center no-wrap\">74–100</td></tr><tr><td class=\"parser-col-8\">描述</td><td class=\"parser-col-1 text-center no-wrap\">01–43</td><td class=\"parser-col-1 text-center no-wrap\">44–53</td><td class=\"parser-col-1 text-center no-wrap\">54–73</td><td class=\"parser-col-1 text-center no-wrap\">74–100</td></tr><tr><td class=\"parser-col-8\">查无此地</td><td class=\"parser-col-1 text-center no-wrap\">01–50</td><td class=\"parser-col-1 text-center no-wrap\">51–100</td><td class=\"parser-col-1 text-center no-wrap\">—</td><td class=\"parser-col-1 text-center no-wrap\">—</td></tr></table>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">熟悉程度</div><div class=\"parser-entries-eng-name\">Familiarity</div><div class=\"parser-entries-content\">\"永久法阵\"指你知道某永久传送法阵的相关符文序列。\"相关物件\"指你持有一件在过去六个月内从目标地点取来的物件，例如某个法师图书馆内的一本书，某个皇家卧室里床上的亚麻线或某巫妖陵墓里的一块大理石。</div></div>\n\"非常熟悉\"指的是你常去的地方，你仔细研究过的地方，或是你在施展该法术时能看见的地方。\"偶尔见过\"指你见过几次的地方，但你不是很熟悉。\"见过一次\"指你只见过一次的地方，包括通过魔法看到的地点。\"听过描述\"指一个你从别人那里听来位置和外观的地点，比如从地图上看来的地点。\n\"查无此地\"指根本不存在的地点。也许你尝试探知敌人的密室但看到的只是幻象，或者是一个你曾经熟悉但如今已不再存在的地点。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">顺利抵达</div><div class=\"parser-entries-eng-name\">On Target</div><div class=\"parser-entries-content\">你和你的队伍（或目标物件）出现在你意料中的地点。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">偏离地点</div><div class=\"parser-entries-eng-name\">Off Target</div><div class=\"parser-entries-content\">你和你的队伍（或目标物件）出现在目的地随机方向上随机距离的一点。距离误差等于原定移动距离×{@dice 1d10 × 1d10}×1%。例如，假设你尝试移动 120 里而不幸偏离目标，并且在掷距离误差时两个 {@dice d10} 投出了 5 和 3，那么你的传送距离误差是原定移动距离的 15%，也就是 18 里。DM 通过掷一次 {@dice d8} 来判误差出现在目的地的哪个方向。1 为正北，2 为东北，3 为正东，依此类推。如果你们想要传送到一个海滨城市但却出现在离岸 18 里远的海上，那你们可有麻烦了。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">相似区域</div><div class=\"parser-entries-eng-name\">Similar Area</div><div class=\"parser-entries-content\">你和你的队伍（或目标物件）出现在一个和目的地外观或氛围相似的不同地点。例如，如果你想回你自己的研究室去，则你可能会误打误撞出现在其他法师的研究室里，或是一个陈设有许多和你的研究室里相似工具的炼金用品店。通常你会出现在离目的地最近的相似地区，但由于该法术没有距离限制，你有可能会出现在同一个位面上的任何地点。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">遇难</div><div class=\"parser-entries-eng-name\">Mishap</div><div class=\"parser-entries-content\">该法术的意外魔法效果导致这次旅行特别艰难。尝试传送的所有生物（或目标物件）受到 {@damage 3d10} 点力场伤害，随后 DM 重投 d100 并查阅上表来决定你们出现在哪里（你们可能再次遇难，而每次遇难都要承受该伤害）。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false,
+  "classes": [
+    {
+      "name": "Bard",
+      "source": "PHB"
+    },
+    {
+      "name": "Sorcerer",
+      "source": "PHB"
+    },
+    {
+      "name": "Wizard",
+      "source": "PHB"
+    }
+  ]
+}

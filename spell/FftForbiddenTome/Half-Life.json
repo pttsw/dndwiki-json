@@ -1,0 +1,368 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Half-Life|FftForbiddenTome",
+  "id": "Half-Life|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Half-Life"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Half-Life",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "necrotic"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Life is a fragile balance.}",
+      "{@i Even the mightiest heart can lose half its strength in an instant.}",
+      "{@i And what remains is never enough.}",
+      "You unleash a devastating wave of necrotic energy against one creature you can see within range, tearing away a portion of its remaining life force.",
+      "The target makes a Constitution saving throw.",
+      "On a failed save, it takes Necrotic damage equal to half its current Hit Points (rounded down) + {@damage 6d8}.",
+      "On a successful save, it takes half as much damage.",
+      "Determine the target's current Hit Points immediately before calculating the spell's damage. The percentage-based damage and the damage dice are combined into {@b one instance of Necrotic damage}, before applying the saving throw, Resistance, or Vulnerability."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, you can target additional creatures, and the portion of life force destroyed increases.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Current HP Damage",
+              "Additional Damage"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-4 text-center"
+            ],
+            "rows": [
+              [
+                "6th",
+                "1",
+                "1/2",
+                "{@dice 6d8}"
+              ],
+              [
+                "7th",
+                "2",
+                "1/2",
+                "{@dice 7d8}"
+              ],
+              [
+                "8th",
+                "3",
+                "2/3",
+                "{@dice 8d8}"
+              ],
+              [
+                "9th",
+                "4",
+                "3/4",
+                "{@dice 10d8}"
+              ]
+            ]
+          },
+          "Each target makes its own Constitution saving throw. Calculate damage separately using each target's current Hit Points. Round down the percentage-based damage before adding the damage dice."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "498e19de42953dca",
+        "name": "Half-Life — Cast (CON Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "As an Action, choose one creature you can see within 120 feet. At 7th, 8th, or 9th level, choose up to two, three, or four creatures respectively. Each target makes its own Constitution saving throw.",
+          "On a failed save, each target takes Necrotic damage equal to its current Hit Points multiplied by the fraction for the slot level (round down) PLUS that level's additional dice. On success, it takes half of that COMBINED amount.",
+          "For each target, note its current Hit Points before applying any damage, roll the slot-specific dice using the corresponding activity below, and add the rounded-down HP fraction. Apply the final total ONCE to that target, halved if the target succeeded on the Constitution save. Do not apply the dice and HP fraction as separate damage events.",
+          "The current-HP fraction depends on the individual target's live HP and is therefore not automatically applied by this activity. Do not spend another spell slot on the dice activities.",
+          "Additional dice rolls by slot level: 6th ([[/item activity=463c304d1f8b1875]]) 6d8, 1/2 current HP, 7th ([[/item activity=4a157ecc510d5a7a]]) 7d8, 1/2 current HP, 8th ([[/item activity=ff15cc6262787e9c]]) 8d8, 2/3 current HP, 9th ([[/item activity=bcdae7a7b46bab3e]]) 10d8, 3/4 current HP."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1 + @scaling.increase",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose one creature you can see within 120 feet. At 7th, 8th, or 9th level, choose up to two, three, or four creatures respectively. On a failed save, each target takes Necrotic damage equal to its current Hit Points multiplied by the fraction for the slot level (round down) PLUS that level's additional dice."
+        ]
+      },
+      {
+        "foundryId": "463c304d1f8b1875",
+        "name": "Half-Life — 6th-Level Additional Dice (6d8)",
+        "type": "utility",
+        "descriptionEntries": [
+          "After casting Half-Life with a 6th-level spell slot, roll {@dice 6d8} once for EACH target you are resolving.",
+          "For that target, calculate floor(its current Hit Points × 1/2) using the HP it had immediately before this spell deals damage, then add this roll.",
+          "If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total. Apply the final amount manually in one damage event, not separately for the HP fraction and dice.",
+          "This dice roll is part of the original casting and requires no further Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "6d8",
+          "name": "Half-Life — 6th-Level Bonus Dice",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Half-Life with a 6th-level spell slot, roll [[/r 6d8]] once for EACH target you are resolving. For that target, calculate floor(its current Hit Points × 1/2) using the HP it had immediately before this spell deals damage, then add this roll. If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total."
+        ]
+      },
+      {
+        "foundryId": "4a157ecc510d5a7a",
+        "name": "Half-Life — 7th-Level Additional Dice (7d8)",
+        "type": "utility",
+        "descriptionEntries": [
+          "After casting Half-Life with a 7th-level spell slot, roll {@dice 7d8} once for EACH target you are resolving.",
+          "For that target, calculate floor(its current Hit Points × 1/2) using the HP it had immediately before this spell deals damage, then add this roll.",
+          "If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total. Apply the final amount manually in one damage event, not separately for the HP fraction and dice.",
+          "This dice roll is part of the original casting and requires no further Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "7d8",
+          "name": "Half-Life — 7th-Level Bonus Dice",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Half-Life with a 7th-level spell slot, roll [[/r 7d8]] once for EACH target you are resolving. For that target, calculate floor(its current Hit Points × 1/2) using the HP it had immediately before this spell deals damage, then add this roll. If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total."
+        ]
+      },
+      {
+        "foundryId": "ff15cc6262787e9c",
+        "name": "Half-Life — 8th-Level Additional Dice (8d8)",
+        "type": "utility",
+        "descriptionEntries": [
+          "After casting Half-Life with a 8th-level spell slot, roll {@dice 8d8} once for EACH target you are resolving.",
+          "For that target, calculate floor(its current Hit Points × 2/3) using the HP it had immediately before this spell deals damage, then add this roll.",
+          "If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total. Apply the final amount manually in one damage event, not separately for the HP fraction and dice.",
+          "This dice roll is part of the original casting and requires no further Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "8d8",
+          "name": "Half-Life — 8th-Level Bonus Dice",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Half-Life with a 8th-level spell slot, roll [[/r 8d8]] once for EACH target you are resolving. For that target, calculate floor(its current Hit Points × 2/3) using the HP it had immediately before this spell deals damage, then add this roll. If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total."
+        ]
+      },
+      {
+        "foundryId": "bcdae7a7b46bab3e",
+        "name": "Half-Life — 9th-Level Additional Dice (10d8)",
+        "type": "utility",
+        "descriptionEntries": [
+          "After casting Half-Life with a 9th-level spell slot, roll {@dice 10d8} once for EACH target you are resolving.",
+          "For that target, calculate floor(its current Hit Points × 3/4) using the HP it had immediately before this spell deals damage, then add this roll.",
+          "If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total. Apply the final amount manually in one damage event, not separately for the HP fraction and dice.",
+          "This dice roll is part of the original casting and requires no further Action or spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "10d8",
+          "name": "Half-Life — 9th-Level Bonus Dice",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "After casting Half-Life with a 9th-level spell slot, roll [[/r 10d8]] once for EACH target you are resolving. For that target, calculate floor(its current Hit Points × 3/4) using the HP it had immediately before this spell deals damage, then add this roll. If the target failed its Constitution save, it takes the entire combined total as one instance of Necrotic damage; if it succeeded, it takes half the combined total."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You unleash a devastating wave of necrotic energy against one creature you can see within range, tearing away a portion of its remaining life force. On a failed save, it takes Necrotic damage equal to half its current Hit Points (rounded down) + [[/r 6d8]]. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "{@i Life is a fragile balance.}\n{@i Even the mightiest heart can lose half its strength in an instant.}\n{@i And what remains is never enough.}\nYou unleash a devastating wave of necrotic energy against one creature you can see within range, tearing away a portion of its remaining life force.\nThe target makes a Constitution saving throw.\nOn a failed save, it takes Necrotic damage equal to half its current Hit Points (rounded down) + {@damage 6d8}.\nOn a successful save, it takes half as much damage.\nDetermine the target's current Hit Points immediately before calculating the spell's damage. The percentage-based damage and the damage dice are combined into {@b one instance of Necrotic damage}, before applying the saving throw, Resistance, or Vulnerability."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "necrotic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

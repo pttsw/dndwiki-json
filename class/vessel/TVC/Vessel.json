@@ -1,0 +1,501 @@
+{
+  "dataType": "class",
+  "uid": "class_Vessel|TVC",
+  "id": "Vessel|TVC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Vessel"
+  },
+  "mainSource": {
+    "source": "TVC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TVC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Vessel",
+    "hd": {
+      "number": 1,
+      "faces": 6
+    },
+    "proficiency": [
+      "con",
+      "cha"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "insight",
+              "intimidation",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple"
+      ],
+      "tools": [
+        "one of your choice"
+      ],
+      "armor": [
+        "light",
+        "medium"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item leather armor|PHB} or (b) {@item padded armor|PHB}",
+        "(a) a {@item light crossbow|PHB} and {@item Crossbow Bolts (20)|PHB|20 bolts} or (b) any {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}",
+        "(a) a {@item dungeoneer's pack|PHB}, (b) a {@item scholar's pack|PHB}, or (c) any two {@table tools|PHB}"
+      ],
+      "goldAlternative": "{@dice 4d4 × 10|4d4 × 10|Starting Gold}"
+    },
+    "multiclassing": {
+      "requirements": {
+        "con": 13,
+        "cha": 13
+      },
+      "proficienciesGained": {
+        "tools": [
+          "one of your choice"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Transformations",
+          "Form Strike"
+        ],
+        "rows": [
+          [
+            2,
+            "1d8"
+          ],
+          [
+            2,
+            "1d8"
+          ],
+          [
+            2,
+            "1d8"
+          ],
+          [
+            2,
+            "1d8"
+          ],
+          [
+            3,
+            "1d8"
+          ],
+          [
+            3,
+            "1d10"
+          ],
+          [
+            3,
+            "1d10"
+          ],
+          [
+            3,
+            "1d10"
+          ],
+          [
+            4,
+            "1d10"
+          ],
+          [
+            4,
+            "1d10"
+          ],
+          [
+            4,
+            "1d12"
+          ],
+          [
+            5,
+            "1d12"
+          ],
+          [
+            5,
+            "1d12"
+          ],
+          [
+            5,
+            "1d12"
+          ],
+          [
+            5,
+            "2d8"
+          ],
+          [
+            5,
+            "2d8"
+          ],
+          [
+            6,
+            "2d8"
+          ],
+          [
+            6,
+            "2d8"
+          ],
+          [
+            6,
+            "2d8"
+          ],
+          [
+            6,
+            "2d8"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Manifest",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 1,
+        "entries": [
+          "You can transform into a manifestation of a more inhuman mockery of yourself and your essence. On your turn, you can transform into your form as a bonus action. Additionally, you gain the Shapeshifter subtype.",
+          "Your transformation lasts for 1 minute. It ends early if you are knocked {@condition unconscious}, reach 0 hit points, or die. You can also end your transformation as a bonus action. Once you have transformed the number of times shown for your vessel's level in the Transformations column of the Vessel table, you must finish a long rest before you can transform again.",
+          "While you are transformed, the following rules apply:",
+          {
+            "type": "list",
+            "items": [
+              "Your game statistics are replaced by the statistics of the essence, but you retain your ability scores and senses. You also retain all of your skill and saving throw proficiencies.",
+              "When you transform, you assume the form's hit points and you share hit dice with the form. When you revert to your normal form, you return to the number of hit points you had before you transformed. However, if you revert as a result of dropping to 0 hit points, any excess damage carries over to your normal form. For example, if you take 10 damage in this form and have only 1 hit point left, you revert and take 9 damage. As long as the excess damage doesn't reduce your normal form to 0 hit points, you aren't knocked {@condition unconscious}.",
+              "You can't cast spells. Transforming doesn't break your concentration on a spell you've already cast, however, or prevent youfrom taking actions that are part of a spell, such as {@spell confusion}, that you've already cast.",
+              "You retain the benefits of any features from your class, race, or other source and can use them if the new form is physically capable of doing so.",
+              "Your form deals a {@dice 1d8} in damage it makes with its attacks, included in its statblock. This die changes as you gain vessel levels, as shown in the Form Strike column of the Vessel table.",
+              "You can choose whether your equipment falls to the ground in your space, merges into your new form, or is worn by it. Worn equipment functions as normal, but the DM decides whether it is practical for the new form to wear a piece of equipment, based on the creature's shape and size. Your equipment doesn't change size or shape to match the new form, and any equipment that the new form can't wear must either fall to the ground or merge with it. Equipment that merges with the form has no effect until you leave the form."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uncanny Emergence",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 1,
+        "entries": [
+          "At 1st level, you choose the path that bests defines how you gained and command your essence. Choose Unhinged Alchemist, Altered Mage, or Primal Curse. The uncanny emergence you choose grants you features at 1st level and again at 6th, 10th, 14th, and 18th level.",
+          "In addition, you choose an essence that represents the nature and capabilities of your form. The Brute, Lycan, Araneae, Horned, Avian, and Aquatic. The essence you choose grants your form's statblock additional traits and attributes at 9th and 15th level."
+        ],
+        "classFeature": "Uncanny Emergence|Vessel|TVC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Uncanny Emergence"
+      },
+      {
+        "name": "Dual Minds",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 3,
+        "entries": [
+          "Starting at 3rd level, the being within you pairs with your mind, giving it strength. You have advantage against being {@condition frightened} and {@condition charmed}. You also have advantage against effects that would change your memories and emotions."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Uncanny Emergence feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature granted by your Uncanny Emergence."
+        ],
+        "classFeature": "Uncanny Emergence feature|Vessel|TVC|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Uncanny Emergence feature"
+      },
+      {
+        "name": "Mana Infusion",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 6,
+        "entries": [
+          "At 6th level, while transformed your attacks count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage."
+        ]
+      },
+      {
+        "name": "Enhanced Ability",
+        "source": "TVC",
+        "page": 5,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 7,
+        "entries": [
+          "At 7th level, you allow your essence to tap into your skills, further enhancing them. Choose two skills you are proficient in, while transformed you double your proficiency bonus for checks you make with those skills for the duration of the transformation."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Essence Form feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 9,
+        "entries": [
+          "At 9th level, you gain a feature granted by your Essence Form."
+        ],
+        "classFeature": "Essence Form feature|Vessel|TVC|9",
+        "gainSubclassFeature": true,
+        "ENG_name": "Essence Form feature"
+      },
+      {
+        "name": "Uncanny Emergence feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Uncanny Emergence."
+        ],
+        "classFeature": "Uncanny Emergence feature|Vessel|TVC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Uncanny Emergence feature"
+      },
+      {
+        "name": "Empowered Form",
+        "source": "TVC",
+        "page": 5,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 11,
+        "entries": [
+          "At 11th level, you can push your essence further, increasing its might. When you use your Manifest feature, you can spend one additional use of your transformations to give your form the following benefits for the duration of the transformation:",
+          {
+            "type": "list",
+            "items": [
+              "Your form becomes Large.",
+              "You deal an extra {@dice 1d4} damage with melee and ranged attacks.",
+              "You have advantage on checks and saving throws that rely on Strength.",
+              "Your essence's hit points increases by +5."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Kindred Intuition",
+        "source": "TVC",
+        "page": 5,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 13,
+        "entries": [
+          "Starting at 13th level, you and your other half are able to work together and pierce through others true intentions. You have advantage on Wisdom ({@skill Insight}) checks, and you gain {@sense truesight} up to 5 feet."
+        ]
+      },
+      {
+        "name": "Uncanny Emergence feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain a feature granted by your Uncanny Emergence."
+        ],
+        "classFeature": "Uncanny Emergence feature|Vessel|TVC|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Uncanny Emergence feature"
+      },
+      {
+        "name": "Essence Form feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Essence Form."
+        ],
+        "classFeature": "Essence Form feature|Vessel|TVC|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Essence Form feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Unleashed Form",
+        "source": "TVC",
+        "page": 5,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 17,
+        "entries": [
+          "At 17th level, you can unhinge your essence, unleashing its expansive potential. When you use your Manifest feature, you can spend two additional uses of your transformation to give your form the following benefits for the duration of the transformation:",
+          {
+            "type": "list",
+            "items": [
+              "Your form becomes Huge.",
+              "You deal an extra {@dice 1d6} damage with melee and ranged attacks.",
+              "You have advantage on checks and saving throws that rely on Strength.",
+              "Your essence's hit points increases by +10.",
+              "You deal double damage to objects and structures.",
+              "Your reach increases by 5 feet."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uncanny Emergence feature",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain a feature granted by your Uncanny Emergence."
+        ],
+        "classFeature": "Uncanny Emergence feature|Vessel|TVC|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Uncanny Emergence feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TVC",
+        "page": 4,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Legendary Essence",
+        "source": "TVC",
+        "page": 5,
+        "className": "Vessel",
+        "classSource": "TVC",
+        "level": 20,
+        "entries": [
+          "Starting at 20th level, you and your inner companion become a legendary duo.",
+          "Once per short or long rest, if you fail a saving throw, you can choose to succeed instead.",
+          "Your form gains access to legendary actions, included in its stat block.",
+          "Additionally, your transformation ends early only if you fall {@condition unconscious}, the form drops to 0 hit points, or if you choose to end it."
+        ],
+        "classFeature": "Legendary Essence|Vessel|TVC|20",
+        "gainSubclassFeature": true,
+        "ENG_name": "Legendary Essence"
+      }
+    ],
+    "hasFluff": true
+  },
+  "classes": [
+    "Altered Mage|TVC",
+    "Aquatic|TVC",
+    "Araneae|TVC",
+    "Avian|TVC",
+    "Brute|TVC",
+    "Horned|TVC",
+    "Lycan|TVC",
+    "Primal Curse|TVC",
+    "Unhinged Alchemist|TVC"
+  ]
+}

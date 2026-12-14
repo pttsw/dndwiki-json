@@ -1,0 +1,331 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Psionic Strike|llspell",
+  "id": "Psionic Strike|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "V",
+  "level": 0,
+  "displayName": {
+    "zh": "灵能打击",
+    "en": "Psionic Strike"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Psionic Strike",
+    "source": "llspell",
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: 1 Attack|llspell|1 attack}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "s": true,
+      "m": "an empty hand"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "As part of an unarmed strike, you manifest a blade of psionic energy in your hand. On hit, the target takes psychic damage equal to {@damage 1d6} + your Strength modifier, in place of the normal damage of your unarmed strike. Your hand instantly reverts to its normal appearance after your attack."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage die of this spell increases at 5th level ({@damage 1d8}), 11th level ({@damage 1d10}), and 17th level ({@damage 1d12})."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "scalingLevelDice": {
+      "label": "psychic damage die",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Damage (1d6)",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "name": "Damage (1d8)",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "name": "Damage (1d10)",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "name": "Damage (1d12)",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "html": "As part of an unarmed strike, you manifest a blade of psionic energy in your hand. On hit, the target takes psychic damage equal to {@damage 1d6} + your Strength modifier, in place of the normal damage of your unarmed strike. Your hand instantly reverts to its normal appearance after your attack."
+  },
+  "zh": {
+    "name": "灵能打击",
+    "source": "llspell",
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：1 次攻击|llspell|1 次攻击}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "s": true,
+      "m": "一只空手"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "作为你徒手打击的一部分，你可以在手中显现一道灵能能量形成的刀刃。命中时，目标受到 {@damage 1d6} + 你的力量调整值点心灵伤害，代替你徒手打击的正常伤害。攻击结束后，你的手会立刻恢复原状。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此法术的伤害骰在 5 级时增加至{@damage 1d8}，11 级时增加至{@damage 1d10}，17 级时增加至{@damage 1d12}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "scalingLevelDice": {
+      "label": "心灵伤害骰",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Damage (1d6)",
+        "name": "伤害（1d6）",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 6,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "ENG_name": "Damage (1d8)",
+        "name": "伤害（1d8）",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "ENG_name": "Damage (1d10)",
+        "name": "伤害（1d10）",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 10,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "ENG_name": "Damage (1d12)",
+        "name": "伤害（1d12）",
+        "type": "damage",
+        "damage": {
+          "critical.allow": true,
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 12,
+              "bonus": "@abilities.str.mod",
+              "types": [
+                "psychic"
+              ]
+            }
+          ]
+        },
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/unholy/strike-hand-glow-pink.webp",
+    "ENG_name": "Psionic Strike",
+    "html": "作为你徒手打击的一部分，你可以在手中显现一道灵能能量形成的刀刃。命中时，目标受到 {@damage 1d6} + 你的力量调整值点心灵伤害，代替你徒手打击的正常伤害。攻击结束后，你的手会立刻恢复原状。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

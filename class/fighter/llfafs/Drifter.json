@@ -1,0 +1,224 @@
+{
+  "dataType": "class",
+  "uid": "class_Drifter|llfafs",
+  "id": "Drifter|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Drifter"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": ""
+  },
+  "en": {
+    "name": "Drifter",
+    "shortName": "Drifter",
+    "className": "Fighter",
+    "subclassFeatures": [
+      {
+        "name": "Drifter",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "While most warriors hone their craft in organized schools of war or combat units, some mastered their combat skill in the wild. Known colloquially as Drifters, these solitary warriors can be found wandering from town to town, making a living hunting bounties - whether they be man, beast, or monster."
+        ]
+      },
+      {
+        "name": "Wayward Soul",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "languageProficiencies": [
+          {
+            "thieves' cant": true
+          }
+        ],
+        "skillProficiencies": [
+          {
+            "choose": {
+              "count": 1,
+              "from": [
+                "perception",
+                "survival"
+              ]
+            }
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You have spent many days and nights scratching a living out in the wild. You gain proficiency in {@skill Perception|PHB} or {@skill Survival|PHB}, and when you make a check with either of these skills, you can treat a d20 roll of 7 or lower as an 8.",
+          "You have also learned the language of the criminal world. You can identify, read, and speak in {@language Thieves' Cant|PHB}."
+        ],
+        "foundryImg": "icons/environment/wilderness/cave-entrance-mountain-blue.webp"
+      },
+      {
+        "name": "Wrangler",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "You are especially adept at bringing your quarries in alive, though you have no qualms if they force you to take more extreme measures. As a bonus action on your turn, you can Mark a creature that you can see within 30 feet as your Quarry, granting you the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "When you make a Strength ({@skill Athletics|PHB}) check to {@action shove|PHB} or {@action grapple|PHB} your Quarry, you have advantage on your roll.",
+              "As a reaction when your Quarry misses you with a melee attack, you can force it to make a Dexterity saving throw (Save DC = 8 + your proficiency bonus + your Wisdom modifier). On a failed save, you can choose to knock it {@condition prone|PHB} or to {@action grapple|PHB} the creature (if you have a free hand).",
+              "You have advantage on any Wisdom ({@skill Survival|PHB}) or Wisdom ({@skill Perception|PHB}) checks you make to track your Quarry."
+            ]
+          },
+          "The creature remains your Quarry indefinitely, but this Mark ends early if your Quarry is {@quickref Hiding|PHB|2|0|Hidden} from you, you are {@condition incapacitated|PHB}, or you Mark another creature as your Quarry.",
+          "Once you Mark a creature as your Quarry you must finish a short or long rest before you can Mark another creature."
+        ],
+        "foundrySystem": {
+          "range": {
+            "value": 30,
+            "units": "ft"
+          },
+          "target": {
+            "value": 1,
+            "type": "creature"
+          },
+          "uses.max": "@scale.drifter.wrangler"
+        },
+        "foundryImg": "icons/skills/targeting/crosshair-mark-rough-pink.webp"
+      },
+      {
+        "name": "Hair-Trigger",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "You can add your proficiency bonus to initiative rolls, and when you roll initiative and are not surprised, you can use your reaction to mark a creature as your Quarry."
+        ],
+        "foundrySystem": {
+          "activation.condition": "When you roll initiative and are not surprised"
+        },
+        "foundryImg": "icons/magic/perception/eye-ringed-glow-angry-red.webp"
+      },
+      {
+        "name": "Tenacious Pursuit",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Once you have a foe in your sights it is rare that they escape your grasp. Once per turn when you make a weapon attack against your Quarry, you roll your damage dice twice and use the higher result.",
+          "Also, if you start your turn more then 30 feet away from your Quarry, you can take the {@action Dash|PHB} action as a bonus action on that turn. However, you must use the extra movement to end your turn closer to your Quarry then when you began."
+        ],
+        "foundryImg": "icons/skills/movement/figure-running-gray.webp"
+      },
+      {
+        "name": "Deadly Hunter",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "You are ruthless in combat against your chosen foes. Your weapon attacks against your Quarry score a critical hit on a roll of 19 or 20 on the {@dice d20}.",
+          "Also, you can use {@subclassFeature Wrangler|Fighter||Drifter|llfafs|3} to Mark a creature as your Quarry up to three times, and you regain all expended uses of this feature when you finish a short or long rest."
+        ],
+        "foundrySystem": {
+          "activation.type": "",
+          "uses": {
+            "value": "",
+            "max": "",
+            "per": ""
+          }
+        },
+        "foundryFlags": {
+          "babonus.bonuses.Z2bJnwUnjC20vL7u": {
+            "id": "Z2bJnwUnjC20vL7u",
+            "name": "Deadly Hunter",
+            "type": "attack",
+            "bonuses.criticalRange": 1,
+            "filters.targetEffects": [
+              "target"
+            ]
+          }
+        },
+        "foundryImg": "icons/skills/melee/strike-blade-knife-blue-red.webp"
+      },
+      {
+        "name": "Legendary Drifter",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Drifter",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "You are an unquestioned masterful hunter of creatures, both mortal and immortal. You gain the benefits listed below:",
+          {
+            "type": "list",
+            "items": [
+              "When you mark a creature as your Quarry, the Mark only ends if you mark another creature, or your Quarry is slain.",
+              "When you force your Quarry to make a saving throw, you can end the Mark to cause it to automatically fail.",
+              "You always know the direction of your Quarry so long as you are both on the same plane of existence."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/debuff-energy-hold-blue-yellow.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Wrangler",
+        "configuration": {
+          "identifier": "wrangler",
+          "type": "number",
+          "scale": {
+            "3": {
+              "value": 1
+            },
+            "15": {
+              "value": 3
+            }
+          }
+        }
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

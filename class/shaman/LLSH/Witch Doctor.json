@@ -1,0 +1,432 @@
+{
+  "dataType": "class",
+  "uid": "class_Witch Doctor|LLSH",
+  "id": "Witch Doctor|LLSH",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": "巫医",
+    "en": "Witch Doctor"
+  },
+  "mainSource": {
+    "source": "LLSH",
+    "page": 8
+  },
+  "allSources": [
+    {
+      "source": "LLSH",
+      "page": 8
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "巫医",
+    "shortName": "巫医",
+    "className": "萨满",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "祝福术|PHB",
+            "侦测毒性和疾病|PHB"
+          ],
+          "3": [
+            "恢复术|llspell",
+            "守护之链|PHB"
+          ],
+          "5": [
+            "希望信标|PHB",
+            "回生术|PHB"
+          ],
+          "7": [
+            "生命灵光|PHB",
+            "防死结界|PHB"
+          ],
+          "9": [
+            "造物术|PHB",
+            "转生术|PHB"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "祝福术",
+      "侦测毒性和疾病",
+      "恢复术|llspell",
+      "守护之链",
+      "希望信标",
+      "回生术",
+      "生命灵光",
+      "防死结界",
+      "造物术",
+      "转生术"
+    ],
+    "subclassFeatures": [
+      {
+        "ENG_name": "Witch Doctor",
+        "name": "巫医",
+        "source": "LLSH",
+        "page": 9,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "早在诸神注意到凡人之前，巫医便已行走大地，为人提供灵性疗愈与医药。巫医与生机之魄协力，治疗伤者并赋予盟友神秘的能力。这些智者天性平和，常能在荒野中见到他们游走四方，照拂所遇之人的灵性需求。",
+          {
+            "ENG_name": "Witch Doctor Spells",
+            "type": "entries",
+            "name": "巫医法术",
+            "entries": [
+              "{@i 2级巫医特性}",
+              "在下表所列的萨满等级，某些法术会始终处于你的已准备状态。这些法术对你而言算作萨满法术，但不计入你每日准备的法术数量：",
+              {
+                "type": "table",
+                "caption": "巫医法术",
+                "colLabels": [
+                  "萨满等级",
+                  "法术"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "2 级",
+                    "{@spell 祝福术|PHB}, {@spell 侦测毒性和疾病|PHB}"
+                  ],
+                  [
+                    "3 级",
+                    "{@spell 恢复术|llspell}, {@spell 守护之链|PHB}"
+                  ],
+                  [
+                    "5 级",
+                    "{@spell 希望信标|PHB}, {@spell 回生术|PHB}"
+                  ],
+                  [
+                    "7 级",
+                    "{@spell 生命灵光|PHB}, {@spell 防死结界|PHB}"
+                  ],
+                  [
+                    "9 级",
+                    "{@spell 造物术|PHB}, {@spell 转生术|PHB}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Life Bearer",
+        "name": "载命者",
+        "source": "LLSH",
+        "page": 9,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "{@i 2级巫医特性}",
+          "你可以引导丰饶与生机之魄来治疗他人。你的图腾强袭对生物造成光耀伤害。",
+          "此外，当你使用图腾强袭时，你可以让精魄去治疗而非伤害。此时目标无需进行豁免，而是恢复等同于 2d4＋你的感知调整值（至少为 1）的生命值。",
+          "此特性无法为构装体或亡灵生物恢复生命值。",
+          "你可以使用此特性治疗生物，次数等同于你的萨满等级；当你完成一次长休后，你恢复所有已耗用的次数。"
+        ],
+        "foundrySystem": {
+          "actionType": "heal",
+          "damage.parts": [
+            [
+              "2d4 + @mod",
+              "healing"
+            ]
+          ],
+          "uses.max": "@details.level"
+        },
+        "foundryImg": "icons/magic/life/heart-cross-strong-flame-blue.webp"
+      },
+      {
+        "ENG_name": "Totemic Blessing",
+        "name": "图腾祝佑",
+        "source": "LLSH",
+        "page": 9,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "{@i 2级巫医特性}",
+          "你无私的灵修教会你将光明与生机之魄缚于他人。在一次长休期间，你可以对一个自愿的被触摸生物进行一个特殊的 1 小时仪式，将你的一个已缚图腾缚定到它身上。它获得该图腾的收益，而你失去其收益，直到你的下一次长休结束为止。",
+          "在特定萨满等级，你在此仪式中能缚定给其他生物的图腾数量会增长：6 级时两个图腾、10 级时三个、14 级时四个。但你同一时间最多只能将一个图腾缚定到一个生物身上。"
+        ],
+        "foundryImg": "icons/magic/holy/chalice-glowing-gold.webp"
+      },
+      {
+        "ENG_name": "Benevolent Bearing",
+        "name": "仁善气度",
+        "source": "LLSH",
+        "page": 10,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6级巫医特性}",
+          "当你行无私之举时，仁善精魄会保护你。当你用动作施放巫医法术或恢复生命值时，你获得闪避动作的收益。"
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": "",
+            "type": ""
+          }
+        },
+        "foundryImg": "icons/magic/holy/prayer-hands-glowing-yellow-green.webp"
+      },
+      {
+        "ENG_name": "Selfless Ward",
+        "name": "无私结界",
+        "source": "LLSH",
+        "page": 10,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "{@i 10级巫医特性}",
+          "当你倾力付出时，你的灵性力量也随之增长。你的每个缚定给其他生物的图腾，都会使你的豁免获得+1 加值，并使你获得一种自选伤害类型的抗性。"
+        ],
+        "foundryImg": "icons/magic/holy/barrier-shield-winged-blue.webp"
+      },
+      {
+        "ENG_name": "Spiritual Awakening",
+        "name": "灵性觉醒",
+        "source": "LLSH",
+        "page": 10,
+        "className": "萨满",
+        "classSource": "LLSH",
+        "subclassShortName": "巫医",
+        "subclassSource": "LLSH",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "{@i 14级巫医特性}",
+          "你的灵性修行使你的生命满溢。当你施放{@spell 回生术|PHB}时，其射程变为 30 尺，且你无需提供其材料成分。此外，当你施放{@spell 回生术|PHB}时，目标恢复等同于你萨满等级两倍的生命值，并可以立即起身。",
+          "最后，当你将要进行死亡豁免时，你可以消耗一个通灵法术位对自身施放回生术，并获得上述收益。"
+        ],
+        "foundryImg": "icons/magic/life/heart-hand-gold-green-light.webp"
+      }
+    ],
+    "ENG_name": "Witch Doctor"
+  },
+  "en": {
+    "name": "Witch Doctor",
+    "shortName": "Witch Doctor",
+    "className": "Shaman",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "Bless|PHB",
+            "Detect poison & disease|PHB"
+          ],
+          "3": [
+            "Restoration|llspell",
+            "Warding Bond|PHB"
+          ],
+          "5": [
+            "Beacon of Hope|PHB",
+            "Revivify|PHB"
+          ],
+          "7": [
+            "Aura of Life|PHB",
+            "Death Ward|PHB"
+          ],
+          "9": [
+            "Creation|PHB",
+            "Reincarnate|PHB"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "Bless",
+      "Detect poison and disease",
+      "Restoration|llspell",
+      "Warding Bond",
+      "Beacon of Hope",
+      "Revivify",
+      "Aura of Life",
+      "Death Ward",
+      "Creation",
+      "Reincarnate"
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Witch Doctor",
+        "source": "LLSH",
+        "page": 9,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "Long before the gods took notice of mortals, Witch Doctors wandered the land, providing spiritual healing and medicine. Working in tandem with spirits of life, Witch Doctors heal the wounded and grant their allies mystical abilities. These sages are peaceful in nature and can often be found traveling the wilds tending to the spiritual needs of those they meet.",
+          {
+            "type": "entries",
+            "name": "Witch Doctor Spells",
+            "entries": [
+              "{@i 2nd-level Witch Doctor feature}",
+              "You always have certain spells prepared at the Shaman levels in the table below. The spells count as Shaman spells for you, but they do not count against the spells you prepare each day:",
+              {
+                "type": "table",
+                "caption": "Witch Doctor Spells",
+                "colLabels": [
+                  "Shaman Level",
+                  "Spells"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "2nd",
+                    "{@spell bless|PHB}, {@spell Detect Poison and Disease|PHB}"
+                  ],
+                  [
+                    "3rd",
+                    "{@spell restoration|llspell}, {@spell warding bond|PHB}"
+                  ],
+                  [
+                    "5th",
+                    "{@spell beacon of hope|PHB}, {@spell revivify|PHB}"
+                  ],
+                  [
+                    "7th",
+                    "{@spell aura of life|PHB}, {@spell death ward|PHB}"
+                  ],
+                  [
+                    "9th",
+                    "{@spell creation|PHB}, {@spell reincarnate|PHB}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Life Bearer",
+        "source": "LLSH",
+        "page": 9,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level Witch Doctor feature}",
+          "You can channel spirits of abundance and life to heal others. Your Totemic Assault deals radiant damage to creatures.",
+          "Also, when you use Totemic Assault, you can cause Spirits to heal instead of harm. When you do so, the target does not need to make a saving throw, and instead it regains hit points equal to 2d4 + your Wisdom modifier (a minimum of 1).",
+          "This feature cannot restore hit points to Constructs or Undead creatures.",
+          "You can use this feature to heal a creature a number of times equal to your Shaman level, and you regain all of your expended uses when you finish a long rest."
+        ],
+        "foundrySystem": {
+          "actionType": "heal",
+          "damage.parts": [
+            [
+              "2d4 + @mod",
+              "healing"
+            ]
+          ],
+          "uses.max": "@details.level"
+        },
+        "foundryImg": "icons/magic/life/heart-cross-strong-flame-blue.webp"
+      },
+      {
+        "name": "Totemic Blessing",
+        "source": "LLSH",
+        "page": 9,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level Witch Doctor feature}",
+          "Your selfless Spirituality has taught you to bind the Spirits of light and life to others. During a long rest, you can perform a special 1-hour ritual on a willing creature you touch, binding one of your Bound Totems to it. It gains benefits of the Totem and you lose them until the end of your next long rest.",
+          "At certain Shaman levels, the number of Totems you can bind to other creatures during this ritual grows: two Totems at 6th level, three at 10th level, and four at 14th level. You can only bind a maximum of one Totem to a creature at a time."
+        ],
+        "foundryImg": "icons/magic/holy/chalice-glowing-gold.webp"
+      },
+      {
+        "name": "Benevolent Bearing",
+        "source": "LLSH",
+        "page": 10,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6th-level Witch Doctor feature}",
+          "Benevolent Spirits protect you as you perform selfless acts. When you use your action to cast a Witch Doctor Spell, or to restore hit points, you gain the benefits of the Dodge action."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": "",
+            "type": ""
+          }
+        },
+        "foundryImg": "icons/magic/holy/prayer-hands-glowing-yellow-green.webp"
+      },
+      {
+        "name": "Selfless Ward",
+        "source": "LLSH",
+        "page": 10,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "{@i 10th-level Witch Doctor feature}",
+          "Your spiritual power grows as you pour yourself out to others. For each Totem that you have bound to a creature other than yourself, you gain a +1 bonus to saving throws, and you gain resistance to one damage type of your choice."
+        ],
+        "foundryImg": "icons/magic/holy/barrier-shield-winged-blue.webp"
+      },
+      {
+        "name": "Spiritual Awakening",
+        "source": "LLSH",
+        "page": 10,
+        "className": "Shaman",
+        "classSource": "LLSH",
+        "subclassShortName": "Witch Doctor",
+        "subclassSource": "LLSH",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "{@i 14th-level Witch Doctor feature}",
+          "Your spiritual practice fills you with an overabundance of life. When you cast {@spell revivify|PHB}, it gains a range of 30 feet, and you do not need to provide its material component. Moreover, when you cast {@spell revivify|PHB}, the target regains hit points equal to twice your Shaman level and can immediately stand up.",
+          "Finally, when you would make a death saving throw, you can expend one Conduit Magic spell slot to cast revivify on yourself, gaining the benefits above."
+        ],
+        "foundryImg": "icons/magic/life/heart-hand-gold-green-light.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Shaman|LLSH",
+    "fork": 1
+  }
+}

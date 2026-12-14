@@ -1,0 +1,566 @@
+{
+  "dataType": "class",
+  "uid": "class_Pale Knight|PK",
+  "id": "Pale Knight|PK",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Pale Knight"
+  },
+  "mainSource": {
+    "source": "PK",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PK",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Pale Knight",
+    "hd": {
+      "number": 1,
+      "faces": 8
+    },
+    "proficiency": [
+      "str",
+      "dex"
+    ],
+    "startingProficiencies": {
+      "armor": [
+        "light"
+      ],
+      "weapons": [
+        "simple",
+        "{@item shortsword|phb|shortswords}"
+      ],
+      "tools": [
+        "{@item cartographer's tools|phb}"
+      ],
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "arcana",
+              "athletics",
+              "insight",
+              "investigation",
+              "nature",
+              "perception",
+              "stealth",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "A {@item shortsword|phb}",
+        "{@item Leather armor|phb}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "{@item shortsword|phb|shortswords}"
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Soul Points",
+          "{@filter Charm|optionalfeatures|Feature Type=Charm} notches"
+        ],
+        "rows": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            18,
+            10
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            20,
+            11
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Pale Nail",
+        "source": "PK",
+        "page": 3,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 1,
+        "entries": [
+          "Pale Knights are trained to strike fiercely with small objects. You can attack with a {@item shortsword|phb} using two hands; when you do so, you deal slashing damage and its damage die increases to {@dice 2d6}.",
+          "Your {@item shortsword|phb} (or alternatively any other melee weapon you wield that you are proficient in) is referred to as your Nail in other class features."
+        ]
+      },
+      {
+        "name": "Soul",
+        "source": "PK",
+        "page": 3,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 1,
+        "entries": [
+          "Your pale heritage allows you to harness the mystic power of Soul, the energy filling the universe with life. Your ability to gather and make use of this energy is represented by a number of Soul points. Your pale knight level determines the maximum number of Soul points you can have, as shown in the Pale Knight table.",
+          "You can spend these points to fuel various Soul features. You start knowing one such feature: Focus. You learn more Soul features as you gain levels in this class.",
+          {
+            "type": "entries",
+            "name": "Gaining Soul",
+            "entries": [
+              "You gain Soul by successfully striking a hostile creature with your Nail. (Whether a creature is \"hostile\" is determined by your DM.) Doing so restores 1 Soul point. Additionally, all of your Soul points are restored whenever your character level increases.",
+              {
+                "type": "entries",
+                "name": "Optional: Ancient Wonders",
+                "entries": [
+                  "Your DM may allow you to find totems, hot springs, or other ancient wonders throughout the world that can replenish your Soul points."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Soul Attacks",
+            "entries": [
+              "As you gain levels in this class, you will learn Soul-fueled attacks. Wisdom is your Soul attack ability, since your Soul power derives from your attunement to its energy. You use your Wisdom modifier whenever a feature refers to your Soul modifier. In addition, you use your Wisdom modifier when setting the saving throw DC for a Charm or Soul feature you use and when making an attack roll with one.",
+              {
+                "type": "abilityDc",
+                "name": "Soul",
+                "attributes": [
+                  "wis"
+                ]
+              },
+              {
+                "type": "abilityAttackMod",
+                "name": "Soul",
+                "attributes": [
+                  "wis"
+                ]
+              },
+              {
+                "type": "inset",
+                "entries": [
+                  "Soul fueled attacks (as well as damage caused by Charms) are considered to be spells in reference to other game mechanics. A feature's \"spell level\" is equal to its notch or Soul point cost, and the effects of charms are suspended if you are raging or in an {@spell antimagic field}."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Focus",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 1,
+        "entries": [
+          "You have the ability to use the Soul you collect to restore your own vitality. You can choose to do so at the start of your turn by spending 3 Soul points if you aren't {@condition incapacitated}. Until the start of your next turn, you are {@condition incapacitated} and your speed is 0.",
+          "If by the start of your next turn you have not taken damage, you regain hit points equal to {@dice 1d10} + your pale knight level. If you do take damage, 2 of the 3 Soul points you used are restored and you are no longer {@condition incapacitated}, but do not recover hit points."
+        ]
+      },
+      {
+        "name": "Charms",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you gain the ability to augment your power by equipping magical relics known as {@filter charms|optionalfeatures|Feature Type=Charm}. You have two charm notches, and you gain more as you gain levels in this class, as shown in the Pale Knight table.",
+          "You may equip any number of charms, so long as you meet the charm's prerequisite level, and the total notch cost of your charms does not exceed the number of notches you have.{@homebrew |A list of charms can be found at the end of this document.}",
+          "You are able to equip and unequip charms at the end of a short or long rest.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Optional: Gathering Charms",
+                "entries": [
+                  "Your DM may require some or all of your charms to be found somewhere in the world before you can equip them. If you find a charm this way, you do not need to meet its level requirement to equip it."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Fragile Charms",
+            "entries": [
+              "You can equip \"unbreakable\" charms before reaching their level requirement. If you are reduced to 0 hit points while one of these charms is equipped, it becomes \"broken\", and you cannot equip it again until you meet its level requirement."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Overcharm",
+            "entries": [
+              "If you have at least one free charm notch, you can equip a charm that costs more notches than the number of free notches you have. If you do this, all damage you take is doubled until you are no longer overcharmed."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vengeful Spirit",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 3,
+        "entries": [
+          "By 3rd level, you've learned to weaponize your power over Soul. As an action, you can spend 3 Soul points to direct a blast of white energy at a target within 60 feet. Make a ranged Soul attack. On a hit, the target takes {@dice 4d8} radiant damage."
+        ]
+      },
+      {
+        "name": "Mothwing Cloak",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 3,
+        "entries": [
+          "Starting at 3rd level, you gain the following benefits if you aren't wearing medium or heavy armor or using a shield:",
+          {
+            "type": "list",
+            "items": [
+              "You can use a bonus action to rush up to 10 feet in any direction. This movement does not provoke opportunity attacks.",
+              "When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you can use your reaction to take no damage if you succeed on the saving throw."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Desolate Dive",
+        "source": "PK",
+        "page": 5,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 5,
+        "entries": [
+          "At 5th level, you develop a new Soul attack. As an action, you can spend 4 Soul points to strike the ground with a concentrated force of Soul, creating a shockwave of white energy in a 10-foot radius centered on yourself. All other creatures in this area must make a Constitution saving throw, taking {@dice 5d10} radiant damage on a failed save, or half as much damage on a successful one. Inanimate objects that aren't being worn or carried take double damage from this attack.",
+          "If you use this feature in the air, you shoot downwards at a speed of 500 feet per round, creating the shockwave the moment you stop falling. While falling, you are {@condition incapacitated} and immune to all damage, and you take no damage from falling."
+        ]
+      },
+      {
+        "name": "Dream Nail",
+        "source": "PK",
+        "page": 5,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 6,
+        "entries": [
+          "Beginning at 6th level, you gain the ability to conjure an astral Nail, which you can use to cut through the veil between dreams and waking. As an action, you can make a melee Soul attack against a creature within 5 feet of you. On a hit, the target takes no damage, but you learn the surface thoughts of the creature as if you had cast {@spell detect thoughts}. The target can make a Wisdom ({@skill Insight}) check against your Soul save DC to become aware of your intrusion to its mind.",
+          "Additionally, when your Dream Nail hits a creature that is hostile to you and not affected by any conditions ({@condition grappled}, {@condition poisoned}, etc.), you can use a bonus action to recover 3 Soul points.",
+          "You must have two free hands in order to use your Dream Nail. (You may sheath your Nail as part of the action used to perform a Dream Nail attack.)"
+        ]
+      },
+      {
+        "name": "Mantis Claw",
+        "source": "PK",
+        "page": 5,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 7,
+        "entries": [
+          "Starting at 7th level, you gain a climbing speed equal to your walking speed. You have advantage on Strength ({@skill Athletics}) checks made to climb a surface with few handholds."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Howling Wraiths",
+        "source": "PK",
+        "page": 5,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 9,
+        "entries": [
+          "At 9th level, you gain the ability to blast foes with screaming Soul. As an action, you can spend 5 Soul points to release howling energy in a 15-foot cone. Each creature in range must make a Constitution saving throw, taking {@dice 3d12} radiant damage and {@dice 3d12} thunder damage on a failed save, or half as much damage on a successful one."
+        ]
+      },
+      {
+        "name": "Crystal Heart",
+        "source": "PK",
+        "page": 6,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 9,
+        "entries": [
+          "Starting at 9th level, you can launch yourself at dangerous speeds. As an action while on the ground or holding onto a wall, you can begin a super dash. This causes you to move 120 feet per round in a horizontal direction of your choice. Once the super dash begins, you cannot change your direction of travel, and the only action you can take is a reaction to stop dashing. When the dash stops, you fall to the ground if you are airborne."
+        ]
+      },
+      {
+        "name": "Monarch Wings",
+        "source": "PK",
+        "page": 6,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a flying speed of 20 feet. You fall if you end your turn in the air while using this feature (and nothing else is holding you aloft)."
+        ]
+      },
+      {
+        "name": "Shade Soul",
+        "source": "PK",
+        "page": 6,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 11,
+        "entries": [
+          "At 11th level, you gain the ability to conjure a shadow that will fly forward and burn foes in its path. As an action, you can spend 6 Soul points to release a bolt of Soul energy in a line 60 feet long and 5 feet wide. Each creature in the line must make a Dexterity saving throw. A target takes {@dice 8d8} necrotic damage on a failed save, or half as much damage on a successful one. Targets gain no benefit from half or three-quarters cover for this saving throw."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Descending Dark",
+        "source": "PK",
+        "page": 6,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 13,
+        "entries": [
+          "From 13th level onward, you are capable of striking the ground with a concentrated force of Soul and Shadow. You develop a new Soul attack, which is similar to your Desolate Dive feature.",
+          "As an action, you can spend 7 Soul points to create a shockwave of dark energy in a 15-foot radius centered on yourself. All other creatures in this area must make a Constitution saving throw. On a failed save, a creature takes {@dice 5d10} radiant damage and {@dice 5d10} necrotic damage and is pushed 10 feet away from you. On a successful save, the creature takes half as much damage and isn't pushed. Inanimate objects that aren't being worn or carried take double damage from this attack.",
+          "If you use this feature in the air, you shoot downwards at a speed of 500 feet per round, creating the shockwave the moment you stop falling. While falling, you are {@condition incapacitated} and immune to damage, and you take no damage from falling."
+        ]
+      },
+      {
+        "name": "Isma's Tear",
+        "source": "PK",
+        "page": 7,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain immunity to acid damage and proficiency in Constitution saving throws."
+        ]
+      },
+      {
+        "name": "Dreamgate",
+        "source": "PK",
+        "page": 7,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 15,
+        "entries": [
+          "Starting at 15th level, you can traverse the world via the currents of dream energy. You may place a Dreamgate by standing still and concentrating your Dream Nail's power for a minute, as if you were concentrating on a spell.",
+          "From then on, you can spend 1 Soul point and perform another minute-long concentration of dream energy to teleport to the location you placed the Dreamgate. You can take a number of willing creatures up to your Soul modifier with you if they are within 10 feet of you, and any objects you are wearing or carrying are teleported with you.",
+          "You can only have one Dreamgate at a time. If you place a new Dreamgate, the previous one vanishes."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Awoken Dream Nail",
+        "source": "PK",
+        "page": 7,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 17,
+        "entries": [
+          "At 17th level, you fully awaken your mind to the essence of dreams. When you hit a creature with your Dream Nail, you can enter the dreams of the target if it is sleeping, as if you had cast {@spell dream}."
+        ]
+      },
+      {
+        "name": "Abyss Shriek",
+        "source": "PK",
+        "page": 7,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 17,
+        "entries": [
+          "At 17th level, you develop your most powerful Soul attack, which blasts foes with screaming Soul and Shadow. As an action, you can spend 8 Soul points and release a powerful screech in a 30-foot cone. Each creature in this area must make a Constitution saving throw. On a failed save, a creature takes {@dice 4d12} necrotic damage, {@dice 4d12} radiant damage, and {@dice 4d12} thunder damage and is {@condition deafened} until the start of your next turn. On a successful save, the creature takes half as much damage and isn't deafened."
+        ]
+      },
+      {
+        "name": "Shade Cloak",
+        "source": "PK",
+        "page": 8,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain new mobility by absorbing power from the Abyss. As a bonus action, or as a reaction when a creature targets you with an attack, you can teleport up to 15 feet to a location you can see.",
+          "Once you use this feature, you cannot use it again until the start of your next turn."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "PK",
+        "page": 4,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Salubra's Blessing",
+        "source": "PK",
+        "page": 8,
+        "className": "Pale Knight",
+        "classSource": "PK",
+        "level": 20,
+        "entries": [
+          "At 20th level, your accomplishments have attracted the favor of a benevolent spirit. You regain all expended Soul points whenever you complete a short or long rest."
+        ]
+      }
+    ],
+    "hasFluff": true
+  },
+  "classes": []
+}

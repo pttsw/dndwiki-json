@@ -1,0 +1,650 @@
+{
+  "dataType": "class",
+  "uid": "class_Trainer|Trainer",
+  "id": "Trainer|Trainer",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Trainer"
+  },
+  "mainSource": {
+    "source": "Trainer",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "Trainer",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Trainer",
+    "hd": {
+      "number": 1,
+      "faces": 8
+    },
+    "proficiency": [
+      "wis",
+      "cha"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "athletics",
+              "intimidation",
+              "insight",
+              "nature",
+              "performance",
+              "persuasion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "tools": [
+        "None"
+      ],
+      "armor": [
+        "light",
+        "medium"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} or (b) two {@filter simple weapons|items|source=phb|category=basic|type=simple weapon}",
+        "(a) {@item hide armor|phb} or (b) {@item leather armor|phb}",
+        "(a) an {@item entertainer's pack|phb} or {@item explorer's pack|phb}",
+        "a {@filter ranged weapon|items|source=phb|category=basic|type=ranged weapon} and a carrier for 20 ammunition"
+      ],
+      "goldAlternative": "{@dice 4d4×10|4d4 × 10|Starting Gold}"
+    },
+    "multiclassing": {
+      "requirements": {
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "medium"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "name": "Companion",
+        "source": "Trainer",
+        "page": 3,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 1,
+        "entries": [
+          "You've come across a friend in nature.  How you came to cross paths is up to you.   Select your companion from among the following animal families: a {@creature Bruiser Companion|Trainer|bruiser}, a {@creature Fowl Companion|Trainer|fowl}, a {@creature Pack Companion|Trainer|pack}, or a {@creature Prowler Companion|Trainer|prowler}. You decide the species of beast, but their statistics are specified under the Animal Companions stat block.   When your companion makes an attack, it uses its ability modifier and your proficiency bonus for the attack and damage modifiers.",
+          "You can only ever have one companion, and you create a symbiotic bond with your companion.  While touching your companion, your spirits resonate.  Your companion can understand you telepathically, and it can telepathically communicate simple emotions and concepts back to you.",
+          "You are always aware of the direction and approximate distance between you and your companion, so long as it is on the same plane of existence and within 5 miles of you.  If your companion is in motion, you know the direction of its movement.  Additionally, you know if it is alive or not.",
+          "Your companion gains all benefits from short and long rests, like any other creature. If your companion is dead, you can spend 5 minutes performing a small ritual within 30ft of the corpse with 5gp worth of rare herbs, spices, and other uncommon components to resurrect it with 1 hit point, which can be done during a rest.   If the location of your companion is unknown to you for more than 7 days, you can perform the same ritual to summon your companion to an unoccupied space within 30ft of you that you can see."
+        ]
+      },
+      {
+        "name": "Commands",
+        "source": "Trainer",
+        "page": 4,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 1,
+        "entries": [
+          "Your companion obeys your commands as best it can. It can easily follow simple commands such as sit, stay, speak (bark or growl), come, go, or play(such as paw shake and roll over).  However, more complex commands, such as making attacks in combat or doing powerful stunts requires dedicated training.",
+          "In combat, your companion shares your initiative count, and may act simultaneously.  On your turn, you can verbally or semantically command your companion where to move to(no action required by you).  Your companion will instinctively take the Dodge action.  However, it can also perform the Dash, Disengage, Hide, Search, or Use an Object(if possible) action on your command(no action required by you).",
+          "If you are incapacitated or absent, your companion acts on its own, focusing on protecting you and itself. Your companion never requires your command to use its bonus action or reaction, such as when making an opportunity attack.",
+          {
+            "type": "entries",
+            "name": "Command Points",
+            "entries": [
+              "Beginning at 1st level you gain access to Command Points.  You have a number of command points equal to 2 + 1/2 your Trainer level(round down), as listed in the Command Points column of the Trainer class table.",
+              "Command points excite the symbiotic bond you have with your companion, allowing you to telepathically communicate your command.",
+              "When you spend a command point, it is unavailable until you finish a short or long rest.  You must spend at least 15 minutes of the rest in light interaction with your companion to regain your command points.",
+              {
+                "type": "entries",
+                "name": "Issuing Commands",
+                "entries": [
+                  "At 1st level you know the following three basic command actions.  You may spend 1 command point to issue a basic command(no action required) or you may use your action to issue the command instead(no command point required).",
+                  "As you gain levels in this class, you gain access to additional companion traits.  Your companion will unlock new actions, bonus actions, and reactions.  If a feature lists a command point cost, you must spend the command point cost to use that feature (no action required).  If the companion new action does not, you may treat it like a basic command action.",
+                  {
+                    "type": "entries",
+                    "name": "Attack",
+                    "entries": [
+                      "Your companion takes the Attack action."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Tackle",
+                    "entries": [
+                      "Your companion attempts to knock the target prone using its action. It makes a Strength ({@skill Athletics}) check contested by the target's Strength ({@skill Athletics}) or Dexterity ({@skill Acrobatics}) check (the target chooses the ability to use). If its win the contest, the target becomes prone."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Help",
+                    "entries": [
+                      "Your companion takes the Help action."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Way of Life",
+        "source": "Trainer",
+        "page": 4,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 1,
+        "entries": [
+          "Starting at 1st level, you choose an archetype which reflects the personal life style you have with your companion. The Life of the Woodsman, as well as other ways of life are detailed at the end of the class description.",
+          "Your way of life grants features at 1st, 3rd, 7th, 10th, and 14th level."
+        ],
+        "classFeature": "Way of Life|Trainer|Trainer|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Way of Life"
+      },
+      {
+        "name": "Animal Friendship",
+        "source": "Trainer",
+        "page": 4,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you have an innate ability to communicate with beasts, and they recognize you as a kindred spirit. Through sounds and gestures, you can communicate simple ideas to a beast as an action, and can read its basic mood and intent. You learn its emotional state, whether it is affected by magic of any sort, its short-term needs (such as food or safety), and actions you can take (if any) to persuade it to not attack.",
+          "Additionally, you can cast the animal friendship and speak with animals spells once. You regain the ability to do so after finishing a long rest."
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "Trainer",
+        "page": 4,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you adopt a style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "type": "entries",
+            "name": "",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Archery",
+                "entries": [
+                  "You gain a +2 bonus to attack rolls you make with ranged weapons."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Defense",
+                "entries": [
+                  "While you are wearing armor, you gain a +1 bonus to AC."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Dueling",
+                "entries": [
+                  "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Great Weapon Fighting",
+                "entries": [
+                  "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Two-Weapon Fighting",
+                "entries": [
+                  "When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Thrown Weapon Fighting",
+                "entries": [
+                  "You can draw a weapon that has the thrown property as part of the attack you make with the weapon. In addition, when you hit with a ranged attack using a thrown weapon, you gain a +2 bonus to the damage roll."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Interception",
+                "entries": [
+                  "When a creature you can see hits a target, other than you, within 5 feet of you with an attack, you can use your reaction to reduce the damage the target takes by 1d10 + your proficiency bonus (to a minimum of 0 damage). You must be wielding a shield or a simple or martial weapon to use this reaction."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Blind Fighting",
+                "entries": [
+                  "You have blindsight with a range of 10 feet. Within that range, you can effectively see anything that isn't behind total cover, even if you're blinded or in darkness. Moreover, you can see an invisible creature within that range, unless the creature successfully hides from you."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Unarmed Fighting",
+                "entries": [
+                  "Your unarmed strikes can deal bludgeoning damage equal to 1d6 + your Strength modifier on a hit. If you aren't wielding any weapons or a shield when you make the attack roll, the d6 becomes a d8. At the start of each of your turns, you can deal 1d4 bludgeoning damage to one creature grappled by you."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Way of Life",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain another feature from your Way of Life."
+        ],
+        "classFeature": "Way of Life|Trainer|Trainer|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Way of Life"
+      },
+      {
+        "name": "Linked Minds",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you can link your mind with that of your companion's. After 5 minutes of meditation, you can use your action to see through your companion's eyes and hear what it hears, and continue to do so until you use your action to return to your normal senses.",
+          "During this time, you can telepathically speak with your companion. This has a maximum range of 1 mile."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, and again at 8th, 12th, 14th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "Using the optional feats rule, you can forgo taking this feature to take a feat of your choice instead.",
+          "Additionally, each time you gain an Ability Score Improvement, your companion can increase one ability score of your choice by 1. As normal, you can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Growth",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 5,
+        "entries": [
+          "At 5th level, your companion grows in maturity and possibly size.  It gains additional features listed in it's stat block and, if it is medium size, grows to large size.",
+          "Additionally, your companion can take actions fully independently of your commands.  They can take the Attack, Tackle, or Help action, as well as other actions listed in the companion's stat block that do not require a command point on their turn. If you command your companion to take the Attack action, it can attack twice, instead of once, when it takes the Attack action on its turn."
+        ]
+      },
+      {
+        "name": "Coached",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 5,
+        "entries": [
+          "At 5th level, part of your proficiency is passed on to your companion. Your companion gains proficiency with one skill that you are proficient in that it is not already proficient with."
+        ]
+      },
+      {
+        "name": "Supernatural Training",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 6,
+        "entries": [
+          "At 6th level, your animal companion has trained with you enough to gain unique talents. Choose one of the following features of your companion to learn.",
+          {
+            "type": "entries",
+            "name": "",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Ferocious",
+                "entries": [
+                  "Whenever your companion makes an attack roll, it scores a critical hit on a roll of 19 or 20."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Guarded",
+                "entries": [
+                  "Your companion gains +1 AC."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Intercept",
+                "entries": [
+                  "Whenever a target is attacked within 5ft of your companion, your companion can use its reaction to reduce the damage of the attack by 1d10 + your proficiency bonus (to a minimum of 0 damage)."
+                ]
+              }
+            ]
+          },
+          "No matter your choice above, your animal companion's attacks count as magical for the purposes of overcoming resistance and immunity to nonmagical attacks and damage."
+        ]
+      },
+      {
+        "name": "Commune",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 6,
+        "entries": [
+          "At level 6, you can send messages via the animal kingdom. You can cast the animal messenger spell. Once you cast this spell, you cannot do so again until you finish a long rest.",
+          "Additionally, while you are using your companion's senses as part your Linked Minds feature, you may spend 1 command point to telepathically communicate with one person who is touching your companion for up to 10 minutes. This has a maximum range of 1 mile."
+        ]
+      },
+      {
+        "name": "Defense Style",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 7,
+        "entries": [
+          "At 7th level, your honed reflexes enhance your ability to avoid danger. Choose one of the following options. Each time you gain a level, you may change this choice.",
+          {
+            "type": "entries",
+            "name": "",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Evasion",
+                "entries": [
+                  "When you make a Dexterity saving throw against an effect that deals half damage on a success, you take no damage on a success and half damage on a failure."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Artful Avoidance",
+                "entries": [
+                  " When you attack with a melee weapon in one hand while your other hand is empty, you may use the Dodge action as a bonus action."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Uncanny Dodge",
+                "entries": [
+                  "WheneverWhen you are hit by an attacker that you can see, you can use your reaction to halve the damage from the attack."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Way of Life",
+        "source": "Trainer",
+        "page": 7,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain another feature from your Way of Life."
+        ],
+        "classFeature": "Way of Life|Trainer|Trainer|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Way of Life"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Shared Soul",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 9,
+        "entries": [
+          "At 9th level, when you or your companion is targeted by a spell, and you are within 60 feet of each other, the one not targeted by the spell may use its reaction to also be affected by the spell.",
+          "Additionally, any resurrection magic cast on either you or your companion affects both of you, so long as your bodies are within 60 feet of each other."
+        ]
+      },
+      {
+        "name": "Way of Life",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain another feature from your Way of Life."
+        ],
+        "classFeature": "Way of Life|Trainer|Trainer|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Way of Life"
+      },
+      {
+        "name": "Evolution",
+        "source": "Trainer",
+        "page": 5,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 11,
+        "entries": [
+          "At 11th level, your animal companion grows to maturity. Its ability scores increase as indicated in its Animal Companion stat block, and you can now use your companion's level 11 required features."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Saving Grace",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 13,
+        "entries": [
+          "At 13th level, your spirits protect each other.  Anytime either of you are forced to make a saving throw, and you can see or hear each other, the other can use its reaction to roll a d8 and add the result to the saving throw.  You can use this feature before or after making the roll, but before any effects are applied.",
+          "If both you and your companion are effected by the same effect and both creatures use their reaction, the die roll may apply to both saving throws.",
+          "Once this feature is used, neither of you can do so again until you finish a long rest, unless you expend 2 command points to take it again."
+        ]
+      },
+      {
+        "name": "Way of Life",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 14,
+        "entries": [
+          "At 14th level, you gain another feature from your Way of Life."
+        ],
+        "classFeature": "Way of Life|Trainer|Trainer|14",
+        "gainSubclassFeature": true,
+        "ENG_name": "Way of Life"
+      },
+      {
+        "name": "Aspect",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 15,
+        "entries": [
+          "At 15th level, the primal magic that flows through your animal companion blooms and unlocks a transformation called an Aspect, as specified in the Animal Companion stat block.",
+          "While the beast has transformed, it can use its Aspect features as specified in the companion's stat block."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Fearless",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 17,
+        "entries": [
+          "Starting at 17th level, through trials and tribulations, so long as you have each other you can overcome.  If you and your companion can see or hear each other, you both gain immunity to charmed and frightened."
+        ]
+      },
+      {
+        "name": "Inexhaustible",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 18,
+        "entries": [
+          "Starting at 18th level, you reached your limits and surpassed them.  You and your companion cannot be held back, as you have reached the pinnacle of your prowess.  When you roll for initiative and have less than 4 command points remaining, you regain command points up to 4 total.",
+          "Additionally, you and your companion's maximum hit point value cannot be reduced, you and your companion's speed cannot be reduced, and you and your companion do not suffer the ill effects of the first 3 stages of exhaustion."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Legendary",
+        "source": "Trainer",
+        "page": 6,
+        "className": "Trainer",
+        "classSource": "Trainer",
+        "level": 20,
+        "entries": [
+          "At 20th level, your companion grows to embody part of the most tremendous beasts of the world.  Between each of your turns, your companion can take 1 of the following Legendary Actions at the end of another creature's turn.",
+          {
+            "type": "entries",
+            "name": "",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Detect",
+                "entries": [
+                  "Make a Wisdom ({@skill Perception}) check."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Recuperate",
+                "entries": [
+                  "Roll a d6. Gain temporary hit points equal to the die roll."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Move",
+                "entries": [
+                  "Move up to 1/2 its speed."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Demoralize",
+                "entries": [
+                  "Roll a d6. A creature of your choice within 5ft subtracts the value from their next attack roll before the start of your next turn."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "subclassTitle": "Way of Life",
+    "hasFluff": true
+  },
+  "classes": [
+    "Life of the Drakewarden|Trainer",
+    "Life of the Gravetender|Trainer",
+    "Life of the Mystic|Trainer",
+    "Life of the Rider|Trainer",
+    "Life of the Swarmkeeper|Trainer",
+    "Life of the Woodsman|Trainer"
+  ]
+}

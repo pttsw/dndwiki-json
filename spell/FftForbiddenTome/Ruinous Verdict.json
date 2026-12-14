@@ -1,0 +1,513 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ruinous Verdict|FftForbiddenTome",
+  "id": "Ruinous Verdict|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Ruinous Verdict"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ruinous Verdict",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "wisdom",
+      "constitution"
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "entries": [
+      "You pronounce a supernatural sentence upon one creature you can see within range, binding its own actions to its destruction. The target must make a Wisdom saving throw. On a failed save, it takes {@damage 14d12} Psychic damage and becomes Condemned for the duration. On a successful save, it takes half as much damage and the spell ends. The spell requires no Concentration.",
+      {
+        "type": "entries",
+        "name": "Price of Action",
+        "entries": [
+          "Each time the target does any of the following, it immediately takes {@damage 4d12} Psychic damage:",
+          {
+            "type": "list",
+            "items": [
+              "takes an Action;",
+              "takes a Bonus Action;",
+              "takes a Reaction;",
+              "casts a spell;",
+              "or willingly moves 10 feet or more during a turn."
+            ]
+          },
+          "Count triggers separately. A single activity can't trigger the same category twice, but different categories can trigger in the same turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Defiance",
+        "entries": [
+          "Whenever the target succeeds on a saving throw against one of your spells or magical effects while Condemned, it takes {@damage 6d12} Psychic damage. Whenever it causes you to take damage, it takes Psychic damage equal to half the damage you actually took from that instance. This retaliatory damage can't itself trigger another instance of Defiance."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Final Sentence",
+        "entries": [
+          "Once per casting, if this spell reduces the target to 50 Hit Points or fewer, invoke Final Sentence immediately without an action. The target makes a Constitution save, taking {@damage 20d12} Psychic damage, or half on success. If this reduces it to 0 Hit Points, it can't regain Hit Points until the start of your next turn."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a 9th-level spell slot, the initial Psychic damage increases to {@damage 20d12}, the damage from each Price of Action trigger increases to {@damage 6d12}, the damage from succeeding on a saving throw under Defiance increases to {@damage 8d12}, and Final Sentence deals {@damage 30d12} Psychic damage. The damage reflected by Defiance and the Hit Point threshold for Final Sentence are unchanged."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "1c074623cea3c953",
+        "name": "Ruinous Verdict",
+        "type": "save",
+        "descriptionEntries": [
+          "You pronounce a supernatural sentence upon one creature you can see within range, binding its own actions to its destruction. The target must make a Wisdom saving throw. On a failed save, it takes {@damage 14d12} Psychic damage and becomes Condemned for the duration. On a successful save, it takes half as much damage and the spell ends. The spell requires no Concentration."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d12"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "You pronounce a supernatural sentence upon one creature you can see within range, binding its own actions to its destruction. The target must make a Wisdom saving throw. On a failed save, it takes [[/r 14d12]] Psychic damage and becomes Condemned for the duration. On a successful save, it takes half as much damage and the spell ends."
+        ]
+      },
+      {
+        "foundryId": "bde7626b92eb548f",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Ruinous Verdict — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Price of Action",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each time the target does any of the following, it immediately takes {@damage 4d12} Psychic damage:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "takes an Action;",
+                        "takes a Bonus Action;",
+                        "takes a Reaction;",
+                        "casts a spell;",
+                        "or willingly moves 10 feet or more during a turn."
+                      ]
+                    },
+                    "Count triggers separately. A single activity can't trigger the same category twice, but different categories can trigger in the same turn.",
+                    "[[/item activity=2dbe6271969947ae]]{Psychic {@dice 4d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Defiance",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever the target succeeds on a saving throw against one of your spells or magical effects while Condemned, it takes {@damage 6d12} Psychic damage. Whenever it causes you to take damage, it takes Psychic damage equal to half the damage you actually took from that instance. This retaliatory damage can't itself trigger another instance of Defiance.",
+                    "[[/item activity=374696942e774012]]{Psychic {@dice 6d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Final Sentence",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Once per casting, if this spell reduces the target to 50 Hit Points or fewer, invoke Final Sentence immediately without an action. The target makes a Constitution save, taking {@damage 20d12} Psychic damage, or half on success. If this reduces it to 0 Hit Points, it can't regain Hit Points until the start of your next turn.",
+                    "[[/item activity=2a69d9fdf3073082]]{Constitution Save} · [[/item activity=092ec0d29d5fce3e]]{Psychic {@dice 20d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Ruinous Verdict. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "2dbe6271969947ae",
+        "name": "Price of Action — Psychic 4d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Each time the target does any of the following, it immediately takes {@damage 4d12} Psychic damage: takes an Action; takes a Bonus Action; takes a Reaction; casts a spell; or willingly moves 10 feet or more during a turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d12"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Each time the target does any of the following, it immediately takes [[/r 4d12]] Psychic damage: takes an Action; takes a Bonus Action; takes a Reaction; casts a spell; or willingly moves 10 feet or more during a turn."
+        ]
+      },
+      {
+        "foundryId": "374696942e774012",
+        "name": "Defiance — Psychic 6d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Whenever the target succeeds on a saving throw against one of your spells or magical effects while Condemned, it takes {@damage 6d12} Psychic damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d12"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Whenever the target succeeds on a saving throw against one of your spells or magical effects while Condemned, it takes [[/r 6d12]] Psychic damage."
+        ]
+      },
+      {
+        "foundryId": "2a69d9fdf3073082",
+        "name": "Final Sentence — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Once per casting, if this spell reduces the target to 50 Hit Points or fewer, invoke Final Sentence immediately without an action. The target makes a Constitution save, taking {@damage 20d12} Psychic damage, or half on success. If this reduces it to 0 Hit Points, it can't regain Hit Points until the start of your next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Once per casting, if this spell reduces the target to 50 Hit Points or fewer, invoke Final Sentence immediately without an action. The target makes a Constitution save, taking [[/r 20d12]] Psychic damage, or half on success. If this reduces it to 0 Hit Points, it can't regain Hit Points until the start of your next turn."
+        ]
+      },
+      {
+        "foundryId": "092ec0d29d5fce3e",
+        "name": "Final Sentence — Psychic 20d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "The target makes a Constitution save, taking {@damage 20d12} Psychic damage, or half on success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d12"
+              },
+              "types": [
+                "psychic"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The target makes a Constitution save, taking [[/r 20d12]] Psychic damage, or half on success."
+        ]
+      },
+      {
+        "foundryId": "bf754bf1587c313d",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When you cast this spell using a 9th-level spell slot, the initial Psychic damage increases to {@damage 20d12}, the damage from each Price of Action trigger increases to {@damage 6d12}, the damage from succeeding on a saving throw under Defiance increases to {@damage 8d12}, and Final Sentence deals {@damage 30d12} Psychic damage. The damage reflected by Defiance and the Hit Point threshold for Final Sentence are unchanged."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast this spell using a 9th-level spell slot, the initial Psychic damage increases to [[/r 20d12]], the damage from each Price of Action trigger increases to [[/r 6d12]], the damage from succeeding on a saving throw under Defiance increases to [[/r 8d12]], and Final Sentence deals [[/r 30d12]] Psychic damage."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You pronounce a supernatural sentence upon one creature you can see within range, binding its own actions to its destruction. The target must make a Wisdom saving throw. On a failed save, it takes [[/r 14d12]] Psychic damage and becomes Condemned for the duration. On a successful save, it takes half as much damage and the spell ends."
+      }
+    },
+    "html": "You pronounce a supernatural sentence upon one creature you can see within range, binding its own actions to its destruction. The target must make a Wisdom saving throw. On a failed save, it takes {@damage 14d12} Psychic damage and becomes Condemned for the duration. On a successful save, it takes half as much damage and the spell ends. The spell requires no Concentration.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Price of Action</div><div class=\"parser-entries-content\">Each time the target does any of the following, it immediately takes {@damage 4d12} Psychic damage:<ul class=\"parser-list parser-list-default\"><li>takes an Action;</li><li>takes a Bonus Action;</li><li>takes a Reaction;</li><li>casts a spell;</li><li>or willingly moves 10 feet or more during a turn.</li></ul>Count triggers separately. A single activity can't trigger the same category twice, but different categories can trigger in the same turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Defiance</div><div class=\"parser-entries-content\">Whenever the target succeeds on a saving throw against one of your spells or magical effects while Condemned, it takes {@damage 6d12} Psychic damage. Whenever it causes you to take damage, it takes Psychic damage equal to half the damage you actually took from that instance. This retaliatory damage can't itself trigger another instance of Defiance.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Final Sentence</div><div class=\"parser-entries-content\">Once per casting, if this spell reduces the target to 50 Hit Points or fewer, invoke Final Sentence immediately without an action. The target makes a Constitution save, taking {@damage 20d12} Psychic damage, or half on success. If this reduces it to 0 Hit Points, it can't regain Hit Points until the start of your next turn.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom",
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

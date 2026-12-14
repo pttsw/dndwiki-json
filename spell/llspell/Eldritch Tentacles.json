@@ -1,0 +1,344 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Eldritch Tentacles|llspell",
+  "id": "Eldritch Tentacles|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "C",
+  "displayName": {
+    "zh": "异界触须",
+    "en": "Eldritch Tentacles"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Eldritch Tentacles",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 90,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a piece of tentacle from a giant squid"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "Alien tentacles fill a 20-foot square on the ground you can see within range. For the duration, this area is {@quickref difficult terrain||3}.",
+      "When a creature enters this area for the first time on a turn or starts its turn there, it must succeed on a Dexterity saving throw or take {@damage 3d6} bludgeoning damage and be {@condition restrained} by the tentacles until the spell ends. Any creature that begins its turn in the area and is restrained by the tentacles takes {@damage 3d6} bludgeoning damage at the start of its turn.",
+      "A creature restrained by the tentacles can use its action to make a Strength or Dexterity check (its choice) against your spell save DC. On a success, it frees itself from the tentacles."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th level or higher, both instances of damage from this spell increase by {@scaledamage 3d6|4-9|1d6} for each slot level above 4th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "bludgeoning"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength",
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 6,
+              "type": [
+                "bludgeoning"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Strength Check",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "check": {
+          "ability": "str",
+          "calculation.dc": "spellcasting"
+        }
+      },
+      {
+        "name": "Dexterity Check",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "check": {
+          "ability": "dex",
+          "calculation.dc": "spellcasting"
+        }
+      }
+    ],
+    "foundryImg": "icons/creatures/tentacles/tentacles-octopus-black-pink.webp",
+    "html": "Alien tentacles fill a 20-foot square on the ground you can see within range. For the duration, this area is {@quickref difficult terrain|PHB|3}.\nWhen a creature enters this area for the first time on a turn or starts its turn there, it must succeed on a Dexterity saving throw or take {@damage 3d6} bludgeoning damage and be {@condition restrained|PHB} by the tentacles until the spell ends. Any creature that begins its turn in the area and is restrained by the tentacles takes {@damage 3d6} bludgeoning damage at the start of its turn.\nA creature restrained by the tentacles can use its action to make a Strength or Dexterity check (its choice) against your spell save DC. On a success, it frees itself from the tentacles."
+  },
+  "zh": {
+    "name": "异界触须",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 90,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一段来自巨乌贼的触须"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "异界触须填满射程内你可见地面上一个 20 尺见方的区域。在持续时间内，该区域为{@quickref 困难地形||3}。",
+      "当一个生物在一回合内首次进入该区域，或在该区域开始其回合时，它必须通过一次敏捷豁免检定，否则受到{@damage 3d6} 点钝击伤害，并被触须{@condition 束缚}直至法术结束。在其回合开始时位于区域内且被触须束缚的生物，会受到{@damage 3d6} 点钝击伤害。",
+      "被触须束缚的生物可以使用其动作进行一次力量或敏捷检定（自选），对抗你的法术豁免 DC。检定成功则从触须中挣脱。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用五环或更高环阶的法术位施放此法术时，每比四环高一环，此法术的两处伤害均增加{@scaledamage 3d6|4-9|1d6}。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "bludgeoning"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "abilityCheck": [
+      "strength",
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "Q"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 3,
+              "denomination": 6,
+              "type": [
+                "bludgeoning"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Strength Check",
+        "name": "力量检定",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "check": {
+          "ability": "str",
+          "calculation.dc": "spellcasting"
+        }
+      },
+      {
+        "ENG_name": "Dexterity Check",
+        "name": "敏捷检定",
+        "type": "check",
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "self"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "check": {
+          "ability": "dex",
+          "calculation.dc": "spellcasting"
+        }
+      }
+    ],
+    "foundryImg": "icons/creatures/tentacles/tentacles-octopus-black-pink.webp",
+    "ENG_name": "Eldritch Tentacles",
+    "html": "异界触须填满射程内你可见地面上一个 20 尺见方的区域。在持续时间内，该区域为{@quickref 困难地形|PHB|3}。\n当一个生物在一回合内首次进入该区域，或在该区域开始其回合时，它必须通过一次敏捷豁免检定，否则受到{@damage 3d6} 点钝击伤害，并被触须{@condition 束缚|PHB}直至法术结束。在其回合开始时位于区域内且被触须束缚的生物，会受到{@damage 3d6} 点钝击伤害。\n被触须束缚的生物可以使用其动作进行一次力量或敏捷检定（自选），对抗你的法术豁免 DC。检定成功则从触须中挣脱。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "strength",
+    "dexterity"
+  ],
+  "damageInflict": [
+    "bludgeoning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

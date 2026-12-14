@@ -1,0 +1,165 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Chaos Bolt|BoLS",
+  "id": "Chaos Bolt|BoLS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Chaos Bolt"
+  },
+  "mainSource": {
+    "source": "BoLS",
+    "page": 29
+  },
+  "allSources": [
+    {
+      "source": "BoLS",
+      "page": 29
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Chaos Bolt",
+    "source": "BoLS",
+    "page": 29,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You release a bolt of pure chaos. Make a ranged spell attack against one creature you can see. If it hits, the target takes {@damage 4d10} force damage and is confused on its next turn.",
+      "A confused creature can't take reactions and must roll {@dice 1d10} at the start of its turn to determine what it does that turn.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d10}",
+          "Behaviour"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "Creature is {@condition incapacitated} and moves as far as it can in a random direction."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 2,
+                "max": 6
+              }
+            },
+            "Creature is {@condition incapacitated} and can't move."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 7,
+                "max": 8
+              }
+            },
+            "Creature can't move, but it makes a melee attack against the nearest creature within reach. If no target is within reach, it does nothing."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 9,
+                "max": 10
+              }
+            },
+            "The creature can move and act normally."
+          ]
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "force"
+    ],
+    "conditionInflict": [
+      "incapacitated"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "html": "You release a bolt of pure chaos. Make a ranged spell attack against one creature you can see. If it hits, the target takes {@damage 4d10} force damage and is confused on its next turn.\nA confused creature can't take reactions and must roll {@dice 1d10} at the start of its turn to determine what it does that turn.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">{@dice d10}</th><th class=\"parser-col-11\">Behaviour</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-11\">Creature is {@condition incapacitated|PHB} and moves as far as it can in a random direction.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">Creature is {@condition incapacitated|PHB} and can't move.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">Creature can't move, but it makes a melee attack against the nearest creature within reach. If no target is within reach, it does nothing.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-11\">The creature can move and act normally.</td></tr></table>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "spellAttack": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "incapacitated"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

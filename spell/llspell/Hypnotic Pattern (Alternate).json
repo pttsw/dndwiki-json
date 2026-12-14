@@ -1,0 +1,271 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Hypnotic Pattern (Alternate)|llspell",
+  "id": "Hypnotic Pattern (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "I",
+  "displayName": {
+    "zh": "催眠图纹（变体）",
+    "en": "Hypnotic Pattern (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 252
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Hypnotic Pattern (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 252
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "s": true,
+      "m": "a glowing stick of incense"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You create a twisting pattern of colors that weaves through the air inside a 30-foot cube within range. This psychedelic pattern appears for a moment and vanishes. Each creature in the area who sees the pattern must make a Wisdom saving throw. On a failed save, the creature becomes {@condition charmed} for the duration. While charmed by this spell, the creature is {@condition incapacitated} and has a speed of 0.",
+      "An affected creature can repeat this saving throw at the end of each of its turns, ending the effect on a success. The spell also ends for an affected creature if it takes any damage or if someone else uses an action to shake it out of its stupor."
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "conditionInflict": [
+      "charmed",
+      "incapacitated"
+    ],
+    "areaTags": [
+      "C"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Save",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectHP0003"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Hypnotized",
+        "foundryId": "LLCSEffectHP0003",
+        "statuses": [
+          "charmed",
+          "incapacitated"
+        ],
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "OVERRIDE",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": "@item.level - 2"
+    },
+    "foundryImg": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+    "html": "You create a twisting pattern of colors that weaves through the air inside a 30-foot cube within range. This psychedelic pattern appears for a moment and vanishes. Each creature in the area who sees the pattern must make a Wisdom saving throw. On a failed save, the creature becomes {@condition charmed|PHB} for the duration. While charmed by this spell, the creature is {@condition incapacitated|PHB} and has a speed of 0.\nAn affected creature can repeat this saving throw at the end of each of its turns, ending the effect on a success. The spell also ends for an affected creature if it takes any damage or if someone else uses an action to shake it out of its stupor."
+  },
+  "zh": {
+    "name": "催眠图纹（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 252
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Bard",
+          "name": "吟游诗人",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "s": true,
+      "m": "一根发光的香"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你在射程内一个 30 尺立方区域内，编织出扭曲的色彩图案在空气中穿行。这一迷幻图案出现片刻后即消失。区域中看到此图案的每个生物都必须进行一次感知豁免检定。豁免失败的生物将在法术持续时间内陷入{@condition 魅惑}。被此法术魅惑时，该生物处于{@condition 失能}状态，且速度为 0。",
+      "受影响的生物可以在其每回合结束时重复此豁免检定，成功则终止其身上的效应。如果受影响的生物受到任何伤害，或者有其他人使用一个动作将其从恍惚中摇醒，法术也会对该生物结束。"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "conditionInflict": [
+      "charmed",
+      "incapacitated"
+    ],
+    "areaTags": [
+      "C"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Save",
+        "name": "豁免",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectHP0003"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Hypnotized",
+        "name": "被催眠",
+        "foundryId": "LLCSEffectHP0003",
+        "statuses": [
+          "charmed",
+          "incapacitated"
+        ],
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "OVERRIDE",
+            "value": 0
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": "@item.level - 2"
+    },
+    "foundryImg": "icons/magic/control/hypnosis-mesmerism-swirl.webp",
+    "ENG_name": "Hypnotic Pattern (Alternate)",
+    "html": "你在射程内一个 30 尺立方区域内，编织出扭曲的色彩图案在空气中穿行。这一迷幻图案出现片刻后即消失。区域中看到此图案的每个生物都必须进行一次感知豁免检定。豁免失败的生物将在法术持续时间内陷入{@condition 魅惑|PHB}。被此法术魅惑时，该生物处于{@condition 失能|PHB}状态，且速度为 0。\n受影响的生物可以在其每回合结束时重复此豁免检定，成功则终止其身上的效应。如果受影响的生物受到任何伤害，或者有其他人使用一个动作将其从恍惚中摇醒，法术也会对该生物结束。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "charmed",
+    "incapacitated"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

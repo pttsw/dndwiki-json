@@ -1,0 +1,181 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Inferno|llbarb",
+  "id": "Path of the Inferno|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Inferno"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Inferno",
+    "shortName": "Inferno",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Inferno",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Across the lower planes, the eternal conflict between law and chaos rages. Devils against Demons, vying for control of the hells. Sometimes this conflict spills over into material plane and the corrupting influence of the Abyss infects the souls of mortals. Cultists and worshipers of Archdemons that seek out affliction with this power walk the Path of the Inferno."
+        ]
+      },
+      {
+        "name": "Abyssal Hide",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "The corruption of the Abyss overtakes you when you Rage, causing your physical features to become demonic in nature. While {@classFeature Rage|Barbarian||1||Raging}, you gain the following additional benefits:",
+          {
+            "type": "list",
+            "items": [
+              "You can take the {@action Dash|PHB} action as a bonus action, so long as you use this movement to move toward a hostile creature.",
+              "When you make a {@classFeature Reckless Attack|Barbarian||2}, you gain temporary hit points equal to your Constitution modifier."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation": {
+            "cost": null,
+            "type": "special",
+            "condition": "As a bonus action, or when you make a Reckless Attack"
+          },
+          "damage.parts": [
+            [
+              "@abilities.con.mod",
+              "temphp"
+            ]
+          ]
+        },
+        "foundryImg": "icons/commodities/leather/scales-brown.webp"
+      },
+      {
+        "name": "Hellish Presence",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "languageProficiencies": [
+          {
+            "abyssal": true
+          }
+        ],
+        "skillProficiencies": [
+          {
+            "intimidation": true
+          }
+        ],
+        "entries": [
+          "The chaotic power of the Abyss empowers your force of personality. You gain proficiency in {@skill Intimidation|PHB}, and when you make a Strength ({@skill Intimidation|PHB}) or Charisma ({@skill Intimidation|PHB}) check you can treat a {@dice d20} roll of 7 or lower as an 8.",
+          "In addition, you learn to speak {@language Abyssal|PHB}, the blasphemous language of Demons and the Abyss."
+        ],
+        "foundryImg": "icons/creatures/unholy/demons-horned-glowing-pink.webp"
+      },
+      {
+        "name": "Unbridled Fury",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "The chaos of the Abyss infects your Rage. When a creature you can see hits you with a melee attack while you are {@classFeature Rage|Barbarian||1||Raging}, you can use your reaction to make one melee attack against that creature. You can make this attack as a {@classFeature Reckless Attack|Barbarian||2}."
+        ],
+        "foundryImg": "icons/magic/unholy/silhouette-evil-horned-giant.webp"
+      },
+      {
+        "name": "Corrupt Resilience",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "resist": [
+          "fire",
+          "poison"
+        ],
+        "header": 2,
+        "entries": [
+          "The power of the Abyss increases your resilience. You gain resistance to fire and poison damage.",
+          "Moreover, when you are forced to make a saving throw to resist being {@condition charmed|PHB} or {@condition frightened|PHB}, you gain a bonus to your roll equal to your Constitution modifier (minimum of +1)."
+        ],
+        "foundrySystem": {
+          "formula": "max(1, @abilities.con.mod)"
+        },
+        "foundryImg": "icons/magic/unholy/projectile-fireball-green.webp"
+      },
+      {
+        "name": "Chaos Overwhelming",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You can draw out the full power of the Abyssal influence that fuels you. When you {@classFeature Rage|Barbarian||1}, you gain one of the abilities below for the duration of that Rage. As a bonus action while Raging, you can expend a use of Rage to switch to another feature:",
+          {
+            "type": "entries",
+            "name": "Accursed Limbs",
+            "entries": [
+              "Your limbs grow unnaturally muscular and lengthen. Your walking speed increases by 10 feet, and the range of your melee attacks and reach increase by 5 feet."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Defiled Hide",
+            "entries": [
+              "Your skin becomes blighted and covered in hair, boils, or oily scales. You are immune to bludgeoning, piercing, and slashing damage from nonmagical weapons. Attacks from {@quickref Silvered Weapons|PHB|1|0|silvered weapons} ignore this immunity."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Vile Flight",
+            "entries": [
+              "You sprout leathery demonic wings from your back which burst through any clothing you are wearing. You gain a flying speed equal to your walking speed."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/unholy/hand-claw-glow-orange.webp"
+      }
+    ],
+    "foundryImg": "icons/creatures/unholy/demon-horned-winged-laughing.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

@@ -1,0 +1,1556 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Double Down|FftForbiddenTome",
+  "id": "Double Down|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Double Down"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Double Down",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "conditionInflict": [
+      "prone"
+    ],
+    "entries": [
+      "{@i One strike is never enough.}",
+      "{@i Power favors those who dare to risk everything.}",
+      "{@i The next blow could be your greatest triumph—or your last mistake.}",
+      "You unleash unstable magical force against one creature you can see within range. The target must make a Dexterity saving throw, taking {@damage 7d8} Force damage on a failed save or half as much on a successful one.",
+      "If the target fails its initial saving throw, you can immediately increase the spell's power with {@b Boost 1}, without using another Action. The target makes another Dexterity saving throw.",
+      "{@b Failed Save.} The target takes the Boost's additional Force damage. You can then activate the next Boost or stop.",
+      "{@b Successful Save.} The target takes no damage from that Boost. Instead, you take Force damage equal to half the damage rolled for that Boost, and the spell immediately ends.",
+      "You can activate up to three consecutive Boosts, provided the target fails each preceding saving throw. You can stop after any successful Boost without suffering a penalty.",
+      {
+        "type": "table",
+        "caption": "Boost Damage",
+        "colLabels": [
+          "Boost",
+          "Additional Force Damage"
+        ],
+        "colStyles": [
+          "col-6 text-center",
+          "col-6 text-center"
+        ],
+        "rows": [
+          [
+            "Boost 1",
+            "{@damage 8d8}"
+          ],
+          [
+            "Boost 2",
+            "{@damage 12d8}"
+          ],
+          [
+            "Boost 3",
+            "{@damage 16d8}"
+          ]
+        ]
+      },
+      "If the target fails all three Boost saving throws, it also falls {@condition Prone|XPHB} and its Speed becomes 0 until the end of its next turn.",
+      "{@b Separate Damage.} The initial damage and each successful Boost are separate instances of damage. Roll and apply each one individually, resolving its effects before proceeding to the next Boost. Damage Resistance, Concentration saving throws, and other effects triggered by taking damage are resolved separately for each instance."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, the damage increases as shown below.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Initial Damage",
+              "Boost 1",
+              "Boost 2",
+              "Boost 3"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "4th",
+                "7d8",
+                "8d8",
+                "12d8",
+                "16d8"
+              ],
+              [
+                "5th",
+                "8d8",
+                "9d8",
+                "14d8",
+                "18d8"
+              ],
+              [
+                "6th",
+                "9d8",
+                "10d8",
+                "16d8",
+                "20d8"
+              ],
+              [
+                "7th",
+                "10d8",
+                "12d8",
+                "18d8",
+                "24d8"
+              ],
+              [
+                "8th",
+                "12d8",
+                "14d8",
+                "22d8",
+                "28d8"
+              ],
+              [
+                "9th",
+                "14d8",
+                "18d8",
+                "26d8",
+                "34d8"
+              ]
+            ]
+          },
+          "Each Boost uses the damage shown for the spell slot level. Its damage is rolled separately and is not combined with previous damage rolls."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "2194746ee13e1d47",
+        "name": "Double Down — Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "As an Action, choose one creature within 120 feet. It makes a Dexterity save, taking 7d8 Force damage on failure or half damage on success. On a successful initial save the spell ends with no Boosts.",
+          "If the initial save fails, you may attempt Boost 1 for the slot level used, then Boost 2 and Boost 3 only if each prior Boost also fails. Each Boost is a new saving throw and a separate damage roll. You can stop after any failed saving throw by the target, avoiding further risk.",
+          "If the target succeeds on a Boost save, it takes NO damage from that Boost. Roll the listed Boost damage and apply half that rolled amount as Force damage to the caster; then the spell ends. No extra slot cost for Boost buttons.",
+          "When the target fails all three Boost saves, use [[/item activity=7c086c44485934a5]]{Boost 3 — Final Effect} to apply Prone and Speed 0 until the end of its next turn."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(7 + min(3,@scaling.increase) + 2 * max(0,@scaling.increase - 3))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose one creature within 120 feet. It makes a Dexterity save, taking 7d8 Force damage on failure or half damage on success. If the initial save fails, you may attempt Boost 1 for the slot level used, then Boost 2 and Boost 3 only if each prior Boost also fails. Each Boost is a new saving throw and a separate damage roll."
+        ]
+      },
+      {
+        "foundryId": "0a1a76a528a809c6",
+        "name": "Double Down — Boost 1 (4th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 8d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 8d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 8d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "3f3ae60191b75032",
+        "name": "Double Down — Boost 2 (4th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 12d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 12d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 12d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "21b4b9697b169fd9",
+        "name": "Double Down — Boost 3 (4th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 16d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 16d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 4th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 16d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "f28b31b44af88186",
+        "name": "Double Down — Boost 1 (5th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 9d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 9d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 9d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "f5295662cdd3f1be",
+        "name": "Double Down — Boost 2 (5th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 14d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 14d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 14d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "20b86d857947364b",
+        "name": "Double Down — Boost 3 (5th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 18d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 5th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "4563bf176c8c2ab6",
+        "name": "Double Down — Boost 1 (6th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 10d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 10d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 10d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "628d3d27b44dd5be",
+        "name": "Double Down — Boost 2 (6th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 16d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 16d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 16d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "7ec8ed7b8e839606",
+        "name": "Double Down — Boost 3 (6th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 20d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 20d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 6th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 20d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "81b60d1cab30e2ff",
+        "name": "Double Down — Boost 1 (7th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 12d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 12d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 12d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "15a072a529a36bcb",
+        "name": "Double Down — Boost 2 (7th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 18d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "d3a645b7f0ddaa20",
+        "name": "Double Down — Boost 3 (7th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 24d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 24d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 7th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 24d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "b6cb4e5010766fb2",
+        "name": "Double Down — Boost 1 (8th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 14d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 14d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 14d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "c5032d66989e817f",
+        "name": "Double Down — Boost 2 (8th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 22d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 22d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 22d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "4ebb6313ad55486e",
+        "name": "Double Down — Boost 3 (8th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 28d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 28d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "28d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 8th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 28d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "94e9214d54fcd1f7",
+        "name": "Double Down — Boost 1 (9th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 18d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 1; it requires no additional Action or spell slot. On a failure, it takes 18d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 2 or stop."
+        ]
+      },
+      {
+        "foundryId": "64b7c7b4fabaea54",
+        "name": "Double Down — Boost 2 (9th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 26d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop.",
+          "On a success, the target takes NO damage from this Boost; roll its 26d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "26d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 2; it requires no additional Action or spell slot. On a failure, it takes 26d8 Force damage as an independent damage instance. If the target fails, you can proceed to Boost 3 or stop."
+        ]
+      },
+      {
+        "foundryId": "eaf3d0284089f191",
+        "name": "Double Down — Boost 3 (9th-Level Slot)",
+        "type": "save",
+        "descriptionEntries": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot.",
+          "The target makes a new Dexterity saving throw. On a failure, it takes 34d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn.",
+          "On a success, the target takes NO damage from this Boost; roll its 34d8 Force damage and apply HALF the same rolled total to the original caster as Force damage, then end the spell. Backlash is applied manually, not automatically to the target. Each Boost can be attempted only once per casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "34d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "none"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Use this activity ONLY during a single casting of Double Down using a 9th-level spell slot, after the initial save and every earlier Boost save have failed. This is Boost 3; it requires no additional Action or spell slot. On a failure, it takes 34d8 Force damage as an independent damage instance. If the target fails, apply Prone and Speed 0 until the end of its next turn."
+        ]
+      },
+      {
+        "foundryId": "7c086c44485934a5",
+        "name": "Double Down — Boost 3 Final Effect",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply only after the original target fails the initial saving throw and all three consecutive Boost saving throws. The target falls {@condition Prone|XPHB}, and its Speed becomes 0 until the end of its next turn. The Prone condition follows its normal rules after that point."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "2a4350f761eef32b"
+          },
+          {
+            "foundryId": "a0970fe6d14f4456"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "The target falls &Reference[condition=prone], and its Speed becomes 0 until the end of its next turn."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "2a4350f761eef32b",
+        "name": "Double Down — Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "Apply when the target fails every saving throw, including all three Boosts. Prone follows the normal rules until the creature stands or the condition otherwise ends."
+        ]
+      },
+      {
+        "foundryId": "a0970fe6d14f4456",
+        "name": "Double Down — Speed 0",
+        "descriptionEntries": [
+          "Apply when the target fails every saving throw, including all three Boosts. Its Speed is 0 until the end of its next turn. The 12-second duration is an approximation; adjust expiration to the target's turn as required."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0"
+          }
+        ],
+        "duration": {
+          "value": 12,
+          "units": "seconds"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You unleash unstable magical force against one creature you can see within range. The target must make a Dexterity saving throw, taking [[/r 7d8]] Force damage on a failed save or half as much on a successful one. If the target fails its initial saving throw, you can immediately increase the spell's power with Boost 1, without using another Action."
+      }
+    },
+    "html": "{@i One strike is never enough.}\n{@i Power favors those who dare to risk everything.}\n{@i The next blow could be your greatest triumph—or your last mistake.}\nYou unleash unstable magical force against one creature you can see within range. The target must make a Dexterity saving throw, taking {@damage 7d8} Force damage on a failed save or half as much on a successful one.\nIf the target fails its initial saving throw, you can immediately increase the spell's power with {@b Boost 1}, without using another Action. The target makes another Dexterity saving throw.\n{@b Failed Save.} The target takes the Boost's additional Force damage. You can then activate the next Boost or stop.\n{@b Successful Save.} The target takes no damage from that Boost. Instead, you take Force damage equal to half the damage rolled for that Boost, and the spell immediately ends.\nYou can activate up to three consecutive Boosts, provided the target fails each preceding saving throw. You can stop after any successful Boost without suffering a penalty.\n<table class=\"wiki-table\"><caption>Boost Damage</caption><tr><th class=\"parser-col-6 text-center\">Boost</th><th class=\"parser-col-6 text-center\">Additional Force Damage</th></tr><tr><td class=\"parser-col-6 text-center\">Boost 1</td><td class=\"parser-col-6 text-center\">{@damage 8d8}</td></tr><tr><td class=\"parser-col-6 text-center\">Boost 2</td><td class=\"parser-col-6 text-center\">{@damage 12d8}</td></tr><tr><td class=\"parser-col-6 text-center\">Boost 3</td><td class=\"parser-col-6 text-center\">{@damage 16d8}</td></tr></table>\nIf the target fails all three Boost saving throws, it also falls {@condition Prone|XPHB} and its Speed becomes 0 until the end of its next turn.\n{@b Separate Damage.} The initial damage and each successful Boost are separate instances of damage. Roll and apply each one individually, resolving its effects before proceeding to the next Boost. Damage Resistance, Concentration saving throws, and other effects triggered by taking damage are resolved separately for each instance."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

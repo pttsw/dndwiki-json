@@ -1,0 +1,333 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Affliction Relay|FftForbiddenTome",
+  "id": "Affliction Relay|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Affliction Relay"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Affliction Relay",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You move an affliction's bond from one creature to another, transferring the original burden rather than imitating it.",
+      {
+        "type": "entries",
+        "name": "Choose an Affliction",
+        "entries": [
+          "Choose one creature you can see within range that is affected by one instance of the Blinded, Charmed, Deafened, Frightened, Grappled, Poisoned, or Restrained condition. Choose one of the following options."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Transfer",
+        "entries": [
+          "A second creature within 30 feet of the first makes a Charisma save. Failure transfers the condition from the first creature to it, retaining source, remaining duration, DC, repeat saves, ending conditions, and other rules. An untransferable physical connection becomes an equivalent spectral restraint or connection."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Take",
+        "entries": [
+          "You can choose yourself as the second creature. If you do, no saving throw is required; the chosen condition ends on the original creature and affects you instead."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sever",
+        "entries": [
+          "Instead of transferring the condition, make an ability check using your spellcasting ability. The DC equals 10 + the level of the spell or magical effect causing the condition. If the effect has no level, the GM assigns it a level from 1 to 9 based on its power. On a success, the chosen condition ends."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Borrowed Origin",
+        "entries": [
+          "A transferred affliction remains the same effect for the purpose of immunity, suppression, removal, and interactions with its original source."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When cast with a 3rd-level slot, you can also relay the Incapacitated condition; with a 4th-level slot, Paralyzed; with a 5th-level slot, Stunned; and with a 6th-level or higher slot, Petrified."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "86ac5ec2a209d7ce",
+        "name": "Affliction Relay",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one creature you can see within range that is affected by one instance of the Blinded, Charmed, Deafened, Frightened, Grappled, Poisoned, or Restrained condition. Choose one of the following options."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Transfer or redirect an eligible condition affecting a creature. Resolve the chosen option and any required Charisma save for the recipient."
+        ]
+      },
+      {
+        "foundryId": "b86ce0fd2ece0ffb",
+        "name": "Take",
+        "type": "utility",
+        "descriptionEntries": [
+          "You can choose yourself as the second creature. If you do, no saving throw is required; the chosen condition ends on the original creature and affects you instead."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "You can choose yourself as the second creature."
+        ]
+      },
+      {
+        "foundryId": "460adc0771b2dbcb",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When cast with a 3rd-level slot, you can also relay the Incapacitated condition; with a 4th-level slot, Paralyzed; with a 5th-level slot, Stunned; and with a 6th-level or higher slot, Petrified."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When cast with a 3rd-level slot, you can also relay the Incapacitated condition; with a 4th-level slot, Paralyzed; with a 5th-level slot, Stunned; and with a 6th-level or higher slot, Petrified."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Transfer or redirect an eligible condition affecting a creature. Resolve the chosen option and any required Charisma save for the recipient."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "9588dc7f73887ecc",
+        "name": "Blinded",
+        "descriptionEntries": [
+          "Transfer only the chosen Blinded condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "blinded"
+        ]
+      },
+      {
+        "foundryId": "19952848623fe7f6",
+        "name": "Charmed",
+        "descriptionEntries": [
+          "Transfer only the chosen Charmed condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "charmed"
+        ]
+      },
+      {
+        "foundryId": "136a25966de97784",
+        "name": "Deafened",
+        "descriptionEntries": [
+          "Transfer only the chosen Deafened condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "deafened"
+        ]
+      },
+      {
+        "foundryId": "adcb874dcfb74b4d",
+        "name": "Frightened",
+        "descriptionEntries": [
+          "Transfer only the chosen Frightened condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "frightened"
+        ]
+      },
+      {
+        "foundryId": "b3bdf1fdc854128a",
+        "name": "Grappled",
+        "descriptionEntries": [
+          "Transfer only the chosen Grappled condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "grappled"
+        ]
+      },
+      {
+        "foundryId": "3bf5cfe783f76972",
+        "name": "Poisoned",
+        "descriptionEntries": [
+          "Transfer only the chosen Poisoned condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "poisoned"
+        ]
+      },
+      {
+        "foundryId": "e0bc32a119738c73",
+        "name": "Restrained",
+        "descriptionEntries": [
+          "Transfer only the chosen Restrained condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "restrained"
+        ]
+      },
+      {
+        "foundryId": "85f68e87160e3b91",
+        "name": "Incapacitated",
+        "descriptionEntries": [
+          "Transfer only the chosen Incapacitated condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "incapacitated"
+        ]
+      },
+      {
+        "foundryId": "f7f8b403aa2c95e0",
+        "name": "Paralyzed",
+        "descriptionEntries": [
+          "Transfer only the chosen Paralyzed condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "paralyzed"
+        ]
+      },
+      {
+        "foundryId": "3856732928f75238",
+        "name": "Stunned",
+        "descriptionEntries": [
+          "Transfer only the chosen Stunned condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "stunned"
+        ]
+      },
+      {
+        "foundryId": "453cf800c9c4631a",
+        "name": "Petrified",
+        "descriptionEntries": [
+          "Transfer only the chosen Petrified condition to the new recipient after a failed Charisma save, or to yourself when you choose Take. Retain its original source, remaining duration, DC, repeat saves, and ending conditions. Incapacitated requires a 3rd-level slot; Paralyzed, 4th; Stunned, 5th; Petrified, 6th or higher. Sever removes an affliction instead."
+        ],
+        "statuses": [
+          "petrified"
+        ]
+      }
+    ],
+    "html": "You move an affliction's bond from one creature to another, transferring the original burden rather than imitating it.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Choose an Affliction</div><div class=\"parser-entries-content\">Choose one creature you can see within range that is affected by one instance of the Blinded, Charmed, Deafened, Frightened, Grappled, Poisoned, or Restrained condition. Choose one of the following options.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Transfer</div><div class=\"parser-entries-content\">A second creature within 30 feet of the first makes a Charisma save. Failure transfers the condition from the first creature to it, retaining source, remaining duration, DC, repeat saves, ending conditions, and other rules. An untransferable physical connection becomes an equivalent spectral restraint or connection.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Take</div><div class=\"parser-entries-content\">You can choose yourself as the second creature. If you do, no saving throw is required; the chosen condition ends on the original creature and affects you instead.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sever</div><div class=\"parser-entries-content\">Instead of transferring the condition, make an ability check using your spellcasting ability. The DC equals 10 + the level of the spell or magical effect causing the condition. If the effect has no level, the GM assigns it a level from 1 to 9 based on its power. On a success, the chosen condition ends.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Borrowed Origin</div><div class=\"parser-entries-content\">A transferred affliction remains the same effect for the purpose of immunity, suppression, removal, and interactions with its original source.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

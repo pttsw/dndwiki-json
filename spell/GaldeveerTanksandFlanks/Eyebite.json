@@ -1,0 +1,256 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Eyebite|GaldeveerTanksandFlanks",
+  "id": "Eyebite|GaldeveerTanksandFlanks",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "N",
+  "displayName": {
+    "zh": "摄心目光",
+    "en": "Eyebite"
+  },
+  "mainSource": {
+    "source": "GaldeveerTanksandFlanks",
+    "page": 270
+  },
+  "allSources": [
+    {
+      "source": "GaldeveerTanksandFlanks",
+      "page": 270
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Eyebite",
+    "source": "GaldeveerTanksandFlanks",
+    "page": 270,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "For the duration, your eyes become an inky void. One creature of your choice within 60 feet of you that you can see must succeed on a Wisdom saving throw or be affected by one of the following effects of your choice for the duration.",
+      "On each of your turns until the spell ends, you can take a {@action Magic|XPHB} action to target another creature but can't target a creature again if it has succeeded on a save against this casting of the spell.",
+      {
+        "type": "entries",
+        "name": "Asleep",
+        "entries": [
+          "The target has the {@condition Unconscious|XPHB} condition. It wakes up if it takes any damage or if another creature takes an action to shake it awake."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Panicked",
+        "entries": [
+          "The target has the Angered condition. On each of its turns, the Angered target must take the {@action Dash|XPHB} action and move away from you by the safest and shortest route available. If the target moves to a space at least 60 feet away from you where it can't see you, this effect ends."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sickened",
+        "entries": [
+          "The target has the {@condition Poisoned|XPHB} condition for one day. Each time it fails the saving throw, increase it by a day."
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "poisoned",
+      "unconscious"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "XPHB"
+          },
+          "subclass": {
+            "name": "Arcana Domain",
+            "shortName": "Arcana",
+            "source": "SCAG"
+          }
+        }
+      ]
+    },
+    "html": "For the duration, your eyes become an inky void. One creature of your choice within 60 feet of you that you can see must succeed on a Wisdom saving throw or be affected by one of the following effects of your choice for the duration.\nOn each of your turns until the spell ends, you can take a {@action Magic|XPHB} action to target another creature but can't target a creature again if it has succeeded on a save against this casting of the spell.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Asleep</div><div class=\"parser-entries-content\">The target has the {@condition Unconscious|XPHB} condition. It wakes up if it takes any damage or if another creature takes an action to shake it awake.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Panicked</div><div class=\"parser-entries-content\">The target has the Angered condition. On each of its turns, the Angered target must take the {@action Dash|XPHB} action and move away from you by the safest and shortest route available. If the target moves to a space at least 60 feet away from you where it can't see you, this effect ends.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sickened</div><div class=\"parser-entries-content\">The target has the {@condition Poisoned|XPHB} condition for one day. Each time it fails the saving throw, increase it by a day.</div></div>"
+  },
+  "zh": {
+    "name": "摄心目光",
+    "source": "GaldeveerTanksandFlanks",
+    "page": 270,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "法术持续时间内，你的眼睛变成漆黑虚空。一名你选择的、距你 60 尺内且你可见的生物必须通过一次感知豁免，否则将承受由你选择的下列效应之一，持续至法术结束。",
+      "在法术终止前你的每个回合内，你都可以使用一个{@action 魔法|XPHB}动作来指定另一个目标。不过你不能指定那些已经通过本次施展的该法术豁免的生物。",
+      {
+        "type": "entries",
+        "name": "沉睡",
+        "ENG_name": "Asleep",
+        "entries": [
+          "目标陷入{@condition 昏迷|XPHB}状态。其在受到任何伤害，或另一个生物使用一个动作摇晃它时，即可再次醒来。"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "惊慌",
+        "ENG_name": "Panicked",
+        "entries": [
+          "目标陷入愤怒状态。在其每个自己的回合内，愤怒的目标必须执行{@action 疾走|XPHB}动作，并以可用的最安全、最短的路线远离你。如果目标移至一处距你至少 60 尺远且看不见你的空间，则此效应终止。"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "患病",
+        "ENG_name": "Sickened",
+        "entries": [
+          "目标陷入{@condition 中毒|XPHB}状态，持续一日。其每次豁免失败，持续时间便延长一日。"
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "poisoned",
+      "unconscious"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "吟游诗人",
+          "ENG_name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "术士",
+          "ENG_name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "魔契师",
+          "ENG_name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "法师",
+          "ENG_name": "Wizard",
+          "source": "XPHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "牧师",
+            "ENG_name": "Cleric",
+            "source": "XPHB"
+          },
+          "subclass": {
+            "name": "奥秘领域",
+            "ENG_name": "Arcana Domain",
+            "shortName": "奥秘",
+            "source": "SCAG"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Eyebite",
+    "html": "法术持续时间内，你的眼睛变成漆黑虚空。一名你选择的、距你 60 尺内且你可见的生物必须通过一次感知豁免，否则将承受由你选择的下列效应之一，持续至法术结束。\n在法术终止前你的每个回合内，你都可以使用一个{@action 魔法|XPHB}动作来指定另一个目标。不过你不能指定那些已经通过本次施展的该法术豁免的生物。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">沉睡</div><div class=\"parser-entries-eng-name\">Asleep</div><div class=\"parser-entries-content\">目标陷入{@condition 昏迷|XPHB}状态。其在受到任何伤害，或另一个生物使用一个动作摇晃它时，即可再次醒来。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">惊慌</div><div class=\"parser-entries-eng-name\">Panicked</div><div class=\"parser-entries-content\">目标陷入愤怒状态。在其每个自己的回合内，愤怒的目标必须执行{@action 疾走|XPHB}动作，并以可用的最安全、最短的路线远离你。如果目标移至一处距你至少 60 尺远且看不见你的空间，则此效应终止。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">患病</div><div class=\"parser-entries-eng-name\">Sickened</div><div class=\"parser-entries-content\">目标陷入{@condition 中毒|XPHB}状态，持续一日。其每次豁免失败，持续时间便延长一日。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "poisoned",
+    "unconscious"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,306 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mirror Wound|FftForbiddenTome",
+  "id": "Mirror Wound|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Mirror Wound"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mirror Wound",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when a creature you can see within 60 feet takes damage"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You catch a wound as it forms and divide its burden between bodies.",
+      {
+        "type": "entries",
+        "name": "Mirror the Damage",
+        "entries": [
+          "Choose the creature that took the triggering damage and one other creature you can see within range."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Share",
+        "entries": [
+          "If both creatures are willing, divide the triggering damage between them in any proportion. The total amount and the original damage types remain unchanged."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Take",
+        "entries": [
+          "If you are the second creature, you can take any amount of the triggering damage without making a saving throw, reducing the original creature's damage by the same amount."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Reflect",
+        "entries": [
+          "If the second creature is unwilling, it must make a Constitution saving throw. On a failed save, you can transfer up to half the triggering damage, rounded up, from the original creature to the second creature. On a successful save, no damage is transferred."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Separate Defenses",
+        "entries": [
+          "Resistance, Immunity, and Vulnerability apply separately to each creature when that creature takes its portion of the damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "No Recursion",
+        "entries": [
+          "Damage created or transferred by Mirror Wound can't trigger another casting of Mirror Wound."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell with a slot of level 3 or higher, the maximum amount you can transfer using Reflect increases by 10 damage for each slot level above 2 and can exceed half the triggering damage. When cast with a 5th-level or higher slot, you can divide transferred damage among up to two secondary creatures. Each unwilling secondary creature makes its own Constitution saving throw."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "e4e35c9a86206482",
+        "name": "Mirror Wound",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose the creature that took the triggering damage and one other creature you can see within range."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose the creature that took the triggering damage and one other creature you can see within range."
+        ]
+      },
+      {
+        "foundryId": "92331ee3fe8ecc05",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Mirror Wound — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Take",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If you are the second creature, you can take any amount of the triggering damage without making a saving throw, reducing the original creature's damage by the same amount."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Separate Defenses",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Resistance, Immunity, and Vulnerability apply separately to each creature when that creature takes its portion of the damage."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Mirror Wound. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "51a3c196edc67e31",
+        "name": "Reflect",
+        "type": "save",
+        "descriptionEntries": [
+          "If the second creature is unwilling, it must make a Constitution saving throw. On a failed save, you can transfer up to half the triggering damage, rounded up, from the original creature to the second creature. On a successful save, no damage is transferred."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "If the second creature is unwilling, it must make a Constitution saving throw. On a failed save, you can transfer up to half the triggering damage, rounded up, from the original creature to the second creature."
+        ]
+      },
+      {
+        "foundryId": "976d870aa4fbb4c8",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When you cast this spell with a slot of level 3 or higher, the maximum amount you can transfer using Reflect increases by 10 damage for each slot level above 2 and can exceed half the triggering damage. When cast with a 5th-level or higher slot, you can divide transferred damage among up to two secondary creatures. Each unwilling secondary creature makes its own Constitution saving throw."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast this spell with a slot of level 3 or higher, the maximum amount you can transfer using Reflect increases by 10 damage for each slot level above 2 and can exceed half the triggering damage. When cast with a 5th-level or higher slot, you can divide transferred damage among up to two secondary creatures."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose the creature that took the triggering damage and one other creature you can see within range. If you are the second creature, you can take any amount of the triggering damage without making a saving throw, reducing the original creature's damage by the same amount. If the second creature is unwilling, it must make a Constitution saving throw. Resistance, Immunity, and Vulnerability apply separately to each creature when that creature takes its portion of the damage."
+      }
+    },
+    "html": "You catch a wound as it forms and divide its burden between bodies.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Mirror the Damage</div><div class=\"parser-entries-content\">Choose the creature that took the triggering damage and one other creature you can see within range.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Share</div><div class=\"parser-entries-content\">If both creatures are willing, divide the triggering damage between them in any proportion. The total amount and the original damage types remain unchanged.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Take</div><div class=\"parser-entries-content\">If you are the second creature, you can take any amount of the triggering damage without making a saving throw, reducing the original creature's damage by the same amount.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reflect</div><div class=\"parser-entries-content\">If the second creature is unwilling, it must make a Constitution saving throw. On a failed save, you can transfer up to half the triggering damage, rounded up, from the original creature to the second creature. On a successful save, no damage is transferred.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Separate Defenses</div><div class=\"parser-entries-content\">Resistance, Immunity, and Vulnerability apply separately to each creature when that creature takes its portion of the damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">No Recursion</div><div class=\"parser-entries-content\">Damage created or transferred by Mirror Wound can't trigger another casting of Mirror Wound.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

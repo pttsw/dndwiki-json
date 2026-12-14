@@ -1,0 +1,215 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Inferno|WoBrCa",
+  "id": "Path of the Inferno|WoBrCa",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Inferno"
+  },
+  "mainSource": {
+    "source": "WoBrCa",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "WoBrCa",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Inferno",
+    "shortName": "Inferno",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Inferno",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 3,
+        "entries": [
+          "Born from within the chambers of a volcano, barbarians who follow the Path of the Inferno have learned to harbour the unpredictable and forceful nature of the flame. These warriors transform their bodies into a raging and unstoppable inferno, leaving naught but destruction in their wake.",
+          "Barbarians who follow this path are often warriors who prefer to start the fight and let the fight be emotion driven. Once they have set a course, only the strongest foes can stop them."
+        ],
+        "foundryImg": "icons/magic/fire/elemental-fire-humanoid.webp"
+      },
+      {
+        "name": "Firesoul",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 3,
+        "entries": [
+          "Starting when you choose this path at 3rd level, your skin becomes hot to the touch. You gain resistance to fire damage and don't suffer consequences from extreme heat.",
+          "In addition to that, while you are {@classFeature Rage|Barbarian|XPHB|1|XPHB|raging}, anyone who hits you with a melee attack and is within 5ft of you, takes fire damage equal to your Barbarian level."
+        ],
+        "foundrySystem": {
+          "damage": {
+            "parts": [
+              [
+                "@classes.barbarian.levels",
+                "fire"
+              ]
+            ]
+          },
+          "activation": {
+            "type": "special"
+          },
+          "actionType": "other"
+        },
+        "foundryImg": "icons/magic/fire/beam-jet-stream-embers.webp"
+      },
+      {
+        "name": "Flamelash",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 3,
+        "entries": [
+          "Also at 3rd level, you can unleash the hottest flames with your attacks. The first target you hit while using a {@classFeature Reckless Attack|Barbarian|XPHB|2|XPHB}, while your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active, takes extra fire damage. To determine the extra damage, roll a number of d6s, equal to your {@classFeature Rage|Barbarian|XPHB|1|XPHB} damage bonus, and add them together."
+        ],
+        "foundrySystem": {
+          "damage": {
+            "parts": [
+              [
+                "(@scale.barbarian.rage-damage)d6",
+                "fire"
+              ]
+            ]
+          },
+          "activation": {
+            "type": "special"
+          },
+          "actionType": "other"
+        },
+        "foundryImg": "icons/magic/fire/beam-strike-whip-red.webp"
+      },
+      {
+        "name": "Unstoppable Flame",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 6,
+        "entries": [
+          "At 6th level, the first time you are reduced to 0 {@variantrule Hit Points|XPHB}, for each active {@classFeature Rage|Barbarian|XPHB|1|XPHB}, you can use your {@variantrule Reaction|XPHB} to make one final {@action Attack|XPHB|Attack Action} before falling unconscious. This action  can be used to make at most 2 attacks. (If you have {@classFeature Relentless Rage|Barbarian|XPHB|11|XPHB}, you can only use this {@variantrule Reaction|XPHB} after failing the {@classFeature Relentless Rage|Barbarian|XPHB|11|XPHB} saving Throw.)",
+          "In addition to that, you are immune to the {@condition Charmed|XPHB} and {@condition Frightened|XPHB} conditions while {@classFeature Rage|Barbarian|XPHB|1|XPHB|raging}."
+        ],
+        "foundryImg": "icons/magic/fire/blast-jet-stream-splash.webp"
+      },
+      {
+        "name": "Fire Presence",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 10,
+        "entries": [
+          "At 10th level, you always radiate a fiery presence while {@classFeature Rage|Barbarian|XPHB|1|XPHB|raging}. While your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active you can use replace your {@subclassFeature Flamelash|Barbarian||Inferno|WoBrCa|3} effect to instead burn all creatures within 10ft of you. Each creature of your choice within range must succeed a Dexterity saving throw (DC 8 + Constitution modifier + {@variantrule Proficiency|XPHB|Proficiency Bonus}) or take fire. To determine the fire damage, roll a number of d6s equal to your {@classFeature Rage|Barbarian|XPHB|1|XPHB} damage bonus, and add them together. A creature takes half damage on a successful save."
+        ],
+        "foundrySystem": {
+          "damage": {
+            "parts": [
+              [
+                "(@scale.barbarian.rage-damage)d6",
+                "fire"
+              ]
+            ]
+          },
+          "range": {
+            "value": 10,
+            "long": null,
+            "units": "ft"
+          },
+          "target": {
+            "value": "",
+            "units": "",
+            "type": "self",
+            "prompt": true,
+            "width": null
+          },
+          "save": {
+            "ability": "dex",
+            "dc": null,
+            "scaling": "con"
+          },
+          "activation": {
+            "type": "special"
+          },
+          "actionType": "save"
+        },
+        "foundryImg": "icons/magic/fire/barrier-wall-flame-ring-yellow.webp"
+      },
+      {
+        "name": "Inferno",
+        "source": "WoBrCa",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Inferno",
+        "subclassSource": "WoBrCa",
+        "level": 14,
+        "entries": [
+          "At 14th level, you can release all that built up heat within yourself. As an {@variantrule Action|XPHB}, while {@classFeature Rage|Barbarian|XPHB|1|XPHB|raging}, you release a blazing inferno. All creatures within 20ft of you must succeed a Dexterity saving throw (DC 8 + Constitution modifier + {@variantrule Proficiency|XPHB|Proficiency Bonus}), or take {@damage 12d6} fire damage, half as much damage on a successful one. And anything that is flammable and not worn or held, is ignited.",
+          "Once you use it you can't again, until you finish a {@variantrule Long Rest|XPHB}, unless you expend a use of your {@classFeature Rage|Barbarian|XPHB|1|XPHB} (no action required) to restore your use of it."
+        ],
+        "foundrySystem": {
+          "damage": {
+            "parts": [
+              [
+                "12d6",
+                "fire"
+              ]
+            ]
+          },
+          "range": {
+            "value": 20,
+            "long": null,
+            "units": "ft"
+          },
+          "target": {
+            "value": "",
+            "units": "",
+            "type": "self",
+            "prompt": true,
+            "width": null
+          },
+          "save": {
+            "ability": "dex",
+            "dc": null,
+            "scaling": "con"
+          },
+          "activation": {
+            "type": "action",
+            "cost": 1,
+            "condition": ""
+          },
+          "actionType": "save"
+        },
+        "foundryImg": "icons/magic/fire/flame-burning-fist-strike.webp"
+      }
+    ],
+    "foundryImg": "icons/magic/fire/elemental-fire-humanoid.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

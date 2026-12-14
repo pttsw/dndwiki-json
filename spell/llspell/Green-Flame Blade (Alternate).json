@@ -1,0 +1,486 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Green-Flame Blade (Alternate)|llspell",
+  "id": "Green-Flame Blade (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "V",
+  "level": 0,
+  "displayName": {
+    "zh": "翠炎剑（变体）",
+    "en": "Green-Flame Blade (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "TCE",
+      "page": 107
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Green-Flame Blade (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "TCE",
+        "page": 107
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "m": "a simple or martial melee weapon"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "As a bonus action, you wreathe the melee weapon used in the casting of this spell with emerald flames. Until the start of your next turn, your attacks with that weapon deal fire damage in place of the weapon's normal damage type.",
+      "Once per casting when you deal fire damage with this spell, you can cause the flames to leap to another creature you can see within 5 feet of your target, dealing {@damage 1d6} fire damage to it."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The fire damage dealt to the second creature by this spell increases at 5th level ({@damage 1d8}), 11th level ({@damage 1d10}), and 17th level ({@damage 1d12})."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL",
+      "SGT"
+    ],
+    "scalingLevelDice": {
+      "label": "fire damage",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantGFB00"
+          }
+        ],
+        "duration": {
+          "override": true,
+          "value": 1,
+          "units": "round"
+        },
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "name": "Damage (1d6)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal fire damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "name": "Damage (1d8)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal fire damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "name": "Damage (1d10)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal fire damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "name": "Damage (1d12)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal fire damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Green-Flame Blade (Alternate)",
+        "foundryId": "LLCSEnchantGFB00",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Green-Flame {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "fire"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/greatsword-evil-green.webp",
+    "html": "As a bonus action, you wreathe the melee weapon used in the casting of this spell with emerald flames. Until the start of your next turn, your attacks with that weapon deal fire damage in place of the weapon's normal damage type.\nOnce per casting when you deal fire damage with this spell, you can cause the flames to leap to another creature you can see within 5 feet of your target, dealing {@damage 1d6} fire damage to it."
+  },
+  "zh": {
+    "name": "翠炎剑（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "TCE",
+        "page": 107
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "m": "一把简易或军用近战武器"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "作为附赠动作，你将施法时使用的近战武器裹上翡翠火焰。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成火焰伤害。",
+      "每次施放此法术时，当你以此法术造成火焰伤害时，你可以让火焰跳跃到你目标周围 5 尺内你能看到的另一个生物身上，对其造成{@damage 1d6} 点火焰伤害。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "该法术对第二个生物造成的火焰伤害在 5 级（{@damage 1d8}）、11 级（{@damage 1d10}）和 17 级（{@damage 1d12}）时提升。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL",
+      "SGT"
+    ],
+    "scalingLevelDice": {
+      "label": "火焰伤害",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantGFB00"
+          }
+        ],
+        "duration": {
+          "override": true,
+          "value": 1,
+          "units": "round"
+        },
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "ENG_name": "Damage (1d6)",
+        "name": "伤害（1d6）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成火焰伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "ENG_name": "Damage (1d8)",
+        "name": "伤害（1d8）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成火焰伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "ENG_name": "Damage (1d10)",
+        "name": "伤害（1d10）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成火焰伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "ENG_name": "Damage (1d12)",
+        "name": "伤害（1d12）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成火焰伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "fire"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Green-Flame Blade (Alternate)",
+        "name": "翠炎剑（变体）",
+        "foundryId": "LLCSEnchantGFB00",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Green-Flame {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "fire"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/weapons/swords/greatsword-evil-green.webp",
+    "ENG_name": "Green-Flame Blade (Alternate)",
+    "html": "作为附赠动作，你将施法时使用的近战武器裹上翡翠火焰。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成火焰伤害。\n每次施放此法术时，当你以此法术造成火焰伤害时，你可以让火焰跳跃到你目标周围 5 尺内你能看到的另一个生物身上，对其造成{@damage 1d6} 点火焰伤害。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "fire"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

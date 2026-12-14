@@ -1,0 +1,472 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Create Construct|llspell",
+  "id": "Create Construct|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "T",
+  "displayName": {
+    "zh": "制造构装体",
+    "en": "Create Construct"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Create Construct",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "hour"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "touch"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "high quality materials worth at least 200 gold per level of the spell, all of which are consumed",
+        "cost": 20000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "Using a set of {@item artisan's tools|PHB} with which you are proficient, you set to work creating a creation of arcane power. Once the spell is complete, the material components are transformed into a Golem Servant, which uses the rules below:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The {@creature Golem Servant|llspell} uses the stat block below. It uses your Spellcasting Ability, the Spell Slot spent to cast this spell, your Spell Attack Modifier, and Proficiency Bonus (PB) in several places throughout the stat block. You choose if your Golem is Medium or Large sized, and its appearance reflects the materials you used in its creation."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "Your Golem has no mind of its own and obeys you absolutely. In combat, it shares your initiative and acts during your turn. However, unless you give it a command, the Golem Servant remains in its space and will only act in self defense. If you are within 500 feet of your Golem, you can use a bonus action to Telepathically issue it a command, determining how it will act on its turn or to set a general course of action for it (ie: \"defend this creature\") until you give it another command."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Magical Nature",
+        "entries": [
+          "The Golem cannot benefit from healing spells, nor short or long rests. The only way for it to regain hit points is for a creature to touch it and spend one spell slot. It then regains hit points equal to 10 times the slot's level."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Creator's Bond",
+        "entries": [
+          "While the Golem lives, you cannot regain the spell slot you expended to create it, and casting this spell again instantly destroys any previous Golem Servants."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[Golem Servant|llspell]"
+          }
+        ],
+        "bonuses": {
+          "ac": "@abilities.int.value",
+          "hp": "10 * @item.level"
+        },
+        "match": {
+          "attacks": true,
+          "disposition": true,
+          "proficiency": true
+        }
+      },
+      {
+        "name": "Heal (1st Level)",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell1.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 10,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "name": "Heal (2nd Level)",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell2.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 20,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "name": "Heal (3rd Level)",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell3.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 30,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "name": "Heal (4th Level)",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell4.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 40,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "name": "Heal (5th Level +)",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "healing": {
+          "bonus": "10 * @item.level",
+          "types": [
+            "healing"
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.type": ""
+    },
+    "foundryImg": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+    "html": "Using a set of {@item artisan's tools|PHB} with which you are proficient, you set to work creating a creation of arcane power. Once the spell is complete, the material components are transformed into a Golem Servant, which uses the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The {@creature Golem Servant|llspell} uses the stat block below. It uses your Spellcasting Ability, the Spell Slot spent to cast this spell, your Spell Attack Modifier, and Proficiency Bonus (PB) in several places throughout the stat block. You choose if your Golem is Medium or Large sized, and its appearance reflects the materials you used in its creation.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">Your Golem has no mind of its own and obeys you absolutely. In combat, it shares your initiative and acts during your turn. However, unless you give it a command, the Golem Servant remains in its space and will only act in self defense. If you are within 500 feet of your Golem, you can use a bonus action to Telepathically issue it a command, determining how it will act on its turn or to set a general course of action for it (ie: \"defend this creature\") until you give it another command.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Magical Nature</div><div class=\"parser-entries-content\">The Golem cannot benefit from healing spells, nor short or long rests. The only way for it to regain hit points is for a creature to touch it and spend one spell slot. It then regains hit points equal to 10 times the slot's level.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Creator's Bond</div><div class=\"parser-entries-content\">While the Golem lives, you cannot regain the spell slot you expended to create it, and casting this spell again instantly destroys any previous Golem Servants.</div></div>"
+  },
+  "zh": {
+    "name": "制造构装体",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "hour"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "touch"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "价值至少每法术环阶 200 金币的高品质材料，全部消耗",
+        "cost": 20000,
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "使用一套你熟练的{@item 工匠工具|PHB}，你着手创造一件奥术造物。法术完成时，材料成分转化成一名魔像仆役，它遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "{@creature 魔像仆役|llspell}使用下方的数据卡。数据卡中的多处使用了你的施法属性、施放此法术所消耗的法术位环阶、你的法术攻击调整值，以及熟练加值（PB）。你可以选择魔像为中型或大型体型，其外观会反映出你创造它所用的材料。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "你的魔像没有自己的心智，绝对服从于你。在战斗中，它与你共享先攻，并在你的回合行动。不过，除非你下达命令，否则魔像仆役会留在原地，仅在自卫时才行动。如果你与魔像相距 500 尺以内，你可以用一个附赠动作以心灵感应向它下达命令，决定它在其回合的行动，或为其设定一个总体行动方针（例如\"守住这个生物\"），直至你下达新命令。"
+        ]
+      },
+      {
+        "ENG_name": "Magical Nature",
+        "type": "entries",
+        "name": "魔法本质",
+        "entries": [
+          "魔像无法从治疗法术或短休、长休中获益。它恢复生命值的唯一方式，是由一个生物触碰它并消耗一个法术位。随后，它恢复的生命值等于该法术位环阶的 10 倍。"
+        ]
+      },
+      {
+        "ENG_name": "Creator's Bond",
+        "type": "entries",
+        "name": "创造者联结",
+        "entries": [
+          "只要魔像存活，你就无法恢复为创造它而消耗的法术位，且再次施放此法术会立即摧毁先前创造的所有魔像仆役。"
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[Golem Servant|llspell]"
+          }
+        ],
+        "bonuses": {
+          "ac": "@abilities.int.value",
+          "hp": "10 * @item.level"
+        },
+        "match": {
+          "attacks": true,
+          "disposition": true,
+          "proficiency": true
+        }
+      },
+      {
+        "ENG_name": "Heal (1st Level)",
+        "name": "治疗（1 环）",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell1.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 10,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "ENG_name": "Heal (2nd Level)",
+        "name": "治疗（2 环）",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell2.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 20,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "ENG_name": "Heal (3rd Level)",
+        "name": "治疗（3 环）",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell3.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 30,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "ENG_name": "Heal (4th Level)",
+        "name": "治疗（4 环）",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [
+            {
+              "type": "attribute",
+              "target": "spells.spell4.value",
+              "value": 1
+            }
+          ]
+        },
+        "healing": {
+          "bonus": 40,
+          "types": [
+            "healing"
+          ]
+        }
+      },
+      {
+        "ENG_name": "Heal (5th Level +)",
+        "name": "治疗（5 环及以上）",
+        "type": "heal",
+        "activation": {
+          "override": true,
+          "activation": ""
+        },
+        "healing": {
+          "bonus": "10 * @item.level",
+          "types": [
+            "healing"
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.type": ""
+    },
+    "foundryImg": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+    "ENG_name": "Create Construct",
+    "html": "使用一套你熟练的{@item 工匠工具|PHB}，你着手创造一件奥术造物。法术完成时，材料成分转化成一名魔像仆役，它遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">{@creature 魔像仆役|llspell}使用下方的数据卡。数据卡中的多处使用了你的施法属性、施放此法术所消耗的法术位环阶、你的法术攻击调整值，以及熟练加值（PB）。你可以选择魔像为中型或大型体型，其外观会反映出你创造它所用的材料。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">你的魔像没有自己的心智，绝对服从于你。在战斗中，它与你共享先攻，并在你的回合行动。不过，除非你下达命令，否则魔像仆役会留在原地，仅在自卫时才行动。如果你与魔像相距 500 尺以内，你可以用一个附赠动作以心灵感应向它下达命令，决定它在其回合的行动，或为其设定一个总体行动方针（例如\"守住这个生物\"），直至你下达新命令。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">魔法本质</div><div class=\"parser-entries-eng-name\">Magical Nature</div><div class=\"parser-entries-content\">魔像无法从治疗法术或短休、长休中获益。它恢复生命值的唯一方式，是由一个生物触碰它并消耗一个法术位。随后，它恢复的生命值等于该法术位环阶的 10 倍。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">创造者联结</div><div class=\"parser-entries-eng-name\">Creator's Bond</div><div class=\"parser-entries-content\">只要魔像存活，你就无法恢复为创造它而消耗的法术位，且再次施放此法术会立即摧毁先前创造的所有魔像仆役。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

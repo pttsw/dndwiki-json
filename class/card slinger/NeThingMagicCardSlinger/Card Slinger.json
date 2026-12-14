@@ -1,0 +1,692 @@
+{
+  "dataType": "class",
+  "uid": "class_Card Slinger|NeThingMagicCardSlinger",
+  "id": "Card Slinger|NeThingMagicCardSlinger",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Card Slinger"
+  },
+  "mainSource": {
+    "source": "NeThingMagicCardSlinger",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NeThingMagicCardSlinger",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Card Slinger",
+    "hd": {
+      "number": 1,
+      "faces": 8
+    },
+    "proficiency": [
+      "dex",
+      "cha"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "deception",
+              "insight",
+              "perception",
+              "stealth",
+              "sleight of hand"
+            ],
+            "count": 3
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "tools": [
+        "Deck of Cards"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item dagger|phb} or (b) a {@filter simple weapon|items|source=phb|category=basic|type=simple weapon} or (c) a {@filter martial weapon|items|source=phb|category=basic|type= martial weapon}",
+        "(a) a {@item Diplomat's Pack|PHB} or (b) a {@item Burglar's Pack|phb}",
+        "(a) {@item leather armor|pbh}, a {@item dagger|phb}, and a deck of playing cards or (b) {@item leather armor|pbh}, a {@item shortsword|phb}, and a deck of playing cards"
+      ],
+      "goldAlternative": "{@dice 4d4×10}",
+      "defaultData": [
+        {
+          "a": [],
+          "b": [],
+          "c": []
+        },
+        {
+          "a": [],
+          "b": []
+        },
+        {
+          "a": [],
+          "b": []
+        }
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Backstab"
+        ],
+        "rows": [
+          [
+            "-"
+          ],
+          [
+            "{@dice 1d6}"
+          ],
+          [
+            "{@dice 1d6}"
+          ],
+          [
+            "{@dice 1d6}"
+          ],
+          [
+            "{@dice 1d6}"
+          ],
+          [
+            "{@dice 1d6}"
+          ],
+          [
+            "{@dice 2d6}"
+          ],
+          [
+            "{@dice 2d6}"
+          ],
+          [
+            "{@dice 2d6}"
+          ],
+          [
+            "{@dice 2d6}"
+          ],
+          [
+            "{@dice 2d6}"
+          ],
+          [
+            "{@dice 3d6}"
+          ],
+          [
+            "{@dice 3d6}"
+          ],
+          [
+            "{@dice 3d6}"
+          ],
+          [
+            "{@dice 3d6}"
+          ],
+          [
+            "{@dice 3d6}"
+          ],
+          [
+            "{@dice 4d6}"
+          ],
+          [
+            "{@dice 4d6}"
+          ],
+          [
+            "{@dice 4d6}"
+          ],
+          [
+            "{@dice 4d6}"
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "The Deck",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 1,
+        "entries": [
+          "A Card Slinger uses a deck containing four suits (Clubs, Diamonds, Hearts, and Spades) of numbered or lettered cards. Each suit has 13 cards that are numbered from two to ten and lettered J, Q, K, A (Jack, Queen, King, Ace) If a card is lost the whole deck must be replaced. The deck must have every suit and number in it or it will not work, so making a deck of 52 ace of spades will not work. In addition, if your deck includes Jokers, you must have them in your deck when you bond with it. After the card is used you can pick up the card and reshuffled the card back into the deck.",
+          {
+            "type": "entries",
+            "name": "Using the deck",
+            "entries": [
+              "As an action, you can make a ranged attack with a drawn card that has a range of 30 ft. A drawn card must be pulled from the top of the deck after the deck has been shuffled. Shuffling and drawing a card is considered part of the action. You can use your choice of your Charisma modifier for these attack rolls instead of your Dexterity modifier.",
+              "Some of your card effects require your target to make a saving throw to resist the effect. The saving throw DC is calculated as follows:",
+              {
+                "type": "abilityDc",
+                "name": "Card Slinger",
+                "attributes": [
+                  "cha"
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Bonding with your Deck",
+            "entries": [
+              "During a long rest, you must spend no less than 30 minutes to take care of your cards. This might be putting new wax on them, separating them, airing them out, and so on. You also must shuffle the cards at least once in order to imbue them with magic. If these things are skipped the cards will lose their magic until you complete this process."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "The Suits",
+            "entries": [
+              "When drawing a card, the Suit determines the damage type of the attack as well as a special effect applied to the creature the card hits. You can choose for the creature to not be affected by this special effect when you make the attack roll.",
+              "The added suit effect does not apply to the cards 2, 5 and 8. (the d6's)",
+              "For the cards 3, 6 and 9, (the d8's) the saving throw in effect is:",
+              "                   equal to 6 + half your Charisma modifier (rounded up).",
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Clubs ♣ ♣️ ♣️  : Lightning Damage",
+                "items": [
+                  "{@b Clubs represents mind, speech and words. These are neutral qualities:}",
+                  {
+                    "type": "list",
+                    "style": "list-no-bullets",
+                    "items": [
+                      "{@i A creature hit by the effect of a} {@u {@b Clubs Card ♣ ♣️ ♣️}} {@i needs to pass a Constitution saving throw or be unable to take reactions and bonus actions until the end of its next turn.}"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Hearts ♥️ ♥️ ♥️ : Cold Damage",
+                "items": [
+                  "{@b Hearts stands for love, emotions, imagination, subconscious and other feminine qualities:}",
+                  {
+                    "type": "list",
+                    "style": "list-no-bullets",
+                    "items": [
+                      "{@i A creature hit by the effect of a} {@u {@b Hearts card ♥️ ♥️ ♥️}} {@i needs to pass a Constitution saving throw or have its movement speed halved until the end of its next turn.}"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Spades ♠️ ♠️ ♠️ : Fire Damage",
+                "items": [
+                  "{@b Spades symbolizes willpower, courage, strength and other masculine qualities:}",
+                  {
+                    "type": "list",
+                    "style": "list-no-bullets",
+                    "items": [
+                      "{@i A creature hit by the effect of a} {@u {@b Spades card ♠️ ♠️ ♠️}} {@i needs to pass a Constitution saving throw or be blinded until the end of its next turn.}"
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Diamonds ♦️ ♦️ ♦️ : Acid Damage",
+                "items": [
+                  "{@b Diamonds signifies wealth and matter:}",
+                  {
+                    "type": "list",
+                    "style": "list-no-bullets",
+                    "items": [
+                      "{@i A creature hit by the effect of a} {@u {@b Diamonds card ♦️ ♦️ ♦️}} {@i needs to pass a Constitution saving throw poisoned until the end of its next turn.}"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "The Numbers",
+            "entries": [
+              "While the suit chooses the element of the blast, the number on the card determines how much damage will be done.",
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Cards 2, 5, and 8:",
+                "items": [
+                  "These cards deals 1d6 + Charisma modifier.",
+                  "5's also get a +1 while 8's get a +2.",
+                  "{@i You gain an additional 1d6 damage die at Card Slinger levels at 4th, 8th, 12th, and 16th.}"
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Cards 3, 6, and 9:",
+                "items": [
+                  "These cards deals 1d8 + Charisma modifier plus suit damage",
+                  "6's also get a +1 while 9's get a +2.",
+                  "{@i You gain an additional 1d8 damage die at Card Slinger levels at 4th, 8th, 12th, and 16th.}"
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Cards 4, 7, and 10:",
+                "items": [
+                  "These cards deals 1d10 + Charisma modifier plus suit damage",
+                  "7's also get a +1 while 10's get a +2.",
+                  "{@i You gain an additional 1d10 damage die at Card Slinger levels at 4th, 8th, 12th, and 16th.}"
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "ACE & FACE CARDS:",
+                "items": [
+                  "{@u ACE & FACE CARDS {@b  {@color DO NOT|e40707}} stack with other Jack, Queen, King or Aces!}",
+                  "There is {@color NO|e40707} added effect for the suit of ACE & FACE CARDS.",
+                  "If more than one Jack, Queen, King or Aces are drawn on the same turn, the last card drawn, is the only card that will be activated.",
+                  {
+                    "type": "list",
+                    "items": [
+                      "The non-activated cards are then added to the discard pile."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Jacks:",
+                "items": [
+                  "The Jack card empowers the next card, granting an additional 1d4 to the attack and damage rolls.",
+                  "{@i The additional damage becomes at the following Card Slinger levels:}",
+                  {
+                    "type": "list",
+                    "items": [
+                      "4th level 1d6,",
+                      "8th level 1d8,",
+                      "12th level 1d10,",
+                      "16th level 1d12."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Queens:",
+                "items": [
+                  "The Queen card grand the following bonuses if the next card is:",
+                  {
+                    "type": "list",
+                    "items": [
+                      "a 2,3 or 4 = You gain advantage on the attack roll of this card,",
+                      "a 5 thru 10 = if the card hits; that creature has a -2 penalty on Constitution save of this cards damage suit",
+                      "at level 13 the penalty increases by 1 to a -3."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Kings:",
+                "items": [
+                  "The King card now adds an AOE to the next card:",
+                  "",
+                  {
+                    "type": "list",
+                    "items": [
+                      "You fling the next card at one creature within range. You make a ranged attack with a drawn card at the target. On a hit, the target takes the number and suit damage of the flung card.",
+                      "On a Hit, the Target must do their Constitution saving throw(s) 1st.",
+                      "On a hit or miss, the suit damage then causes an explosion. The target and each creature within 10 feet of it must succeed on a Dexterity saving throw vs the Card Slingers DC or take 2d6 suit damage. And nothing on a successful save."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Aces:",
+                "items": [
+                  "The Ace cards grants the next card:",
+                  {
+                    "type": "list",
+                    "items": [
+                      "to have advantage on the attack roll,",
+                      "doubles the damage dice for that next card,",
+                      "the ability to ignore resistances and immunities."
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "list",
+                "style": "list-hang",
+                "name": "Jokers:",
+                "items": [
+                  "The Joker heals 1d12 + Charisma modifier for a single target within range.",
+                  {
+                    "type": "list",
+                    "items": [
+                      "The card also ends the paralyzed, stunned, poisoned or blinded conditions",
+                      "The healing increases at the following levels:",
+                      "4th level 2d12,",
+                      "8th level 3d12,",
+                      "12th level 4d12,",
+                      "16th level 5d12,",
+                      "20th level 6d12."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "One With Shadows",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you gain proficiency in the Stealth skill, and if you already have proficiency in it, your proficiency bonus is doubled for any Dexterity (Stealth) check you make."
+        ]
+      },
+      {
+        "name": "Backstab",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 2,
+        "entries": [
+          "Beginning at 2nd level, striking unaware targets has become fortuitous for you. Once per turn, you can deal an extra 1d6 damage to one creature you hit with an attack if you have advantage on the attack roll. The attack must use a one handed weapon or a ranged weapon. Your cards can make use of this extra damage.",
+          "You don't need advantage on the attack roll if another enemy of the target is within 5 feet of it, that enemy isn't incapacitated, and you don't have disadvantage on the attack roll.",
+          "The amount of the extra damage increases as you gain levels in this class, as shown in the Backstab column of the Card Slinger table."
+        ]
+      },
+      {
+        "name": "Action Surge",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 2,
+        "entries": [
+          "Starting at 2nd level, you can push yourself beyond your normal limits for a moment. On Your Turn, you can take one additional action on top of your regular action and a possible Bonus Action.",
+          "Once you use this feature, you must finish a short or Long Rest before you can use it again. Starting at 17th level, you can use it twice before a short or Long rest, but only once on the same turn."
+        ]
+      },
+      {
+        "name": "Card Slinger Hand",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you choose a Hand that you strive to emulate from the list of available Hands. These Hands are detailed below. Your choice grants you features at 3rd level, and again at 6th, 10th, and 15th."
+        ],
+        "classFeature": "Card Slinger Hand|Card Slinger|NeThingMagicCardSlinger|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Card Slinger Hand"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Gambler's Luck",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, your melee attacks when using a one handed weapon critically strike on a natural 19 as well as 20.",
+          "Additionally, when you would roll a 1 on a ranged weapon's attack roll or damage roll you can reroll the die and must use the new roll, even if the new roll is a 1. You can use this feature only once per turn."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can Attack twice, instead of once, whenever you take the Attack action on Your Turn."
+        ]
+      },
+      {
+        "name": "Going the Distance",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 6,
+        "entries": [
+          "Beginning at 6th level, the distance you can throw a card you've drawn increases to 120 ft.",
+          "You may ignore half and three-quarters cover when attacking with your cards",
+          "For the cards 2, 5 and 8, (the d6's) the saving throw in effect is equal to 6 + half your Charisma modifier (rounded up).",
+          "For the cards 3, 6 and 9, (the d8's) the normal suit effects now apply to these cards.",
+          "At 12th level all effects for all numbers are treated normally."
+        ]
+      },
+      {
+        "name": "Hand Feature",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain a feature granted by your Card Slinger Hand."
+        ],
+        "classFeature": "Hand Feature|Card Slinger|NeThingMagicCardSlinger|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hand Feature"
+      },
+      {
+        "name": "Evasion",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 7,
+        "entries": [
+          "Beginning at 7th level, you can nimbly dodge out of the way of certain area Effects, such as a red dragon's fiery breath or an Ice Storm spell. When you are subjected to an Effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Calling Card",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 9,
+        "entries": [
+          "Beginning at 9th level, you can choose when you throw a card to have it return to you after it explodes. Any card you choose to be returned will be back in the deck at the start of your next turn."
+        ]
+      },
+      {
+        "name": "Curving the Card",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 9,
+        "entries": [
+          "Beginning at 9th level, you can curve the cards you throw so they can go around corners. You become so good at it you can make a card curve up to 90 degrees.",
+          "You must be standing within 10 feet of the area you want your card to curve around.",
+          "The distance the card can travel is halved when using this ability."
+        ]
+      },
+      {
+        "name": "Hand Feature",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Card Slinger Hand."
+        ],
+        "classFeature": "Hand Feature|Card Slinger|NeThingMagicCardSlinger|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hand Feature"
+      },
+      {
+        "name": "Mulligan",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 11,
+        "entries": [
+          "Beginning at 11th level, after you draw a card, you may, as a bonus action, place the card back in the deck, re-shuffle, and draw again.",
+          "You can use this feature once, regaining any expended used when you roll initiative, or after you finish a short or long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Card Gambit",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 14,
+        "entries": [
+          "Beginning at 14th level, when an enemy within 30 ft of you misses you or an ally with a melee or ranged attack, you may use your reaction to throw a card at the enemy that missed an attack."
+        ]
+      },
+      {
+        "name": "Hand Feature",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 15,
+        "entries": [
+          "At 14th level, you gain a feature granted by your Card Slinger Hand."
+        ],
+        "classFeature": "Hand Feature|Card Slinger|NeThingMagicCardSlinger|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hand Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Shadow Walk",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 17,
+        "entries": [
+          "Beginning at 17th level, you gain the ability to step from one shadow into another.",
+          "When you are in dim light or darkness, as a bonus action, you can magically teleport up to 120 feet to an unoccupied space you can see that is also in dim light or darkness."
+        ]
+      },
+      {
+        "name": "Action Surge (two uses)",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 17,
+        "entries": [
+          "Starting at 2nd level, you can push yourself beyond your normal limits for a moment. On Your Turn, you can take one additional action on top of your regular action and a possible Bonus Action.",
+          "Once you use this feature, you must finish a short or Long Rest before you can use it again. Starting at 17th level, you can use it twice before a rest, but only once on the same turn."
+        ]
+      },
+      {
+        "name": "Resolute Mind",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain advantage on Wisdom and Intelligence saving throws from magic."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Stacked Deck",
+        "source": "NeThingMagicCardSlinger",
+        "className": "Card Slinger",
+        "classSource": "NeThingMagicCardSlinger",
+        "level": 20,
+        "entries": [
+          "At 20th level, you learn the intricacies of your deck and now you can draw the card you want.",
+          "As a bonus action, you search your deck for the card you want and draw it.",
+          "You are unable to draw another card (as you normally would when making an attack) this turn.",
+          "You may use this feature a number of times equal to your Charisma modifier (minimum 1).",
+          "You regain all uses after a long rest."
+        ]
+      }
+    ],
+    "subclassTitle": "Hand",
+    "hasFluff": true
+  },
+  "classes": [
+    "Hand of the Deckmaster|NeThingMagicCardSlinger",
+    "Hand of the Spellcard|NeThingMagicCardSlinger"
+  ]
+}

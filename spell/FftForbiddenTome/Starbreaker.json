@@ -1,0 +1,455 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Starbreaker|FftForbiddenTome",
+  "id": "Starbreaker|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Starbreaker"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Starbreaker",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage. On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Shattering Impact",
+        "entries": [
+          "A creature that fails the saving throw is pushed 20 feet directly away from the center of the explosion and has the {@condition Prone|XPHB} condition. Objects and structures in the area take maximum Force damage from this spell."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Burning Core",
+        "entries": [
+          "The exact point at the center of the explosion remains violently energized until the start of your next turn. The first creature that enters that space or starts its turn there takes {@damage 4d8} Radiant damage."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "The Radiant damage increases by {@damage 2d8}, the Force damage increases by {@damage 1d6}, and the Burning Core damage increases by {@damage 1d8} for each spell slot level above 4."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "radiant",
+      "force"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "5ab860888dde38d5",
+        "name": "Starbreaker",
+        "type": "utility",
+        "descriptionEntries": [
+          "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=acee8a3569e5f6ab]]{Dexterity Save} · [[/item activity=ee2ba56199d9445d]]{Radiant {@dice 8d8}} · [[/item activity=a91334262d93f072]]{Force {@dice 4d6}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes [[/r 8d8]] Radiant damage plus [[/r 4d6]] Force damage.",
+          "[[/item activity=acee8a3569e5f6ab]]{Dexterity Save} · [[/item activity=ee2ba56199d9445d]]{Radiant {@dice 8d8}} · [[/item activity=a91334262d93f072]]{Force {@dice 4d6}}"
+        ]
+      },
+      {
+        "foundryId": "acee8a3569e5f6ab",
+        "name": "Starbreaker — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "fc4a20e3fef72e31",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes [[/r 8d8]] Radiant damage plus [[/r 4d6]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "ee2ba56199d9445d",
+        "name": "Starbreaker — Radiant 8d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 8d8]] Radiant damage plus [[/r 4d6]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "a91334262d93f072",
+        "name": "Starbreaker — Force 4d6",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d6"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 8d8]] Radiant damage plus [[/r 4d6]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "33721959c93fb9ef",
+        "name": "Burning Core",
+        "type": "utility",
+        "descriptionEntries": [
+          "The exact point at the center of the explosion remains violently energized until the start of your next turn. The first creature that enters that space or starts its turn there takes {@damage 4d8} Radiant damage.",
+          "[[/item activity=101ee96470597819]]{Radiant {@dice 4d8}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The first creature that enters that space or starts its turn there takes [[/r 4d8]] Radiant damage.",
+          "[[/item activity=101ee96470597819]]{Radiant {@dice 4d8}}"
+        ]
+      },
+      {
+        "foundryId": "101ee96470597819",
+        "name": "Burning Core — Radiant 4d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "The first creature that enters that space or starts its turn there takes {@damage 4d8} Radiant damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first creature that enters that space or starts its turn there takes [[/r 4d8]] Radiant damage."
+        ]
+      },
+      {
+        "foundryId": "76e2762cf7d0a40d",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "The Radiant damage increases by {@damage 2d8}, the Force damage increases by {@damage 1d6}, and the Burning Core damage increases by {@damage 1d8} for each spell slot level above 4."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The Radiant damage increases by [[/r 2d8]], the Force damage increases by [[/r 1d6]], and the Burning Core damage increases by [[/r 1d8]] for each spell slot level above 4."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "fc4a20e3fef72e31",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "On a failed saving throw, the target has the prone condition as described by Starbreaker."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes [[/r 8d8]] Radiant damage plus [[/r 4d6]] Force damage."
+      }
+    },
+    "html": "You condense a fragment of violent stellar radiance and hurl it toward a point you can see within range. The fragment detonates in a 20-foot-radius sphere. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d8} Radiant damage plus {@damage 4d6} Force damage. On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shattering Impact</div><div class=\"parser-entries-content\">A creature that fails the saving throw is pushed 20 feet directly away from the center of the explosion and has the {@condition Prone|XPHB} condition. Objects and structures in the area take maximum Force damage from this spell.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Burning Core</div><div class=\"parser-entries-content\">The exact point at the center of the explosion remains violently energized until the start of your next turn. The first creature that enters that space or starts its turn there takes {@damage 4d8} Radiant damage.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant",
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,252 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Reanimation|SpellsThatDontSuck",
+  "id": "Reanimation|SpellsThatDontSuck",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Reanimation"
+  },
+  "mainSource": {
+    "source": "SpellsThatDontSuck",
+    "page": 35
+  },
+  "allSources": [
+    {
+      "source": "SpellsThatDontSuck",
+      "page": 35
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Reanimation",
+    "source": "SpellsThatDontSuck",
+    "page": 35,
+    "time": [
+      {
+        "number": 1,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 10
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 24
+        }
+      }
+    ],
+    "entries": [
+      "{@b Replaces:} {@spell Animate Dead|PHB}",
+      "You channel necromantic energy to raise a corpse as an undead servant. Choose a pile of bones or corpse within range, which belonged in life to a humanoid of challenge rating 2 or lower. The target is raised as a skeleton or zombie, respectively, applying the Skeleton or Zombie template to its former stat block.",
+      "On each of your turns, you can use a bonus action to mentally command any or all minions you have created through this spell within 60 feet. You select an action for each creature and where it will move. If you issue no command, the creature moves to attack any creatures hostile to it or takes the Dodge action if it cannot detect any.",
+      "The creature is under your control for 24 hours, after which it becomes hostile to you and all living things. You can control a number of minions up to your proficiency bonus through this spell, but their combined challenge rating cannot exceed 3, and you must wait 24 hours after creating one before you can create another. If you cast the spell while you have any controlled reanimated servants, you may renew the duration of their control rather than creating a new one.",
+      {
+        "type": "entries",
+        "name": "Skeleton Template",
+        "entries": [
+          "When reanimated as a skeleton, a creature receives the following modifications:",
+          {
+            "type": "list",
+            "items": [
+              "Its type becomes Undead.",
+              "Its Strength becomes 10 if it was lower.",
+              "Its Dexterity becomes 14 if it was lower.",
+              "Its Constitution becomes 15, Its Intelligence becomes 6, its Wisdom becomes 8, and its Charisma becomes 5.",
+              "It gains vulnerability to bludgeoning damage, immunity to poison damage, and immunity to the {@condition exhaustion} and {@condition poisoned} conditions.",
+              "It has 60-foot darkvision.",
+              "Its hit points become 13 if they were lower than 13."
+            ]
+          },
+          "It retains its weapon and armor proficiencies, and any damage resistances or immunities. It loses all languages, but can understand its creator's speech. It retains any natural weapon attacks. Other features are generally lost, but may be retained at your GM's discretion."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Zombie Template",
+        "entries": [
+          "When reanimated as a zombie, a creature receives the following modifications:",
+          {
+            "type": "list",
+            "items": [
+              "Its type becomes Undead.",
+              "Its Strength becomes 13 if it was lower.",
+              "Its Dexterity becomes 6 if it was higher.",
+              "Its Constitution becomes 16, Its Intelligence becomes 3, its Wisdom becomes 6, and its Charisma becomes 5.",
+              "Its speed is reduced by 10 feet.",
+              "It gains immunity to poison damage, and immunity to the {@condition poisoned} condition.",
+              "It has 60-foot darkvision.",
+              "Its hit points become 22 if they were lower than 22.",
+              "It gains the trait: Undead Fortitude. If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+            ]
+          },
+          "It retains its weapon and armor proficiencies, and any damage resistances or immunities. It loses all languages, but can understand its creator's speech. It retains any natural weapon attacks. Other features are generally lost, but may be retained at your GM's discretion."
+        ]
+      },
+      {
+        "type": "inset",
+        "entries": [
+          "Note that if applied to commoners or other minimal-threat humanoids, these will produce ordinary skeletons and zombies."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 4th level or higher, the target's maximum challenge rating and the combined maximum challenge rating of your minions both increase by 1 for each slot level above 3rd. When you cast this spell using a spell slot of a 4th level or higher, you can also reanimate beast corpses. If you use a slot of 5th level or higher, you can reanimate giant or monstrosity corpses."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "PHB"
+        },
+        {
+          "name": "Occultist",
+          "source": "KT:O"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Death Domain",
+            "shortName": "Death",
+            "source": "DMG"
+          }
+        },
+        {
+          "class": {
+            "name": "Druid",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Circle of Spores",
+            "shortName": "Spores",
+            "source": "TCE"
+          }
+        },
+        {
+          "class": {
+            "name": "Fighter",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Eldritch Knight",
+            "shortName": "Eldritch Knight",
+            "source": "PHB"
+          }
+        },
+        {
+          "class": {
+            "name": "Paladin",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Oathbreaker",
+            "shortName": "Oathbreaker",
+            "source": "DMG"
+          }
+        },
+        {
+          "class": {
+            "name": "Rogue",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Arcane Trickster",
+            "shortName": "Arcane Trickster",
+            "source": "PHB"
+          }
+        },
+        {
+          "class": {
+            "name": "Sorcerer",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Divine Soul",
+            "shortName": "Divine Soul",
+            "source": "XGE"
+          }
+        }
+      ]
+    },
+    "backgrounds": [
+      {
+        "name": "Golgari Agent",
+        "source": "GGR"
+      }
+    ],
+    "optionalfeatures": [
+      {
+        "name": "Undying Servitude",
+        "source": "TCE",
+        "featureType": [
+          "EI"
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL",
+      "SMN",
+      "UBA"
+    ],
+    "foundryImg": "icons/magic/death/skeleton-glow-yellow-black.webp",
+    "html": "{@b Replaces:} {@spell Animate Dead|PHB}\nYou channel necromantic energy to raise a corpse as an undead servant. Choose a pile of bones or corpse within range, which belonged in life to a humanoid of challenge rating 2 or lower. The target is raised as a skeleton or zombie, respectively, applying the Skeleton or Zombie template to its former stat block.\nOn each of your turns, you can use a bonus action to mentally command any or all minions you have created through this spell within 60 feet. You select an action for each creature and where it will move. If you issue no command, the creature moves to attack any creatures hostile to it or takes the Dodge action if it cannot detect any.\nThe creature is under your control for 24 hours, after which it becomes hostile to you and all living things. You can control a number of minions up to your proficiency bonus through this spell, but their combined challenge rating cannot exceed 3, and you must wait 24 hours after creating one before you can create another. If you cast the spell while you have any controlled reanimated servants, you may renew the duration of their control rather than creating a new one.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Skeleton Template</div><div class=\"parser-entries-content\">When reanimated as a skeleton, a creature receives the following modifications:<ul class=\"parser-list parser-list-default\"><li>Its type becomes Undead.</li><li>Its Strength becomes 10 if it was lower.</li><li>Its Dexterity becomes 14 if it was lower.</li><li>Its Constitution becomes 15, Its Intelligence becomes 6, its Wisdom becomes 8, and its Charisma becomes 5.</li><li>It gains vulnerability to bludgeoning damage, immunity to poison damage, and immunity to the {@condition exhaustion|PHB} and {@condition poisoned|PHB} conditions.</li><li>It has 60-foot darkvision.</li><li>Its hit points become 13 if they were lower than 13.</li></ul>It retains its weapon and armor proficiencies, and any damage resistances or immunities. It loses all languages, but can understand its creator's speech. It retains any natural weapon attacks. Other features are generally lost, but may be retained at your GM's discretion.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Zombie Template</div><div class=\"parser-entries-content\">When reanimated as a zombie, a creature receives the following modifications:<ul class=\"parser-list parser-list-default\"><li>Its type becomes Undead.</li><li>Its Strength becomes 13 if it was lower.</li><li>Its Dexterity becomes 6 if it was higher.</li><li>Its Constitution becomes 16, Its Intelligence becomes 3, its Wisdom becomes 6, and its Charisma becomes 5.</li><li>Its speed is reduced by 10 feet.</li><li>It gains immunity to poison damage, and immunity to the {@condition poisoned|PHB} condition.</li><li>It has 60-foot darkvision.</li><li>Its hit points become 22 if they were lower than 22.</li><li>It gains the trait: Undead Fortitude. If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead.</li></ul>It retains its weapon and armor proficiencies, and any damage resistances or immunities. It loses all languages, but can understand its creator's speech. It retains any natural weapon attacks. Other features are generally lost, but may be retained at your GM's discretion.</div></div>\n<div class=\"parser-inset\"><div class=parser-inset-name></div><div class=parser-inset-entries><div class=\"parser-inset-page\">Page: N/A</div><div class=\"parser-inset-content\">Note that if applied to commoners or other minimal-threat humanoids, these will produce ordinary skeletons and zombies.</div></div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "backgrounds": "",
+    "optionalfeatures": "",
+    "miscTags": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

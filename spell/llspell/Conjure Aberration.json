@@ -1,0 +1,410 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Conjure Aberration|llspell",
+  "id": "Conjure Aberration|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "C",
+  "displayName": {
+    "zh": "咒唤异怪",
+    "en": "Conjure Aberration"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Conjure Aberration",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a prism worth at least 50 gold, bathed in the aberrant energies of the Far Realm",
+        "cost": 5000,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You grasp the material component of this spell, tearing a rift in reality, causing an Aberration to appear in range. For the duration, the Aberration uses the rules below:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "When you cast the spell, roll a {@dice d4} and consult the table below. The Aberration corresponding to your result appears, using its stat block. Alternately, you can choose any result lower than yours to appear in its place."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Combat",
+        "entries": [
+          "The Aberration shares your initiative and acts on your turn. You can give it verbal order (no action required). If the Aberration does not receive any orders, or its orders are completed, it moves and defends itself with prejudice."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Spellcasting",
+        "entries": [
+          "If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "If the spell ends because your concentration was broken, the Aberration remains, but is no longer under your control. For the duration of the spell, or until it is reduced to 0 hit points, the Aberration acts according to its alignment."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th-level or higher, you gain a +1 bonus to your roll to determine the Aberration conjured for each slot above 4th.",
+          {
+            "type": "list",
+            "style": "list-no-bullets",
+            "columns": 2,
+            "items": [
+              {
+                "type": "table",
+                "colLabels": [
+                  "Die Roll",
+                  "Aberration"
+                ],
+                "colStyles": [
+                  "col-4-8 text-center",
+                  "col-7-2 text-center"
+                ],
+                "rows": [
+                  [
+                    1,
+                    "{@creature Flumph}"
+                  ],
+                  [
+                    2,
+                    "{@creature Spectator}"
+                  ],
+                  [
+                    3,
+                    "{@creature Chuul||Chull}"
+                  ]
+                ]
+              },
+              {
+                "type": "table",
+                "colLabels": [
+                  "Die Roll",
+                  "Aberration"
+                ],
+                "colStyles": [
+                  "col-4-8 text-center",
+                  "col-7-2 text-center"
+                ],
+                "rows": [
+                  [
+                    4,
+                    "{@creature Red Slaad}"
+                  ],
+                  [
+                    5,
+                    "{@creature Blue Slaad}"
+                  ],
+                  [
+                    "6+",
+                    "{@creature Mind Flayer}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "RO",
+      "SMN"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[Flumph]"
+          },
+          {
+            "uuid": "@creature[Spectator]"
+          },
+          {
+            "uuid": "@creature[Chuul]"
+          },
+          {
+            "uuid": "@creature[Red Slaad]"
+          },
+          {
+            "uuid": "@creature[Blue Slaad]",
+            "level": {
+              "min": 5
+            }
+          },
+          {
+            "uuid": "@creature[Mind Flayer]",
+            "level": {
+              "min": 6
+            }
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/creatures/tentacles/tentacle-eyes-yellow-pink.webp",
+    "html": "You grasp the material component of this spell, tearing a rift in reality, causing an Aberration to appear in range. For the duration, the Aberration uses the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">When you cast the spell, roll a {@dice d4} and consult the table below. The Aberration corresponding to your result appears, using its stat block. Alternately, you can choose any result lower than yours to appear in its place.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Combat</div><div class=\"parser-entries-content\">The Aberration shares your initiative and acts on your turn. You can give it verbal order (no action required). If the Aberration does not receive any orders, or its orders are completed, it moves and defends itself with prejudice.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spellcasting</div><div class=\"parser-entries-content\">If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">If the spell ends because your concentration was broken, the Aberration remains, but is no longer under your control. For the duration of the spell, or until it is reduced to 0 hit points, the Aberration acts according to its alignment.</div></div>"
+  },
+  "zh": {
+    "name": "咒唤异怪",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 30,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一枚价值至少 50 金币、浸浴着遥远国度异怪能量的三棱镜",
+        "cost": 5000,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你握住此法术的材料成分，撕裂现实的裂口，使一名异怪出现在射程内。在法术持续时间内，异怪遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "当你施展该法术时，掷一个{@dice d4}并查阅下方的表格。与你结果对应的异怪会出现，并使用其数据卡。或者，你也可以改为选择任意一个低于你掷骰结果的结果，让对应的异怪出现。"
+        ]
+      },
+      {
+        "ENG_name": "Combat",
+        "type": "entries",
+        "name": "战斗",
+        "entries": [
+          "异怪共享你的先攻，并在你的回合行动。你可以给它口头命令（无需动作）。如果异怪没有收到任何命令，或者其命令已完成，它会自行移动并竭力自卫。"
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "type": "entries",
+        "name": "施法",
+        "entries": [
+          "如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "如果法术因你的专注被打断而终止，异怪会继续存在，但不再受你控制。在法术持续时间内，或直到其生命值降至 0 为止，异怪根据其阵营行动。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用五环或更高法术位施放此法术时，法术位每比四环高一环，你用于决定所咒唤异怪的掷骰便获得+1 加值。",
+          {
+            "type": "list",
+            "style": "list-no-bullets",
+            "columns": 2,
+            "items": [
+              {
+                "type": "table",
+                "colLabels": [
+                  "掷骰",
+                  "异怪"
+                ],
+                "colStyles": [
+                  "col-4-8 text-center",
+                  "col-7-2 text-center"
+                ],
+                "rows": [
+                  [
+                    1,
+                    "{@creature 呋噜}"
+                  ],
+                  [
+                    2,
+                    "{@creature 观察者眼魔}"
+                  ],
+                  [
+                    3,
+                    "{@creature 甲伏怪||甲伏怪}"
+                  ]
+                ]
+              },
+              {
+                "type": "table",
+                "colLabels": [
+                  "掷骰",
+                  "异怪"
+                ],
+                "colStyles": [
+                  "col-4-8 text-center",
+                  "col-7-2 text-center"
+                ],
+                "rows": [
+                  [
+                    4,
+                    "{@creature 史拉红蟾}"
+                  ],
+                  [
+                    5,
+                    "{@creature 史拉蓝蟾}"
+                  ],
+                  [
+                    "6+",
+                    "{@creature 夺心魔}"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "miscTags": [
+      "RO",
+      "SMN"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "profiles": [
+          {
+            "uuid": "@creature[呋噜]"
+          },
+          {
+            "uuid": "@creature[观察者眼魔]"
+          },
+          {
+            "uuid": "@creature[甲伏怪]"
+          },
+          {
+            "uuid": "@creature[史拉红蟾]"
+          },
+          {
+            "uuid": "@creature[史拉蓝蟾]",
+            "level": {
+              "min": 5
+            }
+          },
+          {
+            "uuid": "@creature[夺心魔]",
+            "level": {
+              "min": 6
+            }
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/creatures/tentacles/tentacle-eyes-yellow-pink.webp",
+    "ENG_name": "Conjure Aberration",
+    "html": "你握住此法术的材料成分，撕裂现实的裂口，使一名异怪出现在射程内。在法术持续时间内，异怪遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">当你施展该法术时，掷一个{@dice d4}并查阅下方的表格。与你结果对应的异怪会出现，并使用其数据卡。或者，你也可以改为选择任意一个低于你掷骰结果的结果，让对应的异怪出现。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">战斗</div><div class=\"parser-entries-eng-name\">Combat</div><div class=\"parser-entries-content\">异怪共享你的先攻，并在你的回合行动。你可以给它口头命令（无需动作）。如果异怪没有收到任何命令，或者其命令已完成，它会自行移动并竭力自卫。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">施法</div><div class=\"parser-entries-eng-name\">Spellcasting</div><div class=\"parser-entries-content\">如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">如果法术因你的专注被打断而终止，异怪会继续存在，但不再受你控制。在法术持续时间内，或直到其生命值降至 0 为止，异怪根据其阵营行动。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

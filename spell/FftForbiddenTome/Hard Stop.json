@@ -1,0 +1,247 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Hard Stop|FftForbiddenTome",
+  "id": "Hard Stop|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Hard Stop"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Hard Stop",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when a creature you can see within range begins making an attack as part of its Attack or Multiattack action, before the first attack roll"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "strength"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Every attack begins with a moment of commitment.}",
+      "{@i You strike precisely when retreat is no longer possible.}",
+      "{@i And the entire assault comes crashing to a halt.}",
+      "You release an overwhelming burst of concussive force against the attacking creature, interrupting its assault before it can connect.",
+      "The creature must make a Strength saving throw.",
+      "{@b Failed Save.} The creature takes {@damage 6d8} Force damage, is pushed 15 feet directly away from its intended target, and its triggering Attack or Multiattack action immediately ends. Any attacks it would have made as part of that action are lost.",
+      "{@b Successful Save.} The creature takes half as much damage, isn't pushed, and continues its action normally.",
+      "The spell interrupts only the triggering action. It doesn't prevent the creature from using any remaining movement, Bonus Action, or Reaction."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, its damage and pushing distance increase.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Force Damage",
+              "Push Distance"
+            ],
+            "colStyles": [
+              "col-4 text-center",
+              "col-4 text-center",
+              "col-4 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "6d8",
+                "15 ft."
+              ],
+              [
+                "4th",
+                "8d8",
+                "20 ft."
+              ],
+              [
+                "5th",
+                "10d8",
+                "25 ft."
+              ],
+              [
+                "6th",
+                "12d8",
+                "30 ft."
+              ],
+              [
+                "7th",
+                "14d8",
+                "40 ft."
+              ],
+              [
+                "8th",
+                "16d8",
+                "50 ft."
+              ],
+              [
+                "9th",
+                "20d8",
+                "60 ft."
+              ]
+            ]
+          },
+          "The interruption works identically at every spell level. The damage and pushing distance replace their lower-level values."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "18d769c5aed379e6",
+        "name": "Hard Stop — Cast (Reaction; STR Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Reaction, triggered before the first attack roll of a visible creature's Attack or Multiattack action, within 120 feet. The attacking creature makes a Strength saving throw.",
+          "On a failure, deal Force damage, push the attacker directly away from its intended target, and immediately end that Attack or Multiattack action; all attacks remaining in that action are lost.",
+          "On a success, deal half Force damage, do not push the attacker, and its action continues normally. It can still use other remaining movement, Bonus Actions, and Reactions.",
+          "Force damage and push distance depend on the spell slot used: 3rd (6d8, 15 ft.), 4th (8d8, 20 ft.), 5th (10d8, 25 ft.), 6th (12d8, 30 ft.), 7th (14d8, 40 ft.), 8th (16d8, 50 ft.), 9th (20d8, 60 ft.)."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(6 + 2 * @scaling.increase + 2 * max(0,@scaling.increase - 5))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Reaction, triggered before the first attack roll of a visible creature's Attack or Multiattack action, within 120 feet. On a failure, deal Force damage, push the attacker directly away from its intended target, and immediately end that Attack or Multiattack action; all attacks remaining in that action are lost. On a success, deal half Force damage, do not push the attacker, and its action continues normally."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "React to an assault with concussive force. On a failed Strength save, deal Force damage, push the attacker away, and end its triggering Attack or Multiattack action; a success only reduces the damage."
+      }
+    },
+    "html": "{@i Every attack begins with a moment of commitment.}\n{@i You strike precisely when retreat is no longer possible.}\n{@i And the entire assault comes crashing to a halt.}\nYou release an overwhelming burst of concussive force against the attacking creature, interrupting its assault before it can connect.\nThe creature must make a Strength saving throw.\n{@b Failed Save.} The creature takes {@damage 6d8} Force damage, is pushed 15 feet directly away from its intended target, and its triggering Attack or Multiattack action immediately ends. Any attacks it would have made as part of that action are lost.\n{@b Successful Save.} The creature takes half as much damage, isn't pushed, and continues its action normally.\nThe spell interrupts only the triggering action. It doesn't prevent the creature from using any remaining movement, Bonus Action, or Reaction."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

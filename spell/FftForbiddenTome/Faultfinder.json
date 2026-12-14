@@ -1,0 +1,228 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Faultfinder|FftForbiddenTome",
+  "id": "Faultfinder|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "D",
+  "displayName": {
+    "zh": null,
+    "en": "Faultfinder"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Faultfinder",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "{@i Everything has a weakness.}",
+      "{@i Armor has seams, stone has fractures, and flesh has vulnerable places.}",
+      "{@i You simply know where to look.}",
+      "Choose one creature or object you can see within range. You instantly perceive its structural and magical weaknesses.",
+      "You learn the target's exact current Hit Points, Hit Point maximum, Armor Class, Damage Resistances, Damage Immunities, and Damage Vulnerabilities. You also learn whether it is affected by any spells and the levels of those spells, though not their identities.",
+      "For the duration, you and creatures you designate can perceive the target's weak points, even if it is {@condition Invisible|XPHB}. This perception reveals the target's location while it is within 120 feet of you, but doesn't remove the {@condition Invisible|XPHB} condition or allow attacks through Total Cover.",
+      "{@b Exploit Weakness.} The first time each turn that you or a designated creature deals damage to the target, that damage ignores the target's Damage Resistances. Damage Immunities still apply normally.",
+      "For an object, you also learn how it can be opened, dismantled, disabled, or destroyed using ordinary physical means, if any such method exists.",
+      "You can dismiss the spell at any time without using an Action."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 2 or higher, you can examine more targets simultaneously. Each target benefits from the full effects of the spell independently.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-6 text-center"
+            ],
+            "rows": [
+              [
+                "1st",
+                "1",
+                "1 minute"
+              ],
+              [
+                "2nd",
+                "2",
+                "10 minutes"
+              ],
+              [
+                "3rd",
+                "3",
+                "1 hour"
+              ],
+              [
+                "4th",
+                "4",
+                "4 hours"
+              ],
+              [
+                "5th",
+                "5",
+                "8 hours"
+              ],
+              [
+                "6th",
+                "6",
+                "24 hours"
+              ],
+              [
+                "7th",
+                "8",
+                "3 days"
+              ],
+              [
+                "8th",
+                "10",
+                "7 days"
+              ],
+              [
+                "9th",
+                "12",
+                "30 days"
+              ]
+            ]
+          },
+          "Casting the spell as a Ritual uses its 1st-level effects and expends no spell slot."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "d9782cb226d944b9",
+        "name": "Faultfinder — Cast / Inspect",
+        "type": "utility",
+        "descriptionEntries": [
+          "Action; range 120 feet. Choose one visible creature or object (more targets when upcast). Learn each target's exact current and maximum Hit Points, AC, Damage Resistances, Immunities, Vulnerabilities, and the levels—but not identities—of spells affecting it.",
+          "For the spell's duration, you and chosen creatures perceive each target's weak points and location within 120 feet of you, even if the target is Invisible. This does not end Invisibility or bypass Total Cover.",
+          "The first time each turn that you or a chosen creature damages a target, ignore that target's Damage Resistances for that instance only; Damage Immunities remain. If the target is an object, learn ordinary physical means of opening, dismantling, disabling, or destroying it, if any.",
+          "At a 1st–9th-level slot, target count and duration are: 1st (1 target, 1 minute); 2nd (2 targets, 10 minutes); 3rd (3 targets, 1 hour); 4th (4 targets, 4 hours); 5th (5 targets, 8 hours); 6th (6 targets, 24 hours); 7th (8 targets, 3 days); 8th (10 targets, 7 days); 9th (12 targets, 30 days).",
+          "You can dismiss the spell without an Action. Ritual casting uses its 1st-level effects and consumes no spell slot."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Action; range 120 feet. Choose one visible creature or object (more targets when upcast). Learn each target's exact current and maximum Hit Points, AC, Damage Resistances, Immunities, Vulnerabilities, and the levels—but not identities—of spells affecting it. For the spell's duration, you and chosen creatures perceive each target's weak points and location within 120 feet of you, even if the target is Invisible."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature or object you can see within range. You learn the target's exact current Hit Points, Hit Point maximum, Armor Class, Damage Resistances, Damage Immunities, and Damage Vulnerabilities. For the duration, you and creatures you designate can perceive the target's weak points, even if it is &Reference[condition=invisible]. This perception reveals the target's location while it is within 120 feet of you, but doesn't remove the &Reference[condition=invisible] condition or allow attacks through Total Cover."
+      }
+    },
+    "html": "{@i Everything has a weakness.}\n{@i Armor has seams, stone has fractures, and flesh has vulnerable places.}\n{@i You simply know where to look.}\nChoose one creature or object you can see within range. You instantly perceive its structural and magical weaknesses.\nYou learn the target's exact current Hit Points, Hit Point maximum, Armor Class, Damage Resistances, Damage Immunities, and Damage Vulnerabilities. You also learn whether it is affected by any spells and the levels of those spells, though not their identities.\nFor the duration, you and creatures you designate can perceive the target's weak points, even if it is {@condition Invisible|XPHB}. This perception reveals the target's location while it is within 120 feet of you, but doesn't remove the {@condition Invisible|XPHB} condition or allow attacks through Total Cover.\n{@b Exploit Weakness.} The first time each turn that you or a designated creature deals damage to the target, that damage ignores the target's Damage Resistances. Damage Immunities still apply normally.\nFor an object, you also learn how it can be opened, dismantled, disabled, or destroyed using ordinary physical means, if any such method exists.\nYou can dismiss the spell at any time without using an Action."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

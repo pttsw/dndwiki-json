@@ -1,0 +1,569 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Spin|FftForbiddenTome",
+  "id": "Power Word: Spin|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Spin"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Spin",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word sets the world in motion.}",
+      "{@i The body turns against its owner's will.}",
+      "{@i Everything nearby is caught in the spin.}",
+      "Choose one creature you can see within range. It must succeed on a Constitution saving throw or begin spinning uncontrollably for the duration. A willing creature can choose to fail.",
+      {
+        "type": "entries",
+        "name": "Uncontrolled Spin",
+        "entries": [
+          "While affected, the creature suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "Dizziness. Its Speed is halved, and it has disadvantage on Attack Rolls and Dexterity checks.",
+              "Lost Balance. It cannot make Opportunity Attacks.",
+              "Whirling Force. At the start of each of its turns, every other creature within 5 feet must succeed on a Strength saving throw or be pushed 10 feet away and knocked {@condition prone}."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Catch Your Balance",
+        "entries": [
+          "The affected creature can use its Action to stop spinning until the start of its next turn. While doing so, its Speed becomes 0, but the other penalties of Uncontrolled Spin are suppressed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sudden Spin",
+        "entries": [
+          "When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.",
+          "On a failed Constitution save, the target immediately begins spinning, suffers disadvantage on the triggering Attack Roll, and activates Whirling Force once."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Stop Spinning",
+        "entries": [
+          "The creature can repeat the Constitution saving throw at the end of each of its turns, ending the spell on a success. Outside combat, it can repeat the save once per minute."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "1",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "2",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "3",
+                "10 minutes"
+              ],
+              [
+                "6th",
+                "4",
+                "10 minutes"
+              ],
+              [
+                "7th",
+                "5",
+                "1 hour"
+              ],
+              [
+                "8th",
+                "6",
+                "1 hour"
+              ],
+              [
+                "9th",
+                "7",
+                "8 hours"
+              ]
+            ]
+          },
+          "Each creature is affected independently. When cast as a Reaction, the triggering creature must be among the targets."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked &Reference[condition=prone]. The target can briefly brace itself or repeat the save each turn. Spell Slot | Targets | Duration; 3rd | 1 | 1 minute; 4th | 2 | 1 minute; 5th | 3 | 10 minutes; 6th | 4 | 10 minutes; 7th | 5 | 1 hour; 8th | 6 | 1 hour; 9th | 7 | 8 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "ce0471f54187a10d",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked {@condition prone}. The target can briefly brace itself or repeat the save each turn."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked {@condition prone}. The target can briefly brace itself or repeat the save each turn."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60+(540)*min(1,max(0,@scaling.increase-1))+(3000)*min(1,max(0,@scaling.increase-3))+(25200)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "578993c5d436e505",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "e47d2fd1f9b1755d",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.",
+          "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked {@condition prone}. The target can briefly brace itself or repeat the save each turn."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60+(540)*min(1,max(0,@scaling.increase-1))+(3000)*min(1,max(0,@scaling.increase-3))+(25200)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "578993c5d436e505",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "4fb7053fa7c766f6",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "The creature can repeat the Constitution saving throw at the end of each of its turns, ending the spell on a success. Outside combat, it can repeat the save once per minute."
+        ],
+        "descriptionEntriesChat": [
+          "The creature can repeat the Constitution saving throw at the end of each of its turns, ending the spell on a success. Outside combat, it can repeat the save once per minute."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "864a1f4820636e19",
+        "name": "Catch Your Balance",
+        "type": "utility",
+        "descriptionEntries": [
+          "The affected creature can use its Action to stop spinning until the start of its next turn. While doing so, its Speed becomes 0, but the other penalties of Uncontrolled Spin are suppressed."
+        ],
+        "descriptionEntriesChat": [
+          "The affected creature can use its Action to stop spinning until the start of its next turn. While doing so, its Speed becomes 0, but the other penalties of Uncontrolled Spin are suppressed."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      },
+      {
+        "foundryId": "2aba8887bce4f2b6",
+        "name": "Whirling Force",
+        "type": "save",
+        "descriptionEntries": [
+          "While affected, the creature suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "Dizziness. Its Speed is halved, and it has disadvantage on Attack Rolls and Dexterity checks.",
+              "Lost Balance. It cannot make Opportunity Attacks.",
+              "Whirling Force. At the start of each of its turns, every other creature within 5 feet must succeed on a Strength saving throw or be pushed 10 feet away and knocked {@condition prone}."
+            ]
+          }
+        ],
+        "descriptionEntriesChat": [
+          "While affected, the creature suffers the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "Dizziness. Its Speed is halved, and it has disadvantage on Attack Rolls and Dexterity checks.",
+              "Lost Balance. It cannot make Opportunity Attacks.",
+              "Whirling Force. At the start of each of its turns, every other creature within 5 feet must succeed on a Strength saving throw or be pushed 10 feet away and knocked {@condition prone}."
+            ]
+          }
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "5",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "9bc9d7e1e5e4d36b",
+            "onSave": false
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "578993c5d436e505",
+        "name": "Uncontrolled Spin",
+        "descriptionEntries": [
+          "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked {@condition prone}. The target can briefly brace itself or repeat the save each turn."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 1,
+            "value": "0.5"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 1,
+            "value": "0.5"
+          }
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      },
+      {
+        "foundryId": "9bc9d7e1e5e4d36b",
+        "name": "Whirling Force — Prone",
+        "descriptionEntries": [
+          "A failed Constitution save causes uncontrolled spinning, halved Speed, and impaired attacks. Nearby creatures risk being pushed and knocked {@condition prone}. The target can briefly brace itself or repeat the save each turn."
+        ],
+        "changes": [],
+        "statuses": [
+          "prone"
+        ]
+      },
+      {
+        "foundryId": "9f64952c53109528",
+        "name": "Catch Your Balance — Speed 0",
+        "descriptionEntries": [
+          "Catch Your Balance — Speed 0. Applies only when this option succeeds or is chosen; ends at the turn specified by the feature."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "html": "{@i One word sets the world in motion.}\n{@i The body turns against its owner's will.}\n{@i Everything nearby is caught in the spin.}\nChoose one creature you can see within range. It must succeed on a Constitution saving throw or begin spinning uncontrollably for the duration. A willing creature can choose to fail.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Uncontrolled Spin</div><div class=\"parser-entries-content\">While affected, the creature suffers the following effects:<ul class=\"parser-list parser-list-default\"><li>Dizziness. Its Speed is halved, and it has disadvantage on Attack Rolls and Dexterity checks.</li><li>Lost Balance. It cannot make Opportunity Attacks.</li><li>Whirling Force. At the start of each of its turns, every other creature within 5 feet must succeed on a Strength saving throw or be pushed 10 feet away and knocked {@condition prone|PHB}.</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Catch Your Balance</div><div class=\"parser-entries-content\">The affected creature can use its Action to stop spinning until the start of its next turn. While doing so, its Speed becomes 0, but the other penalties of Uncontrolled Spin are suppressed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sudden Spin</div><div class=\"parser-entries-content\">When a creature within range makes an Attack Roll, you can cast this spell as a Reaction before the roll.On a failed Constitution save, the target immediately begins spinning, suffers disadvantage on the triggering Attack Roll, and activates Whirling Force once.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Stop Spinning</div><div class=\"parser-entries-content\">The creature can repeat the Constitution saving throw at the end of each of its turns, ending the spell on a success. Outside combat, it can repeat the save once per minute.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

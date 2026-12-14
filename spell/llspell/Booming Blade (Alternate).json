@@ -1,0 +1,491 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Booming Blade (Alternate)|llspell",
+  "id": "Booming Blade (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "V",
+  "level": 0,
+  "displayName": {
+    "zh": "轰雷剑（变体）",
+    "en": "Booming Blade (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "TCE",
+      "page": 106
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Booming Blade (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "TCE",
+        "page": 106
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Bard",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "m": "a simple or martial melee weapon"
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "round"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "As a bonus action, you wreathe the melee weapon used in the casting of this spell with thunderous magic. Until the start of your next turn, your attacks with that weapon deal thunder damage in place of the weapon's normal damage type.",
+      "Once per casting when you deal thunder damage with this spell, you can envelop your target in thunderous energy until the start of your next turn. If the target willingly moves 5 feet or more before then, this thunderous energy explodes and it takes {@damage 1d6} thunder damage, then the energy dissipates."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The thunder damage dealt by this spell when the creature moves at least 5 feet increases at 5th level ({@damage 1d8}), 11th level ({@damage 1d10}), and 17th level ({@damage 1d12})."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "scalingLevelDice": {
+      "label": "thunder damage",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantBB000"
+          }
+        ],
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "name": "Damage (1d6)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal thunder damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "name": "Damage (1d8)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal thunder damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "name": "Damage (1d10)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal thunder damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "name": "Damage (1d12)",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "When you deal thunder damage with this spell (once per cast)"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Booming Blade (Alternate)",
+        "foundryId": "LLCSEnchantBB000",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Booming {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "thunder"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/skills/melee/strike-sword-slashing-red.webp",
+    "html": "As a bonus action, you wreathe the melee weapon used in the casting of this spell with thunderous magic. Until the start of your next turn, your attacks with that weapon deal thunder damage in place of the weapon's normal damage type.\nOnce per casting when you deal thunder damage with this spell, you can envelop your target in thunderous energy until the start of your next turn. If the target willingly moves 5 feet or more before then, this thunderous energy explodes and it takes {@damage 1d6} thunder damage, then the energy dissipates."
+  },
+  "zh": {
+    "name": "轰雷剑（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "TCE",
+        "page": 106
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Bard",
+          "name": "吟游诗人",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB",
+          "definedInSource": "TCE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "m": "一把简易或军用近战武器"
+    },
+    "duration": [
+      {
+        "duration": {
+          "amount": 1,
+          "type": "round"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "作为附赠动作，你将施法时使用的近战武器裹上雷鸣魔法。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成雷鸣伤害。",
+      "每次施放此法术时，当你以此法术造成雷鸣伤害时，你可以将目标包裹在雷鸣能量中，直到你的下回合开始。如果目标在此期间自愿移动 5 尺或更远，这股雷鸣能量就会爆炸，它受到{@damage 1d6} 点雷鸣伤害，随后能量消散。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此法术在生物移动至少 5 尺时造成的雷鸣伤害在 5 级（{@damage 1d8}）、11 级（{@damage 1d10}）和 17 级（{@damage 1d12}）时提升。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "scalingLevelDice": {
+      "label": "雷鸣伤害",
+      "scaling": {
+        "1": "1d6",
+        "5": "1d8",
+        "11": "1d10",
+        "17": "1d12"
+      }
+    },
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantBB000"
+          }
+        ],
+        "restrictions": {
+          "allowMagical": true,
+          "categories": [
+            "simpleM",
+            "martialM"
+          ],
+          "type": "weapon"
+        }
+      },
+      {
+        "ENG_name": "Damage (1d6)",
+        "name": "伤害（1d6）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成雷鸣伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 6,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": null,
+          "max": 4
+        }
+      },
+      {
+        "ENG_name": "Damage (1d8)",
+        "name": "伤害（1d8）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成雷鸣伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "ENG_name": "Damage (1d10)",
+        "name": "伤害（1d10）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成雷鸣伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 10,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 11,
+          "max": 16
+        }
+      },
+      {
+        "ENG_name": "Damage (1d12)",
+        "name": "伤害（1d12）",
+        "type": "damage",
+        "activation": {
+          "override": true,
+          "type": "special",
+          "condition": "当你以此法术造成雷鸣伤害时（每次施放一次）"
+        },
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 12,
+            "types": [
+              "thunder"
+            ]
+          }
+        ],
+        "visibility.level": {
+          "min": 17,
+          "max": null
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Booming Blade (Alternate)",
+        "name": "轰雷剑（变体）",
+        "foundryId": "LLCSEnchantBB000",
+        "type": "enchantment",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Booming {}"
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": "OVERRIDE",
+            "value": "thunder"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/skills/melee/strike-sword-slashing-red.webp",
+    "ENG_name": "Booming Blade (Alternate)",
+    "html": "作为附赠动作，你将施法时使用的近战武器裹上雷鸣魔法。直到你的下一回合开始前，你用该武器发动的攻击将取代武器原有的伤害类型，改为造成雷鸣伤害。\n每次施放此法术时，当你以此法术造成雷鸣伤害时，你可以将目标包裹在雷鸣能量中，直到你的下回合开始。如果目标在此期间自愿移动 5 尺或更远，这股雷鸣能量就会爆炸，它受到{@damage 1d6} 点雷鸣伤害，随后能量消散。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

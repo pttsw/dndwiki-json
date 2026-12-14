@@ -1,0 +1,619 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Grand Armament|FftForbiddenTome",
+  "id": "Grand Armament|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 8,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Grand Armament"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Grand Armament",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "hour"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a masterwork engraving set and a flawless lodestone worth at least 5,000 gp total, neither of which is consumed",
+        "cost": 500000
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "day",
+          "amount": 30
+        }
+      }
+    ],
+    "entries": [
+      "You inscribe grand enchantments upon equipment fit for legendary conflict. During casting, touch up to twelve non-Artifact objects, enchanting each for the duration as a Grand Armament with two selected Armament Properties. Each can benefit from only one casting at a time. No Concentration is required.",
+      "You can change the properties of any Grand Armament at any time during the spell's duration, regardless of distance or planar boundaries, requiring no action.",
+      "Choose properties for each object; only selected properties apply. At 8th level, enchant up to 12 objects with two properties each for 30 days. At 9th level, enchant up to 24 objects with four properties each until dispelled. Both allow changing properties and permissions without an action across any distance or plane.",
+      {
+        "type": "table",
+        "caption": "Selected Property Benefits by Spell Slot",
+        "colLabels": [
+          "Property",
+          "8th-Level Slot",
+          "9th-Level Slot"
+        ],
+        "colStyles": [
+          "col-2",
+          "col-5",
+          "col-5"
+        ],
+        "rows": [
+          [
+            "Supreme Edge",
+            "Weapon: +3 attack and damage; magical attacks ignore Resistance. Use the higher existing bonus.",
+            "Bonus becomes +4."
+          ],
+          [
+            "Spell Conduit",
+            "Focus: +3 spell attack and save DC, using the higher existing bonus; once on each wielder turn, +{@damage 3d12} to one spell damage or healing roll.",
+            "Bonus becomes +4; additional roll becomes {@damage 6d12}."
+          ],
+          [
+            "Impervious Plate",
+            "Armor or Shield: +2 AC and Resistance to Bludgeoning, Piercing, and Slashing.",
+            "AC bonus becomes +3."
+          ],
+          [
+            "Elemental Core",
+            "Chosen damage type: +{@damage 3d12} per weapon hit, or to one spell target once per turn through a focus.",
+            "Additional damage becomes {@damage 6d12}."
+          ],
+          [
+            "Breaker",
+            "Ignore Resistance; treat Immunity as Resistance; maximize damage dice against objects and structures.",
+            "Ignore both Resistance and Immunity."
+          ],
+          [
+            "Guardian",
+            "Advantage on all saves; reroll one failed save per round, using the new result.",
+            "Reroll once per turn instead."
+          ],
+          [
+            "Relentless",
+            "20 Temporary Hit Points at the start of each wielder turn; replace earlier Temporary Hit Points from this property.",
+            "40 Temporary Hit Points instead."
+          ],
+          [
+            "Unerring",
+            "Ignore Half and Three-Quarters Cover. Weapon attacks missing by 5 or less hit; spell attacks through a focus missing by 5 or less deal half damage without hitting.",
+            "Unchanged."
+          ],
+          [
+            "Swift Casting",
+            "Focus: once on each wielder turn, cast a 1-Action spell as a Bonus Action; this permits another leveled spell that turn.",
+            "Unchanged."
+          ],
+          [
+            "Perfect Balance",
+            "Double weapon ranges; instantly draw, stow, or recover it; thrown weapon returns after the attack; no unwilling disarming.",
+            "Unchanged."
+          ]
+        ]
+      },
+      {
+        "type": "table",
+        "caption": "Grand Armament Progression",
+        "colLabels": [
+          "Spell Slot",
+          "Maximum Objects",
+          "Properties per Object"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-5",
+          "col-5"
+        ],
+        "rows": [
+          [
+            "8th",
+            "12",
+            "2"
+          ],
+          [
+            "9th",
+            "24",
+            "4; improved properties as described below"
+          ]
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Armament Properties",
+        "entries": [
+          {
+            "type": "entries",
+            "name": "Supreme Edge",
+            "entries": [
+              "If the object is a weapon, it gains a +3 bonus to attack and damage rolls. If it already has a magical bonus, use whichever bonus is higher. Its attacks count as magical and ignore Resistance to damage from attacks made with that weapon."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Spell Conduit",
+            "entries": [
+              "If the object is a Spellcasting Focus, the wielder gains a +3 bonus to spell attack rolls and spell save DCs. If another effect already grants such a bonus, use the higher bonus rather than adding them together. In addition, once on each of the wielder's turns when a spell deals damage or restores Hit Points, one roll of that spell deals or restores an additional {@damage 3d12}."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Impervious Plate",
+            "entries": [
+              "If the object is armor or a shield, it grants an additional +2 bonus to AC. The wearer also gains Resistance to Bludgeoning, Piercing, and Slashing damage."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Elemental Core",
+            "entries": [
+              "Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. A weapon deals an additional {@damage 3d12} damage of the chosen type whenever it hits. For a Spellcasting Focus, once per turn when the wielder deals damage with a spell, one target of that spell takes an additional {@damage 3d12} damage of the chosen type."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Breaker",
+            "entries": [
+              "Damage dealt using the object ignores Resistance. If the target is Immune to that damage type, the Immunity instead functions as Resistance. Objects and structures damaged using the Grand Armament take maximum damage from its damage dice."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Unerring",
+            "entries": [
+              "Attack rolls made using the object ignore Half Cover and Three-Quarters Cover. A weapon attack that misses its target by 5 or less instead hits. A spell attack made through a Spellcasting Focus that misses by 5 or less instead deals half its normal damage without counting as a hit."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Guardian",
+            "entries": [
+              "While the creature is wearing, carrying, or wielding the object, it has Advantage on all saving throws. Once per round when it fails a saving throw, it can reroll that saving throw and must use the new result."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Relentless",
+            "entries": [
+              "At the start of each of its turns, the wielder gains 20 Temporary Hit Points. If it already has Temporary Hit Points granted by this property, those Hit Points are replaced rather than added together."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Swift Casting",
+            "entries": [
+              "If the object is a Spellcasting Focus, once on each of the wielder's turns it can cast a spell with a casting time of 1 Action as a Bonus Action instead. Using this property doesn't prevent the creature from casting another leveled spell during the same turn."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Perfect Balance",
+            "entries": [
+              "A weapon bearing this property has its normal and long ranges doubled if it has a range. It can be drawn, stowed, or recovered instantly. If thrown, it returns to the wielder's hand immediately after the attack resolves. The wielder can't be disarmed of it unless willing."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sovereign Ownership",
+        "entries": [
+          "Authorize creatures separately for each object's properties; others can carry it but receive no spell benefits. Change permissions and selected properties at any time without an action, across any distance or plane."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a 9th-Level Spell Slot",
+        "entries": [
+          "The spell becomes permanent until dispelled, and you can enchant up to twenty-four objects. Each Grand Armament can have four Armament Properties instead of two. Supreme Edge becomes +4. Spell Conduit becomes +4 to spell attacks and spell save DCs, and its additional effect becomes {@damage 6d12}. Impervious Plate becomes +3 AC. Elemental Core becomes {@damage 6d12}. Relentless grants 40 Temporary Hit Points. Guardian allows its reroll once per turn instead of once per round.",
+          "Breaker ignores both Resistance and Immunity to damage dealt through the object."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "3b7e8e9cbae07e3e",
+        "name": "Grand Armament",
+        "type": "utility",
+        "descriptionEntries": [
+          "You inscribe grand enchantments upon equipment fit for legendary conflict. During casting, touch up to twelve non-Artifact objects, enchanting each for the duration as a Grand Armament with two selected Armament Properties. Each can benefit from only one casting at a time. No Concentration is required.",
+          "You can change the properties of any Grand Armament at any time during the spell's duration, regardless of distance or planar boundaries, requiring no action.",
+          {
+            "type": "table",
+            "caption": "Grand Armament Progression",
+            "colLabels": [
+              "Spell Slot",
+              "Maximum Objects",
+              "Properties per Object"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-5",
+              "col-5"
+            ],
+            "rows": [
+              [
+                "8th",
+                "12",
+                "2"
+              ],
+              [
+                "9th",
+                "24",
+                "4; improved properties as described below"
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Bestow selected magical properties on equipment and adjust those properties remotely for the duration. Only chosen properties apply; higher slots unlock stronger armaments."
+        ]
+      },
+      {
+        "foundryId": "b934907d8e9858da",
+        "name": "Armament Properties",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Supreme Edge",
+            "entries": [
+              "If the object is a weapon, it gains a +3 bonus to attack and damage rolls. If it already has a magical bonus, use whichever bonus is higher. Its attacks count as magical and ignore Resistance to damage from attacks made with that weapon."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Spell Conduit",
+            "entries": [
+              "If the object is a Spellcasting Focus, the wielder gains a +3 bonus to spell attack rolls and spell save DCs. If another effect already grants such a bonus, use the higher bonus rather than adding them together. In addition, once on each of the wielder's turns when a spell deals damage or restores Hit Points, one roll of that spell deals or restores an additional {@damage 3d12}."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Impervious Plate",
+            "entries": [
+              "If the object is armor or a shield, it grants an additional +2 bonus to AC. The wearer also gains Resistance to Bludgeoning, Piercing, and Slashing damage."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Elemental Core",
+            "entries": [
+              "Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. A weapon deals an additional {@damage 3d12} damage of the chosen type whenever it hits. For a Spellcasting Focus, once per turn when the wielder deals damage with a spell, one target of that spell takes an additional {@damage 3d12} damage of the chosen type."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Breaker",
+            "entries": [
+              "Damage dealt using the object ignores Resistance. If the target is Immune to that damage type, the Immunity instead functions as Resistance. Objects and structures damaged using the Grand Armament take maximum damage from its damage dice."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Unerring",
+            "entries": [
+              "Attack rolls made using the object ignore Half Cover and Three-Quarters Cover. A weapon attack that misses its target by 5 or less instead hits. A spell attack made through a Spellcasting Focus that misses by 5 or less instead deals half its normal damage without counting as a hit."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Guardian",
+            "entries": [
+              "While the creature is wearing, carrying, or wielding the object, it has Advantage on all saving throws. Once per round when it fails a saving throw, it can reroll that saving throw and must use the new result."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Relentless",
+            "entries": [
+              "At the start of each of its turns, the wielder gains 20 Temporary Hit Points. If it already has Temporary Hit Points granted by this property, those Hit Points are replaced rather than added together."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Swift Casting",
+            "entries": [
+              "If the object is a Spellcasting Focus, once on each of the wielder's turns it can cast a spell with a casting time of 1 Action as a Bonus Action instead. Using this property doesn't prevent the creature from casting another leveled spell during the same turn."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Perfect Balance",
+            "entries": [
+              "A weapon bearing this property has its normal and long ranges doubled if it has a range. It can be drawn, stowed, or recovered instantly. If thrown, it returns to the wielder's hand immediately after the attack resolves. The wielder can't be disarmed of it unless willing."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "If the object is a weapon, it gains a +3 bonus to attack and damage rolls. Its attacks count as magical and ignore Resistance to damage from attacks made with that weapon. If the object is a Spellcasting Focus, the wielder gains a +3 bonus to spell attack rolls and spell save DCs. If the object is armor or a shield, it grants an additional +2 bonus to AC."
+        ]
+      },
+      {
+        "foundryId": "8bdf4a3b7a5a6097",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a 9th-Level Spell Slot",
+            "entries": [
+              "The spell becomes permanent until dispelled, and you can enchant up to twenty-four objects. Each Grand Armament can have four Armament Properties instead of two. Supreme Edge becomes +4. Spell Conduit becomes +4 to spell attacks and spell save DCs, and its additional effect becomes {@damage 6d12}. Impervious Plate becomes +3 AC. Elemental Core becomes {@damage 6d12}. Relentless grants 40 Temporary Hit Points. Guardian allows its reroll once per turn instead of once per round.",
+              "Breaker ignores both Resistance and Immunity to damage dealt through the object."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The spell becomes permanent until dispelled, and you can enchant up to twenty-four objects. Each Grand Armament can have four Armament Properties instead of two. Supreme Edge becomes +4. Spell Conduit becomes +4 to spell attacks and spell save DCs, and its additional effect becomes [[/r 6d12]]."
+        ]
+      },
+      {
+        "foundryId": "69b0209050eea399",
+        "name": "Supreme Edge",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "18725b57c13955d2"
+          },
+          {
+            "foundryId": "3c8ce324ca093243"
+          }
+        ],
+        "descriptionEntries": [
+          "Apply only to equipment eligible for this feature. Choose the applicable enhancement; the normal activation, cost, and duration still apply."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Bestow selected magical properties on equipment and adjust those properties remotely for the duration. Only chosen properties apply; higher slots unlock stronger armaments. Spell Slot | Maximum Objects | Properties per Object; 8th | 12 | 2; 9th | 24 | 4; improved properties as described below"
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "7cc2b2cad645544a",
+        "name": "Slot 8 — Impervious Plate",
+        "descriptionEntries": [
+          "Only for a wearer of Grand Armament armor or shield with Impervious Plate selected. +2 AC and Resistance to Bludgeoning, Piercing, and Slashing. Use only the profile matching its casting."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "mode": 2,
+            "value": "2",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "bludgeoning",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "piercing",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "slashing",
+            "priority": 20
+          }
+        ]
+      },
+      {
+        "foundryId": "df1eeef4e390d188",
+        "name": "Slot 9 — Impervious Plate",
+        "descriptionEntries": [
+          "Only for a wearer of Grand Armament armor or shield with Impervious Plate selected. +3 AC and Resistance to Bludgeoning, Piercing, and Slashing. Use only the profile matching its casting."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "bludgeoning",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "piercing",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "slashing",
+            "priority": 20
+          }
+        ]
+      },
+      {
+        "foundryId": "18725b57c13955d2",
+        "name": "Slot 8 — Supreme Edge",
+        "descriptionEntries": [
+          "Select Supreme Edge as one of this Grand Armament's properties. Use +3 or the existing magical bonus, whichever is higher."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.magicalBonus",
+            "mode": 4,
+            "value": "3",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "enchantmentLevelMin": 8,
+        "enchantmentLevelMax": 8
+      },
+      {
+        "foundryId": "3c8ce324ca093243",
+        "name": "Slot 9 — Supreme Edge",
+        "descriptionEntries": [
+          "Select Supreme Edge as one of this Grand Armament's properties. Use +4 or the existing magical bonus, whichever is higher."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.magicalBonus",
+            "mode": 4,
+            "value": "4",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment",
+        "enchantmentLevelMin": 9,
+        "enchantmentLevelMax": 9
+      }
+    ],
+    "html": "You inscribe grand enchantments upon equipment fit for legendary conflict. During casting, touch up to twelve non-Artifact objects, enchanting each for the duration as a Grand Armament with two selected Armament Properties. Each can benefit from only one casting at a time. No Concentration is required.\nYou can change the properties of any Grand Armament at any time during the spell's duration, regardless of distance or planar boundaries, requiring no action.\nChoose properties for each object; only selected properties apply. At 8th level, enchant up to 12 objects with two properties each for 30 days. At 9th level, enchant up to 24 objects with four properties each until dispelled. Both allow changing properties and permissions without an action across any distance or plane.\n<table class=\"wiki-table\"><caption>Selected Property Benefits by Spell Slot</caption><tr><th class=\"parser-col-2\">Property</th><th class=\"parser-col-5\">8th-Level Slot</th><th class=\"parser-col-5\">9th-Level Slot</th></tr><tr><td class=\"parser-col-2\">Supreme Edge</td><td class=\"parser-col-5\">Weapon: +3 attack and damage; magical attacks ignore Resistance. Use the higher existing bonus.</td><td class=\"parser-col-5\">Bonus becomes +4.</td></tr><tr><td class=\"parser-col-2\">Spell Conduit</td><td class=\"parser-col-5\">Focus: +3 spell attack and save DC, using the higher existing bonus; once on each wielder turn, +{@damage 3d12} to one spell damage or healing roll.</td><td class=\"parser-col-5\">Bonus becomes +4; additional roll becomes {@damage 6d12}.</td></tr><tr><td class=\"parser-col-2\">Impervious Plate</td><td class=\"parser-col-5\">Armor or Shield: +2 AC and Resistance to Bludgeoning, Piercing, and Slashing.</td><td class=\"parser-col-5\">AC bonus becomes +3.</td></tr><tr><td class=\"parser-col-2\">Elemental Core</td><td class=\"parser-col-5\">Chosen damage type: +{@damage 3d12} per weapon hit, or to one spell target once per turn through a focus.</td><td class=\"parser-col-5\">Additional damage becomes {@damage 6d12}.</td></tr><tr><td class=\"parser-col-2\">Breaker</td><td class=\"parser-col-5\">Ignore Resistance; treat Immunity as Resistance; maximize damage dice against objects and structures.</td><td class=\"parser-col-5\">Ignore both Resistance and Immunity.</td></tr><tr><td class=\"parser-col-2\">Guardian</td><td class=\"parser-col-5\">Advantage on all saves; reroll one failed save per round, using the new result.</td><td class=\"parser-col-5\">Reroll once per turn instead.</td></tr><tr><td class=\"parser-col-2\">Relentless</td><td class=\"parser-col-5\">20 Temporary Hit Points at the start of each wielder turn; replace earlier Temporary Hit Points from this property.</td><td class=\"parser-col-5\">40 Temporary Hit Points instead.</td></tr><tr><td class=\"parser-col-2\">Unerring</td><td class=\"parser-col-5\">Ignore Half and Three-Quarters Cover. Weapon attacks missing by 5 or less hit; spell attacks through a focus missing by 5 or less deal half damage without hitting.</td><td class=\"parser-col-5\">Unchanged.</td></tr><tr><td class=\"parser-col-2\">Swift Casting</td><td class=\"parser-col-5\">Focus: once on each wielder turn, cast a 1-Action spell as a Bonus Action; this permits another leveled spell that turn.</td><td class=\"parser-col-5\">Unchanged.</td></tr><tr><td class=\"parser-col-2\">Perfect Balance</td><td class=\"parser-col-5\">Double weapon ranges; instantly draw, stow, or recover it; thrown weapon returns after the attack; no unwilling disarming.</td><td class=\"parser-col-5\">Unchanged.</td></tr></table>\n<table class=\"wiki-table\"><caption>Grand Armament Progression</caption><tr><th class=\"parser-col-2 text-center\">Spell Slot</th><th class=\"parser-col-5\">Maximum Objects</th><th class=\"parser-col-5\">Properties per Object</th></tr><tr><td class=\"parser-col-2 text-center\">8th</td><td class=\"parser-col-5\">12</td><td class=\"parser-col-5\">2</td></tr><tr><td class=\"parser-col-2 text-center\">9th</td><td class=\"parser-col-5\">24</td><td class=\"parser-col-5\">4; improved properties as described below</td></tr></table>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Armament Properties</div><div class=\"parser-entries-content\"><div class=\"parser-entries\"><div class=\"parser-entries-name\">Supreme Edge</div><div class=\"parser-entries-content\">If the object is a weapon, it gains a +3 bonus to attack and damage rolls. If it already has a magical bonus, use whichever bonus is higher. Its attacks count as magical and ignore Resistance to damage from attacks made with that weapon.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Spell Conduit</div><div class=\"parser-entries-content\">If the object is a Spellcasting Focus, the wielder gains a +3 bonus to spell attack rolls and spell save DCs. If another effect already grants such a bonus, use the higher bonus rather than adding them together. In addition, once on each of the wielder's turns when a spell deals damage or restores Hit Points, one roll of that spell deals or restores an additional {@damage 3d12}.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Impervious Plate</div><div class=\"parser-entries-content\">If the object is armor or a shield, it grants an additional +2 bonus to AC. The wearer also gains Resistance to Bludgeoning, Piercing, and Slashing damage.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Elemental Core</div><div class=\"parser-entries-content\">Choose Acid, Cold, Fire, Lightning, Necrotic, Radiant, or Thunder. A weapon deals an additional {@damage 3d12} damage of the chosen type whenever it hits. For a Spellcasting Focus, once per turn when the wielder deals damage with a spell, one target of that spell takes an additional {@damage 3d12} damage of the chosen type.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Breaker</div><div class=\"parser-entries-content\">Damage dealt using the object ignores Resistance. If the target is Immune to that damage type, the Immunity instead functions as Resistance. Objects and structures damaged using the Grand Armament take maximum damage from its damage dice.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Unerring</div><div class=\"parser-entries-content\">Attack rolls made using the object ignore Half Cover and Three-Quarters Cover. A weapon attack that misses its target by 5 or less instead hits. A spell attack made through a Spellcasting Focus that misses by 5 or less instead deals half its normal damage without counting as a hit.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Guardian</div><div class=\"parser-entries-content\">While the creature is wearing, carrying, or wielding the object, it has Advantage on all saving throws. Once per round when it fails a saving throw, it can reroll that saving throw and must use the new result.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Relentless</div><div class=\"parser-entries-content\">At the start of each of its turns, the wielder gains 20 Temporary Hit Points. If it already has Temporary Hit Points granted by this property, those Hit Points are replaced rather than added together.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Swift Casting</div><div class=\"parser-entries-content\">If the object is a Spellcasting Focus, once on each of the wielder's turns it can cast a spell with a casting time of 1 Action as a Bonus Action instead. Using this property doesn't prevent the creature from casting another leveled spell during the same turn.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Perfect Balance</div><div class=\"parser-entries-content\">A weapon bearing this property has its normal and long ranges doubled if it has a range. It can be drawn, stowed, or recovered instantly. If thrown, it returns to the wielder's hand immediately after the attack resolves. The wielder can't be disarmed of it unless willing.</div></div></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sovereign Ownership</div><div class=\"parser-entries-content\">Authorize creatures separately for each object's properties; others can carry it but receive no spell benefits. Change permissions and selected properties at any time without an action, across any distance or plane.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

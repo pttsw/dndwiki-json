@@ -1,0 +1,740 @@
+{
+  "dataType": "class",
+  "uid": "class_Dragon Knight|DK",
+  "id": "Dragon Knight|DK",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Dragon Knight"
+  },
+  "mainSource": {
+    "source": "DK",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "DK",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Dragon Knight",
+    "hd": {
+      "number": 1,
+      "faces": 10
+    },
+    "proficiency": [
+      "con",
+      "cha"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "arcana",
+              "athletics",
+              "deception",
+              "intimidation",
+              "perception",
+              "persuasion"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@filter martial weapon|items|type=martial weapon|source=phb} and a {@item shield|phb} or (b) two {@filter martial weapons|items|type=martial weapon|source=phb}",
+        "(a) {@item chain mail|phb}, (b) {@item scale mail|phb} or (c) {@item leather armor|phb}",
+        "(a) a {@item light crossbow|phb} and 20 bolts or (b) five {@item javelin|phb}s",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ],
+      "goldAlternative": "{@dice 5d4×10|4d4 × 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "chain mail|phb"
+          ],
+          "b": [
+            "scale mail|phb"
+          ],
+          "c": [
+            "leather armor|phb"
+          ]
+        },
+        {
+          "a": [
+            "light crossbow|phb"
+          ],
+          "b": [
+            {
+              "item": "javelin|phb",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "name": "Dragon Covenant",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 1,
+        "entries": [
+          "At 1st level, you form a covenant with a type of dragon. The damage type associated with each dragon is used by features you gain later. You also gain the service of a dragon, who's statistics can be found at the end of the document. The dragon gains additional damage immunities and traits, depending on the type of dragon you chose for your Dragon Covenant.",
+          {
+            "type": "table",
+            "caption": "Dragon Covenant",
+            "colLabels": [
+              "Dragon",
+              "Damage Type",
+              "Dragon",
+              "Damage Type"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-2",
+              "col-3 text-center",
+              "col-9"
+            ],
+            "rows": [
+              [
+                "Black",
+                "Acid",
+                "Gold",
+                "Fire"
+              ],
+              [
+                "Blue",
+                "Lightning",
+                "Green",
+                "Poison"
+              ],
+              [
+                "Brass",
+                "Fire",
+                "Red",
+                "Fire"
+              ],
+              [
+                "Bronze",
+                "Lightning",
+                "Silver",
+                "Cold"
+              ],
+              [
+                "Copper",
+                "Acid",
+                "White",
+                "Cold"
+              ]
+            ]
+          },
+          "When you die, your dragon also dies after a number of hours equal to your dragon knight level. If your dragon companion is ever slain, the magical bond you share allows you to return it to life. With 8 hours of work and the expenditure of 25 gp worth of precious gems per your dragon knight level, you can call forth your companion's spirit and use your magic to create a new body for it. You can return a dragon companion to life in this manner even if you do not possess any part of its body.",
+          "Returning your dragon to life is a gruelling process, and you must expend a number of hit dice equal to half your dragon knight level (rounded up) to perform this ritual.",
+          "Finally, you can speak, read, and write Draconic due to the bond you and your dragon share."
+        ]
+      },
+      {
+        "name": "Companion's Bond",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 1,
+        "entries": [
+          "Also at 1st level, your dragon gains a number of benefits because of the bond you have forged together.",
+          "The dragon obeys your commands as best it can. Your dragon shares your initiative, and acts on your turn. You determine its actions, decisions, attitudes, and so on (no action required by you). If you are incapacitated, your dragon acts on its own. If you're absent, it rolls its own initiative.",
+          "Your dragon can't take the Attack action. It has yet to master flying and falls if it ends its turn in the air. Additionally, it can't be used as a mount or can't fly with a creature it has grappled.",
+          "Your dragon companion has abilities and game statistics determined in part by your level. Your dragon uses your proficiency bonus rather than its own. While not wearing barding, your dragon companion has a natural armour class of 11 + its Constitution modifier + your proficiency bonus.",
+          "For each dragon knight level after 1st, your dragon companion gains hit points equal to 6 + its Constitution modifier, and it gains one additional hit die. The dragon's hit dice are d10s, regardless of its size. When the dragon is reduced to 0 hit points, it makes death saving throws as a player would.",
+          "Your dragon companion also gains proficiency in two skills of your choice, and shares your saving throw proficiencies. Your dragon companion can't attune to or activate magical items.",
+          "Your dragon companion's level is equal to your dragon knight level for the purpose of calculating spells like polymorph and true polymorph.",
+          "You and your dragon always know the direction to one another, and can communicate with vague images, emotions, and feelings, regardless of distance to one another.",
+          "Whenever you gain the Ability Score Improvement class feature, your dragon's abilities also improve. Your dragon can increase one ability score of your choice by 2, or it can increase two ability scores of your choice by 1. As normal, your dragon can't increase an ability score above 20 using this feature. Your dragon companion can't take feats.",
+          "Your dragon shares your alignment, and has a personality trait and a flaw that you can roll for or select from the tables below. Your dragon shares your ideal, and its bond is always \"I will protect my knight; I will do the best I can for my knight; I will die for my knight.\"",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d4}",
+              "Trait"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "I love to collect gems and art pieces."
+              ],
+              [
+                "2",
+                "If you threaten my friends, you threaten me."
+              ],
+              [
+                "3",
+                "I stay on alert so others can rest."
+              ],
+              [
+                "4",
+                "I love to explore, so that I can discover and learn about different cultures."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d4}",
+              "Flaw"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "As a dragon, I'm naturally superior to others."
+              ],
+              [
+                "2",
+                "I'm secretly terrified of other dragons."
+              ],
+              [
+                "3",
+                "I hold permanent grudge against anyone who offends my knight."
+              ],
+              [
+                "4",
+                "I get jealous when my knight spends time with people other than me."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 2,
+        "entries": [
+          "You adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take the same Fighting Style option more than once, even if you get to choose again.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Archery"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Dueling"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Great Weapon Fighting"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Two-Weapon Fighting"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon's Fury",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 2,
+        "entries": [
+          "At 2nd level, your dragon companion is ready for battle, and can now take the Attack action in combat.",
+          "Additionally, your dragon gains the following attack options, which it can use with the Attack action. Your dragon is proficient with them, and adds its Strength modifier to their attack and damage rolls. If an option causes a creature to make a saving throw, the save DC is equal to 8 + your proficiency bonus + the dragon's Strength modifier. Your dragon can use these attack options a number of times equal to its Strength modifier (minimum of once.) It regains any expended uses when it finishes a short or long rest.",
+          {
+            "type": "entries",
+            "name": "Bite Attack",
+            "entries": [
+              "Your dragon makes a melee weapon attack against a creature within 5 feet of it. On a hit, the target takes 1d6 piercing damage, and an extra 1d6 damage. This extra damage increases to 2d6 at 6th level, 3d6 at 10th level, and 4d6 at 14th level. The additional damage is the same type as the one associated with your Draconic Covenant."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Tail Attack",
+            "entries": [
+              "The dragon makes a melee weapon attack against a creature within 5 feet of it. On a hit, the target takes 1d6 bludgeoning damage, and must succeed on a Strength saving throw or be knocked prone. The reach of this attack increases to 10ft at 6th level, 15ft at 10th level, and 20ft at 14th level."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Wing Attack",
+            "entries": [
+              "Rather than making an attack, your dragon can beat its wings. Creatures of your choice within 5 feet of your dragon must make a Strength saving throw. On a failed save, a creature is pushed 5 feet away from the dragon. The range of the push and distance a creature is pushed on a failed save increase by 5 feet at 6th level, 10th level, and 14th level. Immediately after making this special attack, your dragon can move up to half its flying speed."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Knight Practice",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 3,
+        "entries": [
+          "All dragon knights can call themselves members of the Rider Practice, Elemental Practice, Platinum Practice, or Shadow Practice. The Rider Practice focuses on working in sync with their dragon: both in and out of the heat of combat. The Elemental Practice heightens their battle skill with magic, unleashing destruction on their foes. The Platinum Practice uses the divine magic of Bahamut to support their allies, protecting them with their holy light. The Shadow Practice uses misdirection and guile to gain the upper hand in all situations.",
+          "Your choice grants you features when you choose it at 3rd level and again at 7th, 10th, 15th, and 18th level."
+        ],
+        "classFeature": "Dragon Knight Practice|Dragon Knight|DK|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dragon Knight Practice"
+      },
+      {
+        "name": "Eye For Detail",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 3,
+        "entries": [
+          "Also at 3rd level, you can easily discern the value and rarity of gems, art pieces, and magical items. You can spend 1 minute studying a gem or art piece, after which you learn it's exact value. Additionally, if it is a gemstone, you learn what kind of gemstone it is. If it's an art piece, you learn how old it is.",
+          "Furthermore, you can cast the {@spell identify} spell, but only as a ritual. You don't require material components for the spell when you cast it this way."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. You can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Coordinated Assault",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.",
+          "At 11th level, when you miss a weapon attack on your turn, your dragon can use their reaction to make a single claw attack."
+        ]
+      },
+      {
+        "name": "Draconic Growth",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 5,
+        "entries": [
+          "Also at 5th level, your dragon companion continues to grow, and gains the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "At 5th level your dragon companion's flying speed increases by 15 feet, it's other speeds increase by 10 feet, and it no longer falls to the ground if it ends its turn in the air. At 9th level it's flying speed and other speeds increase by a further 15 feet and 10 feet respectively."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rending Strikes",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 5,
+        "entries": [
+          "Also at 5th level, your dragon companion continues to grow, and gains the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "Also at 5th level, the damage of your dragon's bite, claw, and tail attacks increases to 2d6.",
+              "Additionally, your dragon companion's attacks count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bite Damage (2d6)",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 6,
+        "entries": [
+          "The extra elemental damage dealt by your dragon's bite attack increases to 2d6 at 10th level."
+        ]
+      },
+      {
+        "name": "Breath Weapon",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 6,
+        "entries": [
+          "Starting at 6th level, your dragon has developed the ability to unleash raw, destructive elements from its mouth. The damage of the breath weapon, as well as its area, is determined by the colour of your dragon.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Dragon",
+              "Breath Weapon",
+              "Dragon",
+              "Breath Weapon"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-2",
+              "col-3 text-center",
+              "col-9"
+            ],
+            "rows": [
+              [
+                "Black",
+                "5 by 30 ft. line (Dex. save)",
+                "Gold",
+                "15 ft. cone (Dex. save)"
+              ],
+              [
+                "Blue",
+                "5 by 30 ft. line (Dex. save)",
+                "Green",
+                "15 ft. cone (Con. save)"
+              ],
+              [
+                "Brass",
+                "5 by 30 ft. line (Dex. save)",
+                "Red",
+                "15 ft. cone (Dex. save)"
+              ],
+              [
+                "Bronze",
+                "5 by 30 ft. line (Dex. save)",
+                "Silver",
+                "15 ft. cone (Con. save)"
+              ],
+              [
+                "Copper",
+                "5 by 30 ft. line (Dex. save)",
+                "White",
+                "15 ft. cone (Con. save)"
+              ]
+            ]
+          },
+          "As an action on its turn, the dragon can exhale this destructive energy. Each creature in the area takes 4d6 damage on a failed save, or half as much on a successful one, with the saving throw calculated as follows:",
+          {
+            "type": "abilityDc",
+            "name": "Breath",
+            "attributes": [
+              "con"
+            ]
+          },
+          "The area of the line and cone and the damage of the breath weapon increase as you gain levels in this class, as shown below.",
+          "Once your dragon has used this ability, it cannot do so again until you finish a short or long rest.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Level",
+              "Damage",
+              "Area"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-2",
+              "col-3"
+            ],
+            "rows": [
+              [
+                "6th",
+                "4d8",
+                "5 by 30 ft. line / 15 ft. cone"
+              ],
+              [
+                "9th",
+                "6d8",
+                "5 by 60 ft. line / 30 ft. cone"
+              ],
+              [
+                "14th",
+                "8d8",
+                "5 by 90 ft. line / 60 ft. cone"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Knight Practice",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Dragon Knight Practice."
+        ],
+        "classFeature": "Dragon Knight Practice|Dragon Knight|DK|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dragon Knight Practice"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. You can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Draconic Advancement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 9,
+        "entries": [
+          "At 9th level, your dragon companion matures, allowing you to fight together more fluidly. Your dragon companion's size is now large, it can be used as a mount, and it is able to fly with a creature it has grappled. Additionally, as long as your dragon companion can see you, it has advantage on all saving throws."
+        ]
+      },
+      {
+        "name": "Bite Damage (3d6)",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 10,
+        "entries": [
+          "The extra elemental damage dealt by your dragon's bite attack increases to 3d6 at 10th level."
+        ]
+      },
+      {
+        "name": "Dragon Knight Practice feature",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Dragon Knight Practice."
+        ],
+        "classFeature": "Dragon Knight Practice feature|Dragon Knight|DK|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dragon Knight Practice feature"
+      },
+      {
+        "name": "Draconic Nature",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 11,
+        "entries": [
+          "At 11th level, you take on the physical aspects of a dragon. You gain resistance to the damage type associated with your Draconic Covenant, and you gain one of the following benefits:",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Scales",
+                "entries": [
+                  "Scales cover sections of your body, helping shield you from harm. While you aren't wearing armour, your AC equals 10 + your Dexterity modifier + your Charisma modifier. You can still wield a shield and get this benefit."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Eyes",
+                "entries": [
+                  "Your eyes become sharp and focused. You gain proficiency in the Perception and Investigation skills if you aren't already, and you have advantage on any (Wisdom) Perception or (Intelligence) Investigation checks based on sight."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Tail",
+                "entries": [
+                  " Your spine extends and you grow a scaled, muscular tail. When you take the Attack action on your turn, you can attempt to shove a creature within 10 feet of you as a bonus action."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. You can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Titanic Roar",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 13,
+        "entries": [
+          "Starting at 13th level, your dragon can let loose a vicious roar, filling nearby creatures with dread.",
+          "As an action on its turn, your dragon can roar. Any number of creatures of your choice within 20 feet of the dragon must make a Wisdom saving throw against the dragon's breath weapon DC. On a failed save, creatures are frightened of the dragon for 1 minute. The creature can repeat the saving throw at the end each of their turns, ending the effect on a success.",
+          "Once your dragon has used this ability, it can't do so again until you finish a long rest."
+        ]
+      },
+      {
+        "name": "Bite Damage (4d6)",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 14,
+        "entries": [
+          "The extra elemental damage dealt by your dragon's bite attack increases to 4d6 at 14th level."
+        ]
+      },
+      {
+        "name": "Legacy of the Dragon",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 14,
+        "entries": [
+          "At 14th level, you have been blessed with a dragon's extended lifespan. You age only one year for every ten years that pass, and can't be aged magically."
+        ]
+      },
+      {
+        "name": "Dragon Knight Practice feature",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Dragon Knight Practice."
+        ],
+        "classFeature": "Dragon Knight Practice feature|Dragon Knight|DK|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dragon Knight Practice feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. You can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Ancient Resistance",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 17,
+        "entries": [
+          "At 17th level, you can shrug off even the most dangerous effects. Whenever you or your dragon fail a saving throw, you can choose to turn that failure into a success.",
+          "Once you use this feature, you can't do so again until you finish a long rest."
+        ]
+      },
+      {
+        "name": "Dragon Knight Practice feature",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain a feature granted by your Dragon Knight Practice."
+        ],
+        "classFeature": "Dragon Knight Practice feature|Dragon Knight|DK|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dragon Knight Practice feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. You can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Fulfilled Covenant",
+        "source": "DK",
+        "className": "Dragon Knight",
+        "classSource": "DK",
+        "level": 20,
+        "entries": [
+          "At 20th level, you and your dragon share hit points, the total of which is equal to your hit point maximum + your dragon's hit point maximum. Whenever one of you takes damage, that damage is subtracted from your combined hit point maximum. When this hit point maximum hits 0, both you and your dragon fall unconscious, but only you make death saving throws. If you become stable or die, so does your dragon. If you receive any healing, both you and your dragon return to consciousness. When you spend hit dice during a short rest, you can use both your hit dice and your dragon's hit dice to restore hit points."
+        ]
+      }
+    ],
+    "subclassTitle": "Dragon Knight Practice",
+    "hasFluff": true
+  },
+  "classes": [
+    "Elemental Practice|DK",
+    "Garden Practice|DK",
+    "Platinum Practice|DK",
+    "Rider Practice|DK",
+    "Shadow Practice|DK",
+    "Valiant Practice|DK"
+  ]
+}

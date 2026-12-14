@@ -1,0 +1,365 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Endless Thunderbolt|FftForbiddenTome",
+  "id": "Endless Thunderbolt|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Endless Thunderbolt"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Endless Thunderbolt",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "damageInflict": [
+      "lightning"
+    ],
+    "entries": [
+      "You unleash a bolt of lightning so violently overcharged that its energy continues multiplying as it tears through its victims. Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes {@damage 14d12} Lightning damage. On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Explosive Current",
+        "entries": [
+          "Each 9, 10, 11, or 12 rolled on a damage d12 generates another d12 added to that same damage roll. Additional dice can trigger this again without limit."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Overkill Arc",
+        "entries": [
+          "Reducing a creature to 0 Hit Points lets you arc to another visible creature within 60 feet of it, resolving a fresh instance at the original slot level without an action, slot, or components.",
+          "Each new target saves and takes the full initial damage appropriate to that slot, with Explosive Current, Conductive Ruin, and Overkill Arc applying normally. Arcs are unlimited, but each creature is eligible only once per original casting."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Conductive Ruin",
+        "entries": [
+          "If a target is wearing metal armor, composed primarily of metal, or standing in a substantial body of water, it has Disadvantage on its saving throw against this spell. Objects and structures made primarily of metal automatically fail their saving throw and take maximum damage."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "The initial damage becomes {@damage 20d12} Lightning damage, and Explosive Current triggers whenever a damage die rolls 8, 9, 10, 11, or 12."
+              ],
+              [
+                "9th",
+                "The initial damage becomes {@damage 30d12} Lightning damage, and Explosive Current triggers whenever a damage die rolls 7, 8, 9, 10, 11, or 12. The spell ignores Resistance to Lightning damage. A creature immune to Lightning damage instead has Resistance to this spell."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "cdb980182decd0a7",
+        "name": "Endless Thunderbolt",
+        "type": "utility",
+        "descriptionEntries": [
+          "You unleash a bolt of lightning so violently overcharged that its energy continues multiplying as it tears through its victims. Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes {@damage 14d12} Lightning damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=3ee504e615654dda]]{Dexterity Save} · [[/item activity=cf2ec1d792ef6a8a]]{Lightning {@dice 14d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes [[/r 14d12]] Lightning damage. On a successful save, it takes half as much damage.",
+          "[[/item activity=3ee504e615654dda]]{Dexterity Save} · [[/item activity=cf2ec1d792ef6a8a]]{Lightning {@dice 14d12}}"
+        ]
+      },
+      {
+        "foundryId": "3ee504e615654dda",
+        "name": "Endless Thunderbolt — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You unleash a bolt of lightning so violently overcharged that its energy continues multiplying as it tears through its victims. Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes {@damage 14d12} Lightning damage. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(14 + 6 * min(1,max(0,@scaling.increase - 0)) + 10 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes [[/r 14d12]] Lightning damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "cf2ec1d792ef6a8a",
+        "name": "Endless Thunderbolt — Lightning 14d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 14d12} Lightning damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(14 + 6 * min(1,max(0,@scaling.increase - 0)) + 10 * min(1,max(0,@scaling.increase - 1)))d12"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 14d12]] Lightning damage."
+        ]
+      },
+      {
+        "foundryId": "5a42dbffa5cfda6d",
+        "name": "Overkill Arc",
+        "type": "utility",
+        "descriptionEntries": [
+          "Reducing a creature to 0 Hit Points lets you arc to another visible creature within 60 feet of it, resolving a fresh instance at the original slot level without an action, slot, or components.",
+          "Each new target saves and takes the full initial damage appropriate to that slot, with Explosive Current, Conductive Ruin, and Overkill Arc applying normally. Arcs are unlimited, but each creature is eligible only once per original casting."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Reducing a creature to 0 Hit Points lets you arc to another visible creature within 60 feet of it, resolving a fresh instance at the original slot level without an action, slot, or components. Each new target saves and takes the full initial damage appropriate to that slot, with Explosive Current, Conductive Ruin, and Overkill Arc applying normally."
+        ]
+      },
+      {
+        "foundryId": "f2ef745a0a431eb7",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "The initial damage becomes {@damage 20d12} Lightning damage, and Explosive Current triggers whenever a damage die rolls 8, 9, 10, 11, or 12."
+                  ],
+                  [
+                    "9th",
+                    "The initial damage becomes {@damage 30d12} Lightning damage, and Explosive Current triggers whenever a damage die rolls 7, 8, 9, 10, 11, or 12. The spell ignores Resistance to Lightning damage. A creature immune to Lightning damage instead has Resistance to this spell."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: The initial damage becomes 20d12 Lightning damage, and Explosive Current triggers whenever a damage die rolls 8, 9, 10, 11, or 12. | 9th; Benefit: The initial damage becomes 30d12 Lightning damage, and Explosive Current triggers whenever a damage die rolls 7, 8, 9, 10, 11, or 12. The spell ignores Resistance to Lightning damage."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes [[/r 14d12]] Lightning damage. On a successful save, it takes half as much damage."
+      }
+    },
+    "html": "You unleash a bolt of lightning so violently overcharged that its energy continues multiplying as it tears through its victims. Choose one creature you can see within range. The target must make a Dexterity saving throw. On a failed save, it takes {@damage 14d12} Lightning damage. On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Explosive Current</div><div class=\"parser-entries-content\">Each 9, 10, 11, or 12 rolled on a damage d12 generates another d12 added to that same damage roll. Additional dice can trigger this again without limit.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Overkill Arc</div><div class=\"parser-entries-content\">Reducing a creature to 0 Hit Points lets you arc to another visible creature within 60 feet of it, resolving a fresh instance at the original slot level without an action, slot, or components.Each new target saves and takes the full initial damage appropriate to that slot, with Explosive Current, Conductive Ruin, and Overkill Arc applying normally. Arcs are unlimited, but each creature is eligible only once per original casting.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Conductive Ruin</div><div class=\"parser-entries-content\">If a target is wearing metal armor, composed primarily of metal, or standing in a substantial body of water, it has Disadvantage on its saving throw against this spell. Objects and structures made primarily of metal automatically fail their saving throw and take maximum damage.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

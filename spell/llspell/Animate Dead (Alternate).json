@@ -1,0 +1,274 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Animate Dead (Alternate)|llspell",
+  "id": "Animate Dead (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "N",
+  "displayName": {
+    "zh": "活化死尸（变体）",
+    "en": "Animate Dead (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 212
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Animate Dead (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 212
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a corpse or pile of bones, consumed by the casting of the spell to create the Undead Thrall"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You use dark magic to reanimate the bones or corpse of a creature of CR 3 or lower, transforming it into your Undead Thrall. Until destroyed, this Thrall uses the rules below:",
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The Undead Thrall is a shambling corpse with no memory of any abilities it had in life. It uses the same stat block, but its creature type becomes Undead, it has hit points equal to 7 times the level of the spell slot you spent to create it, and it uses your Spellcasting ability for attack and damage rolls. If commanded to attack, it only makes a single attack, even if it could have made more attacks in life.",
+          "Thralls cannot benefit from short or long rests or regain hit points. They are immune to the {@condition Exhaustion} condition, and do not require food, drink, air, or sleep. If it is destroyed, a Thrall cannot be raised as an Undead Thrall again."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Control",
+        "entries": [
+          "Undead Thralls follow your commands without question. If not given commands, a Thrall will not move and will only act to defend itself. In combat, all Undead Thralls share your initiative and act during your turn.",
+          "As a bonus action, you can mentally command any number of Thralls created with this spell so long as they are all within 120 feet. You can issue an individual command to each where you determine exactly how it acts, or you set a general course of action for it (\"defend this hall\"). So long as it is under your control, Thralls will follow commands until completed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Spellcasting",
+        "entries": [
+          "If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Undead Bond",
+        "entries": [
+          "While a Thrall is under your control, you cannot regain the spell slot you spent to create it. However, when you finish a long rest, you can end your control over a Thrall to regain the slot. If you do so, that Thrall is freed and is hostile to all living things, the spellcaster in particular."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell with a spell slot of 4th level or higher, the CR of the creatures you can raise as Undead Thralls increases by 1 for each slot level above 3rd."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Summon",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "cr": "@item.level"
+          }
+        ],
+        "match.attacks": true,
+        "bonuses.hp": "7 * @item.level - @summon.attributes.hp.max",
+        "creatureTypes": [
+          "undead"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": 1
+    },
+    "foundryImg": "icons/magic/death/skeleton-skull-soul-blue.webp",
+    "html": "You use dark magic to reanimate the bones or corpse of a creature of CR 3 or lower, transforming it into your Undead Thrall. Until destroyed, this Thrall uses the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The Undead Thrall is a shambling corpse with no memory of any abilities it had in life. It uses the same stat block, but its creature type becomes Undead, it has hit points equal to 7 times the level of the spell slot you spent to create it, and it uses your Spellcasting ability for attack and damage rolls. If commanded to attack, it only makes a single attack, even if it could have made more attacks in life.Thralls cannot benefit from short or long rests or regain hit points. They are immune to the {@condition Exhaustion|PHB} condition, and do not require food, drink, air, or sleep. If it is destroyed, a Thrall cannot be raised as an Undead Thrall again.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Control</div><div class=\"parser-entries-content\">Undead Thralls follow your commands without question. If not given commands, a Thrall will not move and will only act to defend itself. In combat, all Undead Thralls share your initiative and act during your turn.As a bonus action, you can mentally command any number of Thralls created with this spell so long as they are all within 120 feet. You can issue an individual command to each where you determine exactly how it acts, or you set a general course of action for it (\"defend this hall\"). So long as it is under your control, Thralls will follow commands until completed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spellcasting</div><div class=\"parser-entries-content\">If it can cast spells, you can command it to do so, but it uses your spell slots to fuel its spellcasting, even if it would normally be able to cast without spell slots.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Undead Bond</div><div class=\"parser-entries-content\">While a Thrall is under your control, you cannot regain the spell slot you spent to create it. However, when you finish a long rest, you can end your control over a Thrall to regain the slot. If you do so, that Thrall is freed and is hostile to all living things, the spellcaster in particular.</div></div>"
+  },
+  "zh": {
+    "name": "活化死尸（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 212
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Cleric",
+          "name": "牧师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 10,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一具尸体或一堆骨头，被施放该法术以创造不死奴仆时所消耗"
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你使用黑暗魔法复活一个挑战等级 3 或更低的生物的骨头或尸体，将其转化为你的不死奴仆。在被摧毁之前，此奴仆遵循以下规则：",
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "不死奴仆是一具蹒跚的尸体，不记得生前拥有的任何能力。它使用相同的数据卡，但其生物类型变为亡灵，其生命值等于你施放该法术所用法术位等级的 7 倍，并且它使用你的施法属性进行攻击和伤害掷骰。如果被命令攻击，它只会进行一次攻击，即使它生前可能进行多次攻击。",
+          "奴仆无法从短休或长休中获益，也无法恢复生命值。它们免疫{@condition 力竭}状态，且不需要食物、饮品、空气或睡眠。如果一个奴仆被摧毁，它就不能再次被复活为不死奴仆。"
+        ]
+      },
+      {
+        "ENG_name": "Control",
+        "type": "entries",
+        "name": "控制",
+        "entries": [
+          "不死奴仆会绝对服从你的命令。如果未收到命令，奴仆不会移动，只会进行自卫。在战斗中，所有不死奴仆与你共享先攻，并在你的回合内行动。",
+          "作为附赠动作，只要你以此法术创造的奴仆全部位于你 120 尺内，你就可以通过精神指令向任意数量的奴仆下达命令。你可以为每个奴仆下达具体的个体命令，决定其具体行动，或者为它设定一个通用的行动方针（例如\"守住这个大厅\"）。只要奴仆处于你的控制之下，它就会遵循命令直至完成。"
+        ]
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "type": "entries",
+        "name": "施法",
+        "entries": [
+          "如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。"
+        ]
+      },
+      {
+        "ENG_name": "Undead Bond",
+        "type": "entries",
+        "name": "亡灵联结",
+        "entries": [
+          "当奴仆处于你的控制之下时，你无法恢复施放该法术所消耗的法术位。但是，当你完成一次长休时，你可以结束对奴仆的控制以恢复法术位。如果你这样做，该奴仆会获得自由，并对所有活物充满敌意，特别是对施法者。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "如果你使用四环或更高法术位施放此法术，你可以复活为不死奴仆的生物挑战等级每比三环高一环，就提升 1。"
+        ]
+      }
+    ],
+    "miscTags": [
+      "SMN",
+      "UBA"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Summon",
+        "name": "召唤",
+        "type": "summon",
+        "summon.mode": "cr",
+        "profiles": [
+          {
+            "cr": "@item.level"
+          }
+        ],
+        "match.attacks": true,
+        "bonuses.hp": "7 * @item.level - @summon.attributes.hp.max",
+        "creatureTypes": [
+          "undead"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects.count": 1
+    },
+    "foundryImg": "icons/magic/death/skeleton-skull-soul-blue.webp",
+    "ENG_name": "Animate Dead (Alternate)",
+    "html": "你使用黑暗魔法复活一个挑战等级 3 或更低的生物的骨头或尸体，将其转化为你的不死奴仆。在被摧毁之前，此奴仆遵循以下规则：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">不死奴仆是一具蹒跚的尸体，不记得生前拥有的任何能力。它使用相同的数据卡，但其生物类型变为亡灵，其生命值等于你施放该法术所用法术位等级的 7 倍，并且它使用你的施法属性进行攻击和伤害掷骰。如果被命令攻击，它只会进行一次攻击，即使它生前可能进行多次攻击。奴仆无法从短休或长休中获益，也无法恢复生命值。它们免疫{@condition 力竭|PHB}状态，且不需要食物、饮品、空气或睡眠。如果一个奴仆被摧毁，它就不能再次被复活为不死奴仆。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">控制</div><div class=\"parser-entries-eng-name\">Control</div><div class=\"parser-entries-content\">不死奴仆会绝对服从你的命令。如果未收到命令，奴仆不会移动，只会进行自卫。在战斗中，所有不死奴仆与你共享先攻，并在你的回合内行动。作为附赠动作，只要你以此法术创造的奴仆全部位于你 120 尺内，你就可以通过精神指令向任意数量的奴仆下达命令。你可以为每个奴仆下达具体的个体命令，决定其具体行动，或者为它设定一个通用的行动方针（例如\"守住这个大厅\"）。只要奴仆处于你的控制之下，它就会遵循命令直至完成。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">施法</div><div class=\"parser-entries-eng-name\">Spellcasting</div><div class=\"parser-entries-content\">如果它能施法，你可以命令它这样做，但它会使用你的法术位来驱动其施法，即使它通常可以在没有法术位的情况下施法。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">亡灵联结</div><div class=\"parser-entries-eng-name\">Undead Bond</div><div class=\"parser-entries-content\">当奴仆处于你的控制之下时，你无法恢复施放该法术所消耗的法术位。但是，当你完成一次长休时，你可以结束对奴仆的控制以恢复法术位。如果你这样做，该奴仆会获得自由，并对所有活物充满敌意，特别是对施法者。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

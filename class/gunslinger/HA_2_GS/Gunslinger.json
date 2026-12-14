@@ -1,0 +1,1074 @@
+{
+  "dataType": "class",
+  "uid": "class_Gunslinger|HA:GS",
+  "id": "Gunslinger|HA:GS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "dex",
+    "cha"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "铳士",
+    "en": "Gunslinger"
+  },
+  "mainSource": {
+    "source": "HA:GS",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "HA:GS",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "铳士",
+    "classSpells": [
+      "神导术",
+      "光亮术",
+      "修复术",
+      "抵抗术",
+      "圣火术",
+      "维生术",
+      "奇术",
+      "亡者丧钟|xge",
+      "光耀祷词|xge"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "athletics",
+              "insight",
+              "intimidation",
+              "perception",
+              "sleight of hand",
+              "stealth",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "{@filter 枪械|items|type=枪械}",
+        "{@item 鞭子|phb}"
+      ],
+      "tools": [
+        "盗贼工具、修补工具或一种赌具"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "一件{@item 皮甲|phb}和一把{@filter 简易武器|items|source=phb|category=基础|type=简易武器}",
+        "一把{@item 佩枪|HA:GS}和 20 发{@item 子弹|HA:GS}",
+        "(a) 一把{@item 手炮|HA:GS}和 20 发{@item 子弹|HA:GS}，或 (b) 一把连发步枪和 20 发{@item 子弹|HA:GS}，或 (c) 一把锯短霰弹枪和 20 发{@item 霰弹|HA:GS}",
+        "(a) 一个{@item 地城套组|phb}，或 (b) 一个{@item 探索套组|phb}"
+      ],
+      "goldAlternative": "{@dice 6d4x10|6d4 x 10|起始金币}",
+      "defaultData": [
+        {
+          "_": [
+            "皮甲|phb",
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "_": [
+            "佩枪",
+            {
+              "item": "子弹|HA:GS",
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "a": [
+            "手炮",
+            {
+              "item": "子弹|HA:GS",
+              "quantity": 20
+            }
+          ],
+          "b": [
+            "连发步枪",
+            {
+              "item": "子弹|HA:GS",
+              "quantity": 20
+            }
+          ],
+          "c": [
+            "锯短霰弹枪",
+            {
+              "item": "霰弹|HA:GS",
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "a": [
+            "地城套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易武器",
+          "枪械"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "猛药"
+        ],
+        "rows": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Deadeye",
+        "name": "死瞳",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 1,
+        "entries": [
+          "从第 1 级起，在战斗中，你能以致命的效率进入状态。每当你以远程武器攻击命中一个生物，你在 d20 上需要掷出以在随后的远程武器攻击中造成重击的最低数字便降低 1。你可以多次获得此增益，但造成重击的阈值不能降低至 16 以下。",
+          "若你的攻击失手、你陷入失能状态，或你的回合结束时自上个回合结束以来你尚未攻击过任何生物，你便失去此增益。",
+          "从第 14 级起，每当你获得此增益时，你可以额外多获得一次，但造成重击的阈值仍不能降至 16 以下"
+        ]
+      },
+      {
+        "ENG_name": "Bad Medicine",
+        "name": "猛药",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 1,
+        "entries": [
+          "从第 1 级起，你在用火器造成重击时，决定额外伤害可以多掷一颗武器伤害骰。随着你在此职业中提升等级，额外骰子的数量也会增加，如铳士表中猛药一列所示。"
+        ]
+      },
+      {
+        "ENG_name": "Grit",
+        "name": "坚毅",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 2,
+        "entries": [
+          "从第 2 级起，过往苦战为你注入了坚定的意志之泉，其以坚毅点表示。你拥有的坚毅点数等于 1+你的感知调整值（最少 1 点）。",
+          "你可以消耗这些点数来驱动各种坚毅特性。你起始知晓四项这样的特性：振作、子弹时间、火力掩护和翻滚闪避。随着你在此职业中提升等级，你将学到更多坚毅特性。",
+          "你消耗的坚毅点在恢复前无法再次使用。每当你对敌对生物造成一次重击，你恢复 1 点已消耗的坚毅点；当你完成一次短休或长休时，你恢复所有已消耗的坚毅点。",
+          {
+            "ENG_name": "Buck Up",
+            "type": "entries",
+            "name": "振作",
+            "entries": [
+              "你可以以一个附赠动作消耗 1 点坚毅点，来消耗一颗或多颗生命骰，遵循使用生命骰恢复生命值的正常规则。你每次使用此特性时最多可消耗的生命骰数量等于你的熟练加值。"
+            ]
+          },
+          {
+            "ENG_name": "Bullet Time",
+            "type": "entries",
+            "name": "子弹时间",
+            "entries": [
+              "当一个你能看见的生物对你发动远程攻击时，你可以消耗 1 点坚毅点，使该攻击检定具有劣势。"
+            ]
+          },
+          {
+            "ENG_name": "Covering Fire",
+            "type": "entries",
+            "name": "火力掩护",
+            "entries": [
+              "当你持握一把火器时，若你 60 尺内一个你能看见的生物对除你之外的生物发动攻击，你可以消耗 1 点坚毅点作为反应，使该攻击检定具有劣势。"
+            ]
+          },
+          {
+            "ENG_name": "Dodge Roll",
+            "type": "entries",
+            "name": "翻滚闪避",
+            "entries": [
+              "你可以以一个附赠动作消耗 1 点坚毅点，移动至多 10 尺而不引发借机攻击。若你的速度为 0，你无法采取此附赠动作。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Quickdraw",
+        "name": "快速拔枪",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 2,
+        "entries": [
+          "从第 2 级起，你的先攻检定具有优势。此外，每当你拔出或收起一把火器时，你可以在同一移动或动作中拔出或收起任意数量的武器。"
+        ]
+      },
+      {
+        "ENG_name": "Gunslinger Trail",
+        "name": "铳士之路",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 3,
+        "entries": [
+          "从第 3 级起，你选择一条要走的道路：浪子、兽骑手、打手、传教士或启示者，各道路的详情见职业描述的末尾。你的选择会在第 3 级以及第 6、10 和 17 级赋予你特性。"
+        ],
+        "classFeature": "铳士之路|铳士|HA:GS|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 4,
+        "entries": [
+          "当你达到 4 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过，你不能通过此特性让属性值超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一项专长。"
+        ]
+      },
+      {
+        "name": "熟练项多样性",
+        "ENG_name": "熟练项多样性",
+        "level": 4,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 5,
+        "entries": [
+          "从第 5 级起，你在自己回合内采取{@action 攻击}动作时，可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Lock N' Load",
+        "name": "子弹上膛",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 5,
+        "entries": [
+          "从第 5 级起，你可以将装填或重新装填你持握的火器，作为你移动或动作的一部分。"
+        ]
+      },
+      {
+        "ENG_name": "Gunslinger Trail feature",
+        "name": "铳士之路特性",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 6,
+        "entries": [
+          "从第 6 级起，你获得一项由你的铳士之路赋予的特性。"
+        ],
+        "classFeature": "铳士之路特性|铳士|HA:GS|6",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ace In The Hole",
+        "name": "底牌",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 7,
+        "entries": [
+          "从第 7 级起，每回合一次，当你的攻击检定失手时，你可以消耗 1 点坚毅点，将你的感知调整值加到该检定结果上，从而可能将失手转为命中。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 8,
+        "entries": [
+          "当你达到 8 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过，你不能通过此特性让属性值超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一项专长。"
+        ]
+      },
+      {
+        "ENG_name": "Born Lucky",
+        "name": "天生幸运",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 9,
+        "entries": [
+          "从第 9 级起，当你被迫进行豁免检定时，你可以消耗 1 点坚毅点，使其具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Gunslinger Trail feature",
+        "name": "铳士之路特性",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 10,
+        "entries": [
+          "在第 10 级，你获得一项由你的铳士之路赋予的特性。"
+        ],
+        "classFeature": "铳士之路特性|铳士|HA:GS|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Frontier Justice",
+        "name": "边疆正义",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 11,
+        "entries": [
+          "从第 11 级起，当你持握火器时，若一个你能看见的生物自愿移入你周围 10 尺内的空间，你可以用你的反应对该生物进行一次远程武器攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 12,
+        "entries": [
+          "当你达到 12 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过，你不能通过此特性让属性值超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一项专长。"
+        ]
+      },
+      {
+        "name": "熟练项多样性",
+        "ENG_name": "熟练项多样性",
+        "level": 12,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "ENG_name": "Skullcracker",
+        "name": "碎颅",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 13,
+        "entries": [
+          "从第 13 级起，当你以远程武器攻击对一个正在专注的生物造成伤害时，该目标为维持专注所做的豁免检定具有劣势。如果该攻击是重击，目标自动未通过此豁免检定。"
+        ]
+      },
+      {
+        "ENG_name": "Deadeye Improvement",
+        "name": "死瞳进阶",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 14,
+        "entries": [
+          "从第 14 级起，在战斗中，你能以致命的效率进入状态。每当你以远程武器攻击命中一个生物，你在 d20 上需要掷出以在随后的远程武器攻击中造成重击的最低数字便降低 1。你可以多次获得此增益，但造成重击的阈值不能降低至 16 以下。",
+          "若你的攻击失手、你陷入失能状态，或你的回合结束时自上个回合结束以来你尚未攻击过任何生物，你便失去此增益。",
+          "从第 14 级起，每当你获得此增益时，你可以额外多获得一次，但造成重击的阈值仍不能降至 16 以下"
+        ]
+      },
+      {
+        "ENG_name": "Cheat Death",
+        "name": "幸免于难",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 15,
+        "entries": [
+          "从第 15 级起，当你的生命值降至 0 但并未立即死亡时，你可以消耗 1 点坚毅点，改为只剩 1 点生命值。你每次这样做，都会获得 1 级{@condition 力竭}。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 16,
+        "entries": [
+          "从第 16 级起，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过，你不能通过此特性让属性值超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一项专长。"
+        ]
+      },
+      {
+        "name": "熟练项多样性",
+        "ENG_name": "熟练项多样性",
+        "level": 16,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "ENG_name": "Gunslinger Trail feature",
+        "name": "铳士之路特性",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 17,
+        "entries": [
+          "在第 17 级，你获得一项由你的铳士之路赋予的特性。"
+        ],
+        "classFeature": "铳士之路特性|铳士|HA:GS|17",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "True Grit",
+        "name": "真坚毅",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 18,
+        "entries": [
+          "从第 18 级起，当你的回合开始且没有剩余坚毅点时，你恢复 1 点坚毅点。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 19,
+        "entries": [
+          "当你达到 19 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过，你不能通过此特性让属性值超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一项专长。"
+        ]
+      },
+      {
+        "name": "熟练项多样性",
+        "ENG_name": "熟练项多样性",
+        "level": 19,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "ENG_name": "Golden Gun",
+        "name": "黄金枪",
+        "source": "HA:GS",
+        "className": "铳士",
+        "classSource": "HA:GS",
+        "level": 20,
+        "entries": [
+          "从第 20 级起，当造成重击的阈值为 16 或更低时，你的远程武器攻击检定具有优势"
+        ]
+      }
+    ],
+    "subclassTitle": "铳士之路",
+    "ENG_name": "Gunslinger"
+  },
+  "en": {
+    "name": "Gunslinger",
+    "classSpells": [
+      "Guidance",
+      "Light",
+      "Mending",
+      "Resistance",
+      "Sacred Flame",
+      "Spare the Dying",
+      "Thaumaturgy",
+      "Toll the Dead|xge",
+      "Word of Radiace|xge"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "animal handling",
+              "athletics",
+              "insight",
+              "intimidation",
+              "perception",
+              "sleight of hand",
+              "stealth",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@filter firearms|items|type=firearm}",
+        "{@item whip|phb}"
+      ],
+      "tools": [
+        "Thieves' tools, tinker's tools, or one type of gaming set"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "a {@item leather armor|phb} and a {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}",
+        "a {@item Pistol, sidearm|HA:GS} and 20 {@item Rounds|HA:GS}",
+        "(a) a {@item Pistol, hand cannon|HA:GS} and 20 {@item Rounds|HA:GS} or (b) a repeating rifle and 20 {@item Rounds|HA:GS} or (c) a sawed-off shotgun and 20 {@item Shotshells|HA:GS}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ],
+      "goldAlternative": "{@dice 6d4x10|6d4 x 10|Starting Gold}",
+      "defaultData": [
+        {
+          "_": [
+            "leather armor|phb",
+            {
+              "equipmentType": "weaponSimple"
+            }
+          ]
+        },
+        {
+          "_": [
+            "Pistol, sidearm",
+            {
+              "item": "Rounds|HA:GS",
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "a": [
+            "Pistol, handcannon",
+            {
+              "item": "Rounds|HA:GS",
+              "quantity": 20
+            }
+          ],
+          "b": [
+            "Rifle, repeating",
+            {
+              "item": "Rounds|HA:GS",
+              "quantity": 20
+            }
+          ],
+          "c": [
+            "Shotgun, sawed-off",
+            {
+              "item": "Shotshells|HA:GS",
+              "quantity": 20
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "wis": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple weapons",
+          "firearms"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Bad Medicine"
+        ],
+        "rows": [
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Deadeye",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 1,
+        "entries": [
+          "Starting at 1st level, In combat, you find your flow with deadly efficiency. Whenever you hit a creature with a ranged weapon attack, the lowest number you must roll on the d20 to score a critical hit with subsequent ranged weapon attacks decreases by one. You can gain this benefit multiple times, but it can't 4reduce the threshold for scoring a critical hit below 16.",
+          "You lose this benefit if you miss with an attack, you become incapacitated, or if your turn ends and you haven't attacked a creature since your last turn.",
+          "From 14th level, whenever you gain this benefit you can gain it one additional time, but it still can't reduce the threshold for scoring a crit hit below 16"
+        ]
+      },
+      {
+        "name": "Bad Medicine",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 1,
+        "entries": [
+          "Starting at 1st level, You can roll one additional weapon damage die when determining the extra damage for a critical hit with a firearm. The number of additional dice increases as you gain levels in this class, as shown in the Bad Medicine column of the Gunslinger table."
+        ]
+      },
+      {
+        "name": "Grit",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 2,
+        "entries": [
+          "Starting at 2nd level, The hard-fought battles of your past have instilled in you a wellspring of resolve, which is represented by grit points. You have a number of grit points equal to 1 + your Wisdom modifier (minimum of 1 point).",
+          "You can spend these points to fuel various grit features. You start knowing four such features: Buck Up, Bullet Time, Covering Fire, and Dodge Roll. You learn more grit features as you gain levels in this class.",
+          "When you spend a grit point, it is unavailable until you regain it. You regain 1 expended grit point whenever you score a critical hit against a hostile creature, and you regain all expended grit points when you finish a short or long rest.",
+          {
+            "type": "entries",
+            "name": "Buck Up",
+            "entries": [
+              "You can spend 1 grit point as a bonus action to spend one or more Hit Dice, following the normal rules for regaining hit points using Hit Dice. The maximum number of HitDice you can spend each time you use this feature equals your proficiency bonus."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Bullet Time",
+            "entries": [
+              "When a creature you can see makes a ranged attack against you, you can spend 1 grit point to impose disadvantage on the attack roll."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Covering Fire",
+            "entries": [
+              "While you are holding a firearm, when a creature you can see within 60 feet of you makes an attack against a creature other than you, you can spend 1 grit point as a reaction to impose disadvantage on the attack roll."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Dodge Roll",
+            "entries": [
+              "You can spend 1 grit point as a bonus action to move up to 10 feet without provoking opportunity attacks. You can't take this bonus action if your speed is 0."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Quickdraw",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 2,
+        "entries": [
+          "Starting at 2nd level, You have advantage on initiative rolls. In addition, whenever you draw or stow a firearm, you can draw or stow any number of weapons as part of the same move or action."
+        ]
+      },
+      {
+        "name": "Gunslinger Trail",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 3,
+        "entries": [
+          "Starting at 3rd level, You choose a path to walk: Maverick, Beastrider, Enforcer, Preacher, or Revelator, each of which is detailed at the end of the class's description. Your choice grants you features at 3rd level and again at 6th, 10th, and 17th level."
+        ],
+        "classFeature": "Gunslinger Trail|Gunslinger|HA:GS|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Gunslinger Trail"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Proficiency Versatility",
+        "ENG_name": "Proficiency Versatility",
+        "level": 4,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "name": "Extra Attack",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Lock N' Load",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 5,
+        "entries": [
+          "Starting at 5th level, You can load or reload a firearm you are holding as part of your move or your action."
+        ]
+      },
+      {
+        "name": "Gunslinger Trail feature",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 6,
+        "entries": [
+          "Starting at 6th level, you gain one feature granted by your Gunslinger Trail."
+        ],
+        "classFeature": "Gunslinger Trail feature|Gunslinger|HA:GS|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Gunslinger Trail feature"
+      },
+      {
+        "name": "Ace In The Hole",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 7,
+        "entries": [
+          "Starting at level 7th, Once per turn when you miss with an attack roll, you can spend 1 grit point to add your Wisdom modifier to the roll, potentially turning the miss into a hit."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Born Lucky",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 9,
+        "entries": [
+          "Starting at 9th level, When you are forced to make a saving throw, you can spend 1 grit point to make it with advantage."
+        ]
+      },
+      {
+        "name": "Gunslinger Trail feature",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Gunslinger Trail."
+        ],
+        "classFeature": "Gunslinger Trail feature|Gunslinger|HA:GS|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Gunslinger Trail feature"
+      },
+      {
+        "name": "Frontier Justice",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 11,
+        "entries": [
+          "Starting at 11th level, When a creature you can see willingly moves into a space within 10 feet of you while you are wielding a firearm, you can use your reaction to make one ranged weapon attack against that creature."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Proficiency Versatility",
+        "ENG_name": "Proficiency Versatility",
+        "level": 12,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "name": "Skullcracker",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 13,
+        "entries": [
+          "Starting at 13th level, When you deal damage with a ranged weapon attack to a creature that is concentrating, the target has disadvantage on the saving throw it makes to maintain its concentration. If the attack is a critical hit, the target automatically fails this saving throw."
+        ]
+      },
+      {
+        "name": "Deadeye Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 14,
+        "entries": [
+          "Starting at 14th level, In combat, you find your flow with deadly efficiency. Whenever you hit a creature with a ranged weapon attack, the lowest number you must roll on the d20 to score a critical hit with subsequent ranged weapon attacks decreases by one. You can gain this benefit multiple times, but it can't 4reduce the threshold for scoring a critical hit below 16.",
+          "You lose this benefit if you miss with an attack, you become incapacitated, or if your turn ends and you haven't attacked a creature since your last turn.",
+          "From 14th level, whenever you gain this benefit you can gain it one additional time, but it still can't reduce the threshold for scoring a crit hit below 16"
+        ]
+      },
+      {
+        "name": "Cheat Death",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 15,
+        "entries": [
+          "Starting at 15th level, When you are reduced to 0 hit points but not killed outright, you can spend 1 grit point to drop to 1 hit point instead. Each time you do so, you gain 1 level of {@condition exhaustion}."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 16,
+        "entries": [
+          "Starting at 16th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Proficiency Versatility",
+        "ENG_name": "Proficiency Versatility",
+        "level": 16,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "name": "Gunslinger Trail feature",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 17,
+        "entries": [
+          "At 17th level, you gain a feature granted by your Gunslinger Trail."
+        ],
+        "classFeature": "Gunslinger Trail feature|Gunslinger|HA:GS|17",
+        "gainSubclassFeature": true,
+        "ENG_name": "Gunslinger Trail feature"
+      },
+      {
+        "name": "True Grit",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 18,
+        "entries": [
+          "Starting at 18th level, When you start your turn and have no grit points remaining, you regain 1 grit point."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Proficiency Versatility",
+        "ENG_name": "Proficiency Versatility",
+        "level": 19,
+        "source": "HA:GS-UAClassFeatureVariants"
+      },
+      {
+        "name": "Golden Gun",
+        "source": "HA:GS",
+        "className": "Gunslinger",
+        "classSource": "HA:GS",
+        "level": 20,
+        "entries": [
+          "Starting at 20th level, You have advantage on ranged weapon attack rolls while the threshold for scoring a critical hit is 16 or lower"
+        ]
+      }
+    ],
+    "subclassTitle": "Gunslinger Trail"
+  },
+  "classes": [
+    "Beastrider|HA:GS",
+    "Enforcer|HA:GS",
+    "Maverick|HA:GS",
+    "Preacher|HA:GS",
+    "Revelator|HA:GS"
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Searing Smite (Alternate)|llspell",
+  "id": "Searing Smite (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "V",
+  "displayName": {
+    "zh": "炽焰斩（变体）",
+    "en": "Searing Smite (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 274
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Searing Smite (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 274
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: On Hit|llspell|On hit}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "a melee weapon worth at least 1 sp",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "When you hit with a melee weapon attack you can cause the weapon to ignite with white-hot intensity. This attack deals {@damage 1d8} additional fire damage and the target bursts into flames. At the start of each of its turns, it must make a Constitution saving throw. On a failed save, it takes {@damage 1d8} fire damage, but on a success, the flames are extinguished. Another creature can use an action to extinguish these magical flames.",
+      "If your target is a plant, both the initial fire damage and the fire damage dealt on a failed saving throw increase by {@damage 1d8}."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd-level or higher, both the initial fire damage dealt by the attack and the fire damage dealt to the creature on a failed saving throw increase by {@scaledamage 1d8;2d8|1-9|1d8} for each slot."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "fire"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Cast (Plant)",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "types": [
+                "fire"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/skills/melee/strike-hammer-destructive-orange.webp",
+    "html": "When you hit with a melee weapon attack you can cause the weapon to ignite with white-hot intensity. This attack deals {@damage 1d8} additional fire damage and the target bursts into flames. At the start of each of its turns, it must make a Constitution saving throw. On a failed save, it takes {@damage 1d8} fire damage, but on a success, the flames are extinguished. Another creature can use an action to extinguish these magical flames.\nIf your target is a plant, both the initial fire damage and the fire damage dealt on a failed saving throw increase by {@damage 1d8}."
+  },
+  "zh": {
+    "name": "炽焰斩（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 274
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：命中时|llspell|命中时}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "一把价值至少 1sp 的近战武器",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "当你以近战武器攻击命中时，你可以使武器以白热般的强度点燃。此攻击额外造成 {@damage 1d8} 点火焰伤害，并且目标身上燃起火焰。在其每个回合开始时，它必须进行一次体质豁免检定。豁免失败时，它受到 {@damage 1d8} 点火焰伤害，但豁免成功则火焰熄灭。另一名生物可以使用一个动作来熄灭这些魔法火焰。",
+      "若你的目标是植物，初始火焰伤害与豁免失败时造成的火焰伤害均增加 {@damage 1d8}。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高环阶的法术位施展该法术时，攻击造成的初始火焰伤害与该生物在豁免失败时受到的火焰伤害，每使用一个法术位均增加 {@scaledamage 1d8;2d8|1-9|1d8}。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "fire"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Cast (Plant)",
+        "name": "施放（植物）",
+        "type": "save",
+        "save.ability": [
+          "con"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "types": [
+                "fire"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/skills/melee/strike-hammer-destructive-orange.webp",
+    "ENG_name": "Searing Smite (Alternate)",
+    "html": "当你以近战武器攻击命中时，你可以使武器以白热般的强度点燃。此攻击额外造成 {@damage 1d8} 点火焰伤害，并且目标身上燃起火焰。在其每个回合开始时，它必须进行一次体质豁免检定。豁免失败时，它受到 {@damage 1d8} 点火焰伤害，但豁免成功则火焰熄灭。另一名生物可以使用一个动作来熄灭这些魔法火焰。\n若你的目标是植物，初始火焰伤害与豁免失败时造成的火焰伤害均增加 {@damage 1d8}。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "fire"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

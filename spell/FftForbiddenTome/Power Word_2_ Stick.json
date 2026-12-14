@@ -1,0 +1,441 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Stick|FftForbiddenTome",
+  "id": "Power Word: Stick|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Stick"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Stick",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word binds what should be free.}",
+      "{@i Hands cling, feet refuse to move.}",
+      "{@i Even the simplest escape becomes impossible.}",
+      "You speak a word that creates an irresistible magical bond. Choose one creature or object you can see within range. An unwilling creature must succeed on a Strength saving throw or be affected.",
+      "Choose one of the following effects:",
+      {
+        "type": "list",
+        "items": [
+          "Anchor. The target becomes stuck to a solid surface it is touching. Its Speed becomes 0.",
+          "Grip. An object held by the target becomes firmly attached to its hand. It cannot release or be disarmed of that object.",
+          "Bond. Two unattended objects touching each other become inseparable for the duration. Each must fit within a 5-foot Cube."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unbreakable Adhesion",
+        "entries": [
+          "The magical bond cannot be broken by ordinary force, damage, or attempts to pull the affected objects apart. It doesn't prevent the objects or creatures themselves from being damaged.",
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sudden Adhesion",
+        "entries": [
+          "When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs.",
+          "On a failed Strength save, the triggering movement or release is prevented."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 3 or higher, you can affect one additional target for each spell slot level above 2.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "2nd",
+                "1",
+                "1 minute"
+              ],
+              [
+                "3rd",
+                "2",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "3",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "4",
+                "1 minute"
+              ],
+              [
+                "6th",
+                "5",
+                "1 minute"
+              ],
+              [
+                "7th",
+                "6",
+                "1 minute"
+              ],
+              [
+                "8th",
+                "7",
+                "1 minute"
+              ],
+              [
+                "9th",
+                "8",
+                "1 minute"
+              ]
+            ]
+          },
+          "Each target is affected independently, and you can choose a different effect for each target. When cast as a Reaction, the triggering creature must be among the targets."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "On a failed Strength save, anchor a creature to a surface or lock an object into its grip. Alternatively, bond two touching unattended objects. An affected creature can use an Action to repeat the save. Spell Slot | Targets | Duration; 2nd | 1 | 1 minute; 3rd | 2 | 1 minute; 4th | 3 | 1 minute; 5th | 4 | 1 minute; 6th | 5 | 1 minute; 7th | 6 | 1 minute; 8th | 7 | 1 minute; 9th | 8 | 1 minute"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "e568660858dd9539",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "On a failed Strength save, anchor a creature to a surface or lock an object into its grip. Alternatively, bond two touching unattended objects. An affected creature can use an Action to repeat the save."
+        ],
+        "descriptionEntriesChat": [
+          "On a failed Strength save, anchor a creature to a surface or lock an object into its grip. Alternatively, bond two touching unattended objects. An affected creature can use an Action to repeat the save."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "2b8e9aef21ef119a",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs.",
+          "On a failed Strength save, anchor a creature to a surface or lock an object into its grip. Alternatively, bond two touching unattended objects. An affected creature can use an Action to repeat the save."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))+(1)*min(1,max(0,@scaling.increase-6))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "1329db114265ad65",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "The magical bond cannot be broken by ordinary force, damage, or attempts to pull the affected objects apart. It doesn't prevent the objects or creatures themselves from being damaged.",
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success."
+        ],
+        "descriptionEntriesChat": [
+          "The magical bond cannot be broken by ordinary force, damage, or attempts to pull the affected objects apart. It doesn't prevent the objects or creatures themselves from being damaged.",
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "39e70e703b745dd7",
+        "name": "Anchor",
+        "type": "utility",
+        "descriptionEntries": [
+          "Apply after a failed initial save when Anchor was chosen. The creature is stuck to a surface it touches; its Speed is 0. An Action allows another Strength save."
+        ],
+        "descriptionEntriesChat": [
+          "The magical bond cannot be broken by ordinary force, damage, or attempts to pull the affected objects apart. It doesn't prevent the objects or creatures themselves from being damaged.",
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "bc4be91fb34d6f48",
+            "onSave": false
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "bc4be91fb34d6f48",
+        "name": "Anchor",
+        "descriptionEntries": [
+          "On a failed Strength save, anchor a creature to a surface or lock an object into its grip. Alternatively, bond two touching unattended objects. An affected creature can use an Action to repeat the save."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.swim",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.climb",
+            "mode": 5,
+            "value": "0"
+          },
+          {
+            "key": "system.attributes.movement.burrow",
+            "mode": 5,
+            "value": "0"
+          }
+        ],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word binds what should be free.}\n{@i Hands cling, feet refuse to move.}\n{@i Even the simplest escape becomes impossible.}\nYou speak a word that creates an irresistible magical bond. Choose one creature or object you can see within range. An unwilling creature must succeed on a Strength saving throw or be affected.\nChoose one of the following effects:\n<ul class=\"parser-list parser-list-default\"><li>Anchor. The target becomes stuck to a solid surface it is touching. Its Speed becomes 0.</li><li>Grip. An object held by the target becomes firmly attached to its hand. It cannot release or be disarmed of that object.</li><li>Bond. Two unattended objects touching each other become inseparable for the duration. Each must fit within a 5-foot Cube.</li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unbreakable Adhesion</div><div class=\"parser-entries-content\">The magical bond cannot be broken by ordinary force, damage, or attempts to pull the affected objects apart. It doesn't prevent the objects or creatures themselves from being damaged.An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sudden Adhesion</div><div class=\"parser-entries-content\">When a creature within range attempts to move away from a surface it is touching or release an object it holds, you can cast this spell as a Reaction before the movement or release occurs.On a failed Strength save, the triggering movement or release is prevented.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

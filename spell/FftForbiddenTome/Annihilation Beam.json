@@ -1,0 +1,518 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Annihilation Beam|FftForbiddenTome",
+  "id": "Annihilation Beam|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Annihilation Beam"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Annihilation Beam",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 300
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "entries": [
+      "You tear open a channel of raw destructive power and sustain it around yourself, allowing you to repeatedly discharge beams capable of stripping matter apart. The spell requires no Concentration. When you cast the spell, and once on each of your turns thereafter for the duration, you can fire a beam at one creature or object you can see within range. Firing a beam after the initial casting requires no action.",
+      "The target must make a Constitution saving throw. On a failed save, it takes {@damage 10d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail this saving throw and take maximum damage.",
+      {
+        "type": "entries",
+        "name": "Annihilation Mark",
+        "entries": [
+          "Each failed beam save adds an Annihilation Mark until the spell ends. Each existing Mark adds {@damage 3d12} Force damage to the beam: {@damage 10d12}, {@damage 13d12}, {@damage 16d12}, {@damage 19d12}, {@damage 22d12}, and so on. Marks are unlimited and successful saves don't remove them."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Matter Breakdown",
+        "entries": [
+          "A creature that has at least 3 Annihilation Marks loses Resistance to Force damage against this spell. At 5 Marks, Immunity to Force damage instead functions as Resistance against this spell. At 7 Marks, this spell ignores both Resistance and Immunity to Force damage against that creature. In addition, damage from the beam ignores Temporary Hit Points once the target has at least 5 Marks. The Temporary Hit Points aren't removed; the beam simply deals its damage directly to the creature's Hit Points."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Terminal Discharge",
+        "entries": [
+          "At any time while the spell lasts, you can end the spell and unleash all remaining destructive energy into one final beam. This requires no action. Choose one creature or object within range. It makes the normal Constitution saving throw. The beam deals {@damage 20d12} Force damage plus {@damage 5d12} for each Annihilation Mark on the target. Afterward, the spell ends."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "8th",
+                "Each normal beam deals {@damage 15d12} Force damage, and each Annihilation Mark adds {@damage 5d12} instead of {@damage 3d12}. Terminal Discharge deals {@damage 30d12} Force damage plus {@damage 8d12} for each Annihilation Mark on the target."
+              ],
+              [
+                "9th",
+                "Each normal beam deals {@damage 25d12} Force damage, and each Annihilation Mark adds {@damage 8d12}. Terminal Discharge deals {@damage 50d12} Force damage plus {@damage 12d12} for each Annihilation Mark on the target. You can fire two normal beams on each of your turns, choosing the same or different targets. Each beam resolves separately and can add its own Annihilation Mark."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "2caa41eeb0470440",
+        "name": "Annihilation Beam",
+        "type": "utility",
+        "descriptionEntries": [
+          "You tear open a channel of raw destructive power and sustain it around yourself, allowing you to repeatedly discharge beams capable of stripping matter apart. The spell requires no Concentration. When you cast the spell, and once on each of your turns thereafter for the duration, you can fire a beam at one creature or object you can see within range. Firing a beam after the initial casting requires no action.",
+          "The target must make a Constitution saving throw. On a failed save, it takes {@damage 10d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail this saving throw and take maximum damage.",
+          "[[/item activity=4be19d8e02519381]]{Constitution Save} · [[/item activity=510ae2b38219b710]]{Force {@dice 10d12}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Fire a destructive beam at a visible creature or object when cast and once on each later turn, without another Action. The target makes a Constitution save.",
+          "[[/item activity=4be19d8e02519381]]{Constitution Save} · [[/item activity=510ae2b38219b710]]{Force {@dice 10d12}}"
+        ]
+      },
+      {
+        "foundryId": "4be19d8e02519381",
+        "name": "Annihilation Beam — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You tear open a channel of raw destructive power and sustain it around yourself, allowing you to repeatedly discharge beams capable of stripping matter apart. The spell requires no Concentration. When you cast the spell, and once on each of your turns thereafter for the duration, you can fire a beam at one creature or object you can see within range. Firing a beam after the initial casting requires no action.",
+          "The target must make a Constitution saving throw. On a failed save, it takes {@damage 10d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail this saving throw and take maximum damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "When you cast the spell, and once on each of your turns thereafter for the duration, you can fire a beam at one creature or object you can see within range. Firing a beam after the initial casting requires no action. The target must make a Constitution saving throw. On a failed save, it takes [[/r 10d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "510ae2b38219b710",
+        "name": "Annihilation Beam — Force 10d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, it takes {@damage 10d12} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, it takes [[/r 10d12]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "f8c721d69046acab",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Annihilation Beam — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Annihilation Mark",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each failed beam save adds an Annihilation Mark until the spell ends. Each existing Mark adds {@damage 3d12} Force damage to the beam: {@damage 10d12}, {@damage 13d12}, {@damage 16d12}, {@damage 19d12}, {@damage 22d12}, and so on. Marks are unlimited and successful saves don't remove them.",
+                    "[[/item activity=85fc3a1482713090]]{Force {@dice 3d12}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Matter Breakdown",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "A creature that has at least 3 Annihilation Marks loses Resistance to Force damage against this spell. At 5 Marks, Immunity to Force damage instead functions as Resistance against this spell. At 7 Marks, this spell ignores both Resistance and Immunity to Force damage against that creature. In addition, damage from the beam ignores Temporary Hit Points once the target has at least 5 Marks. The Temporary Hit Points aren't removed; the beam simply deals its damage directly to the creature's Hit Points."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Terminal Discharge",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "At any time while the spell lasts, you can end the spell and unleash all remaining destructive energy into one final beam. This requires no action. Choose one creature or object within range. It makes the normal Constitution saving throw. The beam deals {@damage 20d12} Force damage plus {@damage 5d12} for each Annihilation Mark on the target. Afterward, the spell ends.",
+                    "[[/item activity=5a56c0eae31f5538]]{Force {@dice 20d12}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Annihilation Beam. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "85fc3a1482713090",
+        "name": "Annihilation Mark — Force 3d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "Each existing Mark adds {@damage 3d12} Force damage to the beam: {@damage 10d12}, {@damage 13d12}, {@damage 16d12}, {@damage 19d12}, {@damage 22d12}, and so on."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "3d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Each existing Mark adds [[/r 3d12]] Force damage to the beam: [[/r 10d12]], [[/r 13d12]], [[/r 16d12]], [[/r 19d12]], [[/r 22d12]], and so on."
+        ]
+      },
+      {
+        "foundryId": "5a56c0eae31f5538",
+        "name": "Terminal Discharge — Force 20d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "The beam deals {@damage 20d12} Force damage plus {@damage 5d12} for each Annihilation Mark on the target."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The beam deals [[/r 20d12]] Force damage plus [[/r 5d12]] for each Annihilation Mark on the target."
+        ]
+      },
+      {
+        "foundryId": "cfef11e7f54d3266",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Higher-Level Benefits",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "8th",
+                    "Each normal beam deals {@damage 15d12} Force damage, and each Annihilation Mark adds {@damage 5d12} instead of {@damage 3d12}. Terminal Discharge deals {@damage 30d12} Force damage plus {@damage 8d12} for each Annihilation Mark on the target."
+                  ],
+                  [
+                    "9th",
+                    "Each normal beam deals {@damage 25d12} Force damage, and each Annihilation Mark adds {@damage 8d12}. Terminal Discharge deals {@damage 50d12} Force damage plus {@damage 12d12} for each Annihilation Mark on the target. You can fire two normal beams on each of your turns, choosing the same or different targets. Each beam resolves separately and can add its own Annihilation Mark."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "8th; Benefit: Each normal beam deals 15d12 Force damage, and each Annihilation Mark adds 5d12 instead of 3d12. Terminal Discharge deals 30d12 Force damage plus 8d12 for each Annihilation Mark on the target. | 9th; Benefit: Each normal beam deals 25d12 Force damage, and each Annihilation Mark adds 8d12. Terminal Discharge deals 50d12 Force damage plus 12d12 for each Annihilation Mark on the target."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Fire a destructive beam at a visible creature or object when cast and once on each later turn, without another Action. The target makes a Constitution save."
+      }
+    },
+    "html": "You tear open a channel of raw destructive power and sustain it around yourself, allowing you to repeatedly discharge beams capable of stripping matter apart. The spell requires no Concentration. When you cast the spell, and once on each of your turns thereafter for the duration, you can fire a beam at one creature or object you can see within range. Firing a beam after the initial casting requires no action.\nThe target must make a Constitution saving throw. On a failed save, it takes {@damage 10d12} Force damage. On a successful save, it takes half as much damage. Objects and structures automatically fail this saving throw and take maximum damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Annihilation Mark</div><div class=\"parser-entries-content\">Each failed beam save adds an Annihilation Mark until the spell ends. Each existing Mark adds {@damage 3d12} Force damage to the beam: {@damage 10d12}, {@damage 13d12}, {@damage 16d12}, {@damage 19d12}, {@damage 22d12}, and so on. Marks are unlimited and successful saves don't remove them.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Matter Breakdown</div><div class=\"parser-entries-content\">A creature that has at least 3 Annihilation Marks loses Resistance to Force damage against this spell. At 5 Marks, Immunity to Force damage instead functions as Resistance against this spell. At 7 Marks, this spell ignores both Resistance and Immunity to Force damage against that creature. In addition, damage from the beam ignores Temporary Hit Points once the target has at least 5 Marks. The Temporary Hit Points aren't removed; the beam simply deals its damage directly to the creature's Hit Points.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Terminal Discharge</div><div class=\"parser-entries-content\">At any time while the spell lasts, you can end the spell and unleash all remaining destructive energy into one final beam. This requires no action. Choose one creature or object within range. It makes the normal Constitution saving throw. The beam deals {@damage 20d12} Force damage plus {@damage 5d12} for each Annihilation Mark on the target. Afterward, the spell ends.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

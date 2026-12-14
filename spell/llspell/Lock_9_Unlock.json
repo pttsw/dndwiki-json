@@ -1,0 +1,229 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Lock/Unlock|llspell",
+  "id": "Lock/Unlock|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 2,
+  "school": "A",
+  "displayName": {
+    "zh": "锁定/解锁",
+    "en": "Lock/Unlock"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Lock/Unlock",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a piton, which the spell consumes",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You touch one closed door, window, gate, chest, or another entryway, and either lock or unlock it, using the rules below:",
+      {
+        "type": "entries",
+        "name": "Lock",
+        "entries": [
+          "You and the creatures you designate when you cast this spell can open the object normally. You can also choose a password that, when spoken aloud within 5 feet of the object, suppresses the spell for 1 minute. This lock can be bypassed by a successful Strength check or {@item thieves' tools|phb} check against your Spell save DC, at which point the spell is dispelled."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Unlock",
+        "entries": [
+          "If the object is held shut by a mundane lock or it is stuck or barred, it is instantly unlocked, unstuck, or unbarred. If the object has multiple locks, only one of them is unlocked. Regardless, when you cast the spell, a loud knock, audible out to 300 feet, emanates from the target object."
+        ]
+      }
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "OBJ"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility"
+      },
+      {
+        "name": "Strength Check",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "check.ability": "str"
+      },
+      {
+        "name": "Thieves' Tools Check",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "check.associated": [
+          "thief"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": 1,
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/sundries/misc/lock-open-yellow.webp",
+    "html": "You touch one closed door, window, gate, chest, or another entryway, and either lock or unlock it, using the rules below:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Lock</div><div class=\"parser-entries-content\">You and the creatures you designate when you cast this spell can open the object normally. You can also choose a password that, when spoken aloud within 5 feet of the object, suppresses the spell for 1 minute. This lock can be bypassed by a successful Strength check or {@item thieves' tools|phb} check against your Spell save DC, at which point the spell is dispelled.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Unlock</div><div class=\"parser-entries-content\">If the object is held shut by a mundane lock or it is stuck or barred, it is instantly unlocked, unstuck, or unbarred. If the object has multiple locks, only one of them is unlocked. Regardless, when you cast the spell, a loud knock, audible out to 300 feet, emanates from the target object.</div></div>"
+  },
+  "zh": {
+    "name": "锁定/解锁",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一根岩钉，被法术消耗",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你触碰一扇关闭的门、窗、大门、箱子或其他入口，并使用以下规则将其锁上或解锁：",
+      {
+        "ENG_name": "Lock",
+        "type": "entries",
+        "name": "锁",
+        "entries": [
+          "你和你在施放此法术时指定的生物可以正常打开该物件。你还可以选择一个口令，当在物件 5 尺内大声说出该口令时，法术会被压制 1 分钟。此锁可以被一次成功的{@item 盗贼工具|phb}检定或力量检定破解，对抗你的法术豁免 DC，此时法术被解除。"
+        ]
+      },
+      {
+        "ENG_name": "Unlock",
+        "type": "entries",
+        "name": "解锁",
+        "entries": [
+          "如果该物品被普通锁锁住、卡住或用门栓闩住，它会立即被解锁、松动或拔闩。如果该物品有多把锁，只有一把会被解锁。无论如何，当你施放此法术时，一声响亮的敲击声会从目标物品中传出，300 尺内均可听到。"
+        ]
+      }
+    ],
+    "abilityCheck": [
+      "strength"
+    ],
+    "miscTags": [
+      "OBJ"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "utility"
+      },
+      {
+        "ENG_name": "Strength Check",
+        "name": "力量检定",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "check.ability": "str"
+      },
+      {
+        "ENG_name": "Thieves' Tools Check",
+        "name": "盗贼工具检定",
+        "type": "check",
+        "consumption.spellSlot": false,
+        "check.associated": [
+          "thief"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": 1,
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/sundries/misc/lock-open-yellow.webp",
+    "ENG_name": "Lock/Unlock",
+    "html": "你触碰一扇关闭的门、窗、大门、箱子或其他入口，并使用以下规则将其锁上或解锁：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">锁</div><div class=\"parser-entries-eng-name\">Lock</div><div class=\"parser-entries-content\">你和你在施放此法术时指定的生物可以正常打开该物件。你还可以选择一个口令，当在物件 5 尺内大声说出该口令时，法术会被压制 1 分钟。此锁可以被一次成功的{@item 盗贼工具|phb}检定或力量检定破解，对抗你的法术豁免 DC，此时法术被解除。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">解锁</div><div class=\"parser-entries-eng-name\">Unlock</div><div class=\"parser-entries-content\">如果该物品被普通锁锁住、卡住或用门栓闩住，它会立即被解锁、松动或拔闩。如果该物品有多把锁，只有一把会被解锁。无论如何，当你施放此法术时，一声响亮的敲击声会从目标物品中传出，300 尺内均可听到。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "strength"
+  ],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

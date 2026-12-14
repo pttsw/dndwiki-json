@@ -1,0 +1,199 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Brute|llbarb",
+  "id": "Path of the Brute|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Brute"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Brute",
+    "shortName": "Brute",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Brute",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "While most barbarians hail from the wild places of the world, brutes discovered their Rage in the underbelly of civilization. Their abilities stem from a combination of street smarts and pure grit. All those who follow this Path share one thing in common, they prefer to solve their problems with their fists."
+        ]
+      },
+      {
+        "name": "The Wrong Crowd",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "You have a way of connecting with the less savory members of society. Once you spend a night carousing in a settlement, you have advantage on ability checks to gather information on the settlement, its culture, factions, and powerful figures."
+        ],
+        "foundryImg": "icons/environment/settlement/city-night-spire.webp"
+      },
+      {
+        "name": "Unarmed & Dangerous",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "You have honed your body into a deadly weapon. When you hit a creature with an unarmed strike, you deal bludgeoning damage equal to {@damage 1d4} + your Strength modifier instead of the normal damage of an unarmed strike. If you have two free hands, the d4 damage die becomes a {@dice d6}.",
+          "You also gain the benefits below while you are {@classFeature Rage|Barbarian||1||Raging}:",
+          {
+            "type": "list",
+            "items": [
+              "When you take the {@action Attack|PHB} action on your turn and make only unarmed strike attacks, you can make an additional unarmed strike as part of that same Attack action.",
+              "Once per turn, when you hit with an unarmed strike, you can attempt to {@action grapple|PHB} the target as part of that same attack so long you have a free hand to grapple the target."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "damage.parts": []
+        },
+        "foundryImg": "icons/skills/melee/unarmed-punch-fist-white.webp"
+      },
+      {
+        "name": "Concussive Blows",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "Your powerful strikes send your foes reeling. While {@classFeature Rage|Barbarian||1||Raging}, your unarmed strikes count as magical for the purposes of overcoming resistance and immunity to nonmagical damage.",
+          "In addition, when you hit a creature with an unarmed strike, you can force it to make a Constitution saving throw (DC = 8 + your proficiency bonus + your Strength modifier). On a failure, it is {@condition stunned|PHB} until the start of your next turn.",
+          "You can use this feature a number of times equal to your Constitution modifier (minimum of once), and you regain all expended uses when you finish a long rest."
+        ],
+        "foundryImg": "icons/skills/melee/unarmed-punch-fist-blue.webp"
+      },
+      {
+        "name": "Iron Grip",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "Once you have a hold of something it is nearly impossible for it to escape your grasp. You gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "The size of creatures that you can {@action grapple|PHB} increases by one size. When you grapple a creature more than one size larger than you, it can move as normal, but you move with it so long as there is an unoccupied space adjacent to it.",
+              "While you are dragging a grappled creature that is one size larger than you or smaller, your speed isn't reduced.",
+              "While {@classFeature Rage|Barbarian||1||Raging}, the damage die for your unarmed strikes becomes {@damage 1d6}, or {@damage 1d8} if you have two free hands.",
+              "You gain a climbing speed equal to your walking speed."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/debuff-chains-blue.webp"
+      },
+      {
+        "name": "Brutish Determination",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Brute",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You can shrug off physical blows that would devastate lesser warriors. When you make a Strength, Dexterity, Constitution, or death saving throw, you roll a {@dice d4} and add it to your roll.",
+          "Should you roll a 20 or higher on a death saving throw, you instantly regain consciousness and stand up with 1 hit point.",
+          "Finally, while {@classFeature Rage|Barbarian||1||Raging} the damage die for your unarmed strikes becomes {@damage 1d8}, or {@damage 1d10} if you have two free hands."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "When you make a Strength, Dexterity, Constitution, or death saving throw"
+          },
+          "formula": "d4"
+        },
+        "foundryImg": "icons/magic/control/buff-strength-muscle-damage-orange.webp"
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "One Handed Unarmed Strike Damage",
+        "configuration": {
+          "identifier": "unarmed",
+          "type": "dice",
+          "scale": {
+            "3": {
+              "n": 1,
+              "die": 4
+            },
+            "10": {
+              "n": 1,
+              "die": 6
+            },
+            "14": {
+              "n": 1,
+              "die": 8
+            }
+          }
+        }
+      },
+      {
+        "type": "ScaleValue",
+        "title": "Two Handed Unarmed Strike Damage",
+        "configuration": {
+          "identifier": "unarmed-versatile",
+          "type": "dice",
+          "scale": {
+            "3": {
+              "n": 1,
+              "die": 6
+            },
+            "10": {
+              "n": 1,
+              "die": 8
+            },
+            "14": {
+              "n": 1,
+              "die": 10
+            }
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/skills/social/intimidation-impressing.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

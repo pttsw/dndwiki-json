@@ -1,0 +1,626 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Elemental Avatar|llspell",
+  "id": "Elemental Avatar|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "T",
+  "displayName": {
+    "zh": "元素化身",
+    "en": "Elemental Avatar"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Elemental Avatar",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You draw upon the chaotic energies of the elemental planes, infusing yourself with pure elemental Air, Earth, Fire, or Ice. For the duration, you gain the benefits of that element:",
+      {
+        "type": "entries",
+        "name": "Air",
+        "entries": [
+          "A vortex of wind swirls about you, causing all ranged weapon attacks targeting you to be made with disadvantage, and granting you a flying speed equal to your walking speed.",
+          "As an action, you can unleash a tempestuous burst, forcing creatures within 15 feet to make a Strength saving throw. On a failed save, they take {@damage 4d8} thunder damage and are pushed away from you 15 feet in a straight line. On a successful save, they take half as much damage and are not moved."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Earth",
+        "entries": [
+          "Your body is covered in a shifting layer of raw earth and stone, granting you Resistance to bludgeoning, piercing, and slashing damage. You can also ignore any difficult terrain imposed by earth, stone, sand, or similar materials.",
+          "As an action, you rend the earth at your feet out to a 15-foot radius turning it into difficult terrain and forcing all creatures in that area to make a Dexterity saving throw. They take {@damage 4d8} bludgeoning damage and fall {@condition Prone} on a failed save, and half as much damage and do not fall Prone on a success."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Fire",
+        "entries": [
+          "Flames envelop your body, harmless to you. You gain Immunity to fire damage, Resistance to radiant damage, and you shed bright light out to a 30-foot radius.",
+          "As an action, you unleash a burst of searing fire, forcing all creatures within 15 feet to make a Dexterity saving throw. On a failure, they take {@damage 4d8} fire damage and are {@condition Blinded} until the start of your next turn. On a success, they take half as much damage and are not Blinded."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ice",
+        "entries": [
+          "A thin sheen of glacial frost covers your body. You gain Immunity to cold damage, and the area within 15 feet of you becomes difficult terrain for creatures other than you due to the frigid temperature emitting from your body.",
+          "As an action, you can flash freeze the area within 15 feet, forcing creatures to make a Constitution saving throw. On a failure, they take {@damage 4d8} cold damage and their speed is halved until the start of your next turn. On a success, they take half as much damage and their speed is not affected."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "If you cast this spell using a spell slot of 6th-level or higher, you gain the benefits of another element of your choice (you can only choose each element once), and the damage of the special actions granted by this spell increases by {@scaledamage 4d8|6-9|1d8} for each spell slot level above 5th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "strength",
+      "dexterity",
+      "constitution"
+    ],
+    "damageInflict": [
+      "thunder",
+      "bludgeoning",
+      "fire",
+      "cold"
+    ],
+    "conditionInflict": [
+      "prone",
+      "blinded"
+    ],
+    "damageResist": [
+      "bludgeoning",
+      "piercing",
+      "slashing",
+      "radiant"
+    ],
+    "damageImmune": [
+      "fire",
+      "cold"
+    ],
+    "miscTags": [
+      "DFT",
+      "FMV",
+      "LGT",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "utility",
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA00A6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00E6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00F6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00I6"
+          }
+        ]
+      },
+      {
+        "name": "Special Action",
+        "type": "save",
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 15,
+            "units": "ft",
+            "type": "radius"
+          }
+        },
+        "save.ability": [
+          "str",
+          "dex",
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 4,
+            "denomination": 8,
+            "types": [
+              "thunder",
+              "bludgeoning",
+              "fire",
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA0HS6"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Air Avatar",
+        "foundryId": "LLCSEffectEA00A6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": "UPGRADE",
+            "value": "@attributes.movement.walk"
+          }
+        ]
+      },
+      {
+        "name": "Earth Avatar",
+        "foundryId": "LLCSEffectEA00E6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "bludgeoning"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "piercing"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "slashing"
+          },
+          {
+            "key": "system.attributes.movement.ignoredDifficultTerrain",
+            "mode": "ADD",
+            "value": "rocks"
+          }
+        ]
+      },
+      {
+        "name": "Fire Avatar",
+        "foundryId": "LLCSEffectEA00F6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "mode": "ADD",
+            "value": "fire"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "radiant"
+          }
+        ]
+      },
+      {
+        "name": "Ice Avatar",
+        "foundryId": "LLCSEffectEA00I6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "mode": "ADD",
+            "value": "cold"
+          }
+        ]
+      },
+      {
+        "name": "Halved Speed",
+        "foundryId": "LLCSEffectEA0HS6",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "MULTIPLY",
+            "value": 0.5
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/water/water-elemental-blue-teeth.webp",
+    "html": "You draw upon the chaotic energies of the elemental planes, infusing yourself with pure elemental Air, Earth, Fire, or Ice. For the duration, you gain the benefits of that element:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Air</div><div class=\"parser-entries-content\">A vortex of wind swirls about you, causing all ranged weapon attacks targeting you to be made with disadvantage, and granting you a flying speed equal to your walking speed.As an action, you can unleash a tempestuous burst, forcing creatures within 15 feet to make a Strength saving throw. On a failed save, they take {@damage 4d8} thunder damage and are pushed away from you 15 feet in a straight line. On a successful save, they take half as much damage and are not moved.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Earth</div><div class=\"parser-entries-content\">Your body is covered in a shifting layer of raw earth and stone, granting you Resistance to bludgeoning, piercing, and slashing damage. You can also ignore any difficult terrain imposed by earth, stone, sand, or similar materials.As an action, you rend the earth at your feet out to a 15-foot radius turning it into difficult terrain and forcing all creatures in that area to make a Dexterity saving throw. They take {@damage 4d8} bludgeoning damage and fall {@condition Prone|PHB} on a failed save, and half as much damage and do not fall Prone on a success.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Fire</div><div class=\"parser-entries-content\">Flames envelop your body, harmless to you. You gain Immunity to fire damage, Resistance to radiant damage, and you shed bright light out to a 30-foot radius.As an action, you unleash a burst of searing fire, forcing all creatures within 15 feet to make a Dexterity saving throw. On a failure, they take {@damage 4d8} fire damage and are {@condition Blinded|PHB} until the start of your next turn. On a success, they take half as much damage and are not Blinded.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ice</div><div class=\"parser-entries-content\">A thin sheen of glacial frost covers your body. You gain Immunity to cold damage, and the area within 15 feet of you becomes difficult terrain for creatures other than you due to the frigid temperature emitting from your body.As an action, you can flash freeze the area within 15 feet, forcing creatures to make a Constitution saving throw. On a failure, they take {@damage 4d8} cold damage and their speed is halved until the start of your next turn. On a success, they take half as much damage and their speed is not affected.</div></div>"
+  },
+  "zh": {
+    "name": "元素化身",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你汲取元素位面的混沌能量，以纯粹的气、土、火或冰灌注自身。在持续时间内，你获得该元素的增益：",
+      {
+        "ENG_name": "Air",
+        "type": "entries",
+        "name": "气",
+        "entries": [
+          "一股风之涡流环绕于你，使所有以你为目标的远程武器攻击具有劣势，并给予你等同于你步行速度的飞行速度。",
+          "作为动作，你可以释放一阵狂风爆发，迫使 15 尺内的生物进行一次力量豁免检定：失败者受到{@damage 4d8} 点雷鸣伤害，并沿直线被推离你 15 尺；成功者只受一半伤害，且不会被推动。"
+        ]
+      },
+      {
+        "ENG_name": "Earth",
+        "type": "entries",
+        "name": "土",
+        "entries": [
+          "你的身体覆盖着一层流动的生土与岩石，使你对钝击、穿刺和挥砍伤害具有抗性。你还可以无视由泥土、岩石、沙砾或类似材料构成的困难地形。",
+          "作为动作，你撕裂脚下半径 15 尺内的地面，使其变为困难地形，并迫使该区域内的所有生物进行一次敏捷豁免检定：失败者受到{@damage 4d8} 点钝击伤害并陷入{@condition 倒地}；成功者只受一半伤害，且不会倒地。"
+        ]
+      },
+      {
+        "ENG_name": "Fire",
+        "type": "entries",
+        "name": "火",
+        "entries": [
+          "火焰包裹你的身体，却对你无害。你获得对火焰伤害的免疫、对光耀伤害的抗性，并散发出半径 30 尺的明亮光照。",
+          "作为动作，你释放出一阵灼热的火焰爆发，迫使 15 尺内的所有生物进行一次敏捷豁免检定：失败者受到{@damage 4d8} 点火焰伤害，并{@condition 目盲}至你的下一回合开始；成功者只受一半伤害，且不会目盲。"
+        ]
+      },
+      {
+        "ENG_name": "Ice",
+        "type": "entries",
+        "name": "冰",
+        "entries": [
+          "一层薄薄的冰霜覆盖你的身体。你获得对寒冷伤害的免疫，且由于你身体散发的严寒气温，你周围 15 尺内的区域对除你以外的生物而言是困难地形。",
+          "作为动作，你可以骤然冻结你周围 15 尺内的区域，迫使区域内的生物进行一次体质豁免检定：失败者受到{@damage 4d8} 点寒冷伤害，且速度减半直到你的下一回合开始；成功者只受一半伤害，且速度不受影响。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "如果你使用六环或更高环阶的法术位施放此法术，你会再获得一种你选择的元素的增益（每种元素只能选择一次），且每比五环高一环，此法术赋予的特殊动作造成的伤害增加{@scaledamage 4d8|6-9|1d8}。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "strength",
+      "dexterity",
+      "constitution"
+    ],
+    "damageInflict": [
+      "thunder",
+      "bludgeoning",
+      "fire",
+      "cold"
+    ],
+    "conditionInflict": [
+      "prone",
+      "blinded"
+    ],
+    "damageResist": [
+      "bludgeoning",
+      "piercing",
+      "slashing",
+      "radiant"
+    ],
+    "damageImmune": [
+      "fire",
+      "cold"
+    ],
+    "miscTags": [
+      "DFT",
+      "FMV",
+      "LGT",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "utility",
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA00A6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00E6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00F6"
+          },
+          {
+            "foundryId": "LLCSEffectEA00I6"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Special Action",
+        "name": "特殊动作",
+        "type": "save",
+        "duration.override": true,
+        "consumption.spellSlot": false,
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 15,
+            "units": "ft",
+            "type": "radius"
+          }
+        },
+        "save.ability": [
+          "str",
+          "dex",
+          "con"
+        ],
+        "damage.parts": [
+          {
+            "number": 4,
+            "denomination": 8,
+            "types": [
+              "thunder",
+              "bludgeoning",
+              "fire",
+              "cold"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectEA0HS6"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Air Avatar",
+        "name": "气之化身",
+        "foundryId": "LLCSEffectEA00A6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.fly",
+            "mode": "UPGRADE",
+            "value": "@attributes.movement.walk"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Earth Avatar",
+        "name": "土之化身",
+        "foundryId": "LLCSEffectEA00E6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "bludgeoning"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "piercing"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "slashing"
+          },
+          {
+            "key": "system.attributes.movement.ignoredDifficultTerrain",
+            "mode": "ADD",
+            "value": "rocks"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Fire Avatar",
+        "name": "火之化身",
+        "foundryId": "LLCSEffectEA00F6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "mode": "ADD",
+            "value": "fire"
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": "ADD",
+            "value": "radiant"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Ice Avatar",
+        "name": "冰之化身",
+        "foundryId": "LLCSEffectEA00I6",
+        "duration": {
+          "seconds": 3600
+        },
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "mode": "ADD",
+            "value": "cold"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Halved Speed",
+        "name": "速度减半",
+        "foundryId": "LLCSEffectEA0HS6",
+        "duration": {
+          "rounds": 1
+        },
+        "changes": [
+          {
+            "key": "system.attributes.movement.walk",
+            "mode": "MULTIPLY",
+            "value": 0.5
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/water/water-elemental-blue-teeth.webp",
+    "ENG_name": "Elemental Avatar",
+    "html": "你汲取元素位面的混沌能量，以纯粹的气、土、火或冰灌注自身。在持续时间内，你获得该元素的增益：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">气</div><div class=\"parser-entries-eng-name\">Air</div><div class=\"parser-entries-content\">一股风之涡流环绕于你，使所有以你为目标的远程武器攻击具有劣势，并给予你等同于你步行速度的飞行速度。作为动作，你可以释放一阵狂风爆发，迫使 15 尺内的生物进行一次力量豁免检定：失败者受到{@damage 4d8} 点雷鸣伤害，并沿直线被推离你 15 尺；成功者只受一半伤害，且不会被推动。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">土</div><div class=\"parser-entries-eng-name\">Earth</div><div class=\"parser-entries-content\">你的身体覆盖着一层流动的生土与岩石，使你对钝击、穿刺和挥砍伤害具有抗性。你还可以无视由泥土、岩石、沙砾或类似材料构成的困难地形。作为动作，你撕裂脚下半径 15 尺内的地面，使其变为困难地形，并迫使该区域内的所有生物进行一次敏捷豁免检定：失败者受到{@damage 4d8} 点钝击伤害并陷入{@condition 倒地|PHB}；成功者只受一半伤害，且不会倒地。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">火</div><div class=\"parser-entries-eng-name\">Fire</div><div class=\"parser-entries-content\">火焰包裹你的身体，却对你无害。你获得对火焰伤害的免疫、对光耀伤害的抗性，并散发出半径 30 尺的明亮光照。作为动作，你释放出一阵灼热的火焰爆发，迫使 15 尺内的所有生物进行一次敏捷豁免检定：失败者受到{@damage 4d8} 点火焰伤害，并{@condition 目盲|PHB}至你的下一回合开始；成功者只受一半伤害，且不会目盲。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">冰</div><div class=\"parser-entries-eng-name\">Ice</div><div class=\"parser-entries-content\">一层薄薄的冰霜覆盖你的身体。你获得对寒冷伤害的免疫，且由于你身体散发的严寒气温，你周围 15 尺内的区域对除你以外的生物而言是困难地形。作为动作，你可以骤然冻结你周围 15 尺内的区域，迫使区域内的生物进行一次体质豁免检定：失败者受到{@damage 4d8} 点寒冷伤害，且速度减半直到你的下一回合开始；成功者只受一半伤害，且速度不受影响。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "thunder",
+    "bludgeoning",
+    "fire",
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone",
+    "blinded"
+  ],
+  "damageResist": [
+    "bludgeoning",
+    "piercing",
+    "slashing",
+    "radiant"
+  ],
+  "damageImmune": [
+    "fire",
+    "cold"
+  ],
+  "conditionImmune": [],
+  "savingThrow": [
+    "strength",
+    "dexterity",
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,177 @@
+{
+  "dataType": "class",
+  "uid": "class_Guardian|llfafs",
+  "id": "Guardian|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Guardian"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": ""
+  },
+  "en": {
+    "name": "Guardian",
+    "shortName": "Guardian",
+    "className": "Fighter",
+    "subclassFeatures": [
+      {
+        "name": "Guardian",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "Guardians are elite defensive warriors whose strengths shine while fighting side by side with their allies. Though trained to use weapons of all types, Guardians are especially effective when using a protective style of fighting with a weapon and shield. Alone, a Guardian is a small threat, but when fighting alongside their allies they are impenetrable walls of steel."
+        ]
+      },
+      {
+        "name": "Guardian Stance",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "So long as you are wielding a {@item shield|PHB}, you can use a bonus action to enter a Guardian Stance that lasts indefinitely. It ends if you are {@condition incapacitated|PHB}, you doff your shield, or you end it as a free action. It grants you the benefits below:",
+          {
+            "type": "list",
+            "items": [
+              "Your speed is reduced by 10 feet.",
+              "Creatures of your choice within 5 feet of you gain a +1 bonus to their Armor Class.",
+              "As a reaction, when a creature within 5 feet of you is hit by an attack, you can become the target of that attack, taking the damage if the attack would hit you.",
+              "You can make a {@action Shove|PHB} attack as a bonus action."
+            ]
+          }
+        ],
+        "foundryImg": "icons/skills/melee/shield-block-gray-orange.webp"
+      },
+      {
+        "name": "Warrior Smith",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "toolProficiencies": [
+          {
+            "leatherworker's tools": true,
+            "smith's tools": true
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You gain the skills to maintain your arms and armor so that you may defend your allies to the best of your ability. You gain proficiency in {@item leatherworker's tools|PHB|leatherworker's} and {@item smith's tools|PHB}.",
+          "During a long rest, you can spend 1 hour using either set of tools to reinforce one shield or a set of armor you touch. This object grants its wearer a special +1 bonus to its Armor Class until the end of your next long rest."
+        ],
+        "foundryImg": "icons/tools/smithing/hammer-maul-steel-grey.webp"
+      },
+      {
+        "name": "Rallying Wind",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "You inspire your allies to hold their position against all odds. When you use {@classFeature Second Wind|Fighter||1} while in your {@subclassFeature Guardian Stance|Fighter||Guardian|llfafs|3}, creatures of your choice within 5 feet of you that can see or hear you gain temporary hit points equal to your Fighter level."
+        ],
+        "foundrySystem": {
+          "actionType": "heal",
+          "activation": {
+            "type": "special",
+            "condition": "When you use Second Wind while in your Guardian Stance"
+          },
+          "damage.parts": [
+            [
+              "@classes.fighter.levels",
+              "temphp"
+            ]
+          ],
+          "range": {
+            "value": 5,
+            "units": "ft"
+          }
+        },
+        "foundryImg": "icons/magic/life/cross-explosion-burst-green.webp"
+      },
+      {
+        "name": "Stalwart Defender",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You are strongest when standing side by side, and shield by shield, with your allies. You gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "You gain a +1 bonus to your Armor Class for each friendly creature within 5 feet of you that is not {@condition incapacitated|PHB}.",
+              "You cannot be moved against your will or knocked prone while you are in your {@subclassFeature Guardian Stance|Fighter||Guardian|llfafs|3}.",
+              "Both you, and friendly creatures within 5 feet of you, have advantage on Strength and Constitution saving throws while you are in your {@subclassFeature Guardian Stance|Fighter||Guardian|llfafs|3}.",
+              "When you roll initiative you can immediately enter your {@subclassFeature Guardian Stance|Fighter||Guardian|llfafs|3} as long as you are not surprised."
+            ]
+          }
+        ],
+        "foundryImg": "icons/equipment/shield/buckler-iron-cross-gray.webp"
+      },
+      {
+        "name": "Improved Stance",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "entries": [
+          "You improve your defensive technique to better defend those who stand beside you. When you are in Guardian Stance, you grant creatures of your choice within 5 feet the benefits of {@quickref Cover|PHB|3|0|half cover}, in place of the +1 Armor Class bonus."
+        ],
+        "foundryImg": "icons/skills/melee/shield-block-gray-yellow.webp"
+      },
+      {
+        "name": "Legendary Guardian",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guardian",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "You are a master Guardian and a near-supernatural shield to defend the weak. The range of all your Guardian features increase to include any creature of your choice within 15 feet."
+        ],
+        "foundryImg": "icons/equipment/shield/heater-crystal-blue.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

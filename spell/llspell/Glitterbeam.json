@@ -1,0 +1,266 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Glitterbeam|llspell",
+  "id": "Glitterbeam|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "V",
+  "level": 0,
+  "displayName": {
+    "zh": "闪耀光束",
+    "en": "Glitterbeam"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Glitterbeam",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You project a beam of twinkling lights at a creature or object within range. Make a ranged spell attack against the target. On a hit, it takes {@damage 1d8} radiant damage. Until a creature uses an action to remove the glitter, a target hit by this spell emits bright light in a 5-foot radius and has disadvantage on any Dexterity ({@skill Stealth}) checks it makes to hide or conceal itself."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage of this spell increases by 1d8 at 5th ({@damage 2d8}), 11th ({@damage 3d8}), and 17th level ({@damage 4d8})."
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "scalingLevelDice": {
+      "label": "radiant damage",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "miscTags": [
+      "LGT",
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Attack",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "bludgeoning",
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectGB0000"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Glitterbeam",
+        "foundryId": "LLCSEffectGB0000",
+        "changes": [
+          {
+            "key": "ATL.light.bright",
+            "mode": "UPGRADE",
+            "value": 5
+          },
+          {
+            "key": "system.skills.ste.roll.mode",
+            "mode": "ADD",
+            "value": -1
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/light/beams-rays-orange-purple-small.webp",
+    "html": "You project a beam of twinkling lights at a creature or object within range. Make a ranged spell attack against the target. On a hit, it takes {@damage 1d8} radiant damage. Until a creature uses an action to remove the glitter, a target hit by this spell emits bright light in a 5-foot radius and has disadvantage on any Dexterity ({@skill Stealth|PHB}) checks it makes to hide or conceal itself."
+  },
+  "zh": {
+    "name": "闪耀光束",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Bard",
+          "name": "吟游诗人",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你向一个射程内的生物或物体投射一道闪烁的光芒。对目标进行一次远程法术攻击。命中时，目标受到 {@damage 1d8} 点光耀伤害。在有生物使用一个动作移除闪光之前，被此法术命中的目标会发出半径 5 尺的明亮光照，并且在进行任何用于躲藏或隐藏自身的敏捷（{@skill 隐匿}）检定时具有劣势。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此法术的伤害在 5 级（{@damage 2d8}）、11 级（{@damage 3d8}）和 17 级（{@damage 4d8}）时增加 1d8。"
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "scalingLevelDice": {
+      "label": "光耀伤害",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "miscTags": [
+      "LGT",
+      "SCL"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Attack",
+        "name": "攻击",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "bludgeoning",
+              "piercing"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "effects": [
+          {
+            "foundryId": "LLCSEffectGB0000"
+          }
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Glitterbeam",
+        "name": "闪耀光束",
+        "foundryId": "LLCSEffectGB0000",
+        "changes": [
+          {
+            "key": "ATL.light.bright",
+            "mode": "UPGRADE",
+            "value": 5
+          },
+          {
+            "key": "system.skills.ste.roll.mode",
+            "mode": "ADD",
+            "value": -1
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/light/beams-rays-orange-purple-small.webp",
+    "ENG_name": "Glitterbeam",
+    "html": "你向一个射程内的生物或物体投射一道闪烁的光芒。对目标进行一次远程法术攻击。命中时，目标受到 {@damage 1d8} 点光耀伤害。在有生物使用一个动作移除闪光之前，被此法术命中的目标会发出半径 5 尺的明亮光照，并且在进行任何用于躲藏或隐藏自身的敏捷（{@skill 隐匿|PHB}）检定时具有劣势。"
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

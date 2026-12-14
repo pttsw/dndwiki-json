@@ -1,0 +1,344 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Past Witness|FftForbiddenTome",
+  "id": "Past Witness|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "D",
+  "displayName": {
+    "zh": null,
+    "en": "Past Witness"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Past Witness",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        }
+      }
+    ],
+    "meta": {
+      "ritual": true
+    },
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i The walls remember every whispered secret.}",
+      "{@i Shadows reveal those who have long departed.}",
+      "{@i The past unfolds before your eyes once more.}",
+      "Choose a point you can see within range. You summon a three-dimensional reconstruction of past events within a 60-foot-radius Sphere centered on that point.",
+      "Choose any moment within the past 30 days. You and creatures you designate can see and hear what occurred in the area as though witnessing it firsthand.",
+      {
+        "type": "entries",
+        "name": "Historical Observation",
+        "entries": [
+          {
+            "type": "list",
+            "items": [
+              "Living Memories. Reconstruct creatures, objects, conversations, movements, and events exactly as they appeared and sounded.",
+              "Free Observation. You can observe the reconstruction from any position within the Sphere.",
+              "Time Control. As a Bonus Action, you can pause, rewind, fast-forward, or select another moment within the spell's historical limit.",
+              "Hidden Details. You can examine details that were overlooked by witnesses, but the spell doesn't reveal thoughts or see through barriers that obstructed vision at the time.",
+              "Untouchable Past. Reconstructions cannot interact with the present and cannot be altered."
+            ]
+          },
+          "The spell shows past magical disguises and illusions as they appeared at the time rather than revealing their true nature."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Ritual Casting",
+        "entries": [
+          "You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot. Ritual casting uses the spell's 5th-level effects."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Historical Limit",
+              "Radius"
+            ],
+            "rows": [
+              [
+                "5th",
+                "30 days",
+                "60 feet"
+              ],
+              [
+                "6th",
+                "1 year",
+                "90 feet"
+              ],
+              [
+                "7th",
+                "10 years",
+                "120 feet"
+              ],
+              [
+                "8th",
+                "100 years",
+                "180 feet"
+              ],
+              [
+                "9th",
+                "1,000 years",
+                "300 feet"
+              ]
+            ]
+          },
+          "Ritual Casting. You can cast this spell as a Ritual without expending a Spell Slot, using its 5th-level effects."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present. Spell Slot | Historical Limit | Radius; 5th | 30 days | 60 feet; 6th | 1 year | 90 feet; 7th | 10 years | 120 feet; 8th | 100 years | 180 feet; 9th | 1,000 years | 300 feet"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "40873e86cc086217",
+        "name": "Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "descriptionEntriesChat": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60+(30)*min(1,max(0,@scaling.increase-0))+(30)*min(1,max(0,@scaling.increase-1))+(60)*min(1,max(0,@scaling.increase-2))+(120)*min(1,max(0,@scaling.increase-3))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "840ba3e83115533f",
+        "name": "Cast as Ritual",
+        "type": "utility",
+        "descriptionEntries": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "descriptionEntriesChat": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "activation": {
+          "type": "minute",
+          "value": 10,
+          "override": true,
+          "condition": "Normal casting time plus 10 minutes."
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "60",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10",
+          "override": true,
+          "concentration": false
+        }
+      },
+      {
+        "foundryId": "d78ecd744b960bf9",
+        "name": "Historical Observation",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "list",
+            "items": [
+              "Living Memories. Reconstruct creatures, objects, conversations, movements, and events exactly as they appeared and sounded.",
+              "Free Observation. You can observe the reconstruction from any position within the Sphere.",
+              "Time Control. As a Bonus Action, you can pause, rewind, fast-forward, or select another moment within the spell's historical limit.",
+              "Hidden Details. You can examine details that were overlooked by witnesses, but the spell doesn't reveal thoughts or see through barriers that obstructed vision at the time.",
+              "Untouchable Past. Reconstructions cannot interact with the present and cannot be altered."
+            ]
+          },
+          "The spell shows past magical disguises and illusions as they appeared at the time rather than revealing their true nature."
+        ],
+        "descriptionEntriesChat": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "9240603f0b850bed",
+        "name": "Historical Observation",
+        "descriptionEntries": [
+          "Reconstruct past sights and sounds for designated observers. Examine events within the historical limit; pause, rewind, or change the moment as a Bonus Action. The reconstruction cannot affect the present."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 600,
+          "units": "seconds"
+        }
+      }
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "html": "{@i The walls remember every whispered secret.}\n{@i Shadows reveal those who have long departed.}\n{@i The past unfolds before your eyes once more.}\nChoose a point you can see within range. You summon a three-dimensional reconstruction of past events within a 60-foot-radius Sphere centered on that point.\nChoose any moment within the past 30 days. You and creatures you designate can see and hear what occurred in the area as though witnessing it firsthand.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Historical Observation</div><div class=\"parser-entries-content\"><ul class=\"parser-list parser-list-default\"><li>Living Memories. Reconstruct creatures, objects, conversations, movements, and events exactly as they appeared and sounded.</li><li>Free Observation. You can observe the reconstruction from any position within the Sphere.</li><li>Time Control. As a Bonus Action, you can pause, rewind, fast-forward, or select another moment within the spell's historical limit.</li><li>Hidden Details. You can examine details that were overlooked by witnesses, but the spell doesn't reveal thoughts or see through barriers that obstructed vision at the time.</li><li>Untouchable Past. Reconstructions cannot interact with the present and cannot be altered.</li></ul>The spell shows past magical disguises and illusions as they appeared at the time rather than revealing their true nature.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ritual Casting</div><div class=\"parser-entries-content\">You can cast this spell as a Ritual, increasing its casting time by 10 minutes without expending a Spell Slot. Ritual casting uses the spell's 5th-level effects.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "meta": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

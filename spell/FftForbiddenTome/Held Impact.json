@@ -1,0 +1,439 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Held Impact|FftForbiddenTome",
+  "id": "Held Impact|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 6,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Held Impact"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Held Impact",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i Every blow carries a moment of violence.}",
+      "{@i You catch that moment before it can become a wound.}",
+      "{@i And save it for someone who deserves it more.}",
+      "You surround one willing creature you can see within range with an invisible magical field that captures incoming attacks and preserves their power.",
+      "For the duration, whenever a protected creature is hit by an attack roll, you can capture that attack without using an Action or Reaction, provided you can see the protected creature and have room to store another attack. You can capture one attack per turn, holding up to three attacks simultaneously.",
+      {
+        "type": "entries",
+        "name": "Capture",
+        "entries": [
+          "The triggering attack automatically misses instead. Its damage and on-hit effects are prevented, and you store its full impact, including its damage, damage types, and additional on-hit effects. Roll and record the attack's damage when it is captured. A Critical Hit retains its additional damage dice. The original attacker expends any resources used for that attack normally.",
+          {
+            "type": "entries",
+            "name": "Impact Displacement",
+            "entries": [
+              "Whenever you capture an attack, the protected creature can immediately teleport up to 15 feet to an unoccupied space it can see. This requires no Action or Reaction and does not provoke Opportunity Attacks."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Release",
+        "entries": [
+          "As a Bonus Action, you can release any number of stored attacks. For each stored attack, choose one of the following:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Retaliation.} Choose a creature you can see within 120 feet. The stored attack automatically hits it, dealing its recorded damage and applying its original on-hit effects. Any saving throw required by those effects uses the original DC. The attack originates from your space, ignores its original reach and range, and counts as a magical attack.",
+              "{@b Restoration.} Choose a creature you can see within 120 feet. It regains Hit Points equal to the stored attack's recorded damage. The original damage types and on-hit effects are discarded."
+            ]
+          },
+          "You can freely combine Retaliation and Restoration when releasing multiple stored attacks. Each stored attack can be released only once, and releasing it frees its storage space."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Emergency Reversal",
+        "entries": [
+          "When a creature you can see within 120 feet is hit by an attack roll, you can use your Reaction to expend one stored attack, even if the creature is not protected by this spell. The triggering attack automatically misses, preventing its damage and on-hit effects.",
+          "You then immediately release the expended stored attack against the triggering attacker, provided you can see it within 120 feet. The released attack automatically hits, dealing its recorded damage and applying its original on-hit effects as described under Retaliation. This ability does not count against the number of attacks you can capture per turn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Stored Attacks",
+        "entries": [
+          "All protected creatures share the same storage capacity. Each captured attack remains stored until released or until the spell ends. An attack can be captured only once. Damage or effects created by releasing a stored attack cannot themselves be captured by Held Impact. If your Concentration ends, all unreleased attacks disappear harmlessly."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 7 or higher, you can protect additional creatures and store more attacks simultaneously.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Protected Creatures",
+              "Maximum Stored Attacks",
+              "Captures per Turn",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "6th",
+                "1",
+                "3",
+                "1",
+                "1 minute"
+              ],
+              [
+                "7th",
+                "2",
+                "5",
+                "1",
+                "1 minute"
+              ],
+              [
+                "8th",
+                "3",
+                "7",
+                "2",
+                "10 minutes"
+              ],
+              [
+                "9th",
+                "5",
+                "10",
+                "3",
+                "1 hour"
+              ]
+            ]
+          },
+          "Every protected creature must be willing and visible to you when you cast the spell. All protected creatures share the same storage capacity. You can release any stored attack regardless of which creature it originally targeted. Impact Displacement, Restoration, and Emergency Reversal remain available at every spell level."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "cbac6b80bdf6780b",
+        "name": "Held Impact — Cast (Protect Creatures)",
+        "type": "utility",
+        "descriptionEntries": [
+          "Protect one willing creature within 120 feet (2/3/5 creatures at 7th/8th/9th level) for the duration. You may prevent and store attacks that hit protected creatures, subject to the shared capacity and per-turn capture limit."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+@scaling.increase+max(0,@scaling.increase-2)",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1+9*min(1,max(0,@scaling.increase-1))+50*min(1,max(0,@scaling.increase-2))",
+          "override": true,
+          "concentration": true
+        },
+        "effects": [
+          {
+            "foundryId": "f9f29548220e3f6f"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Protect willing creatures from attack rolls. Store 3/5/7/10 attacks maximum and capture 1/1/2/3 per turn at slots 6/7/8/9."
+        ]
+      },
+      {
+        "foundryId": "4be8bf8dc5ccda12",
+        "name": "Held Impact — Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Held Impact — Held Impact — Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Held Impact — Capture Attack",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When a protected creature you can see within 120 feet is hit by an attack roll and your spell has capacity for it, capture that attack without expending an Action or Reaction. The attack automatically misses. Roll and record its damage total, damage types, Critical Hit dice, and original on-hit effects for later release. The triggering attacker still expends its resources."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Held Impact — Impact Displacement",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Immediately after capturing an attack, the protected creature can teleport up to 15 feet to an unoccupied space it can see without using any Action or Reaction."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Held Impact — Retaliation (Release)",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "During a single Release Bonus Action, resolve any number of captured attacks as Retaliation. For each Retaliation release, choose a creature you can see within 120 feet. Its stored attack automatically hits and applies the exact damage types, damage total, and on-hit effects recorded when captured, using the original DC for any required saving throws. The attack counts as magical. Each stored attack can be released only once."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Held Impact — Restoration (Release)",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "During the Release Bonus Action, choose one creature you can see within 120 feet for each stored attack released as Restoration. Restore Hit Points equal to that attack's recorded damage total, then discard that attack and all its original damage types and on-hit effects. You may mix Restoration with Retaliation during the same Release."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Held Impact. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "c08ecbab033d9f9c",
+        "name": "Held Impact — Release (Bonus Action)",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, release any number of stored attacks, each as Retaliation or Restoration. You can mix both modes. Each stored attack is released once and frees its storage space."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Spend one Bonus Action to release any number of stored attacks as Retaliation, Restoration, or a mixture of both."
+        ]
+      },
+      {
+        "foundryId": "e15ad0d5a8d62a0d",
+        "name": "Held Impact — Emergency Reversal",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Reaction when any creature you can see within 120 feet is hit by an attack roll, expend one stored attack to turn that hit into a miss and prevent its damage and on-hit effects. Immediately release the stored attack against the triggering attacker if it is visible within 120 feet; it hits automatically and applies its recorded damage and on-hit effects."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Spend your Reaction and one stored attack to cancel a hit against any creature in range and automatically retaliate against the attacker if visible within 120 feet."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "f9f29548220e3f6f",
+        "name": "Held Impact — Protected",
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        },
+        "descriptionEntries": [
+          "A willing creature protected by Held Impact can have a triggering attack captured by the caster if the caster can see it and has sufficient shared storage and captures remaining this turn. The caster may capture up to 1/1/2/3 attacks per turn (6th/7th/8th/9th-level slots) and hold 3/5/7/10 attacks total. The protection ends with Concentration and lasts 1 minute at levels 6–7, 10 minutes at level 8, and 1 hour at level 9."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Protect willing creatures from incoming attack rolls, capturing up to 1/1/2/3 attacks per turn and storing 3/5/7/10 at slots 6/7/8/9. Captured hits miss; record the original damage and on-hit effects. Release attacks as automatic hits or convert their damage to healing with a Bonus Action, or expend one as a Reaction to prevent an attack against anyone within 120 feet."
+      }
+    },
+    "html": "{@i Every blow carries a moment of violence.}\n{@i You catch that moment before it can become a wound.}\n{@i And save it for someone who deserves it more.}\nYou surround one willing creature you can see within range with an invisible magical field that captures incoming attacks and preserves their power.\nFor the duration, whenever a protected creature is hit by an attack roll, you can capture that attack without using an Action or Reaction, provided you can see the protected creature and have room to store another attack. You can capture one attack per turn, holding up to three attacks simultaneously.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Capture</div><div class=\"parser-entries-content\">The triggering attack automatically misses instead. Its damage and on-hit effects are prevented, and you store its full impact, including its damage, damage types, and additional on-hit effects. Roll and record the attack's damage when it is captured. A Critical Hit retains its additional damage dice. The original attacker expends any resources used for that attack normally.<div class=\"parser-entries\"><div class=\"parser-entries-name\">Impact Displacement</div><div class=\"parser-entries-content\">Whenever you capture an attack, the protected creature can immediately teleport up to 15 feet to an unoccupied space it can see. This requires no Action or Reaction and does not provoke Opportunity Attacks.</div></div></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Release</div><div class=\"parser-entries-content\">As a Bonus Action, you can release any number of stored attacks. For each stored attack, choose one of the following:<ul class=\"parser-list parser-list-default\"><li>{@b Retaliation.} Choose a creature you can see within 120 feet. The stored attack automatically hits it, dealing its recorded damage and applying its original on-hit effects. Any saving throw required by those effects uses the original DC. The attack originates from your space, ignores its original reach and range, and counts as a magical attack.</li><li>{@b Restoration.} Choose a creature you can see within 120 feet. It regains Hit Points equal to the stored attack's recorded damage. The original damage types and on-hit effects are discarded.</li></ul>You can freely combine Retaliation and Restoration when releasing multiple stored attacks. Each stored attack can be released only once, and releasing it frees its storage space.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Emergency Reversal</div><div class=\"parser-entries-content\">When a creature you can see within 120 feet is hit by an attack roll, you can use your Reaction to expend one stored attack, even if the creature is not protected by this spell. The triggering attack automatically misses, preventing its damage and on-hit effects.You then immediately release the expended stored attack against the triggering attacker, provided you can see it within 120 feet. The released attack automatically hits, dealing its recorded damage and applying its original on-hit effects as described under Retaliation. This ability does not count against the number of attacks you can capture per turn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Stored Attacks</div><div class=\"parser-entries-content\">All protected creatures share the same storage capacity. Each captured attack remains stored until released or until the spell ends. An attack can be captured only once. Damage or effects created by releasing a stored attack cannot themselves be captured by Held Impact. If your Concentration ends, all unreleased attacks disappear harmlessly.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,314 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Disable Function|FftForbiddenTome",
+  "id": "Disable Function|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Disable Function"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Disable Function",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "You suppress one specific function of a creature, object, or magical construct without otherwise damaging or transforming it. Choose one target you can see within range, then name one function the target is currently capable of performing.",
+      {
+        "type": "list",
+        "items": [
+          "A creature's ability to fly.",
+          "A creature's ability to speak.",
+          "A creature's ability to see.",
+          "A creature's ability to teleport.",
+          "A weapon's ability to cut.",
+          "A firearm's ability to fire.",
+          "A door's ability to open.",
+          "A lock's ability to lock or unlock.",
+          "A vehicle's ability to move.",
+          "A magic item's ability to expend charges.",
+          "A portal's ability to transport creatures.",
+          "A magical construct's ability to receive commands."
+        ]
+      },
+      "If the target is an unwilling creature, it makes a Constitution saving throw. On a success, the spell fails. For the duration, the chosen function doesn't work. This doesn't remove the underlying feature, destroy any component, expend any resource, or prevent unrelated functions of the target. For example, disabling a dragon's flight doesn't remove its wings, disabling a sword's ability to cut doesn't prevent it from being carried, and disabling a magic staff's ability to expend charges doesn't suppress its other properties.",
+      {
+        "type": "entries",
+        "name": "Specific Function",
+        "entries": [
+          "The function must be described specifically enough to identify a particular capability. You can disable \"teleportation,\" \"flight,\" \"speech,\" or \"the ability to fire this weapon,\" but you can't choose an unrestricted concept such as \"movement,\" \"magic,\" \"combat,\" or \"everything this creature can do.\" A function can include all uses of the same underlying capability. For example, disabling a creature's teleportation prevents every ability it possesses that actually causes it to teleport."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Magical Functions",
+        "entries": [
+          "This spell can suppress a function created or maintained by another spell or magical effect without ending that effect. If the function belongs to an effect created by a spell of a higher level than this spell, make an ability check using your spellcasting ability. The DC equals 10 + that spell's level. On a failure, that function isn't disabled."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, you can disable one additional function for each slot level above 4th. The additional functions can belong to the same target or different targets within range."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "e3eae9f2d416ac9e",
+        "name": "Disable Function",
+        "type": "utility",
+        "descriptionEntries": [
+          "You suppress one specific function of a creature, object, or magical construct without otherwise damaging or transforming it. Choose one target you can see within range, then name one function the target is currently capable of performing.",
+          {
+            "type": "list",
+            "items": [
+              "A creature's ability to fly.",
+              "A creature's ability to speak.",
+              "A creature's ability to see.",
+              "A creature's ability to teleport.",
+              "A weapon's ability to cut.",
+              "A firearm's ability to fire.",
+              "A door's ability to open.",
+              "A lock's ability to lock or unlock.",
+              "A vehicle's ability to move.",
+              "A magic item's ability to expend charges.",
+              "A portal's ability to transport creatures.",
+              "A magical construct's ability to receive commands."
+            ]
+          },
+          "If the target is an unwilling creature, it makes a Constitution saving throw. On a success, the spell fails. For the duration, the chosen function doesn't work. This doesn't remove the underlying feature, destroy any component, expend any resource, or prevent unrelated functions of the target. For example, disabling a dragon's flight doesn't remove its wings, disabling a sword's ability to cut doesn't prevent it from being carried, and disabling a magic staff's ability to expend charges doesn't suppress its other properties.",
+          "[[/item activity=1aa000fda80ef065]]{Constitution Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Name one specific capability of a visible target and attempt to suppress it. Other functions remain available, and the underlying feature or component is not destroyed.",
+          "[[/item activity=1aa000fda80ef065]]{Constitution Save}"
+        ]
+      },
+      {
+        "foundryId": "1aa000fda80ef065",
+        "name": "Disable Function — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You suppress one specific function of a creature, object, or magical construct without otherwise damaging or transforming it. Choose one target you can see within range, then name one function the target is currently capable of performing.",
+          {
+            "type": "list",
+            "items": [
+              "A creature's ability to fly.",
+              "A creature's ability to speak.",
+              "A creature's ability to see.",
+              "A creature's ability to teleport.",
+              "A weapon's ability to cut.",
+              "A firearm's ability to fire.",
+              "A door's ability to open.",
+              "A lock's ability to lock or unlock.",
+              "A vehicle's ability to move.",
+              "A magic item's ability to expend charges.",
+              "A portal's ability to transport creatures.",
+              "A magical construct's ability to receive commands."
+            ]
+          },
+          "If the target is an unwilling creature, it makes a Constitution saving throw. On a success, the spell fails. For the duration, the chosen function doesn't work. This doesn't remove the underlying feature, destroy any component, expend any resource, or prevent unrelated functions of the target. For example, disabling a dragon's flight doesn't remove its wings, disabling a sword's ability to cut doesn't prevent it from being carried, and disabling a magic staff's ability to expend charges doesn't suppress its other properties."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one target you can see within range, then name one function the target is currently capable of performing. A magic item's ability to expend charges. This doesn't remove the underlying feature, destroy any component, expend any resource, or prevent unrelated functions of the target."
+        ]
+      },
+      {
+        "foundryId": "a7e833563ebce4b0",
+        "name": "Specific Function",
+        "type": "utility",
+        "descriptionEntries": [
+          "The function must be described specifically enough to identify a particular capability. You can disable \"teleportation,\" \"flight,\" \"speech,\" or \"the ability to fire this weapon,\" but you can't choose an unrestricted concept such as \"movement,\" \"magic,\" \"combat,\" or \"everything this creature can do.\" A function can include all uses of the same underlying capability. For example, disabling a creature's teleportation prevents every ability it possesses that actually causes it to teleport."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The function must be described specifically enough to identify a particular capability. \" A function can include all uses of the same underlying capability."
+        ]
+      },
+      {
+        "foundryId": "33f06b59650ff218",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When you cast this spell using a spell slot of level 5 or higher, you can disable one additional function for each slot level above 4th. The additional functions can belong to the same target or different targets within range."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast this spell using a spell slot of level 5 or higher, you can disable one additional function for each slot level above 4th. The additional functions can belong to the same target or different targets within range."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Name one specific capability of a visible target and attempt to suppress it. Other functions remain available, and the underlying feature or component is not destroyed."
+      }
+    },
+    "html": "You suppress one specific function of a creature, object, or magical construct without otherwise damaging or transforming it. Choose one target you can see within range, then name one function the target is currently capable of performing.\n<ul class=\"parser-list parser-list-default\"><li>A creature's ability to fly.</li><li>A creature's ability to speak.</li><li>A creature's ability to see.</li><li>A creature's ability to teleport.</li><li>A weapon's ability to cut.</li><li>A firearm's ability to fire.</li><li>A door's ability to open.</li><li>A lock's ability to lock or unlock.</li><li>A vehicle's ability to move.</li><li>A magic item's ability to expend charges.</li><li>A portal's ability to transport creatures.</li><li>A magical construct's ability to receive commands.</li></ul>\nIf the target is an unwilling creature, it makes a Constitution saving throw. On a success, the spell fails. For the duration, the chosen function doesn't work. This doesn't remove the underlying feature, destroy any component, expend any resource, or prevent unrelated functions of the target. For example, disabling a dragon's flight doesn't remove its wings, disabling a sword's ability to cut doesn't prevent it from being carried, and disabling a magic staff's ability to expend charges doesn't suppress its other properties.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Specific Function</div><div class=\"parser-entries-content\">The function must be described specifically enough to identify a particular capability. You can disable \"teleportation,\" \"flight,\" \"speech,\" or \"the ability to fire this weapon,\" but you can't choose an unrestricted concept such as \"movement,\" \"magic,\" \"combat,\" or \"everything this creature can do.\" A function can include all uses of the same underlying capability. For example, disabling a creature's teleportation prevents every ability it possesses that actually causes it to teleport.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Magical Functions</div><div class=\"parser-entries-content\">This spell can suppress a function created or maintained by another spell or magical effect without ending that effect. If the function belongs to an effect created by a spell of a higher level than this spell, make an ability check using your spellcasting ability. The DC equals 10 + that spell's level. On a failure, that function isn't disabled.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

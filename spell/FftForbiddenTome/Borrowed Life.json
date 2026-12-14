@@ -1,0 +1,376 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Borrowed Life|FftForbiddenTome",
+  "id": "Borrowed Life|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "N",
+  "displayName": {
+    "zh": null,
+    "en": "Borrowed Life"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Borrowed Life",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "a diamond worth at least 500 gp, which isn't consumed",
+        "cost": 50000
+      }
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "hour",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You call a dead creature back into its body without fully severing its connection to death. Touch the corpse of one dead creature. If its soul is willing and able to return, the creature returns to life for the duration. There is no limit on how long the creature has been dead, but enough of its body must remain to function as a body. The spell repairs ordinary decomposition and lethal injuries, restores missing organs necessary for life, and rejoins severed body parts that are present. It doesn't recreate an entirely missing body.",
+      "The creature returns with half its Hit Point maximum, rounded up.",
+      {
+        "type": "entries",
+        "name": "Fully Alive",
+        "entries": [
+          "For the duration, the creature is genuinely alive. It can act normally, regain Hit Points, cast spells, use class features, attune to Magic Items, rest, and otherwise function exactly as a living creature. It isn't Undead and can't be turned or affected as Undead merely because this spell restored it."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "What Returns",
+        "entries": [
+          "The creature returns with the spell slots, Hit Dice, Charges, limited-use abilities, and other expendable resources it possessed when it died. Resources expended before death aren't restored. Any conditions that would normally end when a creature dies remain ended. Diseases, curses, poisons, and other effects that can persist through death return with the creature if they still meaningfully affect its restored body or soul."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Death Is Waiting",
+        "entries": [
+          "The creature knows exactly how much time remains before the spell ends. When the duration ends, the creature dies instantly.",
+          {
+            "type": "list",
+            "items": [
+              "This death deals no damage.",
+              "This death can't be prevented by Temporary Hit Points or healing.",
+              "This death doesn't trigger an effect that activates only when damage reduces a creature to 0 Hit Points.",
+              "This death leaves the body intact."
+            ]
+          },
+          "The creature's soul departs normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Make the Return Permanent",
+        "entries": [
+          "While the creature is alive through this spell, another spell or effect capable of permanently returning the dead to life can target it as though it were still dead. If that effect succeeds, Borrowed Life ends immediately and the creature remains alive permanently. The permanent resurrection effect doesn't need to wait for the creature to die again."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Dying Early",
+        "entries": [
+          "If the creature dies before this spell ends, Borrowed Life ends immediately. The creature can subsequently be returned to life normally."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, its duration increases as shown in the Borrowed Life Duration table.",
+          {
+            "type": "table",
+            "caption": "Borrowed Life Duration",
+            "colLabels": [
+              "Slot Level",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-4 text-center",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "4th",
+                "1 hour"
+              ],
+              [
+                "5th",
+                "8 hours"
+              ],
+              [
+                "6th",
+                "24 hours"
+              ],
+              [
+                "7th",
+                "7 days"
+              ],
+              [
+                "8th",
+                "30 days"
+              ],
+              [
+                "9th",
+                "Until Dispelled"
+              ]
+            ]
+          },
+          "At 9th level, the creature no longer dies merely because the spell is dispelled. Instead, once it has remained alive for 30 consecutive days, its return becomes permanent and the spell ends."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "4b48ea857fb6056c",
+        "name": "Borrowed Life",
+        "type": "utility",
+        "descriptionEntries": [
+          "For the duration, the creature is genuinely alive. It can act normally, regain Hit Points, cast spells, use class features, attune to Magic Items, rest, and otherwise function exactly as a living creature. It isn't Undead and can't be turned or affected as Undead merely because this spell restored it."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Temporarily restore a dead creature to functioning life in its remaining body. Repair essential lethal damage; the borrowed life lasts only as specified by the spell."
+        ]
+      },
+      {
+        "foundryId": "1c181daabb5ccbf0",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Borrowed Life — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "What Returns",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The creature returns with the spell slots, Hit Dice, Charges, limited-use abilities, and other expendable resources it possessed when it died. Resources expended before death aren't restored. Any conditions that would normally end when a creature dies remain ended. Diseases, curses, poisons, and other effects that can persist through death return with the creature if they still meaningfully affect its restored body or soul."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Death Is Waiting",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The creature knows exactly how much time remains before the spell ends. When the duration ends, the creature dies instantly.",
+                    {
+                      "type": "list",
+                      "items": [
+                        "This death deals no damage.",
+                        "This death can't be prevented by Temporary Hit Points or healing.",
+                        "This death doesn't trigger an effect that activates only when damage reduces a creature to 0 Hit Points.",
+                        "This death leaves the body intact."
+                      ]
+                    },
+                    "The creature's soul departs normally."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Borrowed Life. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "dd3b5e992f7caa5f",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When you cast this spell using a spell slot of level 5 or higher, its duration increases as shown in the Borrowed Life Duration table.",
+              {
+                "type": "table",
+                "caption": "Borrowed Life Duration",
+                "colLabels": [
+                  "Slot Level",
+                  "Duration"
+                ],
+                "colStyles": [
+                  "col-4 text-center",
+                  "col-8"
+                ],
+                "rows": [
+                  [
+                    "4th",
+                    "1 hour"
+                  ],
+                  [
+                    "5th",
+                    "8 hours"
+                  ],
+                  [
+                    "6th",
+                    "24 hours"
+                  ],
+                  [
+                    "7th",
+                    "7 days"
+                  ],
+                  [
+                    "8th",
+                    "30 days"
+                  ],
+                  [
+                    "9th",
+                    "Until Dispelled"
+                  ]
+                ]
+              },
+              "At 9th level, the creature no longer dies merely because the spell is dispelled. Instead, once it has remained alive for 30 consecutive days, its return becomes permanent and the spell ends."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast this spell using a spell slot of level 5 or higher, its duration increases as shown in the Borrowed Life Duration table. At 9th level, the creature no longer dies merely because the spell is dispelled. Instead, once it has remained alive for 30 consecutive days, its return becomes permanent and the spell ends."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Temporarily restore a dead creature to functioning life in its remaining body. Repair essential lethal damage; the borrowed life lasts only as specified by the spell."
+      }
+    },
+    "html": "You call a dead creature back into its body without fully severing its connection to death. Touch the corpse of one dead creature. If its soul is willing and able to return, the creature returns to life for the duration. There is no limit on how long the creature has been dead, but enough of its body must remain to function as a body. The spell repairs ordinary decomposition and lethal injuries, restores missing organs necessary for life, and rejoins severed body parts that are present. It doesn't recreate an entirely missing body.\nThe creature returns with half its Hit Point maximum, rounded up.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Fully Alive</div><div class=\"parser-entries-content\">For the duration, the creature is genuinely alive. It can act normally, regain Hit Points, cast spells, use class features, attune to Magic Items, rest, and otherwise function exactly as a living creature. It isn't Undead and can't be turned or affected as Undead merely because this spell restored it.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">What Returns</div><div class=\"parser-entries-content\">The creature returns with the spell slots, Hit Dice, Charges, limited-use abilities, and other expendable resources it possessed when it died. Resources expended before death aren't restored. Any conditions that would normally end when a creature dies remain ended. Diseases, curses, poisons, and other effects that can persist through death return with the creature if they still meaningfully affect its restored body or soul.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Death Is Waiting</div><div class=\"parser-entries-content\">The creature knows exactly how much time remains before the spell ends. When the duration ends, the creature dies instantly.<ul class=\"parser-list parser-list-default\"><li>This death deals no damage.</li><li>This death can't be prevented by Temporary Hit Points or healing.</li><li>This death doesn't trigger an effect that activates only when damage reduces a creature to 0 Hit Points.</li><li>This death leaves the body intact.</li></ul>The creature's soul departs normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Make the Return Permanent</div><div class=\"parser-entries-content\">While the creature is alive through this spell, another spell or effect capable of permanently returning the dead to life can target it as though it were still dead. If that effect succeeds, Borrowed Life ends immediately and the creature remains alive permanently. The permanent resurrection effect doesn't need to wait for the creature to die again.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Dying Early</div><div class=\"parser-entries-content\">If the creature dies before this spell ends, Borrowed Life ends immediately. The creature can subsequently be returned to life normally.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": true
+}

@@ -1,0 +1,258 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Hunger of Hadar (Alternate)|llspell",
+  "id": "Hunger of Hadar (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "C",
+  "displayName": {
+    "zh": "哈达之欲（变体）",
+    "en": "Hunger of Hadar (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 251
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Hunger of Hadar (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 251
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "pickled octopus tentacle"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "You open a gateway to the dark between the stars, a region infested with unknown horrors. A 20-foot-radius sphere of blackness and bitter cold appears, centered on a point with range and lasting for the duration. This void is filled with a cacophony of soft whispers and slurping noises that can be heard up to 30 feet away. No light, magical or otherwise, can illuminate the area, and creatures in the area are {@condition blinded}.",
+      "The void creates a warp in the fabric of space, and the area is {@quickref difficult terrain||3}. Any creature that starts its turn in the area takes {@damage 2d6} cold damage. Any creature that ends its turn in the area must succeed on a Dexterity saving throw or take {@damage 2d6} acid damage as milky, otherworldly tentacles rub against it."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 4th level or higher, the radius of the spell increases by 5 feet and both the cold and acid damage each increase by {@scaledamage 2d6|3-9|1d6} for each slot level above 3rd."
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "blinded"
+    ],
+    "damageInflict": [
+      "acid",
+      "cold"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundrySystem": {
+      "target.template.size": "5 * @item.level + 5"
+    },
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "acid",
+                "cold"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/nature/root-vine-thorned-fire-purple.webp",
+    "html": "You open a gateway to the dark between the stars, a region infested with unknown horrors. A 20-foot-radius sphere of blackness and bitter cold appears, centered on a point with range and lasting for the duration. This void is filled with a cacophony of soft whispers and slurping noises that can be heard up to 30 feet away. No light, magical or otherwise, can illuminate the area, and creatures in the area are {@condition blinded|PHB}.\nThe void creates a warp in the fabric of space, and the area is {@quickref difficult terrain|PHB|3}. Any creature that starts its turn in the area takes {@damage 2d6} cold damage. Any creature that ends its turn in the area must succeed on a Dexterity saving throw or take {@damage 2d6} acid damage as milky, otherworldly tentacles rub against it."
+  },
+  "zh": {
+    "name": "哈达之欲（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 251
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 120,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "一条腌渍的章鱼触须"
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你打开一道通往群星之间黑暗之处的传送门，那是一片被未知恐怖所侵扰的区域。一个半径 20 尺的、充满黑暗与刺骨严寒的球体出现在一个以射程内某点为中心的位置，并持续至法术持续时间结束。这片虚空中充斥着细微的低语和啜吸声组成的不协和音，30 尺内都能听见。无论魔法或其他光照都无法照亮该区域，区域内的生物处于{@condition 目盲}状态。",
+      "虚无扭曲了空间的结构，使该区域内成为{@quickref 困难地形||3}。任何在区域内开始其回合的生物将受到{@damage 2d6} 点寒冷伤害。任何在区域内结束其回合的生物必须进行一次敏捷豁免，豁免失败者将因乳白色异界触手的蹭擦而受到{@damage 2d6} 点强酸伤害。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用四环或更高法术位施放此法术时，法术的半径增加 5 尺，且法术位每比三环高一环，寒冷伤害和强酸伤害各增加{@scaledamage 2d6|3-9|1d6}。"
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "blinded"
+    ],
+    "damageInflict": [
+      "acid",
+      "cold"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "miscTags": [
+      "DFT",
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundrySystem": {
+      "target.template.size": "5 * @item.level + 5"
+    },
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 6,
+              "types": [
+                "acid",
+                "cold"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/nature/root-vine-thorned-fire-purple.webp",
+    "ENG_name": "Hunger of Hadar (Alternate)",
+    "html": "你打开一道通往群星之间黑暗之处的传送门，那是一片被未知恐怖所侵扰的区域。一个半径 20 尺的、充满黑暗与刺骨严寒的球体出现在一个以射程内某点为中心的位置，并持续至法术持续时间结束。这片虚空中充斥着细微的低语和啜吸声组成的不协和音，30 尺内都能听见。无论魔法或其他光照都无法照亮该区域，区域内的生物处于{@condition 目盲|PHB}状态。\n虚无扭曲了空间的结构，使该区域内成为{@quickref 困难地形|PHB|3}。任何在区域内开始其回合的生物将受到{@damage 2d6} 点寒冷伤害。任何在区域内结束其回合的生物必须进行一次敏捷豁免，豁免失败者将因乳白色异界触手的蹭擦而受到{@damage 2d6} 点强酸伤害。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "cold"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "blinded"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,252 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Mystic Aegis|FftForbiddenTome",
+  "id": "Mystic Aegis|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Mystic Aegis"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Mystic Aegis",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "which you take when you or a creature you can see within 30 feet is hit by an attack or fails a saving throw"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 30
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "A lattice of force tightens around an imminent threat, then lingers as a faint protective geometry.",
+      {
+        "type": "entries",
+        "name": "Reactive Aegis",
+        "entries": [
+          "Choose the triggering creature. If the trigger was an attack, the target gains a +3 bonus to AC against that attack, potentially causing it to miss. If the trigger was a failed saving throw, the target adds {@dice 1d4} to that saving throw, potentially turning it into a success. Until the start of the target's next turn, it also gains a +1 bonus to AC and saving throws."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When cast with a slot of level 2 or higher, the lingering bonus to AC and saving throws increases by 1 for every two slot levels above 1, to a maximum of +4."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "3c13d4355c4d29f1",
+        "name": "Mystic Aegis",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose the triggering creature. If the trigger was an attack, the target gains a +3 bonus to AC against that attack, potentially causing it to miss. If the trigger was a failed saving throw, the target adds {@dice 1d4} to that saving throw, potentially turning it into a success. Until the start of the target's next turn, it also gains a +1 bonus to AC and saving throws.",
+          "[[/item activity=0f32a4c2b698b09b]]{{@dice 1d4}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose the triggering creature. If the trigger was an attack, the target gains a +3 bonus to AC against that attack, potentially causing it to miss. If the trigger was a failed saving throw, the target adds [[/r 1d4]] to that saving throw, potentially turning it into a success. Until the start of the target's next turn, it also gains a +1 bonus to AC and saving throws.",
+          "[[/item activity=0f32a4c2b698b09b]]{{@dice 1d4}}"
+        ]
+      },
+      {
+        "foundryId": "0f32a4c2b698b09b",
+        "name": "Reactive Aegis — 1d4",
+        "type": "utility",
+        "descriptionEntries": [
+          "If the trigger was a failed saving throw, the target adds {@dice 1d4} to that saving throw, potentially turning it into a success."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "roll": {
+          "formula": "1d4",
+          "name": "Reactive Aegis",
+          "prompt": true,
+          "visible": true
+        },
+        "descriptionEntriesChat": [
+          "If the trigger was a failed saving throw, the target adds [[/r 1d4]] to that saving throw, potentially turning it into a success."
+        ]
+      },
+      {
+        "foundryId": "b366ffd56b8f7c2f",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "When cast with a slot of level 2 or higher, the lingering bonus to AC and saving throws increases by 1 for every two slot levels above 1, to a maximum of +4."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "When cast with a slot of level 2 or higher, the lingering bonus to AC and saving throws increases by 1 for every two slot levels above 1, to a maximum of +4."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose the triggering creature. If the trigger was an attack, the target gains a +3 bonus to AC against that attack, potentially causing it to miss. If the trigger was a failed saving throw, the target adds [[/r 1d4]] to that saving throw, potentially turning it into a success. Until the start of the target's next turn, it also gains a +1 bonus to AC and saving throws."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "b2102eb5b4b0185d",
+        "name": "Reactive Aegis — Lingering Ward",
+        "descriptionEntries": [
+          "After Reactive Aegis, +1 AC and saving throws until the start of the target's next turn."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "mode": 2,
+            "value": "1",
+            "priority": 20
+          },
+          {
+            "key": "system.bonuses.abilities.save",
+            "mode": 2,
+            "value": "1",
+            "priority": 20
+          }
+        ]
+      },
+      {
+        "foundryId": "d74519d6f9ce6acc",
+        "name": "Reactive Aegis — Triggering Attack",
+        "descriptionEntries": [
+          "+3 AC against the triggering attack only. End this bonus before applying the lingering +1 ward."
+        ],
+        "changes": [
+          {
+            "key": "system.attributes.ac.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "html": "A lattice of force tightens around an imminent threat, then lingers as a faint protective geometry.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Reactive Aegis</div><div class=\"parser-entries-content\">Choose the triggering creature. If the trigger was an attack, the target gains a +3 bonus to AC against that attack, potentially causing it to miss. If the trigger was a failed saving throw, the target adds {@dice 1d4} to that saving throw, potentially turning it into a success. Until the start of the target's next turn, it also gains a +1 bonus to AC and saving throws.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

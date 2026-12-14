@@ -1,0 +1,422 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Create Snare (Alternate)|llspell",
+  "id": "Create Snare (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "A",
+  "displayName": {
+    "zh": "圈套术（变体）",
+    "en": "Create Snare (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "XGE",
+      "page": 165
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Create Snare (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 165
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "TCE"
+        },
+        {
+          "name": "Druid",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Ranger",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "30 feet of cord or rope, which is consumed by the spell",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "permanent",
+        "ends": [
+          "dispel",
+          "trigger"
+        ]
+      }
+    ],
+    "entries": [
+      "You infuse a length of cord or rope with magic, transforming it into a magic Snare, pointing it toward an unoccupied space you can see within 30 feet. It unfurls in that space and turns invisible. It can only be detected by a successful {@skill Investigation} check against your Spell save DC.",
+      "The first Small or larger creature to move into that space triggers your Snare and must make a Dexterity saving throw or fall {@condition Prone} in its space and be {@condition Restrained} by the Snare. If a creature is unaware of the Snare, it makes this saving throw with disadvantage. If a creature is in the space when you set the Snare, the Snare is instantly triggered.",
+      "A Restrained creature makes a Strength saving throw at the end of each of its turns, escaping the Snare on a success. Another creature can use its action to touch the {@condition Restrained} creature make a Strength check against your Spell save DC, destroying the Snare on a success."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels.",
+        "entries": [
+          "If you cast this spell using a 2nd level spell slot, the Snare deals {@damage 2d6} slashing damage whenever a creature fails a saving throw to avoid or escape the Snare.",
+          "If you cast this spell using a spell slot of 3rd-level or higher, this damage increases by {@scaledamage 2d6|2-9|1d6} for each slot level above 2nd."
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "prone",
+      "restrained"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "abilityCheck": [
+      "intelligence",
+      "strength"
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "check",
+        "check": {
+          "associated": [
+            "inv"
+          ],
+          "dc.calculation": "spellcasting"
+        }
+      },
+      {
+        "name": "Save",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "any"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "str",
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(@item.level + floor((@item.level - 2)/8))d8"
+              },
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Check",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "touch"
+        },
+        "target": {
+          "override": true,
+          "affects.type": ""
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "duration.units": "dstr",
+      "target.affects": {
+        "count": 1,
+        "type": "space"
+      }
+    },
+    "foundryImg": "icons/skills/targeting/crosshair-mark-rough-pink.webp",
+    "html": "You infuse a length of cord or rope with magic, transforming it into a magic Snare, pointing it toward an unoccupied space you can see within 30 feet. It unfurls in that space and turns invisible. It can only be detected by a successful {@skill Investigation|PHB} check against your Spell save DC.\nThe first Small or larger creature to move into that space triggers your Snare and must make a Dexterity saving throw or fall {@condition Prone|PHB} in its space and be {@condition Restrained|PHB} by the Snare. If a creature is unaware of the Snare, it makes this saving throw with disadvantage. If a creature is in the space when you set the Snare, the Snare is instantly triggered.\nA Restrained creature makes a Strength saving throw at the end of each of its turns, escaping the Snare on a success. Another creature can use its action to touch the {@condition Restrained|PHB} creature make a Strength check against your Spell save DC, destroying the Snare on a success."
+  },
+  "zh": {
+    "name": "圈套术（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "XGE",
+        "page": 165
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Artificer",
+          "name": "奇械师",
+          "source": "TCE"
+        },
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Ranger",
+          "name": "游侠",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB",
+          "definedInSource": "XGE"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "30 尺长的绳索或绳线，被法术消耗",
+        "consume": true
+      }
+    },
+    "duration": [
+      {
+        "type": "permanent",
+        "ends": [
+          "解除",
+          "触发"
+        ]
+      }
+    ],
+    "entries": [
+      "你为一段绳索或绳线注入魔法，将其转化为一个魔法圈套，并将其指向 30 尺内一个你能看见的未占据空间。它在该空间内展开并变为隐形。只有通过对抗你法术豁免 DC 的 {@skill 调查} 检定成功，才能探测到它。",
+      "第一个进入该空间的小型或更大生物会触发你的圈套，且必须进行一次敏捷豁免，否则将在该空间内 {@condition 倒地}，并被圈套 {@condition 束缚}。若生物未察觉到圈套，则进行该豁免时具有劣势。若你在设置圈套时该空间内已有生物，圈套会立即触发。",
+      "被束缚的生物在其每个回合结束时进行一次力量豁免检定，成功则挣脱圈套。另一个生物可以用其动作接触该被{@condition 束缚}的生物，并对你的法术豁免 DC 进行一次力量检定，成功则摧毁圈套。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels.",
+        "type": "entries",
+        "name": "升环施法。",
+        "entries": [
+          "若你使用二环法术位施放此法术，每当有生物为避免或挣脱圈套而豁免失败时，圈套都会造成{@damage 2d6} 点挥砍伤害。",
+          "若你使用三环或更高法术位施放此法术，每高于二环一环，此伤害就增加 {@scaledamage 2d6|2-9|1d6}。"
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "prone",
+      "restrained"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "abilityCheck": [
+      "intelligence",
+      "strength"
+    ],
+    "miscTags": [
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "check",
+        "check": {
+          "associated": [
+            "inv"
+          ],
+          "dc.calculation": "spellcasting"
+        }
+      },
+      {
+        "ENG_name": "Save",
+        "name": "豁免",
+        "type": "save",
+        "activation": {
+          "override": true,
+          "type": ""
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "any"
+        },
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "creature"
+          }
+        },
+        "save.ability": [
+          "str",
+          "dex"
+        ],
+        "damage": {
+          "onSave": "none",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(@item.level + floor((@item.level - 2)/8))d8"
+              },
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Check",
+        "name": "检定",
+        "type": "check",
+        "activation": {
+          "override": true,
+          "type": "action"
+        },
+        "duration": {
+          "override": true,
+          "units": "inst"
+        },
+        "consumption.spellSlot": false,
+        "range": {
+          "override": true,
+          "units": "touch"
+        },
+        "target": {
+          "override": true,
+          "affects.type": ""
+        },
+        "check": {
+          "ability": "str",
+          "dc.calculation": "spellcasting"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "duration.units": "dstr",
+      "target.affects": {
+        "count": 1,
+        "type": "space"
+      }
+    },
+    "foundryImg": "icons/skills/targeting/crosshair-mark-rough-pink.webp",
+    "ENG_name": "Create Snare (Alternate)",
+    "html": "你为一段绳索或绳线注入魔法，将其转化为一个魔法圈套，并将其指向 30 尺内一个你能看见的未占据空间。它在该空间内展开并变为隐形。只有通过对抗你法术豁免 DC 的 {@skill 调查|PHB} 检定成功，才能探测到它。\n第一个进入该空间的小型或更大生物会触发你的圈套，且必须进行一次敏捷豁免，否则将在该空间内 {@condition 倒地|PHB}，并被圈套 {@condition 束缚|PHB}。若生物未察觉到圈套，则进行该豁免时具有劣势。若你在设置圈套时该空间内已有生物，圈套会立即触发。\n被束缚的生物在其每个回合结束时进行一次力量豁免检定，成功则挣脱圈套。另一个生物可以用其动作接触该被{@condition 束缚|PHB}的生物，并对你的法术豁免 DC 进行一次力量检定，成功则摧毁圈套。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [
+    "intelligence",
+    "strength"
+  ],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "prone",
+    "restrained"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

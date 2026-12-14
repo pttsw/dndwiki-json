@@ -1,0 +1,310 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Forcecage (Alternate)|llspell",
+  "id": "Forcecage (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "C",
+  "displayName": {
+    "zh": "力场监牢（变体）",
+    "en": "Forcecage (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 243
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Forcecage (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 243
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "an ornate jade box worth 1,500 gp",
+        "cost": 150000,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "A shimmering, immobile, cube-shaped prison composed of magical force springs into existence around an area of your choice within range. You choose whether this magic prison is shaped like a cage with bars or a solid box.",
+      {
+        "type": "entries",
+        "name": "Shape",
+        "entries": [
+          "If you choose cage, it can be up to 20 feet on a side and made from 1/2-inch diameter bars spaced 1/2 inch apart. If you choose box, it can be up to 10 feet on a side, creating a solid barrier that prevents any matter from passing through it and blocking any spells cast into or out of the area. The cage extends into the Ethereal Plane, blocking ethereal travel."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Creatures Inside",
+        "entries": [
+          "When you cast the spell, any creatures that are completely inside the area of the cage are trapped. Any creatures partially within the area, or too large to fit are pushed away until they are completely outside of the cage.",
+          "A creature inside the cage cannot leave it by non-magical means. If the creature tries to use teleportation or interplanar travel to leave the cage, it must first make a Charisma saving throw. The spell or effect is wasted on a failed save, but on a success the creature uses the spell or effect to escape."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Statistics",
+        "entries": [
+          "The cage's Armor Class equals your Spell save DC and it has 200 hit points. It is immune to poison, psychic, and non-magical bludgeoning, piercing, and slashing damage, vulnerable to force and magical bludgeoning, piercing, and slashing damage, and resistant to all other damage types. It cannot be dispelled by a {@spell dispel magic} spell, but a {@spell disintegrate} spell destroys the cage it instantly."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 8th-level or higher, the hit points of the cage created by this spell increase by 25 for each spell slot level above 7th."
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "areaTags": [
+      "C"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cage",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 20,
+            "units": "ft",
+            "type": "cube"
+          }
+        },
+        "save.ability": [
+          "cha"
+        ]
+      },
+      {
+        "name": "Box",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 10,
+            "units": "ft",
+            "type": "cube"
+          }
+        },
+        "save.ability": [
+          "cha"
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/control/debuff-chains-ropes-net-white.webp",
+    "html": "A shimmering, immobile, cube-shaped prison composed of magical force springs into existence around an area of your choice within range. You choose whether this magic prison is shaped like a cage with bars or a solid box.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shape</div><div class=\"parser-entries-content\">If you choose cage, it can be up to 20 feet on a side and made from 1/2-inch diameter bars spaced 1/2 inch apart. If you choose box, it can be up to 10 feet on a side, creating a solid barrier that prevents any matter from passing through it and blocking any spells cast into or out of the area. The cage extends into the Ethereal Plane, blocking ethereal travel.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Creatures Inside</div><div class=\"parser-entries-content\">When you cast the spell, any creatures that are completely inside the area of the cage are trapped. Any creatures partially within the area, or too large to fit are pushed away until they are completely outside of the cage.A creature inside the cage cannot leave it by non-magical means. If the creature tries to use teleportation or interplanar travel to leave the cage, it must first make a Charisma saving throw. The spell or effect is wasted on a failed save, but on a success the creature uses the spell or effect to escape.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Statistics</div><div class=\"parser-entries-content\">The cage's Armor Class equals your Spell save DC and it has 200 hit points. It is immune to poison, psychic, and non-magical bludgeoning, piercing, and slashing damage, vulnerable to force and magical bludgeoning, piercing, and slashing damage, and resistant to all other damage types. It cannot be dispelled by a {@spell dispel magic|PHB} spell, but a {@spell disintegrate|PHB} spell destroys the cage it instantly.</div></div>"
+  },
+  "zh": {
+    "name": "力场监牢（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 243
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Warlock",
+          "name": "魔契师",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "distance": {
+        "amount": 60,
+        "type": "feet"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": {
+        "text": "一个价值 1500 金币的华丽玉盒",
+        "cost": 150000,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "hour"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "一座闪烁的、不可移动的立方形监狱由魔法力场构成，在你选择的一点凭空出现。你可以选择将这座魔法监狱构筑为笼状或盒状。",
+      {
+        "ENG_name": "Shape",
+        "type": "entries",
+        "name": "形状",
+        "entries": [
+          "如果你选择笼状，它每边至多 20 尺，由 1/2 寸粗的栅条构成，条间距 1/2 寸。如果你选择盒状，它每边至多 10 尺，形成一道封实的屏障，阻止任何物质穿过，并阻挡任何向区域内施展或自区域内施展的法术。此笼延伸至以太位面，阻挡以太旅行。"
+        ]
+      },
+      {
+        "ENG_name": "Creatures Inside",
+        "type": "entries",
+        "name": "笼中生物",
+        "entries": [
+          "你施展此法术时，完全处于笼区域内的生物会被困住。部分处于区域内、或体型过大而无法进入的生物会被推开，直至完全位于笼外。",
+          "笼内的生物无法以非魔法手段离开。如果它试图以传送或跨位面旅行离开牢笼，必须先进行一次魅力豁免检定：失败则该法术或效应被浪费；成功则它可以借该法术或效应逃脱。"
+        ]
+      },
+      {
+        "ENG_name": "Statistics",
+        "type": "entries",
+        "name": "数据",
+        "entries": [
+          "此牢笼的护甲等级等于你的法术豁免 DC，拥有 200 点生命值。它免疫毒素、心灵伤害，以及非魔法的钝击、穿刺和挥砍伤害；对力场伤害以及魔法的钝击、穿刺和挥砍伤害易伤；对所有其他伤害类型具有抗性。它不能被{@spell 解除魔法}驱散，但{@spell 解离术}会立即将其摧毁。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用八环或更高环阶的法术位施放此法术时，每比七环高一环，此法术创造的牢笼的生命值增加 25 点。"
+        ]
+      }
+    ],
+    "savingThrow": [
+      "charisma"
+    ],
+    "areaTags": [
+      "C"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cage",
+        "name": "笼状",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 20,
+            "units": "ft",
+            "type": "cube"
+          }
+        },
+        "save.ability": [
+          "cha"
+        ]
+      },
+      {
+        "ENG_name": "Box",
+        "name": "盒状",
+        "type": "save",
+        "target": {
+          "override": true,
+          "affects.type": "creature",
+          "template": {
+            "size": 10,
+            "units": "ft",
+            "type": "cube"
+          }
+        },
+        "save.ability": [
+          "cha"
+        ]
+      }
+    ],
+    "foundryImg": "icons/magic/control/debuff-chains-ropes-net-white.webp",
+    "ENG_name": "Forcecage (Alternate)",
+    "html": "一座闪烁的、不可移动的立方形监狱由魔法力场构成，在你选择的一点凭空出现。你可以选择将这座魔法监狱构筑为笼状或盒状。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">形状</div><div class=\"parser-entries-eng-name\">Shape</div><div class=\"parser-entries-content\">如果你选择笼状，它每边至多 20 尺，由 1/2 寸粗的栅条构成，条间距 1/2 寸。如果你选择盒状，它每边至多 10 尺，形成一道封实的屏障，阻止任何物质穿过，并阻挡任何向区域内施展或自区域内施展的法术。此笼延伸至以太位面，阻挡以太旅行。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">笼中生物</div><div class=\"parser-entries-eng-name\">Creatures Inside</div><div class=\"parser-entries-content\">你施展此法术时，完全处于笼区域内的生物会被困住。部分处于区域内、或体型过大而无法进入的生物会被推开，直至完全位于笼外。笼内的生物无法以非魔法手段离开。如果它试图以传送或跨位面旅行离开牢笼，必须先进行一次魅力豁免检定：失败则该法术或效应被浪费；成功则它可以借该法术或效应逃脱。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">数据</div><div class=\"parser-entries-eng-name\">Statistics</div><div class=\"parser-entries-content\">此牢笼的护甲等级等于你的法术豁免 DC，拥有 200 点生命值。它免疫毒素、心灵伤害，以及非魔法的钝击、穿刺和挥砍伤害；对力场伤害以及魔法的钝击、穿刺和挥砍伤害易伤；对所有其他伤害类型具有抗性。它不能被{@spell 解除魔法|PHB}驱散，但{@spell 解离术|PHB}会立即将其摧毁。</div></div>"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

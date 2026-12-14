@@ -1,0 +1,298 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Riftlash|FftForbiddenTome",
+  "id": "Riftlash|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 0,
+  "school": "C",
+  "displayName": {
+    "zh": null,
+    "en": "Riftlash"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Riftlash",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 15
+      }
+    },
+    "components": {
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You lash a tear in space across the target, leaving its position dangerously frayed.",
+      {
+        "type": "entries",
+        "name": "Spatially Frayed",
+        "entries": [
+          "Make a melee spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes {@damage 1d8} Force damage. This includes willing movement, forced movement, and teleportation."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cantrip Upgrade",
+        "entries": [
+          "The initial damage increases by one {@damage 1d12} at levels 5, 11, and 17. The movement damage increases by one {@damage 1d8} at the same levels."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "8955217c1801f7ac",
+        "name": "Riftlash",
+        "type": "utility",
+        "descriptionEntries": [
+          "Make a melee spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes {@damage 1d8} Force damage. This includes willing movement, forced movement, and teleportation.",
+          "[[/item activity=38d362cb2bab6228]]{Attack} · [[/item activity=285403215c854777]]{Force {@dice 1d12}} · [[/item activity=f5e9fef475839bc9]]{Force {@dice 1d8}}"
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntriesChat": [
+          "Make a melee spell attack against one creature within range. On a hit, it takes [[/r 1d12]] Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes [[/r 1d8]] Force damage.",
+          "[[/item activity=38d362cb2bab6228]]{Attack} · [[/item activity=285403215c854777]]{Force {@dice 1d12}} · [[/item activity=f5e9fef475839bc9]]{Force {@dice 1d8}}"
+        ]
+      },
+      {
+        "foundryId": "38d362cb2bab6228",
+        "name": "Spatially Frayed — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "Make a melee spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes {@damage 1d8} Force damage. This includes willing movement, forced movement, and teleportation."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a melee spell attack against one creature within range. On a hit, it takes [[/r 1d12]] Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes [[/r 1d8]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "285403215c854777",
+        "name": "Spatially Frayed — Force 1d12",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, it takes {@damage 1d12} Force damage and becomes Spatially Frayed until the start of your next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d12"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, it takes [[/r 1d12]] Force damage and becomes Spatially Frayed until the start of your next turn."
+        ]
+      },
+      {
+        "foundryId": "f5e9fef475839bc9",
+        "name": "Spatially Frayed — Force 1d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "The first time the frayed target moves 5 feet or more before the effect ends, it takes {@damage 1d8} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(1 + floor((@details.level + 1) / 6))d8"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first time the frayed target moves 5 feet or more before the effect ends, it takes [[/r 1d8]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "fef452cdf658bc4f",
+        "name": "Cantrip Upgrade",
+        "type": "utility",
+        "descriptionEntries": [
+          "The initial damage increases by one {@damage 1d12} at levels 5, 11, and 17. The movement damage increases by one {@damage 1d8} at the same levels."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "The initial damage increases by one [[/r 1d12]] at levels 5, 11, and 17. The movement damage increases by one [[/r 1d8]] at the same levels."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a melee spell attack against one creature within range. On a hit, it takes [[/r 1d12]] Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes [[/r 1d8]] Force damage. The initial damage increases by one [[/r 1d12]] at levels 5, 11, and 17."
+      }
+    },
+    "html": "You lash a tear in space across the target, leaving its position dangerously frayed.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Spatially Frayed</div><div class=\"parser-entries-content\">Make a melee spell attack against one creature within range. On a hit, it takes {@damage 1d12} Force damage and becomes Spatially Frayed until the start of your next turn. The first time the frayed target moves 5 feet or more before the effect ends, it takes {@damage 1d8} Force damage. This includes willing movement, forced movement, and teleportation.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cantrip Upgrade</div><div class=\"parser-entries-content\">The initial damage increases by one {@damage 1d12} at levels 5, 11, and 17. The movement damage increases by one {@damage 1d8} at the same levels.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

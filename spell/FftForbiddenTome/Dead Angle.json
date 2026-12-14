@@ -1,0 +1,453 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Dead Angle|FftForbiddenTome",
+  "id": "Dead Angle|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "I",
+  "displayName": {
+    "zh": null,
+    "en": "Dead Angle"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Dead Angle",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 10
+        },
+        "concentration": true
+      }
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i You do not disappear from the world.}",
+      "{@i You simply disappear from someone's awareness.}",
+      "{@i They may know you are there, but they can no longer find you.}",
+      "You conceal selected creatures from the perception of particular observers.",
+      "Choose up to three willing creatures within range, including yourself, and one other creature you can see within range. The observer must make a Wisdom saving throw.",
+      "{@b Failed Save.} For the duration, the observer cannot perceive the chosen creatures through sight, hearing, smell, Blindsight, Tremorsense, or other senses, even when they stand directly in front of it. Truesight bypasses this effect.",
+      "While affected, the observer suffers the following restrictions:",
+      {
+        "type": "list",
+        "items": [
+          "It cannot make Opportunity Attacks against the concealed creatures.",
+          "It cannot target them with spells or abilities that require seeing the target.",
+          "Its attack rolls against a concealed creature have Disadvantage, even if it correctly guesses that creature's location.",
+          "The concealed creatures have Advantage on attack rolls against the observer."
+        ]
+      },
+      "{@b Successful Save.} The observer is unaffected.",
+      "The concealed creatures do not gain the {@condition Invisible|XPHB} condition and remain fully perceptible to creatures unaffected by this spell.",
+      "The observer retains its memories and can notice environmental changes, footprints, moving objects, and damage caused by concealed creatures. It can deduce their approximate locations, but doing so does not allow it to perceive them directly.",
+      {
+        "type": "entries",
+        "name": "Shifting Attention",
+        "entries": [
+          "As a Bonus Action while the spell lasts, you can replace one of the spell's observers with another creature you can see within 90 feet.",
+          "The previous observer immediately ceases to be affected by this spell, and the new observer must make a Wisdom saving throw against it.",
+          "On a failed save, the new observer becomes unable to perceive all the creatures concealed by this spell. On a successful save, it is unaffected.",
+          "You can replace an observer even if it succeeded on its previous saving throw. Replacing an observer does not increase the number of observers the spell can affect simultaneously."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "False Presence",
+        "entries": [
+          "As a Bonus Action while the spell lasts, choose one concealed creature within 90 feet of you and a point you can see within 30 feet of that creature.",
+          "Each observer affected by this spell perceives an illusory image of the chosen creature at that point, including its appearance, voice, and movements.",
+          "The illusion lasts until the start of your next turn. During this time:",
+          {
+            "type": "list",
+            "items": [
+              "The illusion appears to be the concealed creature, while its true location remains imperceptible.",
+              "An observer can target the illusion with attacks or spells, but attacks automatically miss, and spells requiring a real creature as their target have no effect on it. Expended resources are not restored.",
+              "The illusion cannot deal damage, manipulate objects, physically obstruct movement, or activate abilities.",
+              "Physical interaction reveals the illusion's nature to the interacting observer, but does not reveal the concealed creature's actual location."
+            ]
+          },
+          "You can create another illusion on a subsequent turn, replacing the previous one."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Breaking the Blind Spot",
+        "entries": [
+          "Whenever a concealed creature damages an affected observer, that observer can repeat the Wisdom saving throw at the end of the current turn, ending the spell's effect on itself on a success.",
+          "An observer that succeeds on this saving throw regains its normal perception of every concealed creature.",
+          "The spell ends for everyone when your Concentration ends."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 4 or higher, you can conceal more creatures from more observers.",
+          {
+            "type": "table",
+            "caption": "Higher-Level Benefits",
+            "colLabels": [
+              "Spell Slot",
+              "Concealed Creatures",
+              "Observers",
+              "Duration"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-4 text-center"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "3",
+                "1",
+                "10 minutes"
+              ],
+              [
+                "4th",
+                "4",
+                "2",
+                "10 minutes"
+              ],
+              [
+                "5th",
+                "5",
+                "3",
+                "1 hour"
+              ],
+              [
+                "6th",
+                "6",
+                "4",
+                "1 hour"
+              ],
+              [
+                "7th",
+                "7",
+                "5",
+                "4 hours"
+              ],
+              [
+                "8th",
+                "10",
+                "7",
+                "8 hours"
+              ],
+              [
+                "9th",
+                "12",
+                "10",
+                "24 hours"
+              ]
+            ]
+          },
+          "Each observer makes its own Wisdom saving throw. All concealed creatures become imperceptible to observers that fail, while observers that succeed remain unaffected.",
+          "When you use Shifting Attention, you replace only one observer at a time, regardless of the spell slot used. False Presence creates one illusion at a time, visible to every observer currently affected by the spell."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "48b470059e34e137",
+        "name": "Dead Angle — Cast (Wisdom Save)",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose up to three willing creatures within 90 feet, including yourself, and one observer you can see within 90 feet. The observer makes a Wisdom saving throw. On a failure, it cannot perceive the concealed creatures and suffers the restrictions of Dead Angle. On a success, it is unaffected.",
+          "With a higher-level slot, increase the number of concealed creatures, observers, and the duration according to the Higher-Level Benefits table. Each observer makes its own save."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1 + min(4,@scaling.increase) + 2 * min(1,max(0,@scaling.increase - 4)) + 3 * min(1,max(0,@scaling.increase - 5))",
+            "choice": true
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "43a4f13550db7934",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Each chosen observer makes a Wisdom save. On failure, it cannot perceive the concealed creatures; attacks against them have Disadvantage, and their attacks against it have Advantage. Truesight bypasses the effect."
+        ]
+      },
+      {
+        "foundryId": "43947ef5329fe640",
+        "name": "Shifting Attention — Replace Observer",
+        "type": "save",
+        "descriptionEntries": [
+          "As a Bonus Action, choose one of the spell's observers to replace with a creature you can see within 90 feet. The previous observer ceases to be affected; the new observer makes a Wisdom saving throw.",
+          "On a failure, the new observer cannot perceive any creature concealed by Dead Angle. On a success, it is unaffected. This does not increase the number of concurrent observers."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "effects": [
+          {
+            "foundryId": "43a4f13550db7934",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Replace one observer with a creature you can see within 90 feet; the previous observer is freed. The new observer makes a Wisdom save and becomes affected on failure."
+        ]
+      },
+      {
+        "foundryId": "f4d97aa0600a20e5",
+        "name": "False Presence — Create Illusion",
+        "type": "utility",
+        "descriptionEntries": [
+          "As a Bonus Action, choose one concealed creature within 90 feet and a point within 30 feet of it that you can see. All affected observers perceive an illusory image of that creature at the chosen point until the start of your next turn.",
+          "Attacks against the image automatically miss. Spells requiring a real creature as their target have no effect on it and expended resources are not restored. Physical interaction reveals the image as an illusion, not the concealed creature. Creating another image replaces the previous one."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Create one decoy of a concealed creature at a point within 30 feet of it until the start of your next turn. Affected observers perceive the decoy instead of its real location; attacks against it miss."
+        ]
+      },
+      {
+        "foundryId": "c6409c3c462366e4",
+        "name": "Breaking the Blind Spot — Repeat Wisdom Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Whenever a concealed creature damages an affected observer, the observer can repeat its Wisdom saving throw at the end of the current turn. On a success, the observer regains normal perception of all concealed creatures and the spell's effect on it ends."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "After an affected observer takes damage from a concealed creature, it repeats the Wisdom save at the end of the current turn. On success, end the effect on that observer."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "43a4f13550db7934",
+        "name": "Dead Angle — Affected Observer",
+        "descriptionEntries": [
+          "Apply only to an observer that fails its Wisdom saving throw against Dead Angle. This observer cannot perceive the chosen concealed creatures; it cannot make Opportunity Attacks against them or target them with effects requiring sight, and its attacks against them have Disadvantage while their attacks against it have Advantage. Truesight bypasses this effect.",
+          "When an observer is replaced with Shifting Attention, succeeds on its repeated saving throw, or the spell ends, end this observer's effect. Duration is 10 minutes at 3rd–4th level, 1 hour at 5th–6th, 4 hours at 7th, 8 hours at 8th, and 24 hours at 9th."
+        ],
+        "duration": {
+          "value": 10,
+          "units": "minute"
+        }
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Conceal willing creatures from chosen observers on failed Wisdom saves; Truesight bypasses this. Concealed creatures attack those observers with Advantage, and observers attack them with Disadvantage. Use a Bonus Action to switch an observer or create a false image. Damaged observers may save again at the end of that turn."
+      }
+    },
+    "html": "{@i You do not disappear from the world.}\n{@i You simply disappear from someone's awareness.}\n{@i They may know you are there, but they can no longer find you.}\nYou conceal selected creatures from the perception of particular observers.\nChoose up to three willing creatures within range, including yourself, and one other creature you can see within range. The observer must make a Wisdom saving throw.\n{@b Failed Save.} For the duration, the observer cannot perceive the chosen creatures through sight, hearing, smell, Blindsight, Tremorsense, or other senses, even when they stand directly in front of it. Truesight bypasses this effect.\nWhile affected, the observer suffers the following restrictions:\n<ul class=\"parser-list parser-list-default\"><li>It cannot make Opportunity Attacks against the concealed creatures.</li><li>It cannot target them with spells or abilities that require seeing the target.</li><li>Its attack rolls against a concealed creature have Disadvantage, even if it correctly guesses that creature's location.</li><li>The concealed creatures have Advantage on attack rolls against the observer.</li></ul>\n{@b Successful Save.} The observer is unaffected.\nThe concealed creatures do not gain the {@condition Invisible|XPHB} condition and remain fully perceptible to creatures unaffected by this spell.\nThe observer retains its memories and can notice environmental changes, footprints, moving objects, and damage caused by concealed creatures. It can deduce their approximate locations, but doing so does not allow it to perceive them directly.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Shifting Attention</div><div class=\"parser-entries-content\">As a Bonus Action while the spell lasts, you can replace one of the spell's observers with another creature you can see within 90 feet.The previous observer immediately ceases to be affected by this spell, and the new observer must make a Wisdom saving throw against it.On a failed save, the new observer becomes unable to perceive all the creatures concealed by this spell. On a successful save, it is unaffected.You can replace an observer even if it succeeded on its previous saving throw. Replacing an observer does not increase the number of observers the spell can affect simultaneously.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">False Presence</div><div class=\"parser-entries-content\">As a Bonus Action while the spell lasts, choose one concealed creature within 90 feet of you and a point you can see within 30 feet of that creature.Each observer affected by this spell perceives an illusory image of the chosen creature at that point, including its appearance, voice, and movements.The illusion lasts until the start of your next turn. During this time:<ul class=\"parser-list parser-list-default\"><li>The illusion appears to be the concealed creature, while its true location remains imperceptible.</li><li>An observer can target the illusion with attacks or spells, but attacks automatically miss, and spells requiring a real creature as their target have no effect on it. Expended resources are not restored.</li><li>The illusion cannot deal damage, manipulate objects, physically obstruct movement, or activate abilities.</li><li>Physical interaction reveals the illusion's nature to the interacting observer, but does not reveal the concealed creature's actual location.</li></ul>You can create another illusion on a subsequent turn, replacing the previous one.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Breaking the Blind Spot</div><div class=\"parser-entries-content\">Whenever a concealed creature damages an affected observer, that observer can repeat the Wisdom saving throw at the end of the current turn, ending the spell's effect on itself on a success.An observer that succeeds on this saving throw regains its normal perception of every concealed creature.The spell ends for everyone when your Concentration ends.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,441 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Power Word: Magnetize|FftForbiddenTome",
+  "id": "Power Word: Magnetize|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Power Word: Magnetize"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Power Word: Magnetize",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      },
+      {
+        "number": 1,
+        "unit": "reaction",
+        "condition": "When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll. When cast as a Reaction, the triggering attacker must be among the targets."
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entries": [
+      "{@i One word awakens an invisible force.}",
+      "{@i Steel trembles, weapons twist, and armor begins to pull.}",
+      "{@i Everything made of iron longs to come closer.}",
+      "Choose one creature you can see within range. It must succeed on a Strength saving throw or become Magnetized for the duration. A willing creature can choose to fail.",
+      {
+        "type": "entries",
+        "name": "Magnetic Body",
+        "entries": [
+          "While Magnetized, the creature produces a powerful magnetic field extending 10 feet around it.",
+          {
+            "type": "list",
+            "items": [
+              "Metal Attraction. Unattended, nonmagical iron or steel objects weighing 10 pounds or less are pulled toward the creature. This movement deals no damage.",
+              "Magnetic Pull. At the start of each other creature's turn within the field, if that creature wears iron or steel armor or carries an iron or steel weapon, it must succeed on a Strength saving throw or be pulled up to 10 feet toward the Magnetized creature.",
+              "Weapon Interference. Attack Rolls made with iron or steel weapons against the Magnetized creature have disadvantage while the attacker is within the field."
+            ]
+          },
+          "Magnetic Pull cannot move a creature into an occupied space and doesn't provoke Opportunity Attacks."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sudden Magnetism",
+        "entries": [
+          "When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll.",
+          "The attacker makes the initial Strength saving throw. On a failure, it becomes Magnetized, and the triggering Attack Roll has disadvantage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Resist Magnetism",
+        "entries": [
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success.",
+          "It can also repeat the saving throw at the end of each of its turns."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "Each spell slot level above 3 increases the number of targets by one. The duration also increases.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Targets",
+              "Duration"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "1",
+                "1 minute"
+              ],
+              [
+                "4th",
+                "2",
+                "1 minute"
+              ],
+              [
+                "5th",
+                "3",
+                "10 minutes"
+              ],
+              [
+                "6th",
+                "4",
+                "10 minutes"
+              ],
+              [
+                "7th",
+                "5",
+                "1 hour"
+              ],
+              [
+                "8th",
+                "6",
+                "1 hour"
+              ],
+              [
+                "9th",
+                "7",
+                "8 hours"
+              ]
+            ]
+          },
+          "Each target generates its own magnetic field. A creature within overlapping fields makes only one Magnetic Pull saving throw per turn; on a failure, you choose which Magnetized creature pulls it.",
+          "When cast as a Reaction, the triggering attacker must be among the targets."
+        ]
+      }
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks. Spell Slot | Targets | Duration; 3rd | 1 | 1 minute; 4th | 2 | 1 minute; 5th | 3 | 10 minutes; 6th | 4 | 10 minutes; 7th | 5 | 1 hour; 8th | 6 | 1 hour; 9th | 7 | 8 hours"
+      }
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "380a59c9e733ae5a",
+        "name": "Cast",
+        "type": "save",
+        "descriptionEntries": [
+          "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks."
+        ],
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60+(540)*min(1,max(0,@scaling.increase-1))+(3000)*min(1,max(0,@scaling.increase-3))+(25200)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "e4c263e6cb2ee40e",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "5f561f489deadd76",
+        "name": "Cast as Reaction",
+        "type": "save",
+        "descriptionEntries": [
+          "When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll. When cast as a Reaction, the triggering attacker must be among the targets.",
+          "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks."
+        ],
+        "descriptionEntriesChat": [
+          "When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll. When cast as a Reaction, the triggering attacker must be among the targets."
+        ],
+        "activation": {
+          "type": "reaction",
+          "value": 1,
+          "override": true,
+          "condition": "When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll. When cast as a Reaction, the triggering attacker must be among the targets."
+        },
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1+(1)*min(1,max(0,@scaling.increase-0))+(1)*min(1,max(0,@scaling.increase-1))+(1)*min(1,max(0,@scaling.increase-2))+(1)*min(1,max(0,@scaling.increase-3))+(1)*min(1,max(0,@scaling.increase-4))+(1)*min(1,max(0,@scaling.increase-5))",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "duration": {
+          "units": "second",
+          "value": "60+(540)*min(1,max(0,@scaling.increase-1))+(3000)*min(1,max(0,@scaling.increase-3))+(25200)*min(1,max(0,@scaling.increase-5))",
+          "override": true,
+          "concentration": false
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "effects": [
+          {
+            "foundryId": "e4c263e6cb2ee40e",
+            "onSave": false
+          }
+        ]
+      },
+      {
+        "foundryId": "819b6e6d41274ddf",
+        "name": "Repeat Saving Throw",
+        "type": "save",
+        "descriptionEntries": [
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success.",
+          "It can also repeat the saving throw at the end of each of its turns."
+        ],
+        "descriptionEntriesChat": [
+          "An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success.",
+          "It can also repeat the saving throw at the end of each of its turns."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      },
+      {
+        "foundryId": "877cc125f6651b98",
+        "name": "Magnetic Pull",
+        "type": "save",
+        "descriptionEntries": [
+          "While Magnetized, the creature produces a powerful magnetic field extending 10 feet around it.",
+          {
+            "type": "list",
+            "items": [
+              "Metal Attraction. Unattended, nonmagical iron or steel objects weighing 10 pounds or less are pulled toward the creature. This movement deals no damage.",
+              "Magnetic Pull. At the start of each other creature's turn within the field, if that creature wears iron or steel armor or carries an iron or steel weapon, it must succeed on a Strength saving throw or be pulled up to 10 feet toward the Magnetized creature.",
+              "Weapon Interference. Attack Rolls made with iron or steel weapons against the Magnetized creature have disadvantage while the attacker is within the field."
+            ]
+          },
+          "Magnetic Pull cannot move a creature into an occupied space and doesn't provoke Opportunity Attacks."
+        ],
+        "descriptionEntriesChat": [
+          "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks."
+        ],
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "save": {
+          "ability": [
+            "str"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "e4c263e6cb2ee40e",
+        "name": "Magnetized",
+        "descriptionEntries": [
+          "A failed Strength save creates a 10-foot magnetic field around a creature. Attract loose iron and steel, pull metal-bearing creatures on failed saves, and interfere with metal weapon attacks."
+        ],
+        "changes": [],
+        "duration": {
+          "value": 60,
+          "units": "seconds"
+        }
+      }
+    ],
+    "html": "{@i One word awakens an invisible force.}\n{@i Steel trembles, weapons twist, and armor begins to pull.}\n{@i Everything made of iron longs to come closer.}\nChoose one creature you can see within range. It must succeed on a Strength saving throw or become Magnetized for the duration. A willing creature can choose to fail.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Magnetic Body</div><div class=\"parser-entries-content\">While Magnetized, the creature produces a powerful magnetic field extending 10 feet around it.<ul class=\"parser-list parser-list-default\"><li>Metal Attraction. Unattended, nonmagical iron or steel objects weighing 10 pounds or less are pulled toward the creature. This movement deals no damage.</li><li>Magnetic Pull. At the start of each other creature's turn within the field, if that creature wears iron or steel armor or carries an iron or steel weapon, it must succeed on a Strength saving throw or be pulled up to 10 feet toward the Magnetized creature.</li><li>Weapon Interference. Attack Rolls made with iron or steel weapons against the Magnetized creature have disadvantage while the attacker is within the field.</li></ul>Magnetic Pull cannot move a creature into an occupied space and doesn't provoke Opportunity Attacks.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sudden Magnetism</div><div class=\"parser-entries-content\">When a creature within range makes an Attack Roll using an iron or steel weapon, you can cast this spell as a Reaction before the roll.The attacker makes the initial Strength saving throw. On a failure, it becomes Magnetized, and the triggering Attack Roll has disadvantage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Resist Magnetism</div><div class=\"parser-entries-content\">An affected creature can use its Action to repeat the Strength saving throw, ending the spell on itself on a success.It can also repeat the saving throw at the end of each of its turns.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "classes": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "miscTags": "",
+    "foundrySystem": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

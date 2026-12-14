@@ -1,0 +1,242 @@
+{
+  "dataType": "class",
+  "uid": "class_Circle of Spirits|WoSpHa",
+  "id": "Circle of Spirits|WoSpHa",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Circle of Spirits"
+  },
+  "mainSource": {
+    "source": "WoSpHa",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "WoSpHa",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "additionalSpells": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Circle of Spirits",
+    "shortName": "Spirits",
+    "className": "Druid",
+    "additionalSpells": [
+      {
+        "prepared": {
+          "3": [
+            "blur|xphb",
+            "dissonant whispers|xphb",
+            "haunting whisper|wospha"
+          ],
+          "5": [
+            "manifest ghost|wospha"
+          ],
+          "7": [
+            "phantasmal killer|xphb"
+          ],
+          "9": [
+            "dream|xphb"
+          ]
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Circle of Spirits",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 3,
+        "entries": [
+          "{@i Harness the Secrets of the Afterlife}",
+          "Druids of the Circle of Spirits commune with the lingering echoes of those who have passed. They serve as spirit medium, caretakers of restless souls, and guides for the living and the dead alike. Whether acting as a shepherd of wayward spirits or channelling their wisdom in battle, these druids weave their connection to spirits into their magic."
+        ],
+        "foundryImg": "icons/magic/control/silhouette-hold-change-green.webp"
+      },
+      {
+        "name": "Circle of Spirits Spells",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 3,
+        "entries": [
+          "When you reach a Druid level specified in the Circle of Spirits Spells table, you thereafter always have the listed spells prepared.",
+          {
+            "type": "table",
+            "caption": "Circle of Spirits Spells",
+            "colLabels": [
+              "Druid Level",
+              "Spells"
+            ],
+            "colStyles": [
+              "col-2",
+              "col-6"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "{@spell Blur|XPHB}, {@spell Dissonant Whispers|XPHB}, {@spell Haunting Whisper|WoSpHa}"
+              ],
+              [
+                "5th",
+                "{@spell Manifest Ghost|WoSpHa}"
+              ],
+              [
+                "7th",
+                "{@spell Phantasmal Killer|XPHB}"
+              ],
+              [
+                "9th",
+                "{@spell Dream|XPHB}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/silhouette-hold-change-green.webp"
+      },
+      {
+        "name": "Spirit Speaker",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 3,
+        "consumes": {
+          "name": "Wild Shape",
+          "amountMax": 1,
+          "amountMin": 1
+        },
+        "entries": [
+          "As a {@variantrule Bonus Action|XPHB}, you can expend a use of your {@classFeature Wild Shape|Druid|XPHB|2|XPHB} feature to channel a spirit, instead of shape-shifting. You can channel the spirit for 10 minutes, until you become Incapacitated, or choose to dismiss it early (no action required). When channelling you gain the following benefits:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Spirit Voice",
+                "entries": [
+                  "You can add your Wisdom modifier to checks made with Charisma."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Cold Touch",
+                "entries": [
+                  "As a {@variantrule Bonus Action|XPHB} you can attempt to touch a creature. Make a melee spell attack roll against that creature, on a hit they take cold damage equal to {@damage 1d8} + your Wisdom modifier.",
+                  "This damage increases by {@dice 1d8} at Druid level 10 ({@dice 2d8}), and again at level 14 ({@dice 3d8})."
+                ]
+              }
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "actionType": "msak",
+          "damage": {
+            "parts": [
+              [
+                "1d8+@mod",
+                "cold"
+              ]
+            ]
+          }
+        },
+        "foundryImg": "icons/magic/sonic/scream-wail-shout-teal.webp"
+      },
+      {
+        "name": "Soothing Spirit",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 6,
+        "entries": [
+          "Your spiritual connection has empowered your healing spells. Whenever you cast a healing spell of 1st level or higher you may add half your druid level (round down) to the hit points restored."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special"
+          },
+          "damage": {
+            "parts": [
+              [
+                "floor(@classes.druid.levels/2)",
+                "healing"
+              ]
+            ]
+          }
+        },
+        "foundryImg": "icons/magic/life/heart-hand-gold-green-light.webp"
+      },
+      {
+        "name": "Spiritual Levitation",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 10,
+        "entries": [
+          "While your {@subclassFeature Spirit Speaker|Druid|XPHB|Spirits|WoSpHa|3|WoSpHa} feature is active you gain the following benefits:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Flight",
+                "entries": [
+                  "You gain a fly speed equal to your speed."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Resistance",
+                "entries": [
+                  "You have resistance to Cold, Necrotic, and Psychic damage."
+                ]
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/control/debuff-energy-hold-levitate-teal-blue.webp"
+      },
+      {
+        "name": "Share the Spirit",
+        "source": "WoSpHa",
+        "className": "Druid",
+        "classSource": "XPHB",
+        "subclassShortName": "Spirits",
+        "subclassSource": "WoSpHa",
+        "level": 14,
+        "entries": [
+          "Instead of channelling the spirit, of the {@subclassFeature Spirit Speaker|Druid|XPHB|Spirits|WoSpHa|3|WoSpHa} feature, into your own body, you can channel it into a willing creature within 60 feet of yourself. That creature gains the benefits of the {@subclassFeature Spirit Speaker|Druid|XPHB|Spirits|WoSpHa|3|WoSpHa} feature and uses your Wisdom modifier for the features.",
+          "Additionally, you can channel a spirit into both the other creature and yourself if you expend two uses of your {@classFeature Wild Shape|Druid|XPHB|2|XPHB} instead of one when channelling it."
+        ],
+        "foundryImg": "icons/magic/control/energy-stream-link-white.webp"
+      }
+    ],
+    "foundryImg": "icons/magic/control/silhouette-hold-change-green.webp"
+  },
+  "superiorfork": {
+    "superior": "Druid|XPHB",
+    "fork": 1
+  }
+}

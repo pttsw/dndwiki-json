@@ -1,0 +1,391 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ruin Distribution|FftForbiddenTome",
+  "id": "Ruin Distribution|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Ruin Distribution"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ruin Distribution",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create {@damage 12d10} Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. For example, you could assign all {@damage 12d10} to one creature, {@damage 6d10} each to two creatures, or {@damage 3d10} each to four creatures.",
+      "Each target must make a Dexterity saving throw. On a failed save, a target takes the damage rolled from the dice assigned to it. On a successful save, it takes half as much damage.",
+      {
+        "type": "entries",
+        "name": "Concentrated Ruin",
+        "entries": [
+          "If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the {@condition Prone|XPHB} condition. If you assign all damage dice to a single creature, that creature makes its saving throw with Disadvantage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Excess Destruction",
+        "entries": [
+          "If a target is reduced to 0 Hit Points before all damage assigned to it would be necessary to do so, any excess damage isn't lost. Choose another creature within 30 feet of that target. It takes the excess Force damage."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each spell slot level above 4, the spell creates {@scaledamage 12d10|4-9|3d10} additional damage dice."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "8a0fcb3b4257ff15",
+        "name": "Ruin Distribution",
+        "type": "utility",
+        "descriptionEntries": [
+          "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create {@damage 12d10} Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. For example, you could assign all {@damage 12d10} to one creature, {@damage 6d10} each to two creatures, or {@damage 3d10} each to four creatures.",
+          "Each target must make a Dexterity saving throw. On a failed save, a target takes the damage rolled from the dice assigned to it. On a successful save, it takes half as much damage.",
+          "[[/item activity=fb9da38a33bc20d1]]{Dexterity Save} · [[/item activity=3509d2360e23b548]]{Force {@dice 12d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create [[/r 12d10]] Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. Each target must make a Dexterity saving throw.",
+          "[[/item activity=fb9da38a33bc20d1]]{Dexterity Save} · [[/item activity=3509d2360e23b548]]{Force {@dice 12d10}}"
+        ]
+      },
+      {
+        "foundryId": "fb9da38a33bc20d1",
+        "name": "Ruin Distribution — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create {@damage 12d10} Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. For example, you could assign all {@damage 12d10} to one creature, {@damage 6d10} each to two creatures, or {@damage 3d10} each to four creatures.",
+          "Each target must make a Dexterity saving throw. On a failed save, a target takes the damage rolled from the dice assigned to it. On a successful save, it takes half as much damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create [[/r 12d10]] Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. Each target must make a Dexterity saving throw."
+        ]
+      },
+      {
+        "foundryId": "3509d2360e23b548",
+        "name": "Ruin Distribution — Force 12d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "You create {@damage 12d10} Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 3
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "You create [[/r 12d10]] Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling."
+        ]
+      },
+      {
+        "foundryId": "b1ae92252d8cbd21",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Ruin Distribution — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Concentrated Ruin",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the {@condition Prone|XPHB} condition. If you assign all damage dice to a single creature, that creature makes its saving throw with Disadvantage.",
+                    "[[/item activity=d6d46dc654a16d05]]{Prone}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Excess Destruction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If a target is reduced to 0 Hit Points before all damage assigned to it would be necessary to do so, any excess damage isn't lost. Choose another creature within 30 feet of that target. It takes the excess Force damage."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Ruin Distribution. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "ce48cf3e63acd8a5",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each spell slot level above 4, the spell creates {@scaledamage 12d10|4-9|3d10} additional damage dice."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each spell slot level above 4, the spell creates 3d10 additional damage dice."
+        ]
+      },
+      {
+        "foundryId": "d6d46dc654a16d05",
+        "name": "Concentrated Ruin — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the {@condition Prone|XPHB} condition."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [
+          {
+            "foundryId": "ec28a517ccbce32e"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the &Reference[condition=prone] condition."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "ec28a517ccbce32e",
+        "name": "Prone",
+        "descriptionEntries": [
+          "If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the {@condition Prone|XPHB} condition."
+        ],
+        "statuses": [
+          "prone"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create [[/r 12d10]] Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. Each target must make a Dexterity saving throw."
+      }
+    },
+    "html": "You create a reservoir of destructive force and decide exactly how its violence is divided. Choose any number of creatures you can see within range. You create {@damage 12d10} Force damage dice and distribute those dice among the chosen creatures in any combination you choose before rolling. For example, you could assign all {@damage 12d10} to one creature, {@damage 6d10} each to two creatures, or {@damage 3d10} each to four creatures.\nEach target must make a Dexterity saving throw. On a failed save, a target takes the damage rolled from the dice assigned to it. On a successful save, it takes half as much damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Concentrated Ruin</div><div class=\"parser-entries-content\">If you assign at least 8 damage dice to a single creature and it fails its saving throw, it is also pushed 20 feet in a direction of your choice and has the {@condition Prone|XPHB} condition. If you assign all damage dice to a single creature, that creature makes its saving throw with Disadvantage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Excess Destruction</div><div class=\"parser-entries-content\">If a target is reduced to 0 Hit Points before all damage assigned to it would be necessary to do so, any excess damage isn't lost. Choose another creature within 30 feet of that target. It takes the excess Force damage.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

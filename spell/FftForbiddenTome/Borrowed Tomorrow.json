@@ -1,0 +1,653 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Borrowed Tomorrow|FftForbiddenTome",
+  "id": "Borrowed Tomorrow|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 3,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Borrowed Tomorrow"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Borrowed Tomorrow",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "Your shadow moves ahead as you borrow moments from your own future. Until the end of this turn, borrow actions, movement, reactions, and other opportunities from future turns within Temporal Reach. Each borrowed resource is already spent when its turn arrives.",
+      {
+        "type": "entries",
+        "name": "Borrowing from Tomorrow",
+        "entries": [
+          "Each time you borrow something, choose a future turn within your Temporal Reach and take one of the following from it:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Action.} You immediately take one additional Action.",
+              "{@b Bonus Action.} You immediately take one additional Bonus Action.",
+              "{@b Reaction.} You gain one additional Reaction. You can use this Reaction whenever its normal trigger occurs before the beginning of the future turn from which you borrowed it.",
+              "{@b Movement.} You immediately gain movement up to your Speed without spending the movement available during your current turn.",
+              "{@b Once-per-Turn Use.} You can immediately use a feature or effect that you have already used this turn and that is normally limited to once per turn.",
+              "{@b Once-per-Round Use.} You can immediately use a feature or effect that you have already used this round and that is normally limited to once per round."
+            ]
+          },
+          "You must still meet every other requirement of whatever you use. Borrowing something doesn't restore Spell Slots, charges, Hit Dice, limited uses, or any other expendable resource."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Escalating Temporal Strain",
+        "entries": [
+          "The first time you borrow something after casting this spell, you take {@damage 1d10} Force damage. Each subsequent borrowing increases this damage by {@damage 1d10}: the second deals {@damage 2d10}, the third deals {@damage 3d10}, and so on. This damage occurs immediately after the borrowed resource is used. If you borrow a Reaction, the damage occurs immediately after you use that Reaction rather than when you borrow it. This damage can't be reduced, prevented, redirected, transferred, or absorbed in any way."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "The Missing Future",
+        "entries": [
+          "When a turn from which you borrowed something begins, everything taken from that turn is already spent. If you borrowed its:",
+          {
+            "type": "list",
+            "items": [
+              "{@b Action,} you can't take an Action during that turn.",
+              "{@b Bonus Action,} you can't take a Bonus Action during that turn.",
+              "{@b Movement,} the corresponding amount is deducted from the movement available to you during that turn.",
+              "{@b Reaction,} you don't regain your Reaction at the start of that turn.",
+              "{@b Once-per-Turn use,} that feature is considered already used during that turn.",
+              "{@b Once-per-Round use,} that feature is considered already used during that round."
+            ]
+          },
+          "You can borrow multiple different things from the same future turn. You can also borrow the same type of resource from different future turns."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Borrowed Spellcasting",
+        "entries": [
+          "Borrowed Actions, Bonus Actions, and Reactions belong to their source future turns for spellcasting restrictions, allowing castings your current turn's prior castings would otherwise prevent. A borrowed Reaction can cast a Reaction spell despite your normal Reaction already being spent, but requires its usual trigger.",
+          "For once-per-turn and once-per-round spellcasting restrictions, each borrowed resource occurs in its source turn's interval. Slots, components, triggers, and other requirements remain necessary; no Spell Slots are created."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Borrowed Movement",
+        "entries": [
+          "Borrow any movement amount up to that normally available on the chosen future turn. Gain it immediately and deduct it when that turn arrives."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "No Future to Borrow",
+        "entries": [
+          "You can't borrow unavailable resources or the same individual resource twice from one future turn. Later-granted resources function normally but don't refund the borrowed one."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Temporal Reach",
+        "entries": [
+          "When cast using a level 3 spell slot, your Temporal Reach includes your next two turns."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Paladin",
+          "source": "XPHB"
+        },
+        {
+          "name": "Ranger",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "Your Temporal Reach increases by one turn for each spell slot level above 3."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "bdfb8e0c79e7435c",
+        "name": "Borrowed Tomorrow",
+        "type": "utility",
+        "descriptionEntries": [
+          "Your shadow moves ahead as you borrow moments from your own future. Until the end of this turn, borrow actions, movement, reactions, and other opportunities from future turns within Temporal Reach. Each borrowed resource is already spent when its turn arrives."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Borrow actions, Bonus Actions, or movement from your future turns and use them now. Each borrowed resource must be repaid on its chosen future turn."
+        ]
+      },
+      {
+        "foundryId": "22960035d2b26048",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Borrowed Tomorrow — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Borrowing from Tomorrow",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Each time you borrow something, choose a future turn within your Temporal Reach and take one of the following from it:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "{@b Action.} You immediately take one additional Action.",
+                        "{@b Bonus Action.} You immediately take one additional Bonus Action.",
+                        "{@b Reaction.} You gain one additional Reaction. You can use this Reaction whenever its normal trigger occurs before the beginning of the future turn from which you borrowed it.",
+                        "{@b Movement.} You immediately gain movement up to your Speed without spending the movement available during your current turn.",
+                        "{@b Once-per-Turn Use.} You can immediately use a feature or effect that you have already used this turn and that is normally limited to once per turn.",
+                        "{@b Once-per-Round Use.} You can immediately use a feature or effect that you have already used this round and that is normally limited to once per round."
+                      ]
+                    },
+                    "You must still meet every other requirement of whatever you use. Borrowing something doesn't restore Spell Slots, charges, Hit Dice, limited uses, or any other expendable resource.",
+                    "[[/item activity=164cea8d647d4423]]{Bonus Action}",
+                    "[[/item activity=cd14c2cf66a09466]]{Reaction}",
+                    "[[/item activity=9a61179694ca44e4]]{Once-per-Turn Use}",
+                    "[[/item activity=61f8a17d3411a1e8]]{Once-per-Round Use}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Escalating Temporal Strain",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The first time you borrow something after casting this spell, you take {@damage 1d10} Force damage. Each subsequent borrowing increases this damage by {@damage 1d10}: the second deals {@damage 2d10}, the third deals {@damage 3d10}, and so on. This damage occurs immediately after the borrowed resource is used. If you borrow a Reaction, the damage occurs immediately after you use that Reaction rather than when you borrow it. This damage can't be reduced, prevented, redirected, transferred, or absorbed in any way.",
+                    "[[/item activity=c564ffeb89c3836f]]{Force {@dice 1d10}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "The Missing Future",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When a turn from which you borrowed something begins, everything taken from that turn is already spent. If you borrowed its:",
+                    {
+                      "type": "list",
+                      "items": [
+                        "{@b Action,} you can't take an Action during that turn.",
+                        "{@b Bonus Action,} you can't take a Bonus Action during that turn.",
+                        "{@b Movement,} the corresponding amount is deducted from the movement available to you during that turn.",
+                        "{@b Reaction,} you don't regain your Reaction at the start of that turn.",
+                        "{@b Once-per-Turn use,} that feature is considered already used during that turn.",
+                        "{@b Once-per-Round use,} that feature is considered already used during that round."
+                      ]
+                    },
+                    "You can borrow multiple different things from the same future turn. You can also borrow the same type of resource from different future turns.",
+                    "[[/item activity=8d1adbfe11724a90]]{Action,}",
+                    "[[/item activity=75a9c6af0acd9263]]{Bonus Action,}",
+                    "[[/item activity=ebb371a432bfb733]]{Reaction,}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Borrowed Spellcasting",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Borrowed Actions, Bonus Actions, and Reactions belong to their source future turns for spellcasting restrictions, allowing castings your current turn's prior castings would otherwise prevent. A borrowed Reaction can cast a Reaction spell despite your normal Reaction already being spent, but requires its usual trigger.",
+                    "For once-per-turn and once-per-round spellcasting restrictions, each borrowed resource occurs in its source turn's interval. Slots, components, triggers, and other requirements remain necessary; no Spell Slots are created."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Borrowed Movement",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Borrow any movement amount up to that normally available on the chosen future turn. Gain it immediately and deduct it when that turn arrives."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "No Future to Borrow",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "You can't borrow unavailable resources or the same individual resource twice from one future turn. Later-granted resources function normally but don't refund the borrowed one."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Temporal Reach",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When cast using a level 3 spell slot, your Temporal Reach includes your next two turns."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Borrowed Tomorrow. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "164cea8d647d4423",
+        "name": "Borrowing from Tomorrow — Bonus Action",
+        "type": "utility",
+        "descriptionEntries": [
+          "You immediately take one additional Bonus Action."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You immediately take one additional Bonus Action."
+        ]
+      },
+      {
+        "foundryId": "cd14c2cf66a09466",
+        "name": "Borrowing from Tomorrow — Reaction",
+        "type": "utility",
+        "descriptionEntries": [
+          "You gain one additional Reaction. You can use this Reaction whenever its normal trigger occurs before the beginning of the future turn from which you borrowed it."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You gain one additional Reaction. You can use this Reaction whenever its normal trigger occurs before the beginning of the future turn from which you borrowed it."
+        ]
+      },
+      {
+        "foundryId": "9a61179694ca44e4",
+        "name": "Borrowing from Tomorrow — Once-per-Turn Use",
+        "type": "utility",
+        "descriptionEntries": [
+          "You can immediately use a feature or effect that you have already used this turn and that is normally limited to once per turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can immediately use a feature or effect that you have already used this turn and that is normally limited to once per turn."
+        ]
+      },
+      {
+        "foundryId": "61f8a17d3411a1e8",
+        "name": "Borrowing from Tomorrow — Once-per-Round Use",
+        "type": "utility",
+        "descriptionEntries": [
+          "You can immediately use a feature or effect that you have already used this round and that is normally limited to once per round."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "You can immediately use a feature or effect that you have already used this round and that is normally limited to once per round."
+        ]
+      },
+      {
+        "foundryId": "c564ffeb89c3836f",
+        "name": "Escalating Temporal Strain — Force 1d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "The first time you borrow something after casting this spell, you take {@damage 1d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The first time you borrow something after casting this spell, you take [[/r 1d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "8d1adbfe11724a90",
+        "name": "The Missing Future — Action,",
+        "type": "utility",
+        "descriptionEntries": [
+          "you can't take an Action during that turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "action",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "you can't take an Action during that turn."
+        ]
+      },
+      {
+        "foundryId": "75a9c6af0acd9263",
+        "name": "The Missing Future — Bonus Action,",
+        "type": "utility",
+        "descriptionEntries": [
+          "you can't take a Bonus Action during that turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "bonus",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "you can't take a Bonus Action during that turn."
+        ]
+      },
+      {
+        "foundryId": "ebb371a432bfb733",
+        "name": "The Missing Future — Reaction,",
+        "type": "utility",
+        "descriptionEntries": [
+          "you don't regain your Reaction at the start of that turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "you don't regain your Reaction at the start of that turn."
+        ]
+      },
+      {
+        "foundryId": "14fcc72a0eee93ec",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "Your Temporal Reach increases by one turn for each spell slot level above 3."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "Your Temporal Reach increases by one turn for each spell slot level above 3."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Borrow actions, Bonus Actions, or movement from your future turns and use them now. Each borrowed resource must be repaid on its chosen future turn."
+      }
+    },
+    "html": "Your shadow moves ahead as you borrow moments from your own future. Until the end of this turn, borrow actions, movement, reactions, and other opportunities from future turns within Temporal Reach. Each borrowed resource is already spent when its turn arrives.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Borrowing from Tomorrow</div><div class=\"parser-entries-content\">Each time you borrow something, choose a future turn within your Temporal Reach and take one of the following from it:<ul class=\"parser-list parser-list-default\"><li>{@b Action.} You immediately take one additional Action.</li><li>{@b Bonus Action.} You immediately take one additional Bonus Action.</li><li>{@b Reaction.} You gain one additional Reaction. You can use this Reaction whenever its normal trigger occurs before the beginning of the future turn from which you borrowed it.</li><li>{@b Movement.} You immediately gain movement up to your Speed without spending the movement available during your current turn.</li><li>{@b Once-per-Turn Use.} You can immediately use a feature or effect that you have already used this turn and that is normally limited to once per turn.</li><li>{@b Once-per-Round Use.} You can immediately use a feature or effect that you have already used this round and that is normally limited to once per round.</li></ul>You must still meet every other requirement of whatever you use. Borrowing something doesn't restore Spell Slots, charges, Hit Dice, limited uses, or any other expendable resource.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Escalating Temporal Strain</div><div class=\"parser-entries-content\">The first time you borrow something after casting this spell, you take {@damage 1d10} Force damage. Each subsequent borrowing increases this damage by {@damage 1d10}: the second deals {@damage 2d10}, the third deals {@damage 3d10}, and so on. This damage occurs immediately after the borrowed resource is used. If you borrow a Reaction, the damage occurs immediately after you use that Reaction rather than when you borrow it. This damage can't be reduced, prevented, redirected, transferred, or absorbed in any way.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">The Missing Future</div><div class=\"parser-entries-content\">When a turn from which you borrowed something begins, everything taken from that turn is already spent. If you borrowed its:<ul class=\"parser-list parser-list-default\"><li>{@b Action,} you can't take an Action during that turn.</li><li>{@b Bonus Action,} you can't take a Bonus Action during that turn.</li><li>{@b Movement,} the corresponding amount is deducted from the movement available to you during that turn.</li><li>{@b Reaction,} you don't regain your Reaction at the start of that turn.</li><li>{@b Once-per-Turn use,} that feature is considered already used during that turn.</li><li>{@b Once-per-Round use,} that feature is considered already used during that round.</li></ul>You can borrow multiple different things from the same future turn. You can also borrow the same type of resource from different future turns.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Borrowed Spellcasting</div><div class=\"parser-entries-content\">Borrowed Actions, Bonus Actions, and Reactions belong to their source future turns for spellcasting restrictions, allowing castings your current turn's prior castings would otherwise prevent. A borrowed Reaction can cast a Reaction spell despite your normal Reaction already being spent, but requires its usual trigger.For once-per-turn and once-per-round spellcasting restrictions, each borrowed resource occurs in its source turn's interval. Slots, components, triggers, and other requirements remain necessary; no Spell Slots are created.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Borrowed Movement</div><div class=\"parser-entries-content\">Borrow any movement amount up to that normally available on the chosen future turn. Gain it immediately and deduct it when that turn arrives.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">No Future to Borrow</div><div class=\"parser-entries-content\">You can't borrow unavailable resources or the same individual resource twice from one future turn. Later-granted resources function normally but don't refund the borrowed one.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Temporal Reach</div><div class=\"parser-entries-content\">When cast using a level 3 spell slot, your Temporal Reach includes your next two turns.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

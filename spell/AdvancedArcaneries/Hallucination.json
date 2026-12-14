@@ -1,0 +1,184 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Hallucination|AdvancedArcaneries",
+  "id": "Hallucination|AdvancedArcaneries",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Hallucination"
+  },
+  "mainSource": {
+    "source": "AdvancedArcaneries",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "AdvancedArcaneries",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Hallucination",
+    "source": "AdvancedArcaneries",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "{@i Paranoia, confusion, and panic are heightened to a debilitating degree as you alter your foe's perceptions.}",
+      "Choose a number of creatures within range equal to your spellcasting ability modifier (minimum of 1). Each creature must make a Intelligence saving throw. On a failed save, roll a {@dice d6} and consult the table below; the creature suffers the resulting effect for the duration of the spell.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d6}",
+          "Result"
+        ],
+        "colStyles": [
+          "col-1 text-center no-wrap",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 2
+              }
+            },
+            {
+              "type": "entries",
+              "name": "Bugs! I hate bugs!",
+              "entries": [
+                "{@i Something awful has gotten under the victim's armour, clothes, or skin and is crawling around.}",
+                "The target spends its turn {@condition incapacitated} while it flails, trying to remove whatever is crawling around, and it moves up to 15 feet in a random direction if it can move and its speed is at least 5 feet. Roll a {@dice d8} for the direction: 1, north; 2, northeast; 3, east; 4, southeast; 5, south; 6, southwest; 7, west; or 8, northwest. If the direction rolled is blocked, the target doesn't move."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 3,
+                "max": 4
+              }
+            },
+            {
+              "type": "entries",
+              "name": "It's so beautiful!",
+              "entries": [
+                "{@i All sense of urgency is lost, and the befuddled creatures stare listlessly into space.}",
+                "The target has disadvantage on attack rolls and ability checks. Additionally they take their turn as if they had rolled a 0 for initiative.",
+                "If the target has already taken a turn in the round when it is affected by this spell, it does not take an additional turn at initiative 0. Should the spell end after the target's normal initiative in a round but before initiative 0, they take their turn at initiative 0."
+              ]
+            }
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 5,
+                "max": 6
+              }
+            },
+            {
+              "type": "entries",
+              "name": "You! You're a traitor!",
+              "entries": [
+                "{@i Paranoia sets in and the panicked creatures lash out at each other.}",
+                "For the duration of the spell, the affected creature makes an attack, casts a spell, or uses another harmful ability (creature's choice) on each of its turns against a target, chosen at random from among the creatures it can see within range of the attack, spell, or other ability it's using. If an creature would provoke an opportunity attack from the affected creature, the creature must make that attack if it is able to."
+              ]
+            }
+          ]
+        ]
+      },
+      "At the end of the creature's turn it can make a Intelligence saving throw. On a successful save, the spell ends for that creature."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        },
+        {
+          "name": "Bard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "conditionInflict": [
+      "incapacitated"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "areaTags": [
+      "MT"
+    ],
+    "html": "{@i Paranoia, confusion, and panic are heightened to a debilitating degree as you alter your foe's perceptions.}\nChoose a number of creatures within range equal to your spellcasting ability modifier (minimum of 1). Each creature must make a Intelligence saving throw. On a failed save, roll a {@dice d6} and consult the table below; the creature suffers the resulting effect for the duration of the spell.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center no-wrap\">{@dice d6}</th><th class=\"parser-col-11\">Result</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table>\nAt the end of the creature's turn it can make a Intelligence saving throw. On a successful save, the spell ends for that creature."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "incapacitated"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

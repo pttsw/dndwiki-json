@@ -1,0 +1,245 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Prismatic Ray|KPDM",
+  "id": "Prismatic Ray|KPDM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Prismatic Ray"
+  },
+  "mainSource": {
+    "source": "KPDM",
+    "page": 100
+  },
+  "allSources": [
+    {
+      "source": "KPDM",
+      "page": 100
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Prismatic Ray",
+    "source": "KPDM",
+    "page": 100,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 100
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "A ray of shifting color springs from your hand. Make a ranged spell attack against a single creature you can see within range. The ray's effect and the saving throw that applies to it depend on which color is dominant when the beam strikes its target, determined by rolling a {@dice d8}.",
+      {
+        "type": "table",
+        "caption": "Prismatic Ray Colors",
+        "colLabels": [
+          "{@dice d8}",
+          "Color",
+          "Effect",
+          "Saving Throw"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-3-5",
+          "col-4",
+          "col-3-5"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "Red",
+            "{@damage 8d10} fire damage",
+            "Dexterity"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "Orange",
+            "{@damage 8d10} acid damage",
+            "Dexterity"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "Yellow",
+            "{@damage 8d10} lightning damage",
+            "Dexterity"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "Green",
+            "Target {@condition poisoned}",
+            "Constitution"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 5
+              }
+            },
+            "Blue",
+            "Target {@condition deafened}",
+            "Constitution"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 6
+              }
+            },
+            "Indigo",
+            "Target {@condition frightened}",
+            "Wisdom"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 7
+              }
+            },
+            "Violet",
+            "Target {@condition stunned}",
+            "Constitution"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 8
+              }
+            },
+            "Shifting ray",
+            "Target {@condition blinded}",
+            "Constitution"
+          ]
+        ]
+      },
+      "A target takes half as much damage on a successful Dexterity saving throw. A successful Constitution or Wisdom saving throw negates the effect of a ray that inflicts a condition on the target; on a failed save, the target is affected for 5 rounds or until the effect is negated. If the result of your attack roll is a critical hit, you can choose the color of the beam that hits the target, but the attack does not deal additional damage."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "damageInflict": [
+      "acid",
+      "fire",
+      "lightning"
+    ],
+    "conditionInflict": [
+      "poisoned",
+      "deafened",
+      "frightened",
+      "stunned",
+      "blinded"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "savingThrow": [
+      "dexterity",
+      "constitution",
+      "wisdom"
+    ],
+    "miscTags": [
+      "SGT"
+    ],
+    "areaTags": [
+      "ST"
+    ],
+    "html": "A ray of shifting color springs from your hand. Make a ranged spell attack against a single creature you can see within range. The ray's effect and the saving throw that applies to it depend on which color is dominant when the beam strikes its target, determined by rolling a {@dice d8}.\n<table class=\"wiki-table\"><caption>Prismatic Ray Colors</caption><tr><th class=\"parser-col-1 text-center\">{@dice d8}</th><th class=\"parser-col-3-5\">Color</th><th class=\"parser-col-4\">Effect</th><th class=\"parser-col-3-5\">Saving Throw</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-3-5\">Red</td><td class=\"parser-col-4\">{@damage 8d10} fire damage</td><td class=\"parser-col-3-5\">Dexterity</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-3-5\">Orange</td><td class=\"parser-col-4\">{@damage 8d10} acid damage</td><td class=\"parser-col-3-5\">Dexterity</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-3-5\">Yellow</td><td class=\"parser-col-4\">{@damage 8d10} lightning damage</td><td class=\"parser-col-3-5\">Dexterity</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-3-5\">Green</td><td class=\"parser-col-4\">Target {@condition poisoned|PHB}</td><td class=\"parser-col-3-5\">Constitution</td></tr><tr><td class=\"parser-cell\" data-roll=\"5\"></td><td class=\"parser-col-3-5\">Blue</td><td class=\"parser-col-4\">Target {@condition deafened|PHB}</td><td class=\"parser-col-3-5\">Constitution</td></tr><tr><td class=\"parser-cell\" data-roll=\"6\"></td><td class=\"parser-col-3-5\">Indigo</td><td class=\"parser-col-4\">Target {@condition frightened|PHB}</td><td class=\"parser-col-3-5\">Wisdom</td></tr><tr><td class=\"parser-cell\" data-roll=\"7\"></td><td class=\"parser-col-3-5\">Violet</td><td class=\"parser-col-4\">Target {@condition stunned|PHB}</td><td class=\"parser-col-3-5\">Constitution</td></tr><tr><td class=\"parser-cell\" data-roll=\"8\"></td><td class=\"parser-col-3-5\">Shifting ray</td><td class=\"parser-col-4\">Target {@condition blinded|PHB}</td><td class=\"parser-col-3-5\">Constitution</td></tr></table>\nA target takes half as much damage on a successful Dexterity saving throw. A successful Constitution or Wisdom saving throw negates the effect of a ray that inflicts a condition on the target; on a failed save, the target is affected for 5 rounds or until the effect is negated. If the result of your attack roll is a critical hit, you can choose the color of the beam that hits the target, but the attack does not deal additional damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "spellAttack": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "areaTags": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "acid",
+    "fire",
+    "lightning"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "poisoned",
+    "deafened",
+    "frightened",
+    "stunned",
+    "blinded"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity",
+    "constitution",
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

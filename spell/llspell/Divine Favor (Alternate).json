@@ -1,0 +1,266 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Divine Favor (Alternate)|llspell",
+  "id": "Divine Favor (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "V",
+  "displayName": {
+    "zh": "神恩（变体）",
+    "en": "Divine Favor (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 234
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Divine Favor (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 234
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "Your prayer empowers one weapon of your choice within 10 feet of you with divine radiance. Until the spell ends, attacks with that weapon deal an extra {@damage 1d4} radiant damage on a hit."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd level or higher, you target one additional weapon within 10 feet of you for each slot level above 1st."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCT"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Enchant",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantDF001"
+          }
+        ],
+        "restriction": {
+          "allowMagical": true,
+          "type": "weapon"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Divine Favor (Alternate)",
+        "type": "enchantment",
+        "foundryId": "LLCSEnchantDF001",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Favored {}"
+          },
+          {
+            "key": "system.damage.parts",
+            "mode": "ADD",
+            "value": "[[\"1d4\", \"radiant\"]]"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": "@item.level",
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/skills/ranged/wand-attack-beam-blue.webp",
+    "html": "Your prayer empowers one weapon of your choice within 10 feet of you with divine radiance. Until the spell ends, attacks with that weapon deal an extra {@damage 1d4} radiant damage on a hit."
+  },
+  "zh": {
+    "name": "神恩（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 234
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "你的祈祷为 10 尺内你选择的一件武器注入神圣辉光。在法术持续期间，用该武器发动的攻击命中时额外造成{@damage 1d4} 点光耀伤害。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高环阶的法术位施放此法术时，每比一环高一环，你就能额外指定你 10 尺范围内的另一件武器。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "radiant"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCT"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Enchant",
+        "name": "附魔",
+        "type": "enchant",
+        "effects": [
+          {
+            "foundryId": "LLCSEnchantDF001"
+          }
+        ],
+        "restriction": {
+          "allowMagical": true,
+          "type": "weapon"
+        }
+      }
+    ],
+    "foundryEffects": [
+      {
+        "ENG_name": "Divine Favor (Alternate)",
+        "name": "神恩（变体）",
+        "type": "enchantment",
+        "foundryId": "LLCSEnchantDF001",
+        "disabled": true,
+        "transfer": true,
+        "duration": {
+          "seconds": 60
+        },
+        "changes": [
+          {
+            "key": "name",
+            "mode": "OVERRIDE",
+            "value": "Favored {}"
+          },
+          {
+            "key": "system.damage.parts",
+            "mode": "ADD",
+            "value": "[[\"1d4\", \"radiant\"]]"
+          }
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "target.affects": {
+        "count": "@item.level",
+        "type": "object"
+      }
+    },
+    "foundryImg": "icons/skills/ranged/wand-attack-beam-blue.webp",
+    "ENG_name": "Divine Favor (Alternate)",
+    "html": "你的祈祷为 10 尺内你选择的一件武器注入神圣辉光。在法术持续期间，用该武器发动的攻击命中时额外造成{@damage 1d4} 点光耀伤害。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "radiant"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,799 @@
+{
+  "dataType": "class",
+  "uid": "class_Commoner|LLC",
+  "id": "Commoner|LLC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 8
+  },
+  "proficiency": [
+    "str",
+    "con"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "平民",
+    "en": "Commoner"
+  },
+  "mainSource": {
+    "source": "LLC",
+    "page": 1
+  },
+  "allSources": [
+    {
+      "source": "LLC",
+      "page": 1
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "平民",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "count": 2,
+            "from": [
+              "animal handling",
+              "athletics",
+              "insight",
+              "persuasion",
+              "religion",
+              "survival"
+            ]
+          }
+        }
+      ],
+      "weapons": [
+        "{@item 短棒|PHB|短棒}",
+        "{@item 匕首|PHB|匕首}",
+        "{@item 长棍|PHB|长棍}",
+        "{@item 投石索|PHB|投石索}",
+        "临时武器"
+      ],
+      "tools": [
+        "一套自选的{@item 工匠工具|PHB}"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "default": [
+        "(a) 一件{@item 皮甲|PHB}，或 (b) 一件斗篷、一把{@item 投石索|PHB}和 20 块{@item 投石索子弹(20)|PHB|石块}",
+        "(a) 一把{@item 短棒|PHB}和一把{@item 匕首|PHB}，或 (b) 一根{@item 长棍|PHB}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "皮甲|phb"
+          ],
+          "b": [
+            {
+              "special": "斗篷"
+            }
+          ]
+        },
+        {
+          "a": [
+            "短棒|phb",
+            "匕首|phb"
+          ],
+          "b": [
+            "长棍|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "con": 13
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "荒诞故事"
+        ],
+        "rows": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Grit",
+        "name": "坚毅",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 1,
+        "resources": [
+          {
+            "ENG_name": "Grit Dice (d4)",
+            "name": "坚毅骰（d4）",
+            "type": "dicePool",
+            "count": "1 + <$level$>",
+            "number": 1,
+            "faces": 4,
+            "recharge": "restShort"
+          }
+        ],
+        "entries": [
+          "你早已习惯了苦难的生活。在第 1 级，你获得一组 {@dice d4} 坚毅骰，它代表你直面逆境的决心。每当你进行攻击检定、属性检定或豁免检定时，你可以消耗数量不超过你熟练加值的坚毅骰，将其加入你的检定结果。你可以在掷骰之后、但在得知成功或失败之前消耗坚毅骰。",
+          "你在该池中的坚毅骰总数等于 1 + 你的平民等级，每当你完成一次短休或长休，你就会恢复所有已消耗的坚毅骰。"
+        ]
+      },
+      {
+        "ENG_name": "Rough & Ready",
+        "name": "粗砺坚韧",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 1,
+        "entries": [
+          "你也许不是最敏捷的、最强壮的，也不是最有学问的，但你经历过的种种磨难让你的体魄格外结实。从第 1 级起，当你穿着护甲时，你可以在计算护甲等级时用体质替代敏捷。",
+          "此外，当你未着护甲时，你的护甲等级等于 10 + 你的体质调整值。"
+        ],
+        "foundrySystem": {
+          "effects": [
+            {
+              "name": "粗砺坚韧护甲计算",
+              "changes": {
+                "key": "data.attributes.ac.formula",
+                "mode": "OVERRIDE",
+                "value": "10 + @abilities.con.mod"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Trade",
+        "name": "行当",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 1,
+        "entries": [
+          "在第 1 级，你从下面的列表中选择一个最能体现你平民营生方式和日常起居的行当：农民、旅馆老板、力工或老前辈。",
+          "你选择的行当会在第 1 级，以及你在该职业达到第 3 级和第 10 级时赋予你特性。"
+        ],
+        "classFeature": "行当|平民|LLC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Old Reliable",
+        "name": "老伙计",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 2,
+        "entries": [
+          "你也许不能施展奇妙的法术，也无法挥舞致命的战争兵器，但你对行当里的工具了如指掌。在第 2 级，你选择一项你通过行当获得的工具或武器熟练项。该工具或武器就成为你的老伙计，你可以凭借对它的直觉理解将它当作武器使用。",
+          "如果你选择的是工具熟练项，你可以将该套工具中的一件当作临时武器挥舞，命中时造成你选择的 {@dice 1d6} 钝击、穿刺或挥砍伤害。如果你选择的是武器，它若原本不造成 {@dice 1d6} 伤害，则改为造成 {@dice 1d6} 伤害。",
+          "当你挥舞老伙计时，你在攻击检定和伤害掷骰中可以用感知替代力量或敏捷。"
+        ]
+      },
+      {
+        "ENG_name": "Tall Tales",
+        "name": "荒诞故事",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 2,
+        "entries": [
+          "作为普通人中的一员，你一生中听过许多蕴含智慧的传说与故事。在第 2 级，你从本职业末尾的列表中自选学习两个荒诞故事。平民表的\"荒诞故事\"一栏标示了你何时可以学习更多自选的荒诞故事。",
+          "每当你获得一个平民等级，你都可以用一个自选的荒诞故事替换一个已知的荒诞故事。",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "大鱼的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "喧闹吟游诗人的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "奸诈骗子的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "无畏农民的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "凶恶佣兵的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "午夜盗贼的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "不幸孤儿的故事|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "流浪樵夫的故事|LLC"
+              }
+            ]
+          },
+          {
+            "ENG_name": "Creating your own Tall Tales",
+            "type": "inset",
+            "name": "创造你自己的荒诞故事",
+            "entries": [
+              "这里的荒诞故事都以{@i 玩家手册}中的{@5etools 背景|backgrounds.html}为基础。要创造一个荒诞故事，先选择一项熟练项和一个背景特性，再编出一个契合主题又天花乱坠的故事吧！"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Trade Feature",
+        "name": "行当特性",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 3,
+        "entries": [
+          "在第 3 级，你获得一项由你的行当给予的特性。"
+        ],
+        "classFeature": "行当特性|平民|LLC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 4,
+        "entries": [
+          "当你达到 4 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Gumption",
+        "name": "闯劲",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 5,
+        "entries": [
+          "你终于开始摸到冒险生活的门道，也能在战斗中运用你的坚毅了。从第 5 级起，当你以老伙计武器攻击命中一个生物时，你可以消耗坚毅骰并将其加入你的伤害掷骰。",
+          "艰辛的生活也让你的皮肉更厚实。每当你受到伤害时，你可以用你的反应消耗一颗坚毅骰，使该伤害减少等同于你的坚毅骰掷骰结果 + 你的体质调整值的数值（最低 +1）。"
+        ]
+      },
+      {
+        "ENG_name": "Weather the Storm",
+        "name": "抵御风暴",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 6,
+        "entries": [
+          "你也许不太会闪避或招架袭来的打击，但你比大多数人更能挨打。从第 6 级起，当你受到某个允许你进行体质或感知豁免检定以只受一半伤害的法术或其他效应影响时，你豁免成功则不受任何伤害，失败则只受一半伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Know-how",
+        "name": "门道",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 7,
+        "entries": [
+          "你是普通人中的一员，但简单的生活让你能给盟友送上朴素的智慧。从第 7 级起，当 30 尺内能听见你说话的生物进行属性检定或豁免检定时，你可以用你的反应将你的感知调整值（最低 +1）加到其检定结果上。",
+          "你可以使用此反应的次数等于你的感知调整值（至少一次），当你完成一次长休后，你恢复所有已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 8,
+        "entries": [
+          "当你达到第 8 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过该特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "True Grit",
+        "name": "真坚毅",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 9,
+        "entries": [
+          "多年的冒险经历磨砺了你的意志，也增强了你承受任何磨难的能力。从第 9 级起，当你在回合开始时池中已没有坚毅骰，你立即恢复一颗已消耗的坚毅骰。"
+        ]
+      },
+      {
+        "ENG_name": "Trade Feature",
+        "name": "行当特性",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 10,
+        "entries": [
+          "在第 10 级，你获得一项由你的行当给予的特性。"
+        ],
+        "classFeature": "行当特性|平民|LLC|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Common No More",
+        "name": "不再平凡",
+        "source": "LLC",
+        "page": 2,
+        "className": "平民",
+        "classSource": "LLC",
+        "level": 11,
+        "resources": [
+          {
+            "ENG_name": "Grit Dice (d6)",
+            "name": "坚毅骰（d6）",
+            "type": "dicePool",
+            "number": 1,
+            "faces": 6,
+            "count": "1 + <$level$>"
+          }
+        ],
+        "entries": [
+          "你已达成了平民所能企及的绝对巅峰。到达第 11 级时，你的坚毅骰变为 {@dice d6}。",
+          "你还获得另一个自选职业的 1 个等级，并无视该职业正常的兼职先决条件。如果该职业给予你施法特性，你可以用感知替代正常的施法属性。",
+          "你的平民第 11 级不计入你的总角色等级。举例来说，如果你玩到第 20 级，你可以拥有 11 个平民等级和 10 个吟游诗人等级。",
+          {
+            "ENG_name": "Not So Common Adventurers",
+            "type": "inset",
+            "name": "不再普通的冒险者",
+            "entries": [
+              "如果你在平民职业里走得这么远，你可能在想：{@i \"第 12 到 20 级在哪里？\"}答案很简单——它们不存在！",
+              "平民就是平民，普普通通。如果某个玩家居然带着自己的平民角色一路活到了第 11 级，那么恭喜——是时候兼职进别的职业了。"
+            ]
+          }
+        ]
+      }
+    ],
+    "subclassTitle": "行当",
+    "ENG_name": "Commoner"
+  },
+  "en": {
+    "name": "Commoner",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "count": 2,
+            "from": [
+              "animal handling",
+              "athletics",
+              "insight",
+              "persuasion",
+              "religion",
+              "survival"
+            ]
+          }
+        }
+      ],
+      "weapons": [
+        "{@item club|PHB|clubs}",
+        "{@item dagger|PHB|daggers}",
+        "{@item quarterstaff|PHB|quarterstaffs}",
+        "{@item sling|PHB|slings}",
+        "improvised weapons"
+      ],
+      "tools": [
+        "One set of {@item artisan's tools|PHB} of your choice"
+      ],
+      "armor": [
+        "light"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "default": [
+        "(a) {@item leather armor|PHB} or (b) a cloak, a {@item sling|PHB}, 20 {@item sling bullets (20)|PHB|rocks}",
+        "(a) a {@item club|PHB} and {@item dagger|PHB} or (b) a {@item quarterstaff|PHB}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "leather armor|phb"
+          ],
+          "b": [
+            {
+              "special": "cloak"
+            }
+          ]
+        },
+        {
+          "a": [
+            "club|phb",
+            "dagger|phb"
+          ],
+          "b": [
+            "quarterstaff|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "con": 13
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Tall Tales"
+        ],
+        "rows": [
+          [
+            0
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Grit",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 1,
+        "resources": [
+          {
+            "name": "Grit Dice (d4)",
+            "type": "dicePool",
+            "count": "1 + <$level$>",
+            "number": 1,
+            "faces": 4,
+            "recharge": "restShort"
+          }
+        ],
+        "entries": [
+          "You have become accustomed to a life of hardship. At 1st level, you gain a pool of {@dice d4} Grit Dice which represent your determination in the face of adversity. Whenever you make an attack roll, ability check, or saving throw, you can expend a number of Grit Dice equal to your proficiency bonus or lower, adding them to your roll. You can expend Grit Dice after you roll, but before you know if you succeed or fail.",
+          "You have a total number of Grit Dice in this pool equal to  1 + your commoner level, and you regain all of your expended Grit Dice each time you complete a short or long rest."
+        ]
+      },
+      {
+        "name": "Rough & Ready",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 1,
+        "entries": [
+          "You may not be the quickest on your feet, or the strongest, or the most educated, but the hardships you have lived through have made you especially hardy. Starting from 1st level, you can use your Constitution, in place of Dexterity, when you calculate your Armor Class when you are wearing armor.",
+          "Moreover, when you are unarmored, your Armor Class is equal to 10 + your Constitution modifier."
+        ],
+        "foundrySystem": {
+          "effects": [
+            {
+              "name": "Rough & Ready Armor Calculation",
+              "changes": {
+                "key": "data.attributes.ac.formula",
+                "mode": "OVERRIDE",
+                "value": "10 + @abilities.con.mod"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Trade",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 1,
+        "entries": [
+          "At 1st level, you choose a Trade from the list below that best represents your commoner's livelihood and how they spend their days: Farmer, Innkeeper, Laborer, or Old Timer.",
+          "The Trade you choose grants you features at 1st level, and again when you reach 3rd, and 10th level in this class."
+        ],
+        "classFeature": "Trade|Commoner|LLC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Trade"
+      },
+      {
+        "name": "Old Reliable",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 2,
+        "entries": [
+          "You may not be able to conjure wondrous spells or wield the deadly weapons of war, but you know the tools of your Trade like the back of your hand. At 2nd level, you choose one tool or weapon proficiency you gained through your Trade. That tool or weapon becomes your Old Reliable, and you can use your intuitive understanding of it to wield it as a weapon.",
+          "If you choose a tool proficiency, you can wield a tool from that set as an improvised weapon that deals your choice of {@dice 1d6} bludgeoning, piercing, or slashing damage on hit. If you choose a weapon, it deals {@dice 1d6} damage if it did not already.",
+          "While wielding Old Reliable, you can use your Wisdom, in place of Strength or Dexterity, for attack and damage rolls."
+        ]
+      },
+      {
+        "name": "Tall Tales",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 2,
+        "entries": [
+          "As one of the common folk, you have heard many legends and stories throughout your life that contain wisdom. At 2nd level, you learn two Tall Tales of your choice from the list at the end of this class. The Tall Tales column of the Commoner table shows when you learn more Tall Tales of your choice.",
+          "Whenever you gain a commoner level, you can replace a Tall Tale you know with another Tall Tale of your choice.",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Big Fish|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Boisterous Bard|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Crooked Con Artist|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Fearless Farmer|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Menacing Mercenary|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Midnight Thief|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Unfortunate Orphan|LLC"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Tale of the Wandering Woodsman|LLC"
+              }
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Creating your own Tall Tales",
+            "entries": [
+              "The Tall Tales here are all based on {@5etools Backgrounds|backgrounds.html} from the {@i Player's Handbook}. To create a Tall Tale, select a proficiency and Background feature, then come up with a thematic and outlandish story!"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Trade Feature",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature granted by your Trade."
+        ],
+        "classFeature": "Trade Feature|Commoner|LLC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Trade Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Gumption",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 5,
+        "entries": [
+          "You are finally starting to get the hang of adventuring life and can apply your Grit in combat. Starting at 5th level, when you hit a creature with an Old Reliable weapon attack, you can expend Grit Dice and add them to your damage roll.",
+          "Your harsh life has also thickened your skin. Whenever you take damage, you can use your reaction to expend a Grit Die and reduce the incoming damage by an amount equal to your Grit Die roll + your Constitution modifier (minimum of +1)."
+        ]
+      },
+      {
+        "name": "Weather the Storm",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 6,
+        "entries": [
+          "You may not be able to dodge or deflect incoming blows very well, but you can take a hit better then most. Beginning at 6th level, when you are subjected to a spell or another effect that allows you to make a Constitution or Wisdom saving throw to take only half damage, you take no damage if you succeed on your saving throw, and only half damage on a failure."
+        ]
+      },
+      {
+        "name": "Know-how",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 7,
+        "entries": [
+          "You are one of the common folk, but your simple life allows you to offer simple wisdom to your allies. Starting at 7th level, when a creature that can hear you within 30 feet makes an an ability check or saving throw, you can use your reaction add your Wisdom modifier (minimum of +1) to their roll.",
+          "You can use this reaction a number of times equal to your Wisdom modifier (minimum of once), and you regain all of your expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "True Grit",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 9,
+        "entries": [
+          "Your experience adventuring has toughened your resolve and ability to withstand any hardship you may face. Beginning at 9th level, when you begin your turn with no Grit Dice left in your pool, you instantly regain one expended Grit Die."
+        ]
+      },
+      {
+        "name": "Trade Feature",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Trade."
+        ],
+        "classFeature": "Trade Feature|Commoner|LLC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Trade Feature"
+      },
+      {
+        "name": "Common No More",
+        "source": "LLC",
+        "page": 2,
+        "className": "Commoner",
+        "classSource": "LLC",
+        "level": 11,
+        "resources": [
+          {
+            "name": "Grit Dice (d6)",
+            "type": "dicePool",
+            "number": 1,
+            "faces": 6,
+            "count": "1 + <$level$>"
+          }
+        ],
+        "entries": [
+          "You have achieved the absolute pinnacle of what a commoner can be. Upon reaching 11th level, your Grit Dice become {@dice d6}s.",
+          "You also take one level in another class of your choice, ignoring the normal multiclassing requirements for it. If the class grants you the Spellcasting feature, you can use your Wisdom in place of the normal spellcasting modifier.",
+          "Your 11th level in commoner doesn't count against your total character level. For example, if you played to 20th level you could have 11 levels in commoner and 10 levels in bard.",
+          {
+            "type": "inset",
+            "name": "Not So Common Adventurers",
+            "entries": [
+              "If you've made it this far into the commoner class you may be thinking, {@i \"where are levels 12 to 20?\"} The answer is a simple one, they don't exist!",
+              "Commoners are just that, common. If a player somehow survived all the way to 11th level with their commoner character then congratulations, it is time to multiclass into a different class."
+            ]
+          }
+        ]
+      }
+    ],
+    "subclassTitle": "Trade"
+  },
+  "classes": [
+    "Farmer|LLC",
+    "Innkeeper|LLC",
+    "Laborer|LLC",
+    "Old Timer|LLC"
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "dataType": "class",
+  "uid": "class_Arcana|LLAClr",
+  "id": "Arcana|LLAClr",
+  "Rules2024": false,
+  "displayName": {
+    "zh": "奥秘",
+    "en": "Arcana"
+  },
+  "mainSource": {
+    "source": "LLAClr",
+    "page": 6
+  },
+  "allSources": [
+    {
+      "source": "LLAClr",
+      "page": 6
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "奥秘",
+    "shortName": "奥秘",
+    "className": "替代牧师",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "侦测魔法|PHB",
+            "魔法飞弹|PHB"
+          ],
+          "3": [
+            "魔化武器（变体）|llspell",
+            "魔绳术|PHB"
+          ],
+          "5": [
+            "法术反制（变体）|llspell",
+            "解除魔法|PHB"
+          ],
+          "7": [
+            "秘法眼|PHB",
+            "欧提路克弹力法球|PHB"
+          ],
+          "9": [
+            "毕格比之手|PHB",
+            "力场墙（变体）|llspell"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "侦测魔法",
+      "魔法飞弹",
+      "魔化武器（变体）|llspell",
+      "魔绳术",
+      "法术反制（变体）|llspell",
+      "解除魔法",
+      "秘法眼",
+      "欧提路克弹力法球",
+      "毕格比之手",
+      "力场墙（变体）|llspell"
+    ],
+    "subclassFeatures": [
+      {
+        "ENG_name": "Arcana Domain",
+        "name": "奥秘领域",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "你被一位魔法神祇选中，在世间践行其意志。你被注入了与生俱来的奥艺知识，行走于法师与祭司之间。你运用这份圣力守护奥术秘密，确保施法者不以其力量行恶。"
+        ]
+      },
+      {
+        "ENG_name": "Arcana Domain Spells",
+        "name": "奥秘领域法术",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2级奥秘领域特性}",
+          "你始终准备着某些法术，其对应的牧师等级见下表。这些法术对你而言视为牧师法术，但不计入你每日可以准备的法术：",
+          "此外，每当你获得牧师等级时，你可以用一个来自法师列表的防护系、变化系或预言系法术替换一项同环阶的领域法术：",
+          {
+            "type": "table",
+            "caption": "奥秘法术",
+            "colLabels": [
+              "替代牧师等级",
+              "法术"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "2 级",
+                "{@spell 魔法飞弹|PHB}、{@spell 侦测魔法|PHB}"
+              ],
+              [
+                "3 级",
+                "{@spell 魔化武器（变体）|llspell}、{@spell 魔绳术|PHB}"
+              ],
+              [
+                "5 级",
+                "{@spell 法术反制（变体）|llspell}、{@spell 解除魔法|PHB}"
+              ],
+              [
+                "7 级",
+                "{@spell 秘法眼|PHB}、{@spell 欧提路克弹力法球|PHB}"
+              ],
+              [
+                "9 级",
+                "{@spell 毕格比之手|PHB}、{@spell 力场墙（变体）|llspell}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/sundries/books/book-worn-purple.webp"
+      },
+      {
+        "ENG_name": "Divine Arcana",
+        "name": "神圣奥秘",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2级奥秘领域特性}",
+          "你的神祇将神圣的魔法知识灌注入你体内。你获得奥秘技能的熟练项，并可以在奥秘检定中使用感知而非智力。若你已拥有奥秘的熟练项，则你在进行的任何感知（奥秘）检定中改为加上双倍熟练加值。",
+          "此外，你从法师法术列表中习得两个自选戏法。它们对你而言视为牧师法术，但不计入你的已知戏法数量。每当你获得牧师等级时，你可以将其中一个戏法替换为另一个自选的法师戏法。"
+        ],
+        "foundrySystem": {
+          "uses": {
+            "max": "max(1, @abilities.wis.mod)",
+            "per": "lr"
+          },
+          "uses.recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "foundryImg": "icons/weapons/swords/sword-gold-holy.webp"
+      },
+      {
+        "ENG_name": "Abjure the Arcane",
+        "name": "斥退奥术",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3级奥秘领域特性}",
+          "你可以汲取神祇的力量来扰乱施法者与奥术存在物的魔法。以一个动作，你可以高举圣徽引导神力，强制 30 尺内所有能够施法的敌对生物进行一次魅力豁免。若该生物正专注于某个法术，或是天界生物、元素、精类或邪魔，则此豁免检定具有劣势。",
+          "豁免失败者受到等于你牧师等级 5 倍的力场伤害，随后被驱散 1 分钟，或直到其受到伤害为止。被驱散的生物无法进行反应，并且会将其回合用于尽可能安全地远离你、脱离阻止其移动的效果，或采取闪避动作。"
+        ],
+        "foundryImg": "icons/magic/light/explosion-star-glow-blue-purple.webp"
+      },
+      {
+        "ENG_name": "Spellcraft",
+        "name": "法术造诣",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "你的神祇允许你在施法时扭转魔法法则。当你施展一个牧师法术时，你可以引导神力，以下列方式之一修改该法术：",
+          {
+            "ENG_name": "Elemental Transmutation",
+            "type": "entries",
+            "name": "元素转化",
+            "entries": [
+              "你将法术造成的伤害替换为酸、寒冷、火焰、闪电或毒素伤害，并在伤害掷骰上加上你的感知调整值。"
+            ]
+          },
+          {
+            "ENG_name": "Potent Casting",
+            "type": "entries",
+            "name": "强力施法",
+            "entries": [
+              "你选择的一个目标在进行抵抗此法术的初次豁免检定时具有劣势。"
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/symbols/rune-sigil-black-pink.webp"
+      },
+      {
+        "ENG_name": "Purifying Magic",
+        "name": "净化魔法",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6级奥秘领域特性}",
+          " 你的魔法能驱散除最强诅咒与法术之外的一切。当你以牧师法术恢复一个生物的生命值时，你还可以结束由你选择的一个正影响该生物的法术，其环阶等于或低于你所消耗的法术位环阶。"
+        ],
+        "foundryImg": "icons/magic/holy/chalice-glowing-gold.webp"
+      },
+      {
+        "ENG_name": "Arcane Archpriest",
+        "name": "奥术大祭司",
+        "source": "LLAClr",
+        "className": "替代牧师",
+        "classSource": "LLAClr",
+        "subclassShortName": "奥秘",
+        "subclassSource": "LLAClr",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "{@i 18级奥秘领域特性}",
+          "你的神祇赋予你足以比肩最伟大大法师的力量。你将法师法术列表中的一个 6 环、一个 7 环、一个 8 环和一个 9 环法术加入你的领域法术，它们必须全部是防护系、预言系或变化系法术。",
+          "最后，每当你获得牧师等级时，你可以用另一个由你选择的同级变化系、预言系或防护系法师法术替换其中一个法术。"
+        ],
+        "foundryImg": "icons/equipment/head/hat-pointed-buckle-leather-purple.webp"
+      }
+    ],
+    "ENG_name": "Arcana"
+  },
+  "en": {
+    "name": "Arcana",
+    "shortName": "Arcana",
+    "className": "Alternate Cleric",
+    "additionalSpells": [
+      {
+        "known": {
+          "2": [
+            "detect magic|PHB",
+            "magic missile|PHB"
+          ],
+          "3": [
+            "magic weapon (alternate)|llspell",
+            "rope trick|PHB"
+          ],
+          "5": [
+            "counterspell (alternate)|llspell",
+            "dispel magic|PHB"
+          ],
+          "7": [
+            "arcane eye|PHB",
+            "Otiluke's Resilient Sphere|PHB"
+          ],
+          "9": [
+            "Bigby's Hand|PHB",
+            "wall of force (alternate)|llspell"
+          ]
+        }
+      }
+    ],
+    "subclassSpells": [
+      "detect magic",
+      "magic missile",
+      "magic weapon (alternate)|llspell",
+      "rope trick",
+      "counterspell (alternate)|llspell",
+      "dispel magic",
+      "arcane eye",
+      "Otiluke's Resilient Sphere",
+      "Bigby's Hand",
+      "wall of force (alternate)|llspell"
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Arcana Domain",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "You have been chosen by a deity of magic to enact its will upon the world. Infused with an innate knowledge of the arcane arts, you walk the line between mage and priest. Using this divine power, you safeguard arcane secrets and ensure spellcasters do not use their power for evil."
+        ]
+      },
+      {
+        "name": "Arcana Domain Spells",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level Arcana feature}",
+          "You always have certain spells prepared at the Cleric levels in the table below. The spells count as Cleric spells for you, but they don't count against the spells you can prepare each day:",
+          "Also, each time you gain a Cleric level, you can replace one Domain Spell with an Abjuration, Transmutation, or Divination spell of the same level, from the Wizard list: ",
+          {
+            "type": "table",
+            "caption": "Arcana Spells",
+            "colLabels": [
+              "Alternate Cleric Level",
+              "Spells"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "2nd",
+                "{@spell magic missile|PHB}, {@spell detect magic|PHB}"
+              ],
+              [
+                "3rd",
+                "{@spell magic weapon (alternate)|llspell}, {@spell rope trick|PHB}"
+              ],
+              [
+                "5th",
+                "{@spell counterspell (alternate)|llspell}, {@spell dispel magic|PHB}"
+              ],
+              [
+                "7th",
+                "{@spell arcane eye|PHB}, {@spell Otiluke's Resilient Sphere|PHB}"
+              ],
+              [
+                "9th",
+                "{@spell Bigby's Hand|PHB}, {@spell wall of force (alternate)|llspell}"
+              ]
+            ]
+          }
+        ],
+        "foundryImg": "icons/sundries/books/book-worn-purple.webp"
+      },
+      {
+        "name": "Divine Arcana",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 2,
+        "entries": [
+          "{@i 2nd-level Arcana feature}",
+          "Your deity has infused you with a divine knowledge of magic. You gain proficiency in Arcana and you can use your Wisdom, instead of Intelligence, for Arcana checks. If you are already proficient in Arcana, you instead add double your Proficiency Bonus to any Wisdom (Arcana) checks you make.",
+          "In addition, you learn two Cantrips of your choice from the Wizard spell list. They count as Cleric spells for you, but they do not count against your number of Cantrips Known. When you gain a Cleric level, you can replace one of these Cantrips with a different Wizard Cantrip of your choice."
+        ],
+        "foundrySystem": {
+          "uses": {
+            "max": "max(1, @abilities.wis.mod)",
+            "per": "lr"
+          },
+          "uses.recovery": [
+            {
+              "period": "lr",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "foundryImg": "icons/weapons/swords/sword-gold-holy.webp"
+      },
+      {
+        "name": "Abjure the Arcane",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "{@i 3rd-level Arcana feature}",
+          "You can draw on the power of your deity to disrupt the magic of spellcasters and arcane entities. As an action, you can hold aloft your holy symbol to Channel Divinity, forcing all Hostile creatures that can cast spells within 30 feet of you to make a Charisma saving throw. If the creature is concentrating on a spell, or is a Celestial, Elemental, Fey, or Fiend, it makes this saving throw with disadvantage.",
+          "On a failure, they take force damage equal to 5 times your Cleric level, then are Turned for 1 minute, or until they take damage. A Turned creature can't take reactions, and will use its turns to safely move as far from you as possible, escape an effect preventing movement, or take the Dodge action."
+        ],
+        "foundryImg": "icons/magic/light/explosion-star-glow-blue-purple.webp"
+      },
+      {
+        "name": "Spellcraft",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 3,
+        "header": 2,
+        "entries": [
+          "Your deity allows you to bend the laws of magic when casting spells. When you cast a Cleric spell, you can Channel Divinity to modify the spell in one of the following ways:",
+          {
+            "type": "entries",
+            "name": "Elemental Transmutation",
+            "entries": [
+              "You replace the damage dealt by your spell with acid, cold, fire, lightning, or poison damage, and you add your Wisdom modifier to the damage roll."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Potent Casting",
+            "entries": [
+              "One target of your choice makes its initial saving throw to resist this spell with disadvantage."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/symbols/rune-sigil-black-pink.webp"
+      },
+      {
+        "name": "Purifying Magic",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "{@i 6th-level Arcana feature}",
+          " Your magic dispels all but the most potent curses and spells. When you restore hit points to a creature with a Cleric spell, you can also end a spell of your choice affecting that creature of a level equal to the spell slot you expended or lower."
+        ],
+        "foundryImg": "icons/magic/holy/chalice-glowing-gold.webp"
+      },
+      {
+        "name": "Arcane Archpriest",
+        "source": "LLAClr",
+        "className": "Alternate Cleric",
+        "classSource": "LLAClr",
+        "subclassShortName": "Arcana",
+        "subclassSource": "LLAClr",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "{@i 18th-level Arcana feature}",
+          "Your deity grants you power to rival the greatest archmages. You add one spell of 6th-level, 7th-level, 8th-level, and 9th-level from the Wizard spell list to your Domain Spells, all must be Abjuration, Divination, or Transmutation spells.",
+          "Finally, each time you gain a Cleric level, you can replace one of these spells with another Transmutation, Divination, or Abjuration Wizard spell of your choice of the same level."
+        ],
+        "foundryImg": "icons/equipment/head/hat-pointed-buckle-leather-purple.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Alternate Cleric|LLAClr",
+    "fork": 1
+  }
+}

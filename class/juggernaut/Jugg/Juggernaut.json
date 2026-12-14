@@ -1,0 +1,616 @@
+{
+  "dataType": "class",
+  "uid": "class_Juggernaut|Jugg",
+  "id": "Juggernaut|Jugg",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Juggernaut"
+  },
+  "mainSource": {
+    "source": "Jugg",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "Jugg",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Juggernaut",
+    "hd": {
+      "number": 1,
+      "faces": 12
+    },
+    "proficiency": [
+      "str",
+      "con"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "insight",
+              "investigation",
+              "medicine",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item chain mail|PHB} or (b) {@item scale mail|PHB}",
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|phb} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}",
+        "(a) an {@item explorer's pack|PHB} or (b) a {@item dungeoneer's pack}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "chain mail|PHB"
+          ],
+          "b": [
+            "scale mail|PHB"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "explorer's pack|phb"
+          ],
+          "b": [
+            "dungeoneer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "str": 13,
+        "con": 13
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Battlecries"
+        ],
+        "rows": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Iron Bond",
+        "source": "Jugg",
+        "page": 2,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 1,
+        "entries": [
+          "At 1st level, you gain the ability to form a powerful bond with your weapon. You can bond with a weapon over the course of 1 hour, which can be done during a short rest. You must be holding the weapon for the duration, at the conclusion of which you gain the following benefits while holding the bonded weapon.",
+          {
+            "type": "list",
+            "items": [
+              "Your bonded weapon is indestructible by nonmagical means, weighs nothing for you, and weighs 3 times the normal weight for other creatures.",
+              "You know the general direction of your bonded weapon provided it is on the same plane of existence, and you can pinpoint its exact location if you are within 30 feet of it."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Bonding with a Shield",
+            "entries": [
+              "You can also form an Iron Bond with a shield, and doing so gives it the additional properties:",
+              {
+                "type": "list",
+                "items": [
+                  "The bonded shield counts as a simple melee weapon that does {@dice 1d6} bludgeoning damage",
+                  "You can don and doff the shield using an Interact with an Object action."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battlecry",
+        "source": "Jugg",
+        "page": 2,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 1,
+        "entries": [
+          "When you unlock this at 1st level, as a bonus action you can either taunt people into fighting you, or rally the spirits of your friends.",
+          "Once you have used your battlecry the number of times shown for your juggernaut level in the battlecry column of the juggernaut table, you must finish a short or long rest before you can use your battlecry again.",
+          "Your juggernaut save DC is 8 + your proficiency bonus + your Constitution modifier.",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Taunt",
+                "page": 2,
+                "entries": [
+                  "Choose one creature within 30 feet of you who can see or hear you. The affected creature must succeed on a Wisdom saving throw against your Juggernaut save DC or have disadvantage on any attack they make against anyone except you until the end of their next turn. Targets are immune to this effect if they can't see or hear you or if they can't be {@condition frightened}."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Rally",
+                "page": 2,
+                "entries": [
+                  "Creatures of your choice within 30 feet of you gain temporary hit points equal to your juggernaut level."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Juggernaut Specialty",
+        "source": "Jugg",
+        "page": 2,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you gain a Juggernaut Specialty. Choose one of the following below:",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Heavy Handed",
+                "page": 2,
+                "entries": [
+                  "Your attacks are brutal and unexpectedly harsh.",
+                  "When you score a critical hit with a melee weapon attack, the creature has disadvantage on their next attack roll."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Reckless Defense",
+                "page": 3,
+                "entries": [
+                  "If you see a big hit coming in, you know how to throw it aside with all your might. The strain from this leaves you open for a counterattack, however.",
+                  "When a creature hits you with an attack, you can use your reaction to force the creature to reroll the attack roll, and it must use the new roll. When you do so, the next time a creature makes an attack against you before the start of your next turn, it has advantage on the attack roll."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Unyielding Strength",
+                "page": 3,
+                "entries": [
+                  "You're strong enough to actually trust people as far as you can throw them.",
+                  "{@action Shove} attacks you make on your turn push creatures 10 feet. Additionally, if a creature one size category larger than you or smaller makes a melee attack against you, you can use your reaction to make a shove attack against them."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Superior Health",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 2,
+        "entries": [
+          "When you gain this feature at 2nd level, your hit point maximum increases by 2 points, and it increases by 1 every time you gain a Juggernaut level. At 13th level, your hit point maximum increases by an additional 13 points, and it now increases by 2 every time you gain a Juggernaut level."
+        ]
+      },
+      {
+        "name": "Juggernaut Ideal",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 3,
+        "entries": [
+          "At 3rd level you must choose an ideal to strive for, which are described below. You gain an ideal feature from this path at 3rd level, 7th level, 11th level and at 15th level."
+        ],
+        "classFeature": "Juggernaut Ideal|Juggernaut|Jugg|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Juggernaut Ideal"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Mighty Physique",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 5,
+        "entries": [
+          "At 5th level, you learn to put your mighty strength to use for offense and control. You are considered proficient in {@skill Athletics}, and use double your proficiency bonus for {@skill Athletics} checks. If you are already proficient in {@skill Athletics}, choose another proficiency from your class list."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 5,
+        "entries": [
+          "At 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Improved Iron Bond",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 6,
+        "entries": [
+          "Starting at 6th level you gain the following benefits:",
+          "If your bonded weapon is within 30 feet of you, you can use your bonus action to summon it to your hand.",
+          "As a bonus action, you can shunt your bonded weapon into a pocket dimension and re-summon it using a bonus action. You can only send your bonded weapon to the pocket dimension if you are holding it, and the weapon can stay in this pocket dimension forever with no ill effects on it.",
+          "Additionally, your bonded weapon counts as magical for the  purpose of overcoming resistance and immunity to non-magical attacks and damage."
+        ]
+      },
+      {
+        "name": "Stockade",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 6,
+        "entries": [
+          "Starting at 6th level, in combat, the area within 5 feet of you is considered difficult terrain for creatures you choose. In addition, whenever you make an opportunity attack, you can attempt to {@action grapple} or {@action shove} the creature instead of making a melee attack."
+        ]
+      },
+      {
+        "name": "Ideal feature",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Juggernaut Ideal."
+        ],
+        "classFeature": "Ideal feature|Juggernaut|Jugg|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Ideal feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Indefatigable",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 9,
+        "entries": [
+          "Starting at 9th level, you gain a bonus equal to your proficiency bonus to all saving throws to avoid {@condition exhaustion}, stage 5 of {@condition exhaustion} for you now reduces your speed to 5, and you now have 7 stages of {@condition exhaustion}, instead of 6. Stage 6 is now {@condition unconscious|PHB|unconsciousness}, and 7 is death."
+        ]
+      },
+      {
+        "name": "Improved Grapple",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 10,
+        "entries": [
+          "At 10th level, when grappling a creature, you can drag them with you with no penalty to your movement."
+        ]
+      },
+      {
+        "name": "Ideal feature",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 11,
+        "entries": [
+          "At 11th level, you gain a feature granted by your Juggernaut Ideal."
+        ],
+        "classFeature": "Ideal feature|Juggernaut|Jugg|11",
+        "gainSubclassFeature": true,
+        "ENG_name": "Ideal feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Improved Shove",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 13,
+        "entries": [
+          "Starting at 13th level, whenever you successfully shove a creature, you can push it away from you as well as knock it {@condition prone}."
+        ]
+      },
+      {
+        "name": "Improved Superior Health",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 13,
+        "entries": [
+          "At 13th level, your hit point maximum increases by an additional 13 points, and it now increases by 2 every time you gain a Juggernaut level."
+        ]
+      },
+      {
+        "name": "Jötungrip",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 14,
+        "entries": [
+          "At 14th level, you can wield two handed melee weapons in one hand, but you can only add half your proficiency bonus to attacks with them. Additionally, if you are wielding a weapon with the versatile property in one hand, you can use the two-handed die instead. If you are Small, you can now wield weapons with the heavy property in two hands with no penalty."
+        ]
+      },
+      {
+        "name": "Ideal feature",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Juggernaut Ideal."
+        ],
+        "classFeature": "Ideal feature|Juggernaut|Jugg|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Ideal feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Improved Juggernaut Specialty",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 17,
+        "entries": [
+          "At 17th level, the specialty you chose at the beginning of your adventure has grown more powerful.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Heavy Handed",
+                "page": 3,
+                "entries": [
+                  "On a critical hit, use the maximum die results on your damage dice."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Reckless Defense",
+                "page": 3,
+                "entries": [
+                  "When you use your reaction to force the attacker to reroll their attack, they do so with disadvantage. If the attack still hits you, you can make a melee weapon attack against the attacker as part of the same reaction."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Unyielding Strength",
+                "page": 3,
+                "entries": [
+                  "Creatures that you grapple are considered {@condition restrained}."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Steeled Nerves",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 18,
+        "entries": [
+          "At 18th level, you've sustained so many wounds, you're almost numb to the big hits. Any critical hit against you becomes a normal hit."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Unstoppable Force",
+        "source": "Jugg",
+        "page": 3,
+        "className": "Juggernaut",
+        "classSource": "Jugg",
+        "level": 20,
+        "entries": [
+          "At 20th level, as an action you can become the ultimate paragon of force, gaining the following benefits for 1 minute:",
+          {
+            "type": "list",
+            "items": [
+              "You have resistance to all damage.",
+              "You are immune to being {@condition grappled}, {@condition paralyzed}, {@condition petrified}, {@condition restrained}, and {@condition stunned}, and you can't be knocked {@condition prone}.",
+              "You can't be forcefully moved, your speed can't be reduced by any means, and you can walk through any creature's space.",
+              "Attacks with a bonded weapon deal double damage to objects and structures."
+            ]
+          },
+          "Once you use this feature, you can't use it again until you finish a long rest."
+        ]
+      }
+    ],
+    "subclassTitle": "Juggernaut Ideal",
+    "hasFluff": true
+  },
+  "classes": [
+    "Defender|Jugg",
+    "Dreadnought|Jugg",
+    "Giantslayer|Jugg",
+    "Ravager|Jugg",
+    "Sanguinaire|Jugg"
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Faultline|FftForbiddenTome",
+  "id": "Faultline|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Faultline"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Faultline",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 120
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "A jagged gesture splits the ground with erupting light. Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range.",
+      "Each creature in the path makes a Dexterity saving throw. On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition. On a successful save, it takes half as much damage only. A creature makes this save only once, even if the path crosses its space more than once.",
+      "The eruption damages objects and structures in the path that aren't being worn or carried, dealing double damage to them. It leaves broken ground along the path, which becomes Difficult Terrain until cleared. Each 5-foot-square portion requires at least 1 minute to clear by hand."
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "The damage increases by {@scaledamage 7d8|4-9|2d8}, and the path's length increases by 20 feet, for each spell slot level above 4."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "38c97b1c47b0fa72",
+        "name": "Faultline",
+        "type": "utility",
+        "descriptionEntries": [
+          "A jagged gesture splits the ground with erupting light. Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range.",
+          "Each creature in the path makes a Dexterity saving throw. On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition. On a successful save, it takes half as much damage only. A creature makes this save only once, even if the path crosses its space more than once.",
+          "The eruption damages objects and structures in the path that aren't being worn or carried, dealing double damage to them. It leaves broken ground along the path, which becomes Difficult Terrain until cleared. Each 5-foot-square portion requires at least 1 minute to clear by hand.",
+          "[[/item activity=c60b49b3cfae2011]]{Dexterity Save} · [[/item activity=e805a408f1e6883c]]{Thunder {@dice 7d8}}",
+          "[[/item activity=6dea692bb5db38d8]]{Prone}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range. On a failed save, a creature takes [[/r 7d8]] Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the &Reference[condition=prone] condition.",
+          "[[/item activity=c60b49b3cfae2011]]{Dexterity Save} · [[/item activity=e805a408f1e6883c]]{Thunder {@dice 7d8}}",
+          "[[/item activity=6dea692bb5db38d8]]{Prone}"
+        ]
+      },
+      {
+        "foundryId": "c60b49b3cfae2011",
+        "name": "Faultline — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "A jagged gesture splits the ground with erupting light. Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range.",
+          "Each creature in the path makes a Dexterity saving throw. On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition. On a successful save, it takes half as much damage only. A creature makes this save only once, even if the path crosses its space more than once.",
+          "The eruption damages objects and structures in the path that aren't being worn or carried, dealing double damage to them. It leaves broken ground along the path, which becomes Difficult Terrain until cleared. Each 5-foot-square portion requires at least 1 minute to clear by hand."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 2
+              }
+            }
+          ]
+        },
+        "effects": [
+          {
+            "foundryId": "67d79de935e7dc27",
+            "onSave": false
+          }
+        ],
+        "descriptionEntriesChat": [
+          "Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range. On a failed save, a creature takes [[/r 7d8]] Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the &Reference[condition=prone] condition."
+        ]
+      },
+      {
+        "foundryId": "e805a408f1e6883c",
+        "name": "Faultline — Thunder 7d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 2
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 7d8]] Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the &Reference[condition=prone] condition."
+        ]
+      },
+      {
+        "foundryId": "1734d3b4582c1b07",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "The damage increases by {@scaledamage 7d8|4-9|2d8}, and the path's length increases by 20 feet, for each spell slot level above 4."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "The damage increases by 2d8, and the path's length increases by 20 feet, for each spell slot level above 4."
+        ]
+      },
+      {
+        "foundryId": "6dea692bb5db38d8",
+        "name": "Faultline — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "effects": [
+          {
+            "foundryId": "67d79de935e7dc27"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 7d8]] Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the &Reference[condition=prone] condition."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "67d79de935e7dc27",
+        "name": "Prone",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition."
+        ],
+        "statuses": [
+          "prone"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range. On a failed save, a creature takes [[/r 7d8]] Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the &Reference[condition=prone] condition."
+      }
+    },
+    "html": "A jagged gesture splits the ground with erupting light. Choose a point on the ground you can see within range. From that point, a fissure follows a continuous path 60 feet long and 10 feet wide along the ground. It can turn in any direction, but every part must remain within range.\nEach creature in the path makes a Dexterity saving throw. On a failed save, a creature takes {@damage 7d8} Thunder damage, is pushed up to 15 feet horizontally in a direction you choose, and has the {@condition Prone|XPHB} condition. On a successful save, it takes half as much damage only. A creature makes this save only once, even if the path crosses its space more than once.\nThe eruption damages objects and structures in the path that aren't being worn or carried, dealing double damage to them. It leaves broken ground along the path, which becomes Difficult Terrain until cleared. Each 5-foot-square portion requires at least 1 minute to clear by hand."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

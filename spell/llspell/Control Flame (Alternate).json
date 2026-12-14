@@ -1,0 +1,314 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Control Flame (Alternate)|llspell",
+  "id": "Control Flame (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "school": "T",
+  "level": 0,
+  "displayName": {
+    "zh": "控火术（变体）",
+    "en": "Control Flame (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Control Flame (Alternate)",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "You can manipulate fire and use it to assault your foes. When you cast this spell choose one of the following effects:",
+      {
+        "type": "entries",
+        "name": "Manipulate Fire",
+        "entries": [
+          "You choose nonmagical flame you can see within range and that fits within a 5-foot cube and cause the flame to grow to fill the cube, extinguish all flame within the cube, change its color, or cause simple animated shapes to appear within the flames, such as creatures or locations."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Hurl Flame",
+        "entries": [
+          "You create a small ball of flickering flame in your hand and hurl it at one target that you can see within range, making a ranged spell attack against it. On hit, it takes {@damage 1d8} fire damage. Flammable objects that aren't being worn or carried are ignited when hit by this spell attack."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "The damage of this Cantrip increases by {@dice 1d8} at 5th ({@damage 2d8}), 11th ({@damage 3d8}), and 17th level ({@damage 4d8})."
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "scalingLevelDice": {
+      "label": "fire damage",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "miscTags": [
+      "OBJ",
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundrySystem": {
+      "target.affects.type": ""
+    },
+    "foundryActivities": [
+      {
+        "name": "Manipulate Fire",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "name": "Hurl Flame",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "fire"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/fire/flame-burning-hand-orange.webp",
+    "html": "You can manipulate fire and use it to assault your foes. When you cast this spell choose one of the following effects:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Manipulate Fire</div><div class=\"parser-entries-content\">You choose nonmagical flame you can see within range and that fits within a 5-foot cube and cause the flame to grow to fill the cube, extinguish all flame within the cube, change its color, or cause simple animated shapes to appear within the flames, such as creatures or locations.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Hurl Flame</div><div class=\"parser-entries-content\">You create a small ball of flickering flame in your hand and hurl it at one target that you can see within range, making a ranged spell attack against it. On hit, it takes {@damage 1d8} fire damage. Flammable objects that aren't being worn or carried are ignited when hit by this spell attack.</div></div>"
+  },
+  "zh": {
+    "name": "控火术（变体）",
+    "source": "llspell",
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Druid",
+          "name": "德鲁伊",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Sorcerer",
+          "name": "术士",
+          "source": "PHB"
+        },
+        {
+          "ENG_name": "Wizard",
+          "name": "法师",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "entries": [
+      "你可以操控火焰并用其攻击敌人。施放此法术时，选择下列效应之一：",
+      {
+        "ENG_name": "Manipulate Fire",
+        "type": "entries",
+        "name": "操控火",
+        "entries": [
+          "你选择范围内你能看见的、可容纳于一个 5 尺立方体中的非魔法火焰，使其增长以填满立方体、熄灭立方体内的所有火焰、改变其颜色，或在火焰中创造出简单的动态形状，例如生物或地点。"
+        ]
+      },
+      {
+        "ENG_name": "Hurl Flame",
+        "type": "entries",
+        "name": "投掷烈焰",
+        "entries": [
+          "你在手中创造出一个小型闪烁火球，并将其猛投向你射程内可见的单一目标，对其进行一次远程法术攻击。命中时，目标受到 {@damage 1d8} 点火焰伤害。被此法术攻击击中时，未被穿戴或携带的可燃物体会被点燃。"
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "此戏法的伤害在 5 级（{@damage 2d8}）、11 级（{@damage 3d8}）和 17 级（{@damage 4d8}）时增加 {@dice 1d8}。"
+        ]
+      }
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "damageInflict": [
+      "fire"
+    ],
+    "scalingLevelDice": {
+      "label": "火焰伤害",
+      "scaling": {
+        "1": "1d8",
+        "5": "2d8",
+        "11": "3d8",
+        "17": "4d8"
+      }
+    },
+    "miscTags": [
+      "OBJ",
+      "SCL",
+      "SGT"
+    ],
+    "areaTags": [
+      "C",
+      "ST"
+    ],
+    "foundrySystem": {
+      "target.affects.type": ""
+    },
+    "foundryActivities": [
+      {
+        "ENG_name": "Manipulate Fire",
+        "name": "操控火",
+        "type": "utility",
+        "target": {
+          "override": true,
+          "template": {
+            "size": 5,
+            "units": "ft",
+            "type": "cube"
+          }
+        }
+      },
+      {
+        "ENG_name": "Hurl Flame",
+        "name": "投掷烈焰",
+        "type": "attack",
+        "attack.type.value": "ranged",
+        "damage.parts": [
+          {
+            "number": 1,
+            "denomination": 8,
+            "types": [
+              "fire"
+            ],
+            "scaling.mode": "whole"
+          }
+        ],
+        "target": {
+          "override": true,
+          "affects": {
+            "count": 1,
+            "type": "any"
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/magic/fire/flame-burning-hand-orange.webp",
+    "ENG_name": "Control Flame (Alternate)",
+    "html": "你可以操控火焰并用其攻击敌人。施放此法术时，选择下列效应之一：\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">操控火</div><div class=\"parser-entries-eng-name\">Manipulate Fire</div><div class=\"parser-entries-content\">你选择范围内你能看见的、可容纳于一个 5 尺立方体中的非魔法火焰，使其增长以填满立方体、熄灭立方体内的所有火焰、改变其颜色，或在火焰中创造出简单的动态形状，例如生物或地点。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">投掷烈焰</div><div class=\"parser-entries-eng-name\">Hurl Flame</div><div class=\"parser-entries-content\">你在手中创造出一个小型闪烁火球，并将其猛投向你射程内可见的单一目标，对其进行一次远程法术攻击。命中时，目标受到 {@damage 1d8} 点火焰伤害。被此法术攻击击中时，未被穿戴或携带的可燃物体会被点燃。</div></div>"
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "fire"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [],
+  "affectsCreatureType": [],
+  "ritual": false
+}

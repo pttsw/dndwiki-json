@@ -1,0 +1,200 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Champion|llbarb",
+  "id": "Path of the Champion|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Champion"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "subclassFeatures": "",
+    "foundryAdvancement": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Champion",
+    "shortName": "Champion",
+    "className": "Barbarian",
+    "subclassFeatures": [
+      {
+        "name": "Path of the Champion",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "At the front of every great fighting force stands a Champion. These elite warriors are true masters of battle that stand as paragons of honorable combat and fair play. Often, they seek out the most powerful of their foes and look to swiftly end conflicts with honorable duels or athletic competitions."
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Your enhance your Rage with martial technique. You learn a Fighting Style from the list below. You can't learn a Fighting Style more than once, even if you gain this feature again.",
+          "Whenever you gain a level in this class, you can switch your Fighting Style for another option from the list below.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Dual Wielding|llfafs"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Great Weapon Fighting|PHB"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Improvised Fighting|llfafs"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Strongbow|llfafs"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Martial Training",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Your great strength makes your attacks especially deadly. While you are {@classFeature Rage|Barbarian||1||Raging}, your melee and thrown weapon attacks score a critical hit on a roll of 19 or 20 on the d20.",
+          "At 14th level, all of your melee and thrown weapon attacks score a critical hit on a roll of 18 through 20 on the d20."
+        ],
+        "foundryImg": "icons/magic/symbols/star-solid-gold.webp"
+      },
+      {
+        "name": "Mighty Blow",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "You can use your Rage to fuel a single mighty blow. When you hit a creature with an attack while you are {@classFeature Rage|Barbarian||1||Raging}, you can instantly end your Rage to turn the attack into a critical hit.",
+          "Once you use this feature you must finish a short or long rest before you can use your Rage to fuel a blow like this again."
+        ],
+        "foundrySystem": {
+          "activation.condition": "When you hit a creature with an attack while you are Raging"
+        },
+        "foundryImg": "icons/skills/melee/strike-hammer-destructive-blue.webp"
+      },
+      {
+        "name": "Remarkable Athlete",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "You can regularly perform feats of athleticism that would be impossible for most mortals. Whenever you make a Strength or Constitution check, or calculate the distance you can jump, you add your Rage Damage bonus to your result."
+        ],
+        "foundryImg": "icons/magic/control/buff-strength-muscle-damage.webp"
+      },
+      {
+        "name": "Invigorating Critical",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "The chaos and adrenaline of battle fuel your fighting spirit. Whenever you score a critical hit with a weapon attack, you instantly regain hit points hit points equal to your Rage Damage bonus + your Constitution modifier (minimum of 1)."
+        ],
+        "foundrySystem": {
+          "activation": {
+            "type": "special",
+            "condition": "Whenever you score a critical hit with a weapon attack"
+          },
+          "damage.parts": [
+            [
+              "@scale.barbarian.rage-damage + max(1, @abilities.con.mod)",
+              "healing"
+            ]
+          ]
+        },
+        "foundryImg": "icons/magic/symbols/star-inverted-yellow.webp"
+      },
+      {
+        "name": "Survivor",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Champion",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You are a near-perfect specimen of physical vigor. You gain temporary hit points equal to your Constitution modifier (minimum of 1 temporary hit point) at the start of each of your turns so long as you are not {@condition incapacitated|PHB}."
+        ],
+        "foundrySystem": {
+          "damage.parts": [
+            [
+              "max(1, @abilities.con.mod)",
+              "temphp"
+            ]
+          ]
+        }
+      }
+    ],
+    "foundryAdvancement": [
+      {
+        "type": "ScaleValue",
+        "title": "Martial Training Improved Critical Range",
+        "configuration": {
+          "identifier": "martial-training",
+          "type": "numeric",
+          "scale": {
+            "3": {
+              "value": 19
+            },
+            "14": {
+              "value": 18
+            }
+          }
+        }
+      }
+    ],
+    "foundryImg": "icons/commodities/treasure/cup-trophy-gold.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

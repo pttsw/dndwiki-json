@@ -1,0 +1,292 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Wrathful Smite (Alternate)|llspell",
+  "id": "Wrathful Smite (Alternate)|llspell",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 1,
+  "school": "V",
+  "displayName": {
+    "zh": "激愤斩（变体）",
+    "en": "Wrathful Smite (Alternate)"
+  },
+  "mainSource": {
+    "source": "llspell",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llspell",
+      "page": 0
+    },
+    {
+      "source": "PHB",
+      "page": 289
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Wrathful Smite (Alternate)",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 289
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Paladin",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule Casting Time: Oh Hit|llspell|On hit}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "a melee weapon worth at least 1 sp",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "When you hit with a melee weapon attack you can cause the weapon to strike at both body and mind. This attack deals an additional {@damage 1d8} psychic damage, and the target must succeed on a Wisdom saving throw, or it is {@condition frightened} of you until the spell ends. As an action, the creature can repeat this Wisdom saving throw, ending the effects of the spell on a success.",
+      "If your target is an aberration or it can speak telepathically this bonus psychic damage increases by {@damage 1d8}."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 2nd-level or higher, the psychic damage increases by {@scaledamage 1d8;2d8|1-9|1d8} for each spell slot level above 1st."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "conditionInflict": [
+      "frightened"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "name": "Cast",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "name": "Cast (Aberration or Telepathic)",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/weapons/polearms/spear-flared-silver-pink.webp",
+    "html": "When you hit with a melee weapon attack you can cause the weapon to strike at both body and mind. This attack deals an additional {@damage 1d8} psychic damage, and the target must succeed on a Wisdom saving throw, or it is {@condition frightened|PHB} of you until the spell ends. As an action, the creature can repeat this Wisdom saving throw, ending the effects of the spell on a success.\nIf your target is an aberration or it can speak telepathically this bonus psychic damage increases by {@damage 1d8}."
+  },
+  "zh": {
+    "name": "激愤斩（变体）",
+    "source": "llspell",
+    "otherSources": [
+      {
+        "source": "PHB",
+        "page": 289
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "ENG_name": "Paladin",
+          "name": "圣武士",
+          "source": "PHB"
+        }
+      ]
+    },
+    "time": [
+      {
+        "unit": "special",
+        "condition": "{@variantrule 施法时间：命中时|llspell|命中时}"
+      }
+    ],
+    "range": {
+      "distance": {
+        "type": "self"
+      },
+      "type": "point"
+    },
+    "components": {
+      "v": true,
+      "m": {
+        "text": "一把价值至少 1sp 的近战武器",
+        "cost": 10,
+        "consume": false
+      }
+    },
+    "duration": [
+      {
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        },
+        "type": "timed"
+      }
+    ],
+    "entries": [
+      "当你以近战武器攻击命中时，你可以使该武器同时打击目标的身心。此攻击额外造成{@damage 1d8} 点心灵伤害，且目标必须通过一次感知豁免，否则将对你处于{@condition 恐慌}状态，直至法术结束。作为动作，该生物可以重复此感知豁免，成功则终止法术效应。",
+      "若你的目标是异怪，或能进行心灵感应，此额外心灵伤害增加{@damage 1d8}。"
+    ],
+    "entriesHigherLevel": [
+      {
+        "ENG_name": "At Higher Levels",
+        "type": "entries",
+        "name": "升环施法",
+        "entries": [
+          "当你使用二环或更高环阶的法术位施放此法术时，此法术造成的心灵伤害将增加{@scaledamage 1d8;2d8|1-9|1d8}，增加量每超过一环一个环阶。"
+        ]
+      }
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "conditionInflict": [
+      "frightened"
+    ],
+    "miscTags": [
+      "AAD",
+      "SCL"
+    ],
+    "foundryActivities": [
+      {
+        "ENG_name": "Cast",
+        "name": "施放",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Cast (Aberration or Telepathic)",
+        "name": "施放（异怪或心灵感应）",
+        "type": "save",
+        "save.ability": [
+          "wis"
+        ],
+        "damage": {
+          "onSave": "full",
+          "parts": [
+            {
+              "number": 2,
+              "denomination": 8,
+              "types": [
+                "psychic"
+              ],
+              "scaling.mode": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "foundrySystem": {
+      "materials.cost": 0.1
+    },
+    "foundryImg": "icons/weapons/polearms/spear-flared-silver-pink.webp",
+    "ENG_name": "Wrathful Smite (Alternate)",
+    "html": "当你以近战武器攻击命中时，你可以使该武器同时打击目标的身心。此攻击额外造成{@damage 1d8} 点心灵伤害，且目标必须通过一次感知豁免，否则将对你处于{@condition 恐慌|PHB}状态，直至法术结束。作为动作，该生物可以重复此感知豁免，成功则终止法术效应。\n若你的目标是异怪，或能进行心灵感应，此额外心灵伤害增加{@damage 1d8}。"
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "frightened"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

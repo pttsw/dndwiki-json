@@ -1,0 +1,228 @@
+{
+  "dataType": "class",
+  "uid": "class_Path of the Mutant|llbarb",
+  "id": "Path of the Mutant|llbarb",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Path of the Mutant"
+  },
+  "mainSource": {
+    "source": "llbarb",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llbarb",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "optionalfeatureProgression": "",
+    "subclassFeatures": "",
+    "foundryImg": ""
+  },
+  "en": {
+    "name": "Path of the Mutant",
+    "shortName": "Mutant",
+    "className": "Barbarian",
+    "optionalfeatureProgression": [
+      {
+        "name": "Mutations",
+        "featureType": [
+          "LL:M"
+        ],
+        "progression": {
+          "3": 3,
+          "6": 5,
+          "10": 7,
+          "14": 9
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Path of the Mutant",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Mutant",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "entries": [
+          "Barbarians that follow this Primal Path make use of alchemy and dark transmutation magic to mutate their physical form. The savage fury of their Rage triggers massive physiological changes thanks to reagents in their blood. These mutants are often on a quest to evolve their bodies into the ultimate form."
+        ]
+      },
+      {
+        "name": "Aberrant Alchemy",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Mutant",
+        "subclassSource": "llbarb",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "nature": true
+          }
+        ],
+        "toolProficiencies": [
+          {
+            "alchemist's supplies": true
+          }
+        ],
+        "entries": [
+          "You have a deep knowledge of sinister side of alchemy. You gain proficiency in {@skill Nature|PHB} and with {@item alchemist's supplies|phb}.",
+          "This knowledge allows you to create mutagens which, when combined with your Rage, radically alter your body.",
+          {
+            "type": "entries",
+            "name": "Mutations Known",
+            "entries": [
+              "You know three {@filter Mutations|optionalfeatures|feature type=ll:m} of your choice from the list at the end of this subclass description.",
+              "During a long rest, so long as you have access to your alchemist's supplies, you can spend 1 hour to replace one Mutation you know with another Mutation of your choice.",
+              "You learn two additional Mutations of your choice when you reach 6th level, 10th level, and a final two at 14th level."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Manifest Mutations",
+            "entries": [
+              "When you {@classFeature Rage|Barbarian||1}, you manifest a number of Mutations equal to your Constitution modifier. These Mutations last until the end of your current Rage."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "ability": "con",
+          "formula": "@mod"
+        },
+        "foundryImg": "icons/creatures/slimes/bubbling-purple.webp"
+      },
+      {
+        "name": "Enduring Mutation",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Mutant",
+        "subclassSource": "llbarb",
+        "level": 6,
+        "header": 2,
+        "entries": [
+          "Your advances in the dark alchemy of mutation have evolved. At the end of each long rest, choose one Mutation you know. You gain the benefits of that Mutation, even when you aren't {@classFeature Rage|Barbarian||1||Raging}, until the end of your next long rest.",
+          "However, when you enter a Rage, your Enduring Mutation counts against the total number of Mutations you can manifest as part of that Rage."
+        ],
+        "foundryImg": "icons/creatures/slimes/slime-movement-pseudopod-green.webp"
+      },
+      {
+        "name": "Noxious Strike",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Mutant",
+        "subclassSource": "llbarb",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You can weaponize the toxins in your blood to infect your foes. When you hit a creature with a melee attack, you can force it to make a Constitution saving throw (DC = 8 + your proficiency bonus + your Constitution modifier). On a failed save, roll a {@dice d6}, and the creature immediately suffers the corresponding condition from the table below:",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d6}",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11 text-center"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1
+                  }
+                },
+                "{@condition blinded|PHB}"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 2
+                  }
+                },
+                "{@condition charmed|PHB}"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 3
+                  }
+                },
+                "{@condition deafened|PHB}"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 4
+                  }
+                },
+                "{@condition frightened|PHB}"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 5
+                  }
+                },
+                "{@condition paralyzed|PHB}"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 6
+                  }
+                },
+                "{@condition poisoned|PHB}"
+              ]
+            ]
+          },
+          "This effect lasts for 1 minute. The creature can repeat this saving throw at the end of each of its turns, ending the effect on a success. A creature that succeeds on its saving throw is immune to the effect of this ability for the next 24 hours.",
+          "You can use this feature a number of times equal to your Constitution modifier (minimum of once), and you regain all of your expended uses when you finish a long rest."
+        ],
+        "foundrySystem": {
+          "activation.condition": "When you hit a creature with a melee attack"
+        },
+        "foundryImg": "icons/magic/unholy/strike-beam-blood-large-red-green.webp"
+      },
+      {
+        "name": "Rapid Mutation",
+        "source": "llbarb",
+        "className": "Barbarian",
+        "classSource": "PHB",
+        "subclassShortName": "Mutant",
+        "subclassSource": "llbarb",
+        "level": 14,
+        "header": 2,
+        "entries": [
+          "You have gained mastery over your body's mutability. While {@classFeature Rage|Barbarian||1||Raging}, you can use a bonus action to end one Mutation and replace it with another Mutation that you know.",
+          "You can use this ability a number of times equal to your Constitution modifier (minimum of once), and you regain all expended uses when you finish a long rest."
+        ],
+        "foundryImg": "icons/magic/unholy/hand-claw-fog-green.webp"
+      }
+    ],
+    "foundryImg": "icons/creatures/slimes/slime-face-melting-green.webp"
+  },
+  "superiorfork": {
+    "superior": "Barbarian|PHB",
+    "fork": 1
+  }
+}

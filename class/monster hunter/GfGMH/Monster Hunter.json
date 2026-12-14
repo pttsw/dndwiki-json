@@ -1,0 +1,949 @@
+{
+  "dataType": "class",
+  "uid": "class_Monster Hunter|GfGMH",
+  "id": "Monster Hunter|GfGMH",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 10
+  },
+  "proficiency": [
+    "str",
+    "dex"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "怪物猎人",
+    "en": "Monster Hunter"
+  },
+  "mainSource": {
+    "source": "GfGMH",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GfGMH",
+      "page": 0
+    },
+    {
+      "source": "GrimHollowPG24",
+      "page": 51
+    }
+  ],
+  "relatedVersions": [
+    "Monster Hunter|GrimHollowPG24"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Monster Hunter|GrimHollowPG24"
+  ],
+  "zh": {
+    "name": "怪物猎人",
+    "reprintedAs": [
+      {
+        "edition": "one",
+        "uid": "怪物猎人|GrimHollowPG24"
+      }
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "history",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "religion",
+              "survival"
+            ]
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item 鳞甲|phb} 或 (b) {@item 皮甲|phb}",
+        "(a) 一把{@filter 军用武器|items|source=phb|category=基础|type=军用武器}和一面{@item 盾牌|phb}，或 (b) 两把{@filter 军用武器|items|source=phb|category=基础|type=军用武器}",
+        "(a) 一把{@item 轻弩|phb}和{@item 弩矢(20)|phb|20支弩矢}，或 (b) 两把{@filter 简易武器|items|source=phb|category=基础|type=简易武器}",
+        "(a) 一个{@item 地城套组|phb}或 (b) 一个{@item 探索套组|phb}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "鳞甲|phb"
+          ],
+          "b": [
+            "皮甲|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "盾牌|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "轻弩|phb",
+            "弩矢(20)"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "地城套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 1,
+        "entries": [
+          "你采用一种特定的战斗风格作为自己的专长。从下列选项中选择一项。即使之后再次获得选择机会，同一战斗风格选项你也不能重复选取。",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "箭术"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "对决"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "巨武器战斗"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "双武器战斗"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Monster Grimoire",
+        "name": "怪物法术书",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 1,
+        "entries": [
+          "每名怪物猎人都随身携带着一部法术书，其中记载着关于其猎杀生物的传说与研究。",
+          "从下列清单中选择两种你专精猎杀的怪物类型：异怪、野兽、构装体、龙、元素、妖精、邪魔、巨人、怪兽、泥怪、植物、亡灵，或类人生物（变形者）。",
+          "你在进行与法术书中怪物相关的任何智力与感知检定时，可以加上你的熟练加值。例如，为回忆你正在调查的生物的传闻而进行的智力（{@skill 历史}）检定，或为辨认尸体上爪痕而进行的感知（医药）检定。若你在被要求进行与法术书中怪物相关的属性检定时，所涉技能已拥有熟练，则在该次属性检定中你视为拥有专精，改为将你的熟练加值加倍。",
+          "获得此特性时，你还学会一门由你法术书中某种怪物类型所使用的语言，由你自选。",
+          "你获得的其他职业特性同样以你法术书中的怪物为参照。",
+          {
+            "type": "inset",
+            "page": 1,
+            "entries": [
+              "怪物猎人的法术书是一件完全独属于他自己的物品。它可能是一部从积灰的图书馆里寻回的皮面典籍，页边写满笔记；可能是一本从前任猎人手中继承的磨损日志；也可能是一块封存着通灵精魄的宝石。怪物猎人若遗失了法术书，通常仍记得足够多的知识，不会立刻蒙受不利。然而，没有法术书便无法继续研究，因此在遗失的法术书被补上之前，升级时无法再获得怪物猎人等级。重建一部法术书需要花费 8 小时以及价值 50 金币的材料，例如纸页、墨水，或用于施展某个仪式的材料成分。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Hunter's Instincts",
+        "name": "猎人直觉",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 2,
+        "entries": [
+          "第 2 级起，你获得剖析生物并辨明其具体信息的能力。以一个附赠动作，选择你 60 尺内可见的一名生物，并进行一次智力（{@skill 调查}）检定，其 DC 等于 5+该生物的 CR。对 CR 低于 1 的生物，此检定自动成功。若你检定成功，你获知下列信息之一。",
+          {
+            "type": "list",
+            "items": [
+              "该生物的类型。",
+              "该生物的护甲等级。",
+              "该生物拥有的任何伤害抗性或免疫。",
+              "该生物拥有的任何伤害易伤。"
+            ]
+          },
+          "若你在战斗之外花费至少 1 分钟观察或接触目标生物，你可以自动获知前两项信息，其余两项则通过一次如上所述相同 DC 的智力（调查）检定获知。",
+          "若该生物正用魔法（例如幻象）隐瞒其中某项信息，则即使属性检定成功你也不会获知该项信息，而是会察觉该信息正被隐瞒。"
+        ]
+      },
+      {
+        "ENG_name": "Hunting Guild",
+        "name": "狩猎公会",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 3,
+        "entries": [
+          "第 3 级时，你选择一个最能体现你追踪与猎杀怪物手法的狩猎公会。在卡弗公会、囚魂魔公会与诱陷者公会中选择其一。你选择的公会会在第 3 级赋予你特性，并在第 7、10、15 和 18 级再次赋予。"
+        ],
+        "classFeature": "狩猎公会|怪物猎人|GfGMH|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 4,
+        "entries": [
+          "当你达到 4 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 5,
+        "entries": [
+          "第 5 级起，你在自己回合内执行{@action 攻击}动作时可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Grave Strike",
+        "name": "葬送打击",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 5,
+        "entries": [
+          "到达第 5 级时，你对怪物弱点的学识已如此深厚，深知耐心与精准往往比急促的连击造成更多伤害。",
+          "你可以在自己回合内用一个动作进行一次葬送打击，这是一次单一武器攻击。此时你的智力调整值将加到攻击检定上，且若攻击命中，该武器造成额外伤害，数值等于{@dice 1d8}×你的智力调整值（最低为{@dice 1d8}）。",
+          "葬送打击也可以作为反应进行，例如准备动作或借机攻击。若准备的动作最终未执行，你不会消耗此能力的使用次数。",
+          "你可以使用此能力的次数等于你的智力调整值（最低为 1），并在完成一次短休或长休后恢复所有已消耗的使用次数。"
+        ]
+      },
+      {
+        "ENG_name": "Grimoire Improvement",
+        "name": "法术书改进",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 6,
+        "entries": [
+          "到达第 6 级后，你从猎杀的怪物身上收集的信息已足以在你的怪物法术书中再添一章。",
+          "你可以从下列清单中选择一种新的、你专精猎杀的怪物类型：异怪、野兽、构装体、龙、元素、妖精、邪魔、巨人、怪兽、泥怪、植物、亡灵，或类人生物（变形者）。你不能选择此前已选择过的怪物类型。你从怪物法术书获得的所有收益如今同样适用于这一新的生物类型。",
+          "此外，每当你对记载于怪物法术书中的生物进行武器攻击时，掷出 19 或 20 即视为重击。"
+        ]
+      },
+      {
+        "ENG_name": "Hunting Guild Feature",
+        "name": "狩猎公会特性",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 7,
+        "entries": [
+          "第 7 级时，你获得由你的狩猎公会赋予的特性。"
+        ],
+        "classFeature": "狩猎公会特性|怪物猎人|GfGMH|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 8,
+        "entries": [
+          "当你达到第 8 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过该特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Recognized Professional",
+        "name": "公认专家",
+        "source": "GfGMH",
+        "page": 3,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 9,
+        "entries": [
+          "到达第 9 级时，你猎杀怪物的造诣之名声已不胫而走，你成为了业内公认的专家。在经营本行时，你对非敌对生物的魅力检定具有优势，例如为委托商谈报酬、打听某只怪物的情报，或出售怪物回收物时。"
+        ]
+      },
+      {
+        "ENG_name": "Hunting Guild Feature",
+        "name": "狩猎公会特性",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 10,
+        "entries": [
+          "第 10 级时，你获得由你的狩猎公会赋予的特性。"
+        ],
+        "classFeature": "狩猎公会特性|怪物猎人|GfGMH|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Rapid Grave Strike",
+        "name": "快速葬送打击",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 11,
+        "entries": [
+          "到达第 11 级后，你已是直击猎物弱点的行家。你的所有武器攻击现在都额外造成{@dice 1d8}伤害。你现在还可以选择将葬送打击作为任意{@action 攻击}动作的一部分来使用，而不必单独用掉一整个动作。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 12,
+        "entries": [
+          "当你达到第 12 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过该特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Grimoire Improvement",
+        "name": "法术书改进",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 13,
+        "entries": [
+          "到达第 13 级后，你从猎杀的怪物身上收集的信息已足以在你的怪物法术书中再添一章。",
+          "你可以从下列清单中选择一种新的、你专精猎杀的怪物类型：异怪、野兽、构装体、龙、元素、妖精、邪魔、巨人、怪兽、泥怪、植物、亡灵，或类人生物（变形者）。你不能选择此前已选择过的怪物类型。你从怪物法术书获得的所有收益如今同样适用于这一新的生物类型。"
+        ]
+      },
+      {
+        "ENG_name": "Knowledgeable Defense",
+        "name": "知识防御",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 13,
+        "entries": [
+          "到达第 13 级时，你已研究透敌人攻击的路数，并锻炼身心以抵抗它们。在你对抗记载于怪物法术书中生物的任何豁免检定中，你视为拥有熟练。若你在进行该豁免检定时本已熟练，则可以再加上一次你的熟练加值。"
+        ]
+      },
+      {
+        "ENG_name": "Hunter's Instincts Improvement",
+        "name": "猎人直觉改进",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 14,
+        "entries": [
+          "第 14 级起，你的猎人直觉已磨砺到只需生物留下的线索便能了解其信息。这些线索可以是足迹或爪痕、身处怪物的巢穴之中、其受害者的残骸，甚至目击者的准确描述。",
+          "你可以用一个动作，针对其中一条线索进行一次智力（调查）检定。其 DC 等于 10+留下该线索生物的 CR；对 CR 低于 1 的生物，此检定自动成功。若你检定成功，你获知下列信息之一。",
+          {
+            "type": "list",
+            "items": [
+              "该生物的类型。",
+              "该生物的护甲等级。",
+              "该生物拥有的任何伤害抗性或免疫。",
+              "该生物拥有的任何伤害易伤。"
+            ]
+          },
+          "若该线索在任何方面具有误导性，例如是幻象或目击者的不实证词，则即使属性检定成功你也不会获知任何信息，而是会察觉该线索具有误导性。"
+        ]
+      },
+      {
+        "ENG_name": "Hunting Guild Feature",
+        "name": "狩猎公会特性",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 15,
+        "entries": [
+          "第 15 级时，你获得由你的狩猎公会赋予的特性。"
+        ],
+        "classFeature": "狩猎公会特性|怪物猎人|GfGMH|15",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 16,
+        "entries": [
+          "当你达到 16 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Monster Grimoire Improvement",
+        "name": "怪物法术书改进",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 17,
+        "entries": [
+          "第 17 级时，你从猎杀的怪物身上收集的信息已足以在你的怪物法术书中添上最后一章。",
+          "你可以从下列清单中选择一种新的、你专精猎杀的怪物类型：异怪、野兽、构装体、龙、元素、妖精、邪魔、巨人、怪兽、泥怪、植物、亡灵，或类人生物（变形者）。你不能选择此前已选择过的怪物类型。你从怪物法术书获得的所有收益如今同样适用于这一新的生物类型。"
+        ]
+      },
+      {
+        "ENG_name": "Hunting Guild Feature",
+        "name": "狩猎公会特性",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 18,
+        "entries": [
+          "第 18 级时，你获得由你的狩猎公会赋予的特性。"
+        ],
+        "classFeature": "狩猎公会特性|怪物猎人|GfGMH|18",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 19,
+        "entries": [
+          "当你达到 19 级时，你可以选择一项属性值提升 2 点，或选择两项属性各提升 1 点。不过你不能通过此特性让属性超过 20。",
+          "如果你的 DM 允许使用专长，你也可以选择一个{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Grave Execution",
+        "name": "葬送处决",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "怪物猎人",
+        "classSource": "GfGMH",
+        "level": 20,
+        "entries": [
+          "第 20 级时，当你以葬送打击命中一只属于怪物法术书中记载类型的生物、且其剩余生命值不多于 50 时，你可以强迫目标进行一次体质豁免检定。豁免失败则该生物生命值立即降为 0；豁免成功则葬送打击照常造成伤害。",
+          "该豁免 DC 计算如下：",
+          {
+            "ENG_name": "Execution",
+            "type": "abilityDc",
+            "name": "葬送处决",
+            "attributes": [
+              "str",
+              "dex"
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Monster Hunter"
+  },
+  "en": {
+    "name": "Monster Hunter",
+    "reprintedAs": [
+      {
+        "edition": "one",
+        "uid": "Monster Hunter|GrimHollowPG24"
+      }
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "history",
+              "investigation",
+              "medicine",
+              "nature",
+              "perception",
+              "religion",
+              "survival"
+            ]
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item scale mail|phb} or (b) {@item leather armor|phb}",
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|phb} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}",
+        "(a) a {@item light crossbow|phb} and {@item Crossbow Bolts (20)|phb|20 bolts} or (b) two {@filter simple weapons|items|source=phb|category=basic|type=simple weapon}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ],
+      "defaultData": [
+        {
+          "a": [
+            "scale mail|phb"
+          ],
+          "b": [
+            "leather armor|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "light crossbow|phb",
+            "crossbow bolts (20)"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponSimple",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "classFeatures": [
+      {
+        "name": "Fighting Style",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 1,
+        "entries": [
+          "You adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "type": "options",
+            "count": 1,
+            "entries": [
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Archery"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Dueling"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Great Weapon Fighting"
+              },
+              {
+                "type": "refOptionalfeature",
+                "optionalfeature": "Two-Weapon Fighting"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monster Grimoire",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 1,
+        "entries": [
+          "Each monster hunter carries with them a grimoire of lore and research about the creatures they hunt.",
+          "Choose two types of monsters that you are specialized in hunting from the following list: aberrations, beasts, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, undead, or humanoids (shape changers).",
+          "You add your proficiency bonus to any Intelligence and Wisdom checks you make that relate to the monsters in your grimoire. For example, an Intelligence ({@skill History}) check to recall lore about a creature you're investigating, or a Wisdom (Medicine) check to identify claw marks left on a corpse. If you are already proficient in a skill when asked to make an ability check relating to the monsters in your grimoire, you are treated as having expertise for the purposes of that ability check and double your proficiency bonus instead.",
+          "When you gain this feature, you also learn one language of your choice that is spoken by one of the monster types in your grimoire.",
+          "Other class features you gain also refer to the monsters in your grimoire.",
+          {
+            "type": "inset",
+            "page": 1,
+            "entries": [
+              "A monster hunter's grimoire is an object that is entirely unique to them. It may be a leather tome recovered from a dusty library with notes made in the margins, a frayed journal inherited from a previous hunter, or a precious stone with a communing spirit trapped within. If a monster hunter ever loses their grimoire, they have usually retained enough of the knowledge to not suffer any immediate disadvantages. However, they cannot further their research without one and therefore cannot take another monster hunter level at level up until a lost grimoire has been replaced. A grimoire can be recreated by spending 8 hours and 50 gp worth of materials such as pages, inks, or components to cast a ritual."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hunter's Instincts",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you gain the ability to analyze a creature and discern specific information about it. As a bonus action, choose one creature you can see within 60 feet of you, and make an Intelligence ({@skill Investigation}) check where the DC equals 5 + the creature's CR. The check is automatically successful against creatures with a CR less than 1. If you are successful, you learn one of the following pieces of information.",
+          {
+            "type": "list",
+            "items": [
+              "The creature's type.",
+              "The creature's armor class.",
+              "Any damage resistances or immunities the creature has.",
+              "Any damage vulnerabilities the creature has."
+            ]
+          },
+          "If you spend at least 1 minute observing or interacting with the target creature outside of combat, you can learn the first two pieces of information automatically, and the second two with a single Intelligence (Investigation) check of the same DC as described above.",
+          "If the creature is concealing any of these pieces of information with magic, such as an illusion, you do not learn that piece of information with a successful ability check but instead become aware that the information is being concealed."
+        ]
+      },
+      {
+        "name": "Hunting Guild",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you choose a hunting guild that best reflects the techniques you employ in tracking and slaying monsters. Choose between the Carver Guild, Devourer Guild or the Trapper Guild. The guild you choose grants you features at 3rd level and again at 7th, 10th, 15th and 18th level."
+        ],
+        "classFeature": "Hunting Guild|Monster Hunter|GfGMH|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hunting Guild"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Grave Strike",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 5,
+        "entries": [
+          "When you reach 5th level, such is your learning in the weaknesses of monsters that you know patience and precision can often deal more damage than rapid strikes.",
+          "You can use an action on your turn to perform a grave strike, which is a single weapon attack. When doing so your Intelligence modifier is added to the attack roll and if the attack hits the weapon deals additional damage equal to {@dice 1d8} times your Intelligence modifier (minimum of {@dice 1d8}).",
+          "A grave strike can also be performed as a reaction such as a readied action or an opportunity attack. You do not lose a use of this ability if the readied action is not performed.",
+          "You may use this ability a number of times equal to your Intelligence modifier (minimum of one) and regain all expended uses when you finish a short or long rest."
+        ]
+      },
+      {
+        "name": "Grimoire Improvement",
+        "source": "GfGMH",
+        "page": 2,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 6,
+        "entries": [
+          "Once you reach 6th level, you have gathered enough information among the monsters you've slain to add another section to your Monster Grimoire.",
+          "You may select a new type of monster that you are specialized in hunting from the following list: aberrations, beasts, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, undead, or humanoids (shape changers). You may not choose a monster type you have chosen before. All the benefits you gain from your monster grimoire now also apply to this new creature type.",
+          "Additionally, whenever you are making a weapon attack against a creature written about in your monster grimoire, you score a critical hit on a roll of 19 or 20."
+        ]
+      },
+      {
+        "name": "Hunting Guild Feature",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Hunting Guild."
+        ],
+        "classFeature": "Hunting Guild Feature|Monster Hunter|GfGMH|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hunting Guild Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Recognized Professional",
+        "source": "GfGMH",
+        "page": 3,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 9,
+        "entries": [
+          "By 9th level, stories of your expertise in hunting monsters have spread and you have become a recognized professional in your field. You have advantage on Charisma checks against non-hostile creatures when plying your trade, such as when negotiating payment for a quest, asking for information about a monster, or selling monster salvage."
+        ]
+      },
+      {
+        "name": "Hunting Guild Feature",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Hunting Guild."
+        ],
+        "classFeature": "Hunting Guild Feature|Monster Hunter|GfGMH|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hunting Guild Feature"
+      },
+      {
+        "name": "Rapid Grave Strike",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 11,
+        "entries": [
+          "Once you reach 11th level, you are an expert at striking at the weaknesses of your prey. All your weapon attacks now deal an extra {@dice 1d8} of damage. You may also now choose to use Grave Strike as part of any {@action Attack} action instead of taking an entire action on its own."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Grimoire Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 13,
+        "entries": [
+          "By reaching 13th level, you have gathered enough information among the monsters you've slain to add another section to your Monster Grimoire.",
+          "You may select a new type of monster that you are specialized in hunting from the following list: aberrations, beasts, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, undead, or humanoids (shape changers). You may not choose a monster type you have chosen before. All the benefits you gain from your monster grimoire now also apply to this new creature type."
+        ]
+      },
+      {
+        "name": "Knowledgeable Defense",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 13,
+        "entries": [
+          "By 13th level, you have studied the ways in which your foes attack and trained your body and mind to resist them. You are considered proficient with any saving throw made against a creature written about in your Monster Grimoire. If you are already proficient when asked to make the saving throw, you may add your proficiency bonus a second time."
+        ]
+      },
+      {
+        "name": "Hunter's Instincts Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 14,
+        "entries": [
+          "Beginning at 14th level, you have honed your hunter's instincts to the point of only needing clues a creature has left behind to learn information about them. These clues could include tracks or claw marks, standing inside the monster's lair, the remains of one of their victims, or even an accurate description given by a witness.",
+          "As an action you can make an Intelligence (Investigation) check while considering one of these clues. The DC equals 10 + the CR of the creature who left the clue, the check automatically successful against creatures with a CR less than 1. If you are successful, you learn one of the following pieces of information.",
+          {
+            "type": "list",
+            "items": [
+              "The creature's type.",
+              "The creature's armor class.",
+              "Any damage resistances or immunities the creature has.",
+              "Any damage vulnerabilities the creature has."
+            ]
+          },
+          "If the clue is misleading in any way, such as being an illusion or an inaccurate witness account, you do not learn any information with a successful ability check but instead become aware that the clue is misleading."
+        ]
+      },
+      {
+        "name": "Hunting Guild Feature",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Hunting Guild."
+        ],
+        "classFeature": "Hunting Guild Feature|Monster Hunter|GfGMH|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hunting Guild Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Monster Grimoire Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 17,
+        "entries": [
+          "At 17th level you have gathered enough information among the monsters you've slain to add a final section to your Monster Grimoire.",
+          "You may select a new type of monster that you are specialized in hunting from the following list: aberrations, beasts, constructs, dragons, elementals, fey, fiends, giants, monstrosities, oozes, plants, undead, or humanoids (shape changers). You may not choose a monster type you have chosen before. All the benefits you gain from your monster grimoire now also apply to this new creature type."
+        ]
+      },
+      {
+        "name": "Hunting Guild Feature",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain a feature granted by your Hunting Guild."
+        ],
+        "classFeature": "Hunting Guild Feature|Monster Hunter|GfGMH|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Hunting Guild Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Grave Execution",
+        "source": "GfGMH",
+        "page": 1,
+        "className": "Monster Hunter",
+        "classSource": "GfGMH",
+        "level": 20,
+        "entries": [
+          "At 20th level if a creature from a type written about in your Monster Grimoire has 50 hit points or less remaining when you hit it with a Grave Strike, you can force the target to make a Constitution saving throw. On a failure the creature is immediately reduced to 0 hit points, while on a success the Grave Strike deals its damage as normal.",
+          "Calculate the save DC as follows:",
+          {
+            "type": "abilityDc",
+            "name": "Execution",
+            "attributes": [
+              "str",
+              "dex"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "classes": [
+    "Carver Guild|GfGMH",
+    "Devourer Guild|GfGMH",
+    "Trapper Guild|GfGMH"
+  ]
+}

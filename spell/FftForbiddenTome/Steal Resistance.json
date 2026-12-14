@@ -1,0 +1,243 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Steal Resistance|FftForbiddenTome",
+  "id": "Steal Resistance|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Steal Resistance"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Steal Resistance",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. On a failed save, you steal that protection for the duration.",
+      {
+        "type": "list",
+        "items": [
+          "If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type.",
+          "If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type."
+        ]
+      },
+      "The target regains its normal Resistance or Immunity when the spell ends. If the target succeeds on the saving throw, the spell has no effect."
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each slot level above 5th, you can steal protection against one additional damage type from the same target. The target makes only one saving throw."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "2a256237401183fa",
+        "name": "Steal Resistance",
+        "type": "utility",
+        "descriptionEntries": [
+          "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. On a failed save, you steal that protection for the duration.",
+          {
+            "type": "list",
+            "items": [
+              "If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type.",
+              "If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type."
+            ]
+          },
+          "The target regains its normal Resistance or Immunity when the spell ends. If the target succeeds on the saving throw, the spell has no effect.",
+          "[[/item activity=503f8ba45c4fad27]]{Constitution Save}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type. If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type.",
+          "[[/item activity=503f8ba45c4fad27]]{Constitution Save}"
+        ]
+      },
+      {
+        "foundryId": "503f8ba45c4fad27",
+        "name": "Steal Resistance — Constitution Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. On a failed save, you steal that protection for the duration.",
+          {
+            "type": "list",
+            "items": [
+              "If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type.",
+              "If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type."
+            ]
+          },
+          "The target regains its normal Resistance or Immunity when the spell ends. If the target succeeds on the saving throw, the spell has no effect."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type. If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type."
+        ]
+      },
+      {
+        "foundryId": "687891809b02183a",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each slot level above 5th, you can steal protection against one additional damage type from the same target. The target makes only one saving throw."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each slot level above 5th, you can steal protection against one additional damage type from the same target."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type. If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type."
+      }
+    },
+    "html": "Choose one creature you can see within range and choose one damage type that creature has Resistance or Immunity to. The target must make a Constitution saving throw. On a failed save, you steal that protection for the duration.\n<ul class=\"parser-list parser-list-default\"><li>If the target had Resistance, it loses that Resistance, and you gain Resistance to that damage type.</li><li>If the target had Immunity, it loses that Immunity, and you gain Immunity to that damage type.</li></ul>\nThe target regains its normal Resistance or Immunity when the spell ends. If the target succeeds on the saving throw, the spell has no effect."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

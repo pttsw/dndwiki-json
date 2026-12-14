@@ -1,0 +1,1000 @@
+{
+  "dataType": "class",
+  "uid": "class_Fighter (Variant)|vighter",
+  "id": "Fighter (Variant)|vighter",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 10
+  },
+  "proficiency": [
+    "str",
+    "con"
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "战士（变体）",
+    "en": "Fighter (Variant)"
+  },
+  "mainSource": {
+    "source": "vighter",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "vighter",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "战士（变体）",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "history",
+              "insight",
+              "intimidation",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item 链甲|phb} 或 (b) {@item 皮甲|phb|皮革}、{@item 长弓|phb} 和 {@item 箭矢 (20)|phb|20支箭}",
+        "(a) 一把{@filter 军用武器|items|source=phb|category=基础|type=军用武器}和一面{@item 盾牌|phb}，或 (b) 两把{@filter 军用武器|items|source=phb|category=基础|type=军用武器}",
+        "(a) 一把{@item 轻弩|phb}和{@item 弩矢(20)|phb|20支弩箭}或者 (b) 两把{@item 手斧|phb|手斧}",
+        "(a) 一个{@item 地城套组|phb}或(b) 一个{@item 探索套组|phb}"
+      ],
+      "goldAlternative": "{@dice 5d4×10|5d4 × 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            "chain mail|phb"
+          ],
+          "b": [
+            "leather armor|phb",
+            "longbow|phb",
+            "arrows (20)|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "light crossbow|phb",
+            "crossbow bolts (20)|phb"
+          ],
+          "b": [
+            {
+              "item": "handaxe|phb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "军用"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 1,
+        "entries": [
+          "你专精于一种特定的战斗风格。从{@filter 下列选项|optionalfeatures|source=null|feature type=FS:F}中选择一项。即使你随后获得再次选择的机会，也不能多次取得同一种战斗风格选项。",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "entries",
+                "ENG_name": "Archery",
+                "name": "箭术",
+                "entries": [
+                  "你使用远程武器进行的攻击检定获得+2 加值。"
+                ]
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Close Quarters Shooter",
+                "name": "近距离射手",
+                "entries": [
+                  "当你在某个敌对生物 5 尺范围内进行远程攻击时，你的攻击检定不具劣势。你的远程攻击可以无视 30 尺内目标的半身掩护和四分之三掩护。你的远程攻击检定获得+1 加值。"
+                ],
+                "source": "UALightDarkUnderdark"
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Defense",
+                "name": "防御",
+                "entries": [
+                  "着装护甲时，你的 AC 获得 +1 加值。"
+                ]
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Dueling",
+                "name": "对决",
+                "entries": [
+                  "单手持用一把近战武器，且并未同时持用其他武器时，你用该武器攻击的伤害掷骰获得 +2 加值。"
+                ]
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Great Weapon Fighting",
+                "name": "巨武器战斗",
+                "entries": [
+                  "双手持用一把近战武器发动攻击时，若你的伤害掷骰掷出 1 或 2，则可以选择重掷。不过哪怕其仍是 1 或 2，你都必须接受重掷的数值。此外，该武器必须具有双手或两用属性。"
+                ]
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Mariner",
+                "name": "水手",
+                "entries": [
+                  "只要你没有穿着重甲或使用盾牌，你的游泳速度和攀爬速度等同于你的正常速度，且你的 AC 获得+1 加值。"
+                ],
+                "source": "UAWaterborneAdventures"
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Protection",
+                "name": "守护",
+                "entries": [
+                  "当某个你能看见的生物攻击你身边 5 尺内除你之外的目标时，你可以用反应迫使该攻击的攻击检定具有劣势。你必须持用盾牌以实现该效果。"
+                ]
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Tunnel Fighter",
+                "name": "隧道战士",
+                "entries": [
+                  "你可以用一个附赠动作进入一种持续到你下回合开始的防御架势。处于防御架势期间，你可以不消耗反应进行借机攻击，也可以使用你的反应对某个在你触及范围内移动超过 5 尺的生物进行一次近战攻击。"
+                ],
+                "source": "UALightDarkUnderdark"
+              },
+              {
+                "type": "entries",
+                "ENG_name": "Two-Weapon Fighting",
+                "name": "双武器战斗",
+                "entries": [
+                  "当进行双持武器战斗时，你可以将相应属性调整值加到第二次攻击的伤害上。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Second Wind",
+        "name": "回气",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 1,
+        "entries": [
+          "你拥有有限的体力储备，可以抽取它来保护自己免受伤害。在你的回合内，你可以用一个附赠动作恢复等同于{@dice 1d10}+你的战士等级的生命值。",
+          "一旦使用了该特性，你必须完成一次短休或长休后才能再次使用。"
+        ]
+      },
+      {
+        "ENG_name": "Action Surge",
+        "name": "动作如潮",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 2,
+        "entries": [
+          "第 2 级起，你可以短暂突破自身平时的极限。在你的回合内，你可以在通常的行动以及可能的附赠动作之外，再进行一个额外的动作。",
+          "一旦使用了该特性，你必须完成一次短休或长休后才能再次使用。第 17 级起，你在每次休息之前可以使用两次，但在同一回合内只能使用一次。"
+        ]
+      },
+      {
+        "ENG_name": "Maneuvers",
+        "name": "战技",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 2,
+        "entries": [
+          "第 2 级起，你已经学会了若干武艺战技。你习得两项自选的{@filter 战技|optionalfeatures|source=null|feature type=MV:VF}。你的战技选项详述于职业描述末尾。许多战技会以某种方式强化一次攻击。每次攻击你只能使用一项战技。",
+          "你在第 3、7、10、15 和 18 级会再习得一项自选战技。每次习得新战技时，你还可以将一项已知的战技替换为另一项。",
+          "你的部分战技要求目标进行豁免检定以抵抗战技的效果。豁免 DC 的计算方式如下：",
+          {
+            "type": "abilityDc",
+            "ENG_name": "Maneuver",
+            "name": "战技",
+            "attributes": [
+              "str",
+              "dex"
+            ]
+          },
+          "每当你使用一项战技时，你可以选择触发该战技中描述的卓越选项。你可以这样做两次。完成一次短休或长休后，你恢复所有已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype",
+        "name": "武术范型",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 3,
+        "entries": [
+          "第 3 级时，你从可用列表中选择一种你在战斗风格与技艺上力求效仿的范型。你所选择的范型会在第 3 级赋予你特性，并在第 7、10、15 和 18 级再次给予特性。"
+        ],
+        "classFeature": "武术范型|战士（变体）|vighter|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 4,
+        "entries": [
+          "第 4 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 5,
+        "entries": [
+          "第 5 级起，你在自己的回合采取{@action 攻击}动作时，可以攻击两次而非一次。",
+          "当你在本职业达到第 11 级时，攻击次数增加到三次；达到第 20 级时，增加到四次。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 6,
+        "entries": [
+          "第 6 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype feature",
+        "name": "范型特性",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 7,
+        "entries": [
+          "第 7 级时，你获得由你的武术范型给予的特性。"
+        ],
+        "classFeature": "范型特性|战士（变体）|vighter|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 8,
+        "entries": [
+          "第 8 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Indomitable (one use)",
+        "name": "不屈",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 9,
+        "entries": [
+          "第 9 级起，你可以重掷一次失败的豁免检定。若你这样做，则必须使用新的结果，且在完成一次长休之前你不能再次使用该特性。",
+          "从第 13 级起，你可以在长休之间使用该特性两次；从第 17 级起，可以使用三次。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype feature",
+        "name": "范型特性",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 10,
+        "entries": [
+          "第 10 级时，你获得由你的武术范型给予的特性。"
+        ],
+        "classFeature": "范型特性|战士（变体）|vighter|10",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Extra Attack (2)",
+        "name": "额外攻击(2)",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 11,
+        "entries": [
+          "第 11 级时，你在自己的回合采取{@action 攻击}动作时可以攻击三次。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 12,
+        "entries": [
+          "第 12 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Indomitable (two uses)",
+        "name": "不屈(2 次)",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 13,
+        "entries": [
+          "第 13 级时，你可以在长休之间使用两次不屈。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 14,
+        "entries": [
+          "第 14 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype feature",
+        "name": "范型特性",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 15,
+        "entries": [
+          "第 15 级时，你获得由你的武术范型给予的特性。"
+        ],
+        "classFeature": "范型特性|战士（变体）|vighter|15",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 16,
+        "entries": [
+          "第 16 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Action Surge (two uses)",
+        "name": "动作如潮(2 次)",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 17,
+        "entries": [
+          "第 17 级时，你可以在每次休息之前使用两次动作如潮，但在同一回合内只能使用一次。"
+        ]
+      },
+      {
+        "ENG_name": "Indomitable (three uses)",
+        "name": "不屈(3 次)",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 17,
+        "entries": [
+          "第 17 级时，你可以在长休之间使用三次不屈。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype feature",
+        "name": "范型特性",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 18,
+        "entries": [
+          "第 18 级时，你获得由你的武术范型给予的特性。"
+        ],
+        "classFeature": "范型特性|战士（变体）|vighter|18",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 19,
+        "entries": [
+          "第 19 级时，你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。照常，你无法用该特性将属性值提升到 20 以上。",
+          "如果你的 DM 允许使用专长，你可以改为获得一项{@5etools 专长|feats.html}。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack (3)",
+        "name": "额外攻击(3)",
+        "source": "vighter",
+        "className": "战士（变体）",
+        "classSource": "vighter",
+        "level": 20,
+        "entries": [
+          "第 20 级时，你在自己的回合采取{@action 攻击}动作时可以攻击四次。"
+        ]
+      }
+    ],
+    "subclassTitle": "武术范型",
+    "ENG_name": "Fighter (Variant)"
+  },
+  "en": {
+    "name": "Fighter (Variant)",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "history",
+              "insight",
+              "intimidation",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item chain mail|phb} or (b) {@item leather armor|phb|leather}, {@item longbow|phb}, and {@item arrows (20)|phb|20 arrows}",
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|phb} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}",
+        "(a) a {@item light crossbow|phb} and {@item crossbow bolts (20)|phb|20 bolts} or (b) two {@item handaxe|phb|handaxes}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ],
+      "goldAlternative": "{@dice 5d4×10|5d4 × 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            "chain mail|phb"
+          ],
+          "b": [
+            "leather armor|phb",
+            "longbow|phb",
+            "arrows (20)|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "light crossbow|phb",
+            "crossbow bolts (20)|phb"
+          ],
+          "b": [
+            {
+              "item": "handaxe|phb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classFeatures": [
+      {
+        "name": "Fighting Style",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 1,
+        "entries": [
+          "You adopt a particular style of fighting as your specialty. Choose one of the {@filter following options|optionalfeatures|source=null|feature type=FS:F}. You can't take the same Fighting Style option more than once, even if you get to choose again.",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Archery",
+                "entries": [
+                  "You gain a +2 bonus to attack rolls you make with ranged weapons."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Close Quarters Shooter",
+                "entries": [
+                  "When making a ranged attack while you are within 5 feet of a hostile creature, you do not have disadvantage on the attack roll. Your ranged attacks ignore half cover and three-quarters cover against targets within 30 feet of you. You have a +1 bonus to attack rolls on ranged attacks."
+                ],
+                "source": "UALightDarkUnderdark"
+              },
+              {
+                "type": "entries",
+                "name": "Defense",
+                "entries": [
+                  "While you are wearing armor, you gain a +1 bonus to AC."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Dueling",
+                "entries": [
+                  "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Great Weapon Fighting",
+                "entries": [
+                  "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Mariner",
+                "entries": [
+                  "As long as you are not wearing heavy armor or using a shield, you have a swimming speed and a climbing speed equal to your normal speed, and you gain a +1 bonus to AC."
+                ],
+                "source": "UAWaterborneAdventures"
+              },
+              {
+                "type": "entries",
+                "name": "Protection",
+                "entries": [
+                  "When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Tunnel Fighter",
+                "entries": [
+                  "As a bonus action, you can enter a defensive stance that lasts until the start of your next turn. While in your defensive stance, you can make opportunity attacks without using your reaction, and you can use your reaction to make a melee attack against a creature that moves more than 5 feet while within your reach."
+                ],
+                "source": "UALightDarkUnderdark"
+              },
+              {
+                "type": "entries",
+                "name": "Two-Weapon Fighting",
+                "entries": [
+                  "When you engage in two-weapon fighting, you can add your ability modifier to the damage of the second attack."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Second Wind",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 1,
+        "entries": [
+          "You have a limited well of stamina that you can draw on to protect yourself from harm. On your turn, you can use a bonus action to regain hit points equal to {@dice 1d10} + your fighter level.",
+          "Once you use this feature, you must finish a short or long rest before you can use it again."
+        ]
+      },
+      {
+        "name": "Action Surge",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 2,
+        "entries": [
+          "Starting at 2nd level, you can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action on top of your regular action and a possible bonus action.",
+          "Once you use this feature, you must finish a short or long rest before you can use it again. Starting at 17th level, you can use it twice before a rest, but only once on the same turn."
+        ]
+      },
+      {
+        "name": "Maneuvers",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 2,
+        "entries": [
+          "Starting at 2nd level, you've learned several martial maneuvers. You learn two {@filter maneuvers|optionalfeatures|source=null|feature type=MV:VF} of your choice. Your maneuver options are detailed at the end of the class description. Many maneuvers enhance an attack in some way. You can use only one maneuver per attack.",
+          "You learn one additional maneuver of your choice at 3rd, 7th, 10th, 15th, and 18th level. Each time you learn new maneuvers, you can also replace one maneuver you know with a different one.",
+          "Some of your maneuvers require your target to make a saving throw to resist the maneuver's effects. The saving throw DC is calculated as follows:",
+          {
+            "type": "abilityDc",
+            "name": "Maneuver",
+            "attributes": [
+              "str",
+              "dex"
+            ]
+          },
+          "Whenever you use a maneuver, you can choose to trigger its superiority option which is described in the maneuver. You can do this twice. You regain all expended uses after completing a short or long rest."
+        ]
+      },
+      {
+        "name": "Martial Archetype",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you choose an archetype from the list available that you strive to emulate in your combat styles and techniques. The archetype you choose grants you features at 3rd level and again at 7th, 10th, 15th, and 18th level."
+        ],
+        "classFeature": "Martial Archetype|Fighter (Variant)|vighter|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 5,
+        "entries": [
+          "Beginning at 5th level, you can attack twice, instead of once, whenever you take the {@action Attack} action on your turn.",
+          "The number of attacks increases to three when you reach 11th level in this class and to four when you reach 20th level in this class."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 6,
+        "entries": [
+          "When you reach 6th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Martial Archetype feature",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature granted by your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype feature|Fighter (Variant)|vighter|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Indomitable (one use)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 9,
+        "entries": [
+          "Beginning at 9th level, you can reroll a saving throw that you fail. If you do so, you must use the new roll, and you can't use this feature again until you finish a long rest.",
+          "You can use this feature twice between long rests starting at 13th level and three times between long rests starting at 17th level."
+        ]
+      },
+      {
+        "name": "Martial Archetype feature",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype feature|Fighter (Variant)|vighter|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype feature"
+      },
+      {
+        "name": "Extra Attack (2)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 11,
+        "entries": [
+          "At 11th level, you can attack three times whenever you take the {@action Attack} action on your turn."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Indomitable (two uses)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 13,
+        "entries": [
+          "At 13th level, you can use Indomitable twice between long rests."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 14,
+        "entries": [
+          "When you reach 14th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Martial Archetype feature",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype feature|Fighter (Variant)|vighter|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Action Surge (two uses)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 17,
+        "entries": [
+          "At 17th level, you can use Action Surge twice before a rest, but only once on the same turn."
+        ]
+      },
+      {
+        "name": "Indomitable (three uses)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 17,
+        "entries": [
+          "At 17th level, you can use Indomitable three times between long rests."
+        ]
+      },
+      {
+        "name": "Martial Archetype feature",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 18,
+        "entries": [
+          "At 18th level, you gain a feature granted by your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype feature|Fighter (Variant)|vighter|18",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Extra Attack (3)",
+        "source": "vighter",
+        "className": "Fighter (Variant)",
+        "classSource": "vighter",
+        "level": 20,
+        "entries": [
+          "At 20th level, you can attack four times whenever you take the {@action Attack} action on your turn."
+        ]
+      }
+    ],
+    "subclassTitle": "Martial Archetype"
+  },
+  "classes": [
+    "Arcane Marksman|vighter",
+    "Bounty Hunter|vighter",
+    "Champion|vighter",
+    "Colossal Bully|vighter",
+    "Duelist|vighter",
+    "Eldritch Knight|vighter",
+    "Survivalist|vighter",
+    "Tactician|vighter",
+    "Templar|vighter"
+  ]
+}

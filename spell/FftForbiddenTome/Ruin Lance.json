@@ -1,0 +1,502 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Ruin Lance|FftForbiddenTome",
+  "id": "Ruin Lance|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Ruin Lance"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Ruin Lance",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "round",
+          "amount": 1
+        }
+      }
+    ],
+    "entries": [
+      "You compress destructive magic into a needle-thin lance and drive it through a creature's defenses. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.",
+      {
+        "type": "entries",
+        "name": "Rupture",
+        "entries": [
+          "The lance leaves an unstable fracture inside the target until the end of your next turn. The next time the target takes damage, the fracture erupts, dealing an additional {@damage 4d10} Force damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Chain Rupture",
+        "entries": [
+          "If Rupture is triggered by damage from another creature, the explosion tears outward. Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking {@damage 4d6} Force damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Break the Unbreakable",
+        "entries": [
+          "Damage dealt by this spell ignores Resistance to Force damage. If the target is Immune to Force damage, it is treated as having Resistance instead."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each spell slot level above 4, the initial damage increases by {@scaledamage 10d10|4-9|2d10}, Rupture increases by {@scaledamage 4d10|4-9|1d10}, and Chain Rupture increases by {@scaledamage 4d6|4-9|1d6}."
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "spellAttack": [
+      "R"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "68e640d73d1a2ce4",
+        "name": "Ruin Lance",
+        "type": "utility",
+        "descriptionEntries": [
+          "You compress destructive magic into a needle-thin lance and drive it through a creature's defenses. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.",
+          "[[/item activity=248b92357136dd6f]]{Attack} · [[/item activity=05ded4d3440e2cb0]]{Force {@dice 10d10}}"
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage.",
+          "[[/item activity=248b92357136dd6f]]{Attack} · [[/item activity=05ded4d3440e2cb0]]{Force {@dice 10d10}}"
+        ]
+      },
+      {
+        "foundryId": "248b92357136dd6f",
+        "name": "Ruin Lance — Attack",
+        "type": "attack",
+        "descriptionEntries": [
+          "You compress destructive magic into a needle-thin lance and drive it through a creature's defenses. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "attack": {
+          "ability": "spellcasting",
+          "bonus": "",
+          "flat": false,
+          "type": {
+            "value": "ranged",
+            "classification": "spell"
+          },
+          "critical": {
+            "threshold": 20
+          }
+        },
+        "damage": {
+          "includeBase": false,
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "05ded4d3440e2cb0",
+        "name": "Ruin Lance — Force 10d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a hit, the target takes {@damage 10d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 2
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a hit, the target takes [[/r 10d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "ff7c96a071509579",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Ruin Lance — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Rupture",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The lance leaves an unstable fracture inside the target until the end of your next turn. The next time the target takes damage, the fracture erupts, dealing an additional {@damage 4d10} Force damage.",
+                    "[[/item activity=75b21e42527a5035]]{Force {@dice 4d10}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Chain Rupture",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "If Rupture is triggered by damage from another creature, the explosion tears outward. Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking {@damage 4d6} Force damage on a failed save or half as much on a successful one.",
+                    "[[/item activity=2da9059f79077d29]]{Dexterity Save} · [[/item activity=6e0713dbfe071920]]{Force {@dice 4d6}}"
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Ruin Lance. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "75b21e42527a5035",
+        "name": "Rupture — Force 4d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "The next time the target takes damage, the fracture erupts, dealing an additional {@damage 4d10} Force damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "The next time the target takes damage, the fracture erupts, dealing an additional [[/r 4d10]] Force damage."
+        ]
+      },
+      {
+        "foundryId": "2da9059f79077d29",
+        "name": "Chain Rupture — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "If Rupture is triggered by damage from another creature, the explosion tears outward. Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking {@damage 4d6} Force damage on a failed save or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking [[/r 4d6]] Force damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "6e0713dbfe071920",
+        "name": "Chain Rupture — Force 4d6",
+        "type": "damage",
+        "descriptionEntries": [
+          "Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking {@damage 4d6} Force damage on a failed save or half as much on a successful one."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d6"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking [[/r 4d6]] Force damage on a failed save or half as much on a successful one."
+        ]
+      },
+      {
+        "foundryId": "3b214778680ba87a",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each spell slot level above 4, the initial damage increases by {@scaledamage 10d10|4-9|2d10}, Rupture increases by {@scaledamage 4d10|4-9|1d10}, and Chain Rupture increases by {@scaledamage 4d6|4-9|1d6}."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each spell slot level above 4, the initial damage increases by 2d10, Rupture increases by 1d10, and Chain Rupture increases by 1d6."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Make a ranged spell attack against one creature within range. On a hit, the target takes [[/r 10d10]] Force damage. The next time the target takes damage, the fracture erupts, dealing an additional [[/r 4d10]] Force damage. Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking [[/r 4d6]] Force damage on a failed save or half as much on a successful one."
+      }
+    },
+    "html": "You compress destructive magic into a needle-thin lance and drive it through a creature's defenses. Make a ranged spell attack against one creature within range. On a hit, the target takes {@damage 10d10} Force damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Rupture</div><div class=\"parser-entries-content\">The lance leaves an unstable fracture inside the target until the end of your next turn. The next time the target takes damage, the fracture erupts, dealing an additional {@damage 4d10} Force damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Chain Rupture</div><div class=\"parser-entries-content\">If Rupture is triggered by damage from another creature, the explosion tears outward. Each creature of your choice within 10 feet of the target must make a Dexterity saving throw, taking {@damage 4d6} Force damage on a failed save or half as much on a successful one.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Break the Unbreakable</div><div class=\"parser-entries-content\">Damage dealt by this spell ignores Resistance to Force damage. If the target is Immune to Force damage, it is treated as having Resistance instead.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "spellAttack": "",
+    "areaTags": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [
+    "R"
+  ],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

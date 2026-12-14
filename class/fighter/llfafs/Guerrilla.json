@@ -1,0 +1,295 @@
+{
+  "dataType": "class",
+  "uid": "class_Guerrilla|llfafs",
+  "id": "Guerrilla|llfafs",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Guerrilla"
+  },
+  "mainSource": {
+    "source": "llfafs",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "llfafs",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "className": "",
+    "optionalfeatureProgression": "",
+    "subclassFeatures": ""
+  },
+  "en": {
+    "name": "Guerrilla",
+    "shortName": "Guerrilla",
+    "className": "Fighter",
+    "optionalfeatureProgression": [
+      {
+        "name": "Adaptable Superiority",
+        "featureType": [
+          "MV:B"
+        ],
+        "progression": {
+          "3": 3,
+          "7": 4,
+          "10": 5,
+          "15": 6
+        }
+      },
+      {
+        "name": "By Land or Sea",
+        "featureType": [
+          "GC"
+        ],
+        "progression": {
+          "7": 1,
+          "15": 2
+        }
+      }
+    ],
+    "subclassFeatures": [
+      {
+        "name": "Guerrilla",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "entries": [
+          "No matter the mission, a Guerrilla will execute it with utmost perfection. Sometimes known as commandos, these warriors are marked by their determination and adaptability. Whether harsh terrain, vicious monsters, enemy soldiers, or powerful spellcasters, nothing short of death will cause the willpower of a Guerrilla warrior to waver in the pursuit of their goals."
+        ]
+      },
+      {
+        "name": "Survivalist",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "skillProficiencies": [
+          {
+            "choose": {
+              "count": 2,
+              "from": [
+                "athletics",
+                "perception",
+                "stealth",
+                "survival"
+              ]
+            }
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You are an expert at overcoming natural obstacles. You gain proficiency in two skills of your choice from the following list: {@skill Athletics|PHB}, {@skill Perception|PHB}, {@skill Stealth|PHB}, or {@skill Survival|PHB}.",
+          "When you reach 7th level, you choose two skills from the list above. If you are not proficient in a chosen skill you gain proficiency. If you are already proficient in a chosen skill you can add double your proficiency bonus to any ability check that you make with that skill."
+        ],
+        "foundryImg": "icons/environment/wilderness/terrain-rocky-ground.webp"
+      },
+      {
+        "name": "Adaptable Superiority",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 3,
+        "resources": [
+          {
+            "name": "Superiority Die",
+            "type": "dicePool",
+            "count": "floor((<$level$> + 30) / 8)",
+            "number": 1,
+            "faces": 6,
+            "recharge": "restShort"
+          }
+        ],
+        "header": 2,
+        "entries": [
+          "You have trained to utilize a special selection of Maneuvers, similar to a Battle Master. You gain the following features",
+          {
+            "type": "list",
+            "style": "list-hang",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Maneuvers",
+                "entries": [
+                  "You learn three {@filter Maneuvers|optionalfeatures|feature type=mv:b} of your choice from those available to the Battle Master. You can use only one Maneuver per attack. You learn another Maneuver of your choice at 7th, 10th, and 15th level in this class."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Versatility",
+                "entries": [
+                  "At the end of a long rest, you can replace one Maneuver you know with another Maneuver of your choice."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Superiority Dice",
+                "entries": [
+                  "You have four Superiority Dice, which are {@dice d6}s for you. To use one of the Maneuvers you know, you must expend a Superiority Die as part of your attack. You regain all expended Superiority Dice when you finish a short or long rest. You gain one additional Superiority Die at 10th level and another Superiority Die 18th level (for a total of 6)."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Saving Throws",
+                "entries": [
+                  "Some Maneuvers require your target to make a saving throw to resist the Maneuver's effects. Your Maneuver saving throw DC is calculated as follows:",
+                  {
+                    "type": "abilityDc",
+                    "name": "Maneuver",
+                    "attributes": [
+                      "str",
+                      "dex"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "activation.type": "",
+          "uses": {
+            "value": "",
+            "max": "",
+            "per": ""
+          }
+        },
+        "foundryImg": "icons/magic/movement/pinwheel-turning-blue.webp"
+      },
+      {
+        "name": "By Land or Sea",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 7,
+        "header": 2,
+        "entries": [
+          "You have trained to succeed in any environment. At 7th level, and again at 15th level you gain one of the following features:",
+          {
+            "type": "list",
+            "style": "list-hang",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Alpine Combatant",
+                "entries": [
+                  "You have trained for battle at great heights. You gain a climbing speed equal to your walking speed, and when you fall, you can use your reaction to reduce any falling damage by an amount equal to your fighter level."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Marine Combatant",
+                "entries": [
+                  "You prepare for amphibious combat. You gain a swimming speed equal to your walking speed, and you can hold your breath for up to 1 hour underwater."
+                ]
+              }
+            ]
+          }
+        ],
+        "foundryImg": "icons/environment/wilderness/island.webp"
+      },
+      {
+        "name": "Adaptable Fighting Style",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 10,
+        "header": 2,
+        "entries": [
+          "You can adapt your style of fighting to better counter your enemies. When you finish a long rest, you can replace one {@filter Fighting Style|optionalfeatures|feature type=fs:f} you know with another Style of your choice."
+        ],
+        "foundrySystem": {
+          "activation.type": "",
+          "uses": {
+            "value": "",
+            "max": "",
+            "per": ""
+          }
+        },
+        "foundryImg": "icons/magic/control/silhouette-grow-shrink-tan.webp"
+      },
+      {
+        "name": "Unwavering",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 15,
+        "header": 2,
+        "consumes": {
+          "name": "Superiority Die",
+          "amount": -1
+        },
+        "entries": [
+          "You are remarkably hardy, even compared to other Fighters. When you use {@classFeature Second Wind|Fighter||1} you gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "You regain one of your expended Superiority Dice.",
+              "Your level of exhaustion, if any, is reduced by 1.",
+              "You gain a bonus to the next Strength, Dexterity, or Constitution ability check or saving throw you make within the next minute equal to your Superiority Die."
+            ]
+          }
+        ],
+        "foundryImg": "icons/magic/movement/trail-streak-zigzag-yellow.webp"
+      },
+      {
+        "name": "Legendary Guerrilla",
+        "source": "llfafs",
+        "className": "Fighter",
+        "classSource": "PHB",
+        "subclassShortName": "Guerrilla",
+        "subclassSource": "llfafs",
+        "level": 18,
+        "header": 2,
+        "entries": [
+          "There is nothing that can stand between you and your goals should you have time to prepare. You can use your {@subclassFeature Adaptable Fighting Style|Fighter||Guerrilla|llfafs|10} feature at the end of each short or long rest.",
+          "Moreover, when you roll initiative and are not surprised, you gain one of the following benefits of your choice:",
+          {
+            "type": "list",
+            "items": [
+              "You gain temporary hit points equal to your level.",
+              "You can instantly move up to your walking speed."
+            ]
+          }
+        ],
+        "foundrySystem": {
+          "actionType": "util",
+          "activation": {
+            "type": "special",
+            "condition": "When you roll initiative and are not surprised"
+          },
+          "damage.parts": [
+            [
+              "@details.level",
+              "temphp"
+            ]
+          ]
+        },
+        "foundryImg": "icons/environment/traps/spike-skull-white-brown.webp"
+      }
+    ]
+  },
+  "superiorfork": {
+    "superior": "Fighter|PHB",
+    "fork": 1
+  }
+}

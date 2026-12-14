@@ -1,0 +1,480 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Thunder Incarnate|FftForbiddenTome",
+  "id": "Thunder Incarnate|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "T",
+  "displayName": {
+    "zh": null,
+    "en": "Thunder Incarnate"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Thunder Incarnate",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "bonus"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "Lightning fills a willing body, transforming it into a living storm.",
+      "Touch one willing creature, which can be yourself. For the duration, the target and everything it is wearing or carrying transform into a coherent storm, granting it the following benefits:",
+      {
+        "type": "entries",
+        "name": "Storm Body",
+        "entries": [
+          "The target has a Fly Speed of 90 feet and can hover. It has Immunity to Lightning damage and Resistance to Thunder, Bludgeoning, Piercing, and Slashing damage. It can move through a space as narrow as 1 inch without squeezing and retains the ability to speak, cast spells, and use its equipment."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Living Lightning",
+        "entries": [
+          "The target's movement doesn't provoke Opportunity Attacks. It can move through other creatures' spaces without treating those spaces as Difficult Terrain, but can't willingly end its movement there.",
+          "The first time the target enters another creature's space on each of the target's turns, it can force that creature to make a Dexterity saving throw against your spell save DC. On a failed save, the creature takes {@damage 4d8} Lightning damage and can't take Reactions until the start of the target's next turn. On a successful save, it takes half as much damage and suffers no other effect. The target can affect up to five creatures this way on each of its turns."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Stormcharged Strikes",
+        "entries": [
+          "Whenever the target deals damage to a creature with an attack or a spell, it deals an extra {@damage 2d8} Lightning or Thunder damage (its choice) to that creature."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Thunderous Departure",
+        "entries": [
+          "Immediately after you cast this spell, the target can use its Reaction to move up to half its Fly Speed. If you are the target, you can make this movement without taking a Reaction."
+        ]
+      },
+      "If the spell ends while the target occupies a space too small for its normal form, it appears in the nearest unoccupied space that can accommodate it."
+    ],
+    "damageInflict": [
+      "lightning",
+      "thunder"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "For each spell slot level above 4, Living Lightning damage increases by {@scaledamage 4d8|4-9|1d8}, and Stormcharged Strikes damage increases by {@scaledamage 2d8|4-9|1d8}."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "14340a04cadad1ef",
+        "name": "Thunder Incarnate",
+        "type": "utility",
+        "descriptionEntries": [
+          "The target has a Fly Speed of 90 feet and can hover. It has Immunity to Lightning damage and Resistance to Thunder, Bludgeoning, Piercing, and Slashing damage. It can move through a space as narrow as 1 inch without squeezing and retains the ability to speak, cast spells, and use its equipment."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "The target has a Fly Speed of 90 feet and can hover. It has Immunity to Lightning damage and Resistance to Thunder, Bludgeoning, Piercing, and Slashing damage. It can move through a space as narrow as 1 inch without squeezing and retains the ability to speak, cast spells, and use its equipment."
+        ]
+      },
+      {
+        "foundryId": "22b9cf32a2adaa3a",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Thunder Incarnate — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Living Lightning",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The target's movement doesn't provoke Opportunity Attacks. It can move through other creatures' spaces without treating those spaces as Difficult Terrain, but can't willingly end its movement there.",
+                    "The first time the target enters another creature's space on each of the target's turns, it can force that creature to make a Dexterity saving throw against your spell save DC. On a failed save, the creature takes {@damage 4d8} Lightning damage and can't take Reactions until the start of the target's next turn. On a successful save, it takes half as much damage and suffers no other effect. The target can affect up to five creatures this way on each of its turns.",
+                    "[[/item activity=9eb6ceb73a4d3eb6]]{Dexterity Save} · [[/item activity=8d9e2269444b723f]]{Lightning {@dice 4d8}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Stormcharged Strikes",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Whenever the target deals damage to a creature with an attack or a spell, it deals an extra {@damage 2d8} Lightning or Thunder damage (its choice) to that creature.",
+                    "[[/item activity=7e1993b40a1bf6d6]]{Lightning {@dice 2d8}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Thunderous Departure",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Immediately after you cast this spell, the target can use its Reaction to move up to half its Fly Speed. If you are the target, you can make this movement without taking a Reaction."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Thunder Incarnate. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "9eb6ceb73a4d3eb6",
+        "name": "Living Lightning — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "The target's movement doesn't provoke Opportunity Attacks. It can move through other creatures' spaces without treating those spaces as Difficult Terrain, but can't willingly end its movement there.",
+          "The first time the target enters another creature's space on each of the target's turns, it can force that creature to make a Dexterity saving throw against your spell save DC. On a failed save, the creature takes {@damage 4d8} Lightning damage and can't take Reactions until the start of the target's next turn. On a successful save, it takes half as much damage and suffers no other effect. The target can affect up to five creatures this way on each of its turns."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "It can move through other creatures' spaces without treating those spaces as Difficult Terrain, but can't willingly end its movement there. The first time the target enters another creature's space on each of the target's turns, it can force that creature to make a Dexterity saving throw against your spell save DC. On a failed save, the creature takes [[/r 4d8]] Lightning damage and can't take Reactions until the start of the target's next turn."
+        ]
+      },
+      {
+        "foundryId": "8d9e2269444b723f",
+        "name": "Living Lightning — Lightning 4d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, the creature takes {@damage 4d8} Lightning damage and can't take Reactions until the start of the target's next turn."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "4d8"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, the creature takes [[/r 4d8]] Lightning damage and can't take Reactions until the start of the target's next turn."
+        ]
+      },
+      {
+        "foundryId": "7e1993b40a1bf6d6",
+        "name": "Stormcharged Strikes — Lightning 2d8",
+        "type": "damage",
+        "descriptionEntries": [
+          "Whenever the target deals damage to a creature with an attack or a spell, it deals an extra {@damage 2d8} Lightning or Thunder damage (its choice) to that creature."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d8"
+              },
+              "types": [
+                "lightning"
+              ],
+              "scaling": {
+                "mode": "whole",
+                "number": 1
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "Whenever the target deals damage to a creature with an attack or a spell, it deals an extra [[/r 2d8]] Lightning or Thunder damage (its choice) to that creature."
+        ]
+      },
+      {
+        "foundryId": "355500057a6d61e8",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              "For each spell slot level above 4, Living Lightning damage increases by {@scaledamage 4d8|4-9|1d8}, and Stormcharged Strikes damage increases by {@scaledamage 2d8|4-9|1d8}."
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "For each spell slot level above 4, Living Lightning damage increases by 1d8, and Stormcharged Strikes damage increases by 1d8."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Touch one willing creature, which can be yourself. For the duration, the target and everything it is wearing or carrying transform into a coherent storm, granting it the following benefits: The target has a Fly Speed of 90 feet and can hover. It has Immunity to Lightning damage and Resistance to Thunder, Bludgeoning, Piercing, and Slashing damage."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "79162e8bcc9e09e0",
+        "name": "Storm Body — Defenses",
+        "descriptionEntries": [
+          "While Storm Body lasts, the target is immune to Lightning and resistant to Thunder, Bludgeoning, Piercing, and Slashing damage."
+        ],
+        "changes": [
+          {
+            "key": "system.traits.di.value",
+            "mode": 2,
+            "value": "lightning",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "thunder",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "bludgeoning",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "piercing",
+            "priority": 20
+          },
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "slashing",
+            "priority": 20
+          }
+        ]
+      }
+    ],
+    "html": "Lightning fills a willing body, transforming it into a living storm.\nTouch one willing creature, which can be yourself. For the duration, the target and everything it is wearing or carrying transform into a coherent storm, granting it the following benefits:\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Storm Body</div><div class=\"parser-entries-content\">The target has a Fly Speed of 90 feet and can hover. It has Immunity to Lightning damage and Resistance to Thunder, Bludgeoning, Piercing, and Slashing damage. It can move through a space as narrow as 1 inch without squeezing and retains the ability to speak, cast spells, and use its equipment.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Living Lightning</div><div class=\"parser-entries-content\">The target's movement doesn't provoke Opportunity Attacks. It can move through other creatures' spaces without treating those spaces as Difficult Terrain, but can't willingly end its movement there.The first time the target enters another creature's space on each of the target's turns, it can force that creature to make a Dexterity saving throw against your spell save DC. On a failed save, the creature takes {@damage 4d8} Lightning damage and can't take Reactions until the start of the target's next turn. On a successful save, it takes half as much damage and suffers no other effect. The target can affect up to five creatures this way on each of its turns.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Stormcharged Strikes</div><div class=\"parser-entries-content\">Whenever the target deals damage to a creature with an attack or a spell, it deals an extra {@damage 2d8} Lightning or Thunder damage (its choice) to that creature.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Thunderous Departure</div><div class=\"parser-entries-content\">Immediately after you cast this spell, the target can use its Reaction to move up to half its Fly Speed. If you are the target, you can make this movement without taking a Reaction.</div></div>\nIf the spell ends while the target occupies a space too small for its normal form, it appears in the nearest unoccupied space that can accommodate it."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "lightning",
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,2718 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Crowdbreaker|FftForbiddenTome",
+  "id": "Crowdbreaker|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Crowdbreaker"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Crowdbreaker",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 150
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "instant"
+      }
+    ],
+    "savingThrow": [
+      "constitution"
+    ],
+    "damageInflict": [
+      "thunder"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "miscTags": [
+      "SCL"
+    ],
+    "entries": [
+      "{@i One enemy is a target.}",
+      "{@i Ten enemies are an opportunity.}",
+      "{@i The closer they stand, the harder they fall.}",
+      "You compress the air around a group of enemies before releasing it in a devastating shock wave.",
+      "Choose a point you can see within range. Each hostile creature in a 20-foot-radius Sphere centered on that point must make a Constitution saving throw.",
+      "The spell deals {@damage 5d8} Thunder damage, plus {@damage 2d8} additional Thunder damage for each hostile creature in the Sphere beyond the first, to a maximum of {@damage 13d8} Thunder damage.",
+      "On a failed save, a creature takes the full damage and is pushed 15 feet directly away from the Sphere's center. On a successful save, it takes half damage and isn't pushed.",
+      "All targets take damage from the same damage roll. Determine the total damage dice from the number of hostile creatures in the Sphere before rolling any saving throws. You can exclude any creatures you choose from the spell; excluded creatures don't count toward its damage."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          "When you cast this spell using a spell slot of level 5 or higher, its base damage, maximum damage, and area increase.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Spell Slot",
+              "Base Damage",
+              "Bonus per Extra Enemy",
+              "Maximum Damage",
+              "Sphere Radius"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-2 text-center",
+              "col-3 text-center",
+              "col-3 text-center",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "4th",
+                "5d8",
+                "+2d8",
+                "13d8",
+                "20 ft."
+              ],
+              [
+                "5th",
+                "6d8",
+                "+2d8",
+                "16d8",
+                "25 ft."
+              ],
+              [
+                "6th",
+                "7d8",
+                "+2d8",
+                "19d8",
+                "30 ft."
+              ],
+              [
+                "7th",
+                "8d8",
+                "+3d8",
+                "23d8",
+                "35 ft."
+              ],
+              [
+                "8th",
+                "9d8",
+                "+3d8",
+                "27d8",
+                "40 ft."
+              ],
+              [
+                "9th",
+                "10d8",
+                "+4d8",
+                "30d8",
+                "50 ft."
+              ]
+            ]
+          },
+          "The maximum damage is the total damage the spell can deal before saving throws, not additional damage added to its base."
+        ]
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "694a926824539926",
+        "name": "Crowdbreaker — Cast",
+        "type": "utility",
+        "descriptionEntries": [
+          "As an Action, choose a point you can see within 150 feet. The spell affects a 20-foot-radius Sphere, increased according to the level of the spell slot used.",
+          "Count hostile creatures in the Sphere, excluding any creatures you choose to spare. Determine the damage dice from the spell slot level and that number of creatures before rolling saving throws. All targets use one shared damage roll.",
+          "Each affected creature makes a Constitution saving throw. On a failure it takes full Thunder damage and is pushed 15 feet directly away from the Sphere center. On a success it takes half damage and is not pushed."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20 + 5 * min(4,@scaling.increase) + 10 * max(0,@scaling.increase - 4)",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "As an Action, choose a point you can see within 150 feet. The spell affects a 20-foot-radius Sphere, increased according to the level of the spell slot used. Count hostile creatures in the Sphere, excluding any creatures you choose to spare. All targets use one shared damage roll."
+        ]
+      },
+      {
+        "foundryId": "675d57a816d7f9bd",
+        "name": "Crowdbreaker — 4th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 1 hostile creature is in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 5d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "5d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 1 hostile creature is in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 5d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "e30a33301e050e6b",
+        "name": "Crowdbreaker — 4th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 2 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 7d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 2 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 7d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "945da1baad736596",
+        "name": "Crowdbreaker — 4th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 3 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 3 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "5f31d9cc7bec97be",
+        "name": "Crowdbreaker — 4th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 4 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "11d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and exactly 4 hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "5cf2f1eca5d76545",
+        "name": "Crowdbreaker — 4th Level — 5+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and 5 or more hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 13d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "13d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 4th-level spell slot, and 5 or more hostile creatures are in its 20-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 13d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "69bf2fd500a999c6",
+        "name": "Crowdbreaker — 5th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 1 hostile creature is in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 6d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "6d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 1 hostile creature is in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 6d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "85c6583d3cea0450",
+        "name": "Crowdbreaker — 5th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 2 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 8d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 2 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 8d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "74ae3ddc93b57136",
+        "name": "Crowdbreaker — 5th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 3 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 10d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 3 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 10d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "c421e10cf549f788",
+        "name": "Crowdbreaker — 5th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 4 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 12d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 4 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 12d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "2ee4be9e99aad7ce",
+        "name": "Crowdbreaker — 5th Level — 5 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 5 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and exactly 5 hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "fff1d1ae2f455833",
+        "name": "Crowdbreaker — 5th Level — 6+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and 6 or more hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 16d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "16d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "25",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 5th-level spell slot, and 6 or more hostile creatures are in its 25-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 16d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "ec8992922969f0cc",
+        "name": "Crowdbreaker — 6th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 1 hostile creature is in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 7d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "7d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 1 hostile creature is in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 7d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "0ca01215cf263348",
+        "name": "Crowdbreaker — 6th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 2 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 2 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "52594a42d35a3b36",
+        "name": "Crowdbreaker — 6th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 3 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "11d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 3 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "db533e621bd032ca",
+        "name": "Crowdbreaker — 6th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 4 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 13d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "13d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 4 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 13d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "c62614d7192be9ad",
+        "name": "Crowdbreaker — 6th Level — 5 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 5 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 15d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "15d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 5 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 15d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "207eab8ed603733b",
+        "name": "Crowdbreaker — 6th Level — 6 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 6 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 17d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "17d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and exactly 6 hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 17d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "6d61058720dad831",
+        "name": "Crowdbreaker — 6th Level — 7+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and 7 or more hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 19d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "19d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "30",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 6th-level spell slot, and 7 or more hostile creatures are in its 30-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 19d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "240ad6e6b3590dd8",
+        "name": "Crowdbreaker — 7th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 1 hostile creature is in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 8d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "8d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 1 hostile creature is in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 8d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "537947af632ca0eb",
+        "name": "Crowdbreaker — 7th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 2 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "11d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 2 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 11d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "44974d250ba3ebe9",
+        "name": "Crowdbreaker — 7th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 3 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 3 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "6af45a959515c3c0",
+        "name": "Crowdbreaker — 7th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 4 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 17d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "17d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 4 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 17d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "dff4c2761e11f0ca",
+        "name": "Crowdbreaker — 7th Level — 5 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 5 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 20d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "20d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and exactly 5 hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 20d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "8a4e1caf1ca778e0",
+        "name": "Crowdbreaker — 7th Level — 6+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and 6 or more hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 23d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "23d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "35",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 7th-level spell slot, and 6 or more hostile creatures are in its 35-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 23d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "3c2fdb530c97fbd7",
+        "name": "Crowdbreaker — 8th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 1 hostile creature is in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "9d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 1 hostile creature is in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 9d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "c73b2ea0eb73c2d5",
+        "name": "Crowdbreaker — 8th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 2 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 12d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "12d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 2 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 12d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "b1edfb95215ba786",
+        "name": "Crowdbreaker — 8th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 3 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 15d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "15d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 3 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 15d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "02b4af9791720dca",
+        "name": "Crowdbreaker — 8th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 4 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 18d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 4 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 18d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "aa04781b422f1233",
+        "name": "Crowdbreaker — 8th Level — 5 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 5 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 21d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "21d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 5 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 21d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "b0eb6ed320e7ddb7",
+        "name": "Crowdbreaker — 8th Level — 6 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 6 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 24d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "24d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and exactly 6 hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 24d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "d7ab69a6a0d769cb",
+        "name": "Crowdbreaker — 8th Level — 7+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and 7 or more hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 27d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "27d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "40",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 8th-level spell slot, and 7 or more hostile creatures are in its 40-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 27d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "6d85287a26e00920",
+        "name": "Crowdbreaker — 9th Level — 1 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 1 hostile creature is in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 10d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "10d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 1 hostile creature is in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 10d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "23b892bc2a61d06c",
+        "name": "Crowdbreaker — 9th Level — 2 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 2 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "14d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 2 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 14d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "feb7f35caffe7f8b",
+        "name": "Crowdbreaker — 9th Level — 3 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 3 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 18d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "18d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 3 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 18d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "a2a3a96249c41fd3",
+        "name": "Crowdbreaker — 9th Level — 4 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 4 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 22d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "22d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 4 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 22d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "5b3a1af895b62d6f",
+        "name": "Crowdbreaker — 9th Level — 5 Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 5 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 26d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "26d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and exactly 5 hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 26d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      },
+      {
+        "foundryId": "fd295bb0cd96f8de",
+        "name": "Crowdbreaker — 9th Level — 6+ Enemies",
+        "type": "save",
+        "descriptionEntries": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and 6 or more hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC.",
+          "Roll 30d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success. A creature that fails is also pushed 15 feet directly away from the Sphere center; a creature that succeeds is not pushed.",
+          "Creatures you choose to exclude are not affected and do not count toward the damage. The spell requires only its original casting Action and spell slot."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "30d8"
+              },
+              "types": [
+                "thunder"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ],
+          "onSave": "half"
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "",
+            "choice": true
+          },
+          "template": {
+            "type": "sphere",
+            "size": "50",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "When you cast Crowdbreaker with a 9th-level spell slot, and 6 or more hostile creatures are in its 50-foot-radius Sphere after exemptions, each affected hostile creature makes a Constitution saving throw against your spell save DC. Roll 30d8 Thunder damage ONCE for all affected creatures. Each target takes full damage on a failure or half as much on a success."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose a point you can see within range. Each hostile creature in a 20-foot-radius Sphere centered on that point must make a Constitution saving throw. The spell deals [[/r 5d8]] Thunder damage, plus [[/r 2d8]] additional Thunder damage for each hostile creature in the Sphere beyond the first, to a maximum of [[/r 13d8]] Thunder damage."
+      }
+    },
+    "html": "{@i One enemy is a target.}\n{@i Ten enemies are an opportunity.}\n{@i The closer they stand, the harder they fall.}\nYou compress the air around a group of enemies before releasing it in a devastating shock wave.\nChoose a point you can see within range. Each hostile creature in a 20-foot-radius Sphere centered on that point must make a Constitution saving throw.\nThe spell deals {@damage 5d8} Thunder damage, plus {@damage 2d8} additional Thunder damage for each hostile creature in the Sphere beyond the first, to a maximum of {@damage 13d8} Thunder damage.\nOn a failed save, a creature takes the full damage and is pushed 15 feet directly away from the Sphere's center. On a successful save, it takes half damage and isn't pushed.\nAll targets take damage from the same damage roll. Determine the total damage dice from the number of hostile creatures in the Sphere before rolling any saving throws. You can exclude any creatures you choose from the spell; excluded creatures don't count toward its damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "savingThrow": "",
+    "damageInflict": "",
+    "areaTags": "",
+    "miscTags": "",
+    "entries": "",
+    "classes": "",
+    "entriesHigherLevel": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "thunder"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "constitution"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

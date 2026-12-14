@@ -1,0 +1,198 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Terrifying Guise|SoManySpells",
+  "id": "Terrifying Guise|SoManySpells",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 5,
+  "school": "I",
+  "displayName": {
+    "zh": null,
+    "en": "Terrifying Guise"
+  },
+  "mainSource": {
+    "source": "SoManySpells",
+    "page": 36
+  },
+  "allSources": [
+    {
+      "source": "SoManySpells",
+      "page": 36
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Terrifying Guise",
+    "source": "SoManySpells",
+    "page": 36,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "self"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "concentration": true,
+        "duration": {
+          "amount": 1,
+          "type": "minute"
+        }
+      }
+    ],
+    "entries": [
+      "You wrap yourself in a fearsome glamer, which causes creatures who behold you to see their worst nightmares. When you cast the spell, creatures of your choice within 60 feet must make a Wisdom saving throw. On a failure, a creature becomes {@condition frightened} of you. While {@condition frightened} in this way, all your attacks against it deal {@damage 1d6} bonus psychic damage, and it must roll {@dice 1d8} at the start of each of its turns, suffering an additional effect based on the result.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d8}",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 2
+              }
+            },
+            "It falls {@condition prone}."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 3,
+                "max": 4
+              }
+            },
+            "It is {@condition stunned} until the end of its turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 5,
+                "max": 6
+              }
+            },
+            "It takes the {@action Dash} action and moves as far away from you as it can. It doesn't enter obviously dangerous terrain, such as a fire or a pit."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 7
+              }
+            },
+            "It suffers {@damage 4d8} psychic damage."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 8
+              }
+            },
+            "Roll again twice, rerolling any 8's."
+          ]
+        ]
+      },
+      "An affected creature can repeat its Wisdom save at the end of each of its turns, ending the spell for itself on a success. Once a creature has successfully saved against the spell, it can't be affected by the same spell again."
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "PHB"
+        }
+      ]
+    },
+    "feats": [
+      {
+        "name": "Boon of Magic School Mastery",
+        "source": "AU"
+      },
+      {
+        "name": "Boon of Siberys",
+        "source": "EFA"
+      }
+    ],
+    "areaTags": [
+      "S",
+      "ST"
+    ],
+    "damageInflict": [
+      "psychic"
+    ],
+    "conditionInflict": [
+      "frightened"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "RO"
+    ],
+    "html": "You wrap yourself in a fearsome glamer, which causes creatures who behold you to see their worst nightmares. When you cast the spell, creatures of your choice within 60 feet must make a Wisdom saving throw. On a failure, a creature becomes {@condition frightened|PHB} of you. While {@condition frightened|PHB} in this way, all your attacks against it deal {@damage 1d6} bonus psychic damage, and it must roll {@dice 1d8} at the start of each of its turns, suffering an additional effect based on the result.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">{@dice d8}</th><th class=\"parser-col-10\">Effect</th></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">It falls {@condition prone|PHB}.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">It is {@condition stunned|PHB} until the end of its turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"\"></td><td class=\"parser-col-10\">It takes the {@action Dash|PHB} action and moves as far away from you as it can. It doesn't enter obviously dangerous terrain, such as a fire or a pit.</td></tr><tr><td class=\"parser-cell\" data-roll=\"7\"></td><td class=\"parser-col-10\">It suffers {@damage 4d8} psychic damage.</td></tr><tr><td class=\"parser-cell\" data-roll=\"8\"></td><td class=\"parser-col-10\">Roll again twice, rerolling any 8's.</td></tr></table>\nAn affected creature can repeat its Wisdom save at the end of each of its turns, ending the spell for itself on a success. Once a creature has successfully saved against the spell, it can't be affected by the same spell again."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "feats": "",
+    "areaTags": "",
+    "damageInflict": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "psychic"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "frightened"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

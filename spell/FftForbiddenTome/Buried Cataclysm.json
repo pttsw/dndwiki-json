@@ -1,0 +1,527 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Buried Cataclysm|FftForbiddenTome",
+  "id": "Buried Cataclysm|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "V",
+  "displayName": {
+    "zh": null,
+    "en": "Buried Cataclysm"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Buried Cataclysm",
+    "source": "FftForbiddenTome",
+    "meta": {
+      "ritual": true
+    },
+    "time": [
+      {
+        "number": 10,
+        "unit": "minute"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "touch"
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a shard of obsidian buried at the center of the area"
+    },
+    "duration": [
+      {
+        "type": "permanent"
+      }
+    ],
+    "entries": [
+      "You bury destructive magic beneath a location and leave it waiting for the moment you choose. Touch a solid surface and choose a 20-foot-radius sphere centered on that point. The spell becomes dormant and is imperceptible except to effects that detect magic. When you cast the spell, choose one Trigger.",
+      {
+        "type": "entries",
+        "name": "Trigger",
+        "entries": [
+          "The Cataclysm can activate when an observable condition within 120 feet of its center occurs, such as a creature entering or leaving the area; a particular creature or creature type entering; an object being moved, opened, broken, or touched; a specific word being spoken; another spell being cast in the area; a particular amount of time passing; or another similarly observable circumstance occurring.",
+          "You can make the condition as specific as you wish, provided the spell can determine whether it occurred without reading thoughts, intentions, alignment, or hidden information. You can also activate the Cataclysm yourself as a Reaction while you are on the same plane."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Detonation",
+        "entries": [
+          "When triggered, the stored magic erupts. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage. On a successful save, it takes half as much damage. Unattended objects and structures in the area automatically fail the saving throw."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Prepared Destruction",
+        "entries": [
+          "Because the spell remains dormant until triggered, you can have a number of Buried Cataclysms active at once equal to your Proficiency Bonus. Casting the spell beyond this limit causes the oldest one to harmlessly dissipate."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Linked Detonation",
+        "entries": [
+          "When one of your Buried Cataclysms detonates, you can cause any number of your other Buried Cataclysms within 300 feet of it to detonate simultaneously. A creature caught in multiple overlapping detonations makes a separate saving throw against each one and can take damage from each."
+        ]
+      }
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "Using a Higher-Level Spell Slot",
+        "entries": [
+          {
+            "type": "table",
+            "caption": "Buried Cataclysm Progression",
+            "colLabels": [
+              "Spell Slot",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "5th",
+                "The radius becomes 30 feet and the damage becomes {@damage 10d10} Force plus {@damage 5d6} Fire."
+              ],
+              [
+                "6th",
+                "The radius becomes 40 feet and the damage becomes {@damage 12d10} Force plus {@damage 6d6} Fire."
+              ],
+              [
+                "7th",
+                "The radius becomes 60 feet and the damage becomes {@damage 14d10} Force plus {@damage 8d6} Fire."
+              ],
+              [
+                "8th",
+                "The radius becomes 90 feet and the damage becomes {@damage 16d10} Force plus {@damage 10d6} Fire."
+              ],
+              [
+                "9th",
+                "The radius becomes 120 feet and the damage becomes {@damage 20d10} Force plus {@damage 12d6} Fire, and there is no limit to how many Buried Cataclysms you can maintain from this casting level."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "damageInflict": [
+      "force",
+      "fire"
+    ],
+    "savingThrow": [
+      "dexterity"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Artificer",
+          "source": "EFA"
+        },
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Druid",
+          "source": "XPHB"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "XPHB"
+        },
+        {
+          "name": "Warlock",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "foundryActivities": [
+      {
+        "foundryId": "ed8697da5c3517d3",
+        "name": "Buried Cataclysm",
+        "type": "utility",
+        "descriptionEntries": [
+          "You bury destructive magic beneath a location and leave it waiting for the moment you choose. Touch a solid surface and choose a 20-foot-radius sphere centered on that point. The spell becomes dormant and is imperceptible except to effects that detect magic. When you cast the spell, choose one Trigger."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "space",
+            "count": "",
+            "choice": false
+          },
+          "template": {
+            "type": "sphere",
+            "size": "20 + 10 * min(1,max(0,@scaling.increase - 0)) + 10 * min(1,max(0,@scaling.increase - 1)) + 20 * min(1,max(0,@scaling.increase - 2)) + 30 * min(1,max(0,@scaling.increase - 3)) + 30 * min(1,max(0,@scaling.increase - 4))",
+            "units": "ft",
+            "count": "1"
+          },
+          "override": true,
+          "prompt": true
+        },
+        "descriptionEntriesChat": [
+          "Plant dormant destructive magic in a 20-foot-radius Sphere. Choose its trigger when casting; it detonates when that condition is met."
+        ]
+      },
+      {
+        "foundryId": "0b8a244ee2cea2b1",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Buried Cataclysm — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Trigger",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The Cataclysm can activate when an observable condition within 120 feet of its center occurs, such as a creature entering or leaving the area; a particular creature or creature type entering; an object being moved, opened, broken, or touched; a specific word being spoken; another spell being cast in the area; a particular amount of time passing; or another similarly observable circumstance occurring.",
+                    "You can make the condition as specific as you wish, provided the spell can determine whether it occurred without reading thoughts, intentions, alignment, or hidden information. You can also activate the Cataclysm yourself as a Reaction while you are on the same plane."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Detonation",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When triggered, the stored magic erupts. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage. On a successful save, it takes half as much damage. Unattended objects and structures in the area automatically fail the saving throw.",
+                    "[[/item activity=fff29c9af569cdb4]]{Dexterity Save} · [[/item activity=ffdb09c0ecf2565c]]{Force {@dice 8d10}} · [[/item activity=7d733e78b815c5a1]]{Fire {@dice 4d6}}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Prepared Destruction",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Because the spell remains dormant until triggered, you can have a number of Buried Cataclysms active at once equal to your Proficiency Bonus. Casting the spell beyond this limit causes the oldest one to harmlessly dissipate."
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "Linked Detonation",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "When one of your Buried Cataclysms detonates, you can cause any number of your other Buried Cataclysms within 300 feet of it to detonate simultaneously. A creature caught in multiple overlapping detonations makes a separate saving throw against each one and can take damage from each."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Buried Cataclysm. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "fff29c9af569cdb4",
+        "name": "Detonation — Dexterity Save",
+        "type": "save",
+        "descriptionEntries": [
+          "When triggered, the stored magic erupts. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage. On a successful save, it takes half as much damage. Unattended objects and structures in the area automatically fail the saving throw."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "dex"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes [[/r 8d10]] Force damage plus [[/r 4d6]] Fire damage. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "foundryId": "ffdb09c0ecf2565c",
+        "name": "Detonation — Force 8d10",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(8 + 2 * min(1,max(0,@scaling.increase - 0)) + 2 * min(1,max(0,@scaling.increase - 1)) + 2 * min(1,max(0,@scaling.increase - 2)) + 2 * min(1,max(0,@scaling.increase - 3)) + 4 * min(1,max(0,@scaling.increase - 4)))d10"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 8d10]] Force damage plus [[/r 4d6]] Fire damage."
+        ]
+      },
+      {
+        "foundryId": "7d733e78b815c5a1",
+        "name": "Detonation — Fire 4d6",
+        "type": "damage",
+        "descriptionEntries": [
+          "On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "(4 + 1 * min(1,max(0,@scaling.increase - 0)) + 1 * min(1,max(0,@scaling.increase - 1)) + 2 * min(1,max(0,@scaling.increase - 2)) + 2 * min(1,max(0,@scaling.increase - 3)) + 2 * min(1,max(0,@scaling.increase - 4)))d6"
+              },
+              "types": [
+                "fire"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "On a failed save, a creature takes [[/r 8d10]] Force damage plus [[/r 4d6]] Fire damage."
+        ]
+      },
+      {
+        "foundryId": "ceca86feb2c3e94d",
+        "name": "Higher-Level Effects",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "entries",
+            "name": "Using a Higher-Level Spell Slot",
+            "entries": [
+              {
+                "type": "table",
+                "caption": "Buried Cataclysm Progression",
+                "colLabels": [
+                  "Spell Slot",
+                  "Benefit"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "5th",
+                    "The radius becomes 30 feet and the damage becomes {@damage 10d10} Force plus {@damage 5d6} Fire."
+                  ],
+                  [
+                    "6th",
+                    "The radius becomes 40 feet and the damage becomes {@damage 12d10} Force plus {@damage 6d6} Fire."
+                  ],
+                  [
+                    "7th",
+                    "The radius becomes 60 feet and the damage becomes {@damage 14d10} Force plus {@damage 8d6} Fire."
+                  ],
+                  [
+                    "8th",
+                    "The radius becomes 90 feet and the damage becomes {@damage 16d10} Force plus {@damage 10d6} Fire."
+                  ],
+                  [
+                    "9th",
+                    "The radius becomes 120 feet and the damage becomes {@damage 20d10} Force plus {@damage 12d6} Fire, and there is no limit to how many Buried Cataclysms you can maintain from this casting level."
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "descriptionEntriesChat": [
+          "5th; Benefit: The radius becomes 30 feet and the damage becomes 10d10 Force plus 5d6 Fire. | 6th; Benefit: The radius becomes 40 feet and the damage becomes 12d10 Force plus 6d6 Fire. | 7th; Benefit: The radius becomes 60 feet and the damage becomes 14d10 Force plus 8d6 Fire. | 8th; Benefit: The radius becomes 90 feet and the damage becomes 16d10 Force plus 10d6 Fire."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Plant dormant destructive magic in a 20-foot-radius Sphere. Choose its trigger when casting; it detonates when that condition is met."
+      }
+    },
+    "html": "You bury destructive magic beneath a location and leave it waiting for the moment you choose. Touch a solid surface and choose a 20-foot-radius sphere centered on that point. The spell becomes dormant and is imperceptible except to effects that detect magic. When you cast the spell, choose one Trigger.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Trigger</div><div class=\"parser-entries-content\">The Cataclysm can activate when an observable condition within 120 feet of its center occurs, such as a creature entering or leaving the area; a particular creature or creature type entering; an object being moved, opened, broken, or touched; a specific word being spoken; another spell being cast in the area; a particular amount of time passing; or another similarly observable circumstance occurring.You can make the condition as specific as you wish, provided the spell can determine whether it occurred without reading thoughts, intentions, alignment, or hidden information. You can also activate the Cataclysm yourself as a Reaction while you are on the same plane.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Detonation</div><div class=\"parser-entries-content\">When triggered, the stored magic erupts. Each creature in the area must make a Dexterity saving throw. On a failed save, a creature takes {@damage 8d10} Force damage plus {@damage 4d6} Fire damage. On a successful save, it takes half as much damage. Unattended objects and structures in the area automatically fail the saving throw.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Prepared Destruction</div><div class=\"parser-entries-content\">Because the spell remains dormant until triggered, you can have a number of Buried Cataclysms active at once equal to your Proficiency Bonus. Casting the spell beyond this limit causes the oldest one to harmlessly dissipate.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Linked Detonation</div><div class=\"parser-entries-content\">When one of your Buried Cataclysms detonates, you can cause any number of your other Buried Cataclysms within 300 feet of it to detonate simultaneously. A creature caught in multiple overlapping detonations makes a separate saving throw against each one and can take damage from each.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "meta": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "damageInflict": "",
+    "savingThrow": "",
+    "areaTags": "",
+    "classes": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [
+    "force",
+    "fire"
+  ],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "dexterity"
+  ],
+  "affectsCreatureType": [],
+  "ritual": true
+}

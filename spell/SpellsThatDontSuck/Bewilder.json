@@ -1,0 +1,304 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Bewilder|SpellsThatDontSuck",
+  "id": "Bewilder|SpellsThatDontSuck",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 4,
+  "school": "E",
+  "displayName": {
+    "zh": null,
+    "en": "Bewilder"
+  },
+  "mainSource": {
+    "source": "SpellsThatDontSuck",
+    "page": 7
+  },
+  "allSources": [
+    {
+      "source": "SpellsThatDontSuck",
+      "page": 7
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Bewilder",
+    "source": "SpellsThatDontSuck",
+    "page": 7,
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 90
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true,
+      "m": "a sprig of wormwood"
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "{@b Replaces:} {@spell Confusion|PHB}",
+      "You distort and confuse your enemies' senses, driving them to inexplicable action. Each creature in a 20-foot radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.",
+      "An affected target can't take reactions. At the start of each of its turns, it must spend half of its movement to move in a random horizontal direction. To determine the direction, roll a {@dice d8} and assign a direction to each die face. It then must roll a {@dice d4} to determine its actions.",
+      {
+        "type": "table",
+        "colLabels": [
+          "{@dice d4}",
+          "Behavior"
+        ],
+        "colStyles": [
+          "col-1 text-center",
+          "col-11"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 1
+              }
+            },
+            "The creature is {@condition stunned} until the start of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 2
+              }
+            },
+            "The creature treats every other creature as its enemy until the start of its next turn, fighting them with its typical tactics."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 3
+              }
+            },
+            "The creature becomes {@condition frightened} of every other creature it can see until the start of its next turn."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "exact": 4
+              }
+            },
+            "The creature drops any weapons or items it is holding, and doesn't move or take actions this turn."
+          ]
+        ]
+      },
+      "At the end of each of its turns, an affected target can repeat its saving throw, ending the effect on itself on a success. A creature can also repeat its saving throw any time it takes damage."
+    ],
+    "entriesHigherLevel": [
+      {
+        "type": "entries",
+        "name": "At Higher Levels",
+        "entries": [
+          "When you cast this spell using a spell slot of 5th level or higher, the radius of the sphere increases by 5 feet for each slot level above 4th."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Bard",
+          "source": "PHB"
+        },
+        {
+          "name": "Druid",
+          "source": "PHB"
+        },
+        {
+          "name": "Occultist",
+          "source": "KT:O"
+        },
+        {
+          "name": "Sorcerer",
+          "source": "PHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "PHB"
+        }
+      ],
+      "fromSubclass": [
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Knowledge Domain",
+            "shortName": "Knowledge",
+            "source": "PHB"
+          }
+        },
+        {
+          "class": {
+            "name": "Cleric",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Knowledge Domain (PSA)",
+            "shortName": "Knowledge (PSA)",
+            "source": "PSA"
+          }
+        },
+        {
+          "class": {
+            "name": "Druid",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Circle of Spores",
+            "shortName": "Spores",
+            "source": "TCE"
+          }
+        },
+        {
+          "class": {
+            "name": "Fighter",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Eldritch Knight",
+            "shortName": "Eldritch Knight",
+            "source": "PHB"
+          }
+        },
+        {
+          "class": {
+            "name": "Paladin",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Oathbreaker",
+            "shortName": "Oathbreaker",
+            "source": "DMG"
+          }
+        },
+        {
+          "class": {
+            "name": "Rogue",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Arcane Trickster",
+            "shortName": "Arcane Trickster",
+            "source": "PHB"
+          }
+        },
+        {
+          "class": {
+            "name": "Sorcerer",
+            "source": "PHB"
+          },
+          "subclass": {
+            "name": "Lunar Sorcery",
+            "shortName": "Lunar",
+            "source": "DSotDQ"
+          }
+        }
+      ]
+    },
+    "races": [
+      {
+        "name": "Gnome (Mark of Scribing)",
+        "source": "ERLW",
+        "baseName": "Gnome",
+        "baseSource": "PHB"
+      }
+    ],
+    "backgrounds": [
+      {
+        "name": "Rakdos Cultist",
+        "source": "GGR"
+      },
+      {
+        "name": "Silverquill Student",
+        "source": "SCC"
+      }
+    ],
+    "optionalfeatures": [
+      {
+        "name": "Dreadful Word",
+        "source": "PHB",
+        "featureType": [
+          "EI"
+        ]
+      }
+    ],
+    "conditionInflict": [
+      "frightened",
+      "stunned"
+    ],
+    "savingThrow": [
+      "wisdom"
+    ],
+    "miscTags": [
+      "RO",
+      "SCL"
+    ],
+    "areaTags": [
+      "S"
+    ],
+    "foundryImg": "icons/magic/air/wind-tornado-cyclone-purple-pink.webp",
+    "html": "{@b Replaces:} {@spell Confusion|PHB}\nYou distort and confuse your enemies' senses, driving them to inexplicable action. Each creature in a 20-foot radius sphere centered on a point you choose within range must succeed on a Wisdom saving throw when you cast this spell or be affected by it.\nAn affected target can't take reactions. At the start of each of its turns, it must spend half of its movement to move in a random horizontal direction. To determine the direction, roll a {@dice d8} and assign a direction to each die face. It then must roll a {@dice d4} to determine its actions.\n<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">{@dice d4}</th><th class=\"parser-col-11\">Behavior</th></tr><tr><td class=\"parser-cell\" data-roll=\"1\"></td><td class=\"parser-col-11\">The creature is {@condition stunned|PHB} until the start of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"2\"></td><td class=\"parser-col-11\">The creature treats every other creature as its enemy until the start of its next turn, fighting them with its typical tactics.</td></tr><tr><td class=\"parser-cell\" data-roll=\"3\"></td><td class=\"parser-col-11\">The creature becomes {@condition frightened|PHB} of every other creature it can see until the start of its next turn.</td></tr><tr><td class=\"parser-cell\" data-roll=\"4\"></td><td class=\"parser-col-11\">The creature drops any weapons or items it is holding, and doesn't move or take actions this turn.</td></tr></table>\nAt the end of each of its turns, an affected target can repeat its saving throw, ending the effect on itself on a success. A creature can also repeat its saving throw any time it takes damage."
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "entriesHigherLevel": "",
+    "classes": "",
+    "races": "",
+    "backgrounds": "",
+    "optionalfeatures": "",
+    "conditionInflict": "",
+    "savingThrow": "",
+    "miscTags": "",
+    "areaTags": "",
+    "foundryImg": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [
+    "frightened",
+    "stunned"
+  ],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "wisdom"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

@@ -1,0 +1,1358 @@
+{
+  "dataType": "class",
+  "uid": "class_Fighter|GCC",
+  "id": "Fighter|GCC",
+  "Rules2024": false,
+  "hd": {
+    "number": 1,
+    "faces": 10
+  },
+  "proficiency": [
+    "str",
+    "con"
+  ],
+  "displayName": {
+    "zh": "战士",
+    "en": "Fighter"
+  },
+  "mainSource": {
+    "source": "GCC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "GCC",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "战士",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "history",
+              "insight",
+              "intimidation",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "简易",
+        "军用"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "（a）一件{@item 链甲|phb}，或（b）一件{@item 皮甲|phb}、一把{@item 长弓|phb}和{@item 箭矢 (20)|phb|20支箭}。",
+        "（a）一件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}和一面{@item 盾牌|phb}，或（b）两件{@filter 军用武器|items|source=phb|category=基础|type=军用武器}。",
+        "（a）一把{@item 轻弩|phb}和{@item 弩矢(20)|phb|20支弩箭}，或（b）两把{@item 手斧|phb|手斧}。",
+        "（a）一个{@item 地城套组|phb}，或（b）一个{@item 探索套组|phb}。"
+      ],
+      "goldAlternative": "{@dice 5d4*10|5d4 x 10|起始金币}",
+      "defaultData": [
+        {
+          "a": [
+            "链甲|phb"
+          ],
+          "b": [
+            "皮甲|phb",
+            "长弓|phb",
+            "箭矢 (20)|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "盾牌|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "轻弩|phb",
+            "弩矢(20)|phb"
+          ],
+          "b": [
+            {
+              "item": "手斧|phb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "地城套组|phb"
+          ],
+          "b": [
+            "探索套组|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "简易",
+          "军用"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b 战技：}在你达到 3 级之前，你无法使用任何已掌握的战技。"
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "回气",
+          "决意点数",
+          "已掌握战技",
+          "动作如潮次数"
+        ],
+        "rows": [
+          [
+            "1d10 + 1",
+            3,
+            2,
+            "—"
+          ],
+          [
+            "1d10 + 2",
+            4,
+            2,
+            2
+          ],
+          [
+            "2d10 + 3",
+            "5",
+            3,
+            2
+          ],
+          [
+            "2d10 + 4",
+            6,
+            3,
+            2
+          ],
+          [
+            "2d10 + 5",
+            7,
+            3,
+            3
+          ],
+          [
+            "2d10 + 6",
+            8,
+            4,
+            3
+          ],
+          [
+            "3d10 + 7",
+            9,
+            4,
+            3
+          ],
+          [
+            "3d10 + 8",
+            10,
+            4,
+            3
+          ],
+          [
+            "3d10 + 9",
+            11,
+            4,
+            4
+          ],
+          [
+            "4d10 + 10",
+            12,
+            5,
+            4
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "ENG_name": "Fighting Style",
+        "name": "战斗风格",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "从下列战斗风格中选择一项。你不能多次选择同一项战斗风格选项，即使你之后能再次选择。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Changing Your Fighting Style:",
+                "name": "更换战斗风格：",
+                "entries": [
+                  "当你完成一次长休后，你可以选择一项你已知晓的战斗风格，并用另一项不同的战斗风格替换它。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "ENG_name": "Archery",
+                "name": "箭术",
+                "entries": [
+                  "你使用远程武器进行的攻击检定获得+2 加值。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Defense",
+                "name": "防御",
+                "entries": [
+                  "当你穿着护甲时，你的 AC 获得+1 加值。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Dueling",
+                "name": "对决",
+                "entries": [
+                  "当你单手持用一把近战武器且未持用其他武器时，你使用该武器的伤害掷骰获得+2 加值。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Great Weapon Fighting",
+                "name": "巨武器战斗",
+                "entries": [
+                  "当你以双手持用的近战武器攻击并掷伤害骰得到 1 或 2 时，你可以重掷该骰，且必须使用新的结果，即使新结果是 1 或 2。",
+                  "武器必须具有双手或多用属性，你才能获得此收益。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Protection",
+                "name": "守护",
+                "entries": [
+                  "当一个你能看见的生物攻击距你 5 尺以内、除你以外的目标时，你可以用你的反应对该攻击检定施加劣势。你必须持用一面盾牌。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Two-Weapon Fighting",
+                "name": "双武器战斗",
+                "entries": [
+                  "当你进行双武器战斗时，你可以加上你的属性调整值。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Thrown Weapon Fighting",
+                "name": "投掷武器战斗",
+                "entries": [
+                  "你可以在用一件具有投掷属性的武器攻击时，顺势抽出该武器。",
+                  "此外，当你以投掷武器进行远程攻击命中时，该伤害掷骰获得+1 加值。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Unarmed Fighting",
+                "name": "徒手战斗",
+                "entries": [
+                  "你的徒手打击造成等同于{@damage 1d6}＋你的力量调整值的钝击伤害。如果你有两只空闲的手，伤害从{@damage 1d6}增加到{@damage 1d8}。",
+                  "当你成功开始擒抱时，你可以对被擒抱的生物造成{@damage 1d4}钝击伤害。在擒抱结束前，当你以近战攻击命中该被擒抱生物时，你对其造成额外的{@damage 1d4}钝击伤害。"
+                ],
+                "type": "entries"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Second Wind",
+        "name": "回气",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "如果你的生命值不高于 50%，你可以消耗一个附赠动作，恢复等同于{@dice 1d10}＋你的战士等级的生命值。该生命值数量随着你获得战士等级而提升，如\"战士职业特性\"表中{@i 回气}一列所示。",
+          "你可以使用此特性两次。当你完成一次长休后，你恢复所有已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Resolve",
+        "name": "决意",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你拥有一定数量的决意点，如\"战士职业特性\"表中{@i 决意点数}一列所示。你可以消耗决意点，以战技克服险境——你还可能从你的武术范型学到其他用法。",
+          "当你完成一次长休后，你恢复所有已消耗的决意点。"
+        ]
+      },
+      {
+        "ENG_name": "Maneuvers",
+        "name": "战技",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "你从你的战技选项列表中掌握两项自选战技。每回合一次，你可以消耗一点决意点来使用一项你掌握的战技。",
+          {
+            "entries": [
+              {
+                "ENG_name": "Mastering New Maneuvers:",
+                "name": "掌握新战技：",
+                "entries": [
+                  "随着你获得更多战士等级，你会掌握更多战技，如\"战士职业特性\"表中{@i 已知战技}一列所示。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Replacing a Mastered Maneuver:",
+                "name": "替换已掌握战技：",
+                "entries": [
+                  "当你完成一次长休后，你可以用另一项不同的战技替换一项你已掌握的战技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Saving Throws:",
+                "name": "豁免：",
+                "entries": [
+                  "你的某些战技需要你的目标进行一次豁免。豁免 DC 计算如下：",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "ENG_name": "Maneuver",
+                        "type": "abilityDc",
+                        "name": "战技",
+                        "attributes": [
+                          "str",
+                          "dex"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Disarm",
+            "name": "缴械",
+            "entries": [
+              "当你以武器攻击命中一个生物时，你可以尝试缴械。如果该生物为大型或更小，它必须进行一次力量豁免。豁免失败时，该生物掉落一件由你选择的它所持用的物品。该物品落在目标脚下。",
+              {
+                "ENG_name": "Greater Disarm",
+                "name": "高等缴械",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Disarm",
+                "name": "超级缴械",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Intercept",
+            "name": "拦截",
+            "entries": [
+              "当一个相邻生物被武器攻击命中且你未处于失能状态时，你可以消耗你的反应，将该攻击引至你自身。如果该攻击命中你，你受到的伤害减少{@dice 1d6}。",
+              {
+                "ENG_name": "Greater Intercept",
+                "name": "高等拦截",
+                "entries": [
+                  "（5 级）你受到的伤害减少{@dice 1d8}。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Intercept",
+                "name": "超级拦截",
+                "entries": [
+                  "（9 级）你受到的伤害减少{@dice 1d10}。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Push",
+            "name": "推离",
+            "entries": [
+              "当你以武器攻击命中一个生物时，你可以尝试将它推离你。如果目标为大型或更小，它必须进行一次力量豁免。豁免失败时，你将该目标击退至多 10 尺。",
+              {
+                "ENG_name": "Greater Push",
+                "name": "高等推离",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Push",
+                "name": "超级推离",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Slam",
+            "name": "摔击",
+            "entries": [
+              "当你以武器攻击命中一个生物时，你可以用附赠动作尝试将该生物击倒。如果目标为大型或更小，它必须进行一次力量豁免。豁免失败时，你将目标击倒至{@condition 倒地}状态。",
+              {
+                "ENG_name": "Greater Slam",
+                "name": "高等摔击",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Slam",
+                "name": "超级摔击",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Stagger",
+            "name": "蹒跚",
+            "entries": [
+              "当你以武器攻击命中一个生物时，你可以使它瞬间蹒跚。直到你的下回合开始前，下一个由你以外的攻击者对它进行的攻击检定具有优势。",
+              {
+                "ENG_name": "Greater Stagger",
+                "name": "高等蹒跚",
+                "entries": [
+                  "（5 级）在你的下回合开始前，该生物使其后的两次攻击检定具有优势。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Stagger",
+                "name": "超级蹒跚",
+                "entries": [
+                  "（9 级）在你的下回合开始前，该生物使其后的三次攻击检定具有优势。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "ENG_name": "Taunt",
+            "name": "嘲讽",
+            "entries": [
+              "当你以武器攻击命中一个生物时，你可以尝试嘲讽该生物，诱使它攻击你。如果目标为大型或更小，它必须进行一次感知豁免。豁免失败时，直到你的下回合结束，该生物对除你以外的目标进行的所有攻击检定都具有劣势。",
+              {
+                "ENG_name": "Greater Taunt",
+                "name": "高等嘲讽",
+                "entries": [
+                  "（5 级）你可以对巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              },
+              {
+                "ENG_name": "Superior Taunt",
+                "name": "超级嘲讽",
+                "entries": [
+                  "（9 级）你可以对超巨型生物使用此战技。"
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype",
+        "name": "武术范型",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "没有两名战士是相同的——你的个人品味决定了你的战斗风格。是剑、弓，还是拳？是进取还是守成？是优雅精致，还是狠辣残暴？是远程制敌，还是近身缠斗？",
+          "选择一个{@i 武术范型}，来帮助你在战场上完善自己独有的风格。你在 1 级、3 级、7 级和 10 级时获得来自你武术范型的特性。",
+          {
+            "ENG_name": "Martial Maneuvers",
+            "name": "武术战技",
+            "entries": [
+              "你可以从你的武术范型获得四项独特的战技。将它们加入你的战技选项列表。"
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "武术范型|战士|GCC|1",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Action Surge",
+        "name": "动作如潮",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "在你的回合内一次，你可以在你的常规动作和附赠动作之外，再采取一个额外动作。",
+          "你可以使用此特性的次数有限，如\"战士职业特性\"表中{@i 动作如潮次数}一列所示。当你完成一次长休后，你恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype Feature",
+        "name": "武术范型特性",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "在 3 级时，你从你的武术范型获得一项特性。"
+        ],
+        "classFeature": "武术范型特性|战士|GCC|3",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Ability Score Improvement",
+        "name": "属性值提升",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Extra Attack",
+        "name": "额外攻击",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "你在自己的回合采取攻击动作时，你可以攻击两次而非一次。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Maneuvers",
+        "name": "高等战技",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "你的战技现在更为有效。"
+        ]
+      },
+      {
+        "ENG_name": "Greater Ability Score Improvement",
+        "name": "高等属性值提升",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "在 6 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype Feature",
+        "name": "武术范型特性",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "在 7 级时，你从你的武术范型获得一项特性。"
+        ],
+        "classFeature": "武术范型特性|战士|GCC|7",
+        "gainSubclassFeature": true
+      },
+      {
+        "ENG_name": "Superior Ability Score Improvement",
+        "name": "超级属性值提升",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "在 8 级时，你再次获得一次属性值提升。",
+          "你可以将一项自选属性值提升 2 点，或将两项自选属性值各提升 1 点。使用此特性时，你不能将属性值提升到 20 以上。"
+        ]
+      },
+      {
+        "ENG_name": "Indomitable",
+        "name": "不屈",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "你可以重掷一次你失败的豁免。如果你这样做，你必须使用新的结果。直到你完成一次长休或选择消耗 1 点决意之前，你不能再次使用此特性。"
+        ]
+      },
+      {
+        "ENG_name": "Superior Maneuvers",
+        "name": "超级战技",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "你的战技现在更为有效。"
+        ]
+      },
+      {
+        "ENG_name": "Fighting Focus",
+        "name": "战斗专注",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "你可以用附赠动作进入战斗专注。在接下来的 1 分钟内，你在自己回合首次采取攻击动作时，可以攻击三次而非一次。如果你被打至昏迷，或你选择以自由动作结束它，你的战斗专注会提前结束。",
+          "你可以使用此特性一次，当你完成一次长休后恢复已耗用的次数。"
+        ]
+      },
+      {
+        "ENG_name": "Martial Archetype Feature",
+        "name": "武术范型特性",
+        "source": "GCC",
+        "className": "战士",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "在 10 级时，你从你的武术范型获得一项特性。"
+        ],
+        "classFeature": "武术范型特性|战士|GCC|10",
+        "gainSubclassFeature": true
+      }
+    ],
+    "subclassTitle": "武术范型",
+    "ENG_name": "Fighter"
+  },
+  "en": {
+    "name": "Fighter",
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "animal handling",
+              "athletics",
+              "history",
+              "insight",
+              "intimidation",
+              "perception",
+              "survival"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item chain mail|phb} or (b) {@item leather armor|phb}, {@item longbow|phb}, {@item arrows (20)|phb|20 arrows}.",
+        "(a) a {@filter martial weapon|items|source=phb|category=basic|type=martial weapon} and a {@item shield|phb} or (b) two {@filter martial weapons|items|source=phb|category=basic|type=martial weapon}.",
+        "(a) a {@item light crossbow|phb} and {@item crossbow bolts (20)|phb|20 bolts} or (b) two {@item handaxe|phb|handaxes}.",
+        "(a) a {@item dungeoneer's pack|phb}, or (b) an {@item explorer's pack|phb}."
+      ],
+      "goldAlternative": "{@dice 5d4*10|5d4 x 10|Starting Gold}",
+      "defaultData": [
+        {
+          "a": [
+            "chain mail|phb"
+          ],
+          "b": [
+            "leather armor|phb",
+            "longbow|phb",
+            "arrows (20)|phb"
+          ]
+        },
+        {
+          "a": [
+            {
+              "equipmentType": "weaponMartial"
+            },
+            "shield|phb"
+          ],
+          "b": [
+            {
+              "equipmentType": "weaponMartial",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "light crossbow|phb",
+            "crossbow bolts (20)|phb"
+          ],
+          "b": [
+            {
+              "item": "handaxe|phb",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "a": [
+            "dungeoneer's pack|phb"
+          ],
+          "b": [
+            "explorer's pack|phb"
+          ]
+        }
+      ]
+    },
+    "multiclassing": {
+      "requirements": {
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ]
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      },
+      "entries": [
+        "{@b Maneuvers:} You can't use any mastered maneuvers until you are 3rd-level."
+      ]
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Second Wind",
+          "Resolve Points",
+          "Maneuvers Mastered",
+          "Action Surges"
+        ],
+        "rows": [
+          [
+            "1d10 + 1",
+            3,
+            2,
+            "—"
+          ],
+          [
+            "1d10 + 2",
+            4,
+            2,
+            2
+          ],
+          [
+            "2d10 + 3",
+            "5",
+            3,
+            2
+          ],
+          [
+            "2d10 + 4",
+            6,
+            3,
+            2
+          ],
+          [
+            "2d10 + 5",
+            7,
+            3,
+            3
+          ],
+          [
+            "2d10 + 6",
+            8,
+            4,
+            3
+          ],
+          [
+            "3d10 + 7",
+            9,
+            4,
+            3
+          ],
+          [
+            "3d10 + 8",
+            10,
+            4,
+            3
+          ],
+          [
+            "3d10 + 9",
+            11,
+            4,
+            4
+          ],
+          [
+            "4d10 + 10",
+            12,
+            5,
+            4
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Fighting Style",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "Choose one of the following Fighting Styles. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "entries": [
+              {
+                "name": "Changing Your Fighting Style:",
+                "entries": [
+                  "When you finish a long rest, you can choose one of the fighting styles you know and replace it with a different fighting style."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "type": "options",
+            "entries": [
+              {
+                "name": "Archery",
+                "entries": [
+                  "You gain a +2 bonus to attack rolls you make with ranged weapons."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Defense",
+                "entries": [
+                  "While you are wearing armor, you gain a +1 bonus to AC."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Dueling",
+                "entries": [
+                  "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Great Weapon Fighting",
+                "entries": [
+                  "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2.",
+                  "The weapon must have the two-handed or versatile property for you to gain this benefit."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Protection",
+                "entries": [
+                  "When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Two-Weapon Fighting",
+                "entries": [
+                  "When you engage in two-weapon fighting, you can add your ability modifier."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Thrown Weapon Fighting",
+                "entries": [
+                  "You can draw a weapon that has the thrown property as part of the attack you make with the weapon.",
+                  "In addition, when you hit with a ranged attack using a thrown weapon, you gain a +1 bonus to the damage roll."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Unarmed Fighting",
+                "entries": [
+                  "Your unarmed strikes deal bludgeoning damage equal to {@damage 1d6} + your Strength modifier. If you have two free hands, the damage increases from {@damage 1d6} to {@damage 1d8}.",
+                  "When you successfully start a grapple, you can deal {@damage 1d4} bludgeoning damage to the grappled creature. Until the grapple ends, you deal an extra {@damage 1d4} bludgeoning damage to the grappled creature when you hit it with a melee attack."
+                ],
+                "type": "entries"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Second Wind",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "If you are at 50% hit points or lower, you can spend a bonus action to regain hit points equal to {@dice 1d10} + your fighter level. The amount of hit points increases as you gain fighter levels, as shown in the {@i Second Wind} column of the Class Features (Fighter) table.",
+          "You can use this feature twice. You regain any expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Resolve",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You have a number of resolve points, as shown in the {@i Resolve Points} column of the Class Features (Fighter) table. You can spend resolve to overcome danger with fighting maneuvers—and you may learn other applications from your Martial Archetype.",
+          "You recover all expended resolve points when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Maneuvers",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "You master two maneuvers of your choice from your list of maneuver options. Once per turn, you may spend a resolve point to use one of your mastered maneuvers.",
+          {
+            "entries": [
+              {
+                "name": "Mastering New Maneuvers:",
+                "entries": [
+                  "You master additional maneuvers as you gain more fighter levels, as show in the {@i Maneuvers Known} column of the Class Features (Fighter) table."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Replacing a Mastered Maneuver:",
+                "entries": [
+                  "When you finish a long rest, you may replace one of your mastered maneuvers with a different one."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Saving Throws:",
+                "entries": [
+                  "Some of your maneuvers require your target to make a saving throw. The saving throw DC is calculated as follows:",
+                  {
+                    "type": "inset",
+                    "entries": [
+                      {
+                        "type": "abilityDc",
+                        "name": "Maneuver",
+                        "attributes": [
+                          "str",
+                          "dex"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Disarm",
+            "entries": [
+              "When you hit a creature with a weapon attack, you can attempt to disarm it. If the creature is Large or smaller, it must make a Strength saving throw. On a failed save, the creature drops one item of your choice that it's holding. The object lands at the target's feet.",
+              {
+                "name": "Greater Disarm",
+                "entries": [
+                  "(5th-level) You can use this maneuver against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Disarm",
+                "entries": [
+                  "(9th-level) You can use this maneuver against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Intercept",
+            "entries": [
+              "When an adjacent creature is hit by a weapon attack and you are not incapacitated, you can spend your reaction to direct the attack onto yourself. If the attack hits you, reduce the damage you take by {@dice 1d6}.",
+              {
+                "name": "Greater Intercept",
+                "entries": [
+                  "(5th-level) Reduce the damage you take by {@dice 1d8}."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Intercept",
+                "entries": [
+                  "(9th-level) Reduce the damage you take by {@dice 1d10}."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Push",
+            "entries": [
+              "When you hit a creature with a weapon attack, you can attempt to push it away from you. If the target is Large or smaller, it must make a Strength saving throw. On a failed save, you knock the target back up to 10 ft.",
+              {
+                "name": "Greater Push",
+                "entries": [
+                  "(5th-level) You can use this maneuver against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Push",
+                "entries": [
+                  "(9th-level) You can use this maneuver against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Slam",
+            "entries": [
+              "When you hit a creature with a weapon attack, you can use a bonus action to attempt to knock the creature down. If the target is Large or smaller, it must make a Strength saving throw. On a failed save, you knock the target {@condition prone}.",
+              {
+                "name": "Greater Slam",
+                "entries": [
+                  "(5th-level) You can use this maneuver against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Slam",
+                "entries": [
+                  "(9th-level) You can use this maneuver against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Stagger",
+            "entries": [
+              "When you hit a creature with a weapon attack, you can momentarily stagger it. Until the start of your next turn, the next attack roll made against the creature by an attacker other than you has advantage.",
+              {
+                "name": "Greater Stagger",
+                "entries": [
+                  "(5th-level) The creature grants advantage to the next two attack rolls made against it before the start of your next turn."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Stagger",
+                "entries": [
+                  "(9th-level) The creature grants advantage to the next three attack rolls made against it before the start of your next turn."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          },
+          {
+            "name": "Taunt",
+            "entries": [
+              "When you hit a creature with a weapon attack, you can attempt to taunt the creature into attacking you. If the target is Large or smaller, it must make a Wisdom saving throw. On a failed save, the creature has disadvantage on all attack rolls against targets other than you until the end of your next turn.",
+              {
+                "name": "Greater Taunt",
+                "entries": [
+                  "(5th-level) You can use this maneuver against Huge creatures."
+                ],
+                "type": "entries"
+              },
+              {
+                "name": "Superior Taunt",
+                "entries": [
+                  "(9th-level) You can use this maneuver against Gargantuan creatures."
+                ],
+                "type": "entries"
+              }
+            ],
+            "type": "entries"
+          }
+        ]
+      },
+      {
+        "name": "Martial Archetype",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 1,
+        "entries": [
+          "No two fighters are the same—your personal tastes define your fighting style. Swords, bows, or fists? Aggressive or defensive? Elegant and refined, or harsh and brutal? Long range or up-close and personal?",
+          "Choose a {@i Martial Archetype} to help perfect your own, unique style on the battlefield. You gain features from your Martial Archetype at 1st, 3rd, 7th, and 10th-level.",
+          {
+            "name": "Martial Maneuvers",
+            "entries": [
+              "You gain access to four unique maneuvers from your Martial Archetype. Add these to your list of maneuver options."
+            ],
+            "type": "entries"
+          }
+        ],
+        "classFeature": "Martial Archetype|Fighter|GCC|1",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype"
+      },
+      {
+        "name": "Action Surge",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 2,
+        "entries": [
+          "Once during your turn, you can take one additional action on top of your regular action and bonus action.",
+          "You can use this feature a limited number of times, as shown in the {@i Action Surges} column of the Class Features (Fighter) table. You regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Martial Archetype Feature",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 3,
+        "entries": [
+          "At 3rd level, you gain a feature from your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype Feature|Fighter|GCC|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 4,
+        "entries": [
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Extra Attack",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "You can attack twice, instead of once, whenever you take the Attack action on your turn."
+        ]
+      },
+      {
+        "name": "Greater Maneuvers",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 5,
+        "entries": [
+          "Your maneuvers are now more effective."
+        ]
+      },
+      {
+        "name": "Greater Ability Score Improvement",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 6,
+        "entries": [
+          "At 6th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Martial Archetype Feature",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 7,
+        "entries": [
+          "At 7th level, you gain a feature from your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype Feature|Fighter|GCC|7",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype Feature"
+      },
+      {
+        "name": "Superior Ability Score Improvement",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 8,
+        "entries": [
+          "At 8th-level, you gain another ability score improvement.",
+          "You can increase one ability score of your choice by +2, or two ability scores of your choice by +1. You can't increase an ability score above 20 using this feature."
+        ]
+      },
+      {
+        "name": "Indomitable",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "You can reroll a saving throw that you fail. If you do so, you must use the new roll. You can't use this feature again until you finish a long rest or you choose to spend 1 point of resolve."
+        ]
+      },
+      {
+        "name": "Superior Maneuvers",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 9,
+        "entries": [
+          "Your maneuvers are now more effective."
+        ]
+      },
+      {
+        "name": "Fighting Focus",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "As a bonus action, you can enter a fighting focus. For the next minute, you can attack three times—instead of once—the first time you take the Attack action on your turn. Your fighting focus ends early if you are knocked unconscious or you choose to end it as a free action.",
+          "You can use this feature once, and you regain expended uses when you finish a long rest."
+        ]
+      },
+      {
+        "name": "Martial Archetype Feature",
+        "source": "GCC",
+        "className": "Fighter",
+        "classSource": "GCC",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature from your Martial Archetype."
+        ],
+        "classFeature": "Martial Archetype Feature|Fighter|GCC|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Martial Archetype Feature"
+      }
+    ],
+    "subclassTitle": "Martial Archetype"
+  },
+  "classes": [
+    "Champion|GCC",
+    "Commander|GCC",
+    "Defender|GCC"
+  ]
+}

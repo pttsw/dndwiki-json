@@ -1,0 +1,272 @@
+{
+  "dataType": "spell",
+  "uid": "spell_Final Sanctuary|FftForbiddenTome",
+  "id": "Final Sanctuary|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "level": 7,
+  "school": "A",
+  "displayName": {
+    "zh": null,
+    "en": "Final Sanctuary"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "en": {
+    "name": "Final Sanctuary",
+    "source": "FftForbiddenTome",
+    "time": [
+      {
+        "number": 1,
+        "unit": "action"
+      }
+    ],
+    "range": {
+      "type": "point",
+      "distance": {
+        "type": "feet",
+        "amount": 60
+      }
+    },
+    "components": {
+      "v": true,
+      "s": true
+    },
+    "duration": [
+      {
+        "type": "timed",
+        "duration": {
+          "type": "minute",
+          "amount": 1
+        },
+        "concentration": true
+      }
+    ],
+    "entries": [
+      "An unseen boundary denies the protected creature to hostile intent.",
+      "Choose one willing creature you can see within range. For the duration, hostile creatures can't directly affect the target unless they first succeed on a Charisma saving throw against your spell save DC. A creature makes this save each time it attempts to directly affect the protected target. On a failed save, the attempted effect fails against that target.",
+      {
+        "type": "entries",
+        "name": "Protected Against",
+        "entries": [
+          "Protection includes attacks, harmful spells, conditions, curses, forced movement, grapples, restraints, possession, Charm, domination, imposed teleportation, and other hostile effects directly targeting or specifically including the creature. Other targets remain affected normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Area Effects",
+        "entries": [
+          "Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible.",
+          "If the effect can't be used without including the protected target, the attempted use fails, and any Action, Bonus Action, Reaction, spell slot, charge, or other resource that would have been spent isn't expended. On a successful save, the effect can include the protected target normally."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Indirect Harm",
+        "entries": [
+          "Existing environmental hazards remain: collapses, fire, terrain loss, and objects no longer deliberately or magically directed at the target. Deliberately creating or directing such hazards specifically to harm it still requires the save."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "The Target Can Still Act",
+        "entries": [
+          "The protected creature can attack, cast spells, move, and otherwise act normally. Doing so doesn't end Final Sanctuary."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Absolute Refuge",
+        "entries": [
+          "If a creature succeeds on its saving throw against Final Sanctuary, it can affect the protected creature with that one effect only. It must save again for any later hostile action or effect."
+        ]
+      }
+    ],
+    "classes": {
+      "fromClassList": [
+        {
+          "name": "Cleric",
+          "source": "XPHB"
+        },
+        {
+          "name": "Wizard",
+          "source": "XPHB"
+        }
+      ]
+    },
+    "savingThrow": [
+      "charisma"
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "7040f3058fdffcee",
+        "name": "Final Sanctuary",
+        "type": "utility",
+        "descriptionEntries": [
+          "An unseen boundary denies the protected creature to hostile intent.",
+          "Choose one willing creature you can see within range. For the duration, hostile creatures can't directly affect the target unless they first succeed on a Charisma saving throw against your spell save DC. A creature makes this save each time it attempts to directly affect the protected target. On a failed save, the attempted effect fails against that target."
+        ],
+        "consumption": {
+          "spellSlot": true,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "descriptionEntriesChat": [
+          "Choose one willing creature you can see within range. For the duration, hostile creatures can't directly affect the target unless they first succeed on a Charisma saving throw against your spell save DC."
+        ]
+      },
+      {
+        "foundryId": "c726216ea6108724",
+        "name": "Additional Options",
+        "type": "utility",
+        "descriptionEntries": [
+          {
+            "type": "table",
+            "caption": "Final Sanctuary — Additional Options",
+            "colLabels": [
+              "Level",
+              "Option",
+              "Effect"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-3",
+              "col-8"
+            ],
+            "rows": [
+              [
+                "As described",
+                "Area Effects",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible.",
+                    "If the effect can't be used without including the protected target, the attempted use fails, and any Action, Bonus Action, Reaction, spell slot, charge, or other resource that would have been spent isn't expended. On a successful save, the effect can include the protected target normally.",
+                    "[[/item activity=8469e5c3800b3fe0]]{Charisma Save}"
+                  ]
+                }
+              ],
+              [
+                "As described",
+                "The Target Can Still Act",
+                {
+                  "type": "entries",
+                  "entries": [
+                    "The protected creature can attack, cast spells, move, and otherwise act normally. Doing so doesn't end Final Sanctuary."
+                  ]
+                }
+              ]
+            ]
+          }
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "descriptionEntriesChat": [
+          "Choose one available option from Final Sanctuary. Apply only that option's effect, with its stated timing, targets, and limits."
+        ],
+        "visibility": {
+          "level": {
+            "min": 1,
+            "max": 20
+          },
+          "identifier": ""
+        }
+      },
+      {
+        "foundryId": "8469e5c3800b3fe0",
+        "name": "Area Effects — Charisma Save",
+        "type": "save",
+        "descriptionEntries": [
+          "Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible.",
+          "If the effect can't be used without including the protected target, the attempted use fails, and any Action, Bonus Action, Reaction, spell slot, charge, or other resource that would have been spent isn't expended. On a successful save, the effect can include the protected target normally."
+        ],
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": true
+          }
+        },
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "duration": {
+          "units": "inst",
+          "override": true
+        },
+        "save": {
+          "ability": [
+            "cha"
+          ],
+          "dc": {
+            "calculation": "spellcasting",
+            "formula": ""
+          }
+        },
+        "damage": {
+          "onSave": "none",
+          "parts": []
+        },
+        "descriptionEntriesChat": [
+          "Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible. If the effect can't be used without including the protected target, the attempted use fails, and any Action, Bonus Action, Reaction, spell slot, charge, or other resource that would have been spent isn't expended."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "Choose one willing creature you can see within range. For the duration, hostile creatures can't directly affect the target unless they first succeed on a Charisma saving throw against your spell save DC. Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible."
+      }
+    },
+    "html": "An unseen boundary denies the protected creature to hostile intent.\nChoose one willing creature you can see within range. For the duration, hostile creatures can't directly affect the target unless they first succeed on a Charisma saving throw against your spell save DC. A creature makes this save each time it attempts to directly affect the protected target. On a failed save, the attempted effect fails against that target.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Protected Against</div><div class=\"parser-entries-content\">Protection includes attacks, harmful spells, conditions, curses, forced movement, grapples, restraints, possession, Charm, domination, imposed teleportation, and other hostile effects directly targeting or specifically including the creature. Other targets remain affected normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Area Effects</div><div class=\"parser-entries-content\">Before creating an area including the target, a hostile creature makes a Charisma save against your spell save DC. Failure requires placement, aim, or shape that excludes the target, if possible.If the effect can't be used without including the protected target, the attempted use fails, and any Action, Bonus Action, Reaction, spell slot, charge, or other resource that would have been spent isn't expended. On a successful save, the effect can include the protected target normally.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Indirect Harm</div><div class=\"parser-entries-content\">Existing environmental hazards remain: collapses, fire, terrain loss, and objects no longer deliberately or magically directed at the target. Deliberately creating or directing such hazards specifically to harm it still requires the save.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">The Target Can Still Act</div><div class=\"parser-entries-content\">The protected creature can attack, cast spells, move, and otherwise act normally. Doing so doesn't end Final Sanctuary.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Absolute Refuge</div><div class=\"parser-entries-content\">If a creature succeeds on its saving throw against Final Sanctuary, it can affect the protected creature with that one effect only. It must save again for any later hostile action or effect.</div></div>"
+  },
+  "zh": {
+    "name": "",
+    "source": "",
+    "time": "",
+    "range": "",
+    "components": "",
+    "duration": "",
+    "entries": "",
+    "classes": "",
+    "savingThrow": "",
+    "foundryActivities": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "spellAttack": [],
+  "abilityCheck": [],
+  "damageInflict": [],
+  "damageVulnerable": [],
+  "conditionInflict": [],
+  "damageResist": [],
+  "damageImmune": [],
+  "conditionImmune": [],
+  "savingThrow": [
+    "charisma"
+  ],
+  "affectsCreatureType": [],
+  "ritual": false
+}

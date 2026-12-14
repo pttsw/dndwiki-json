@@ -1,0 +1,536 @@
+{
+  "dataType": "class",
+  "uid": "class_Titan|TheTitanClass",
+  "id": "Titan|TheTitanClass",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Titan"
+  },
+  "mainSource": {
+    "source": "TheTitanClass",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TheTitanClass",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Titan",
+    "hd": {
+      "number": 1,
+      "faces": 12
+    },
+    "proficiency": [
+      "str",
+      "con"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "athletics",
+              "history",
+              "investigation",
+              "medicine",
+              "perception",
+              "intimidation"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "martial"
+      ],
+      "armor": [
+        "light",
+        "medium",
+        "heavy",
+        "shield"
+      ],
+      "armorProficiencies": [
+        {
+          "light": true,
+          "medium": true,
+          "heavy": true,
+          "shield": true
+        }
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) {@item scale mail|phb} or (b) a {@item chain mail|phb}",
+        "(a) a {@item greatsword|phb} or (b) a {@filter melee weapon|items|type=melee weapon|source=phb}",
+        "(a) a {@item shield|phb} or (b) a {@filter melee weapon|items|type=melee weapon|source=phb}",
+        "(a) a {@item dungeoneer's pack|phb} or (b) an {@item explorer's pack|phb}"
+      ],
+      "goldAlternative": "{@dice 5d4×10|5d4 × 10|Starting Gold}"
+    },
+    "multiclassing": {
+      "requirements": {
+        "or": [
+          {
+            "str": 13,
+            "dex": 13
+          }
+        ],
+        "con": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple",
+          "martial"
+        ],
+        "armor": [
+          "light",
+          "medium",
+          "shield"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true,
+            "medium": true,
+            "shield": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "Might Points"
+        ],
+        "rows": [
+          [
+            1
+          ],
+          [
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ],
+          [
+            13
+          ],
+          [
+            14
+          ],
+          [
+            15
+          ],
+          [
+            16
+          ],
+          [
+            17
+          ],
+          [
+            18
+          ],
+          [
+            19
+          ],
+          [
+            20
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Might",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 1,
+        "entries": [
+          "At 1st level, you have a wellspring of physical strength that allows you to fortify your body and force your will upon the world. Might can be used to move opponents, and to fortify your own body.",
+          "You have a maximum number of might points equal to your class level. You regain one might point whenever you land a critical hit, or after you pass a non-concentration based saving throw inflicted upon you by an enemy. Additionally, you regain all expended might points on a long rest. Some of your might features require your target to make a saving throw to resist the feature's effects. The saving throw DC is calculated as follows:",
+          {
+            "type": "abilityDc",
+            "name": "Might",
+            "attributes": [
+              "con"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Permanence",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 1,
+        "entries": [
+          "Starting at 1st level, fortifying your body against incoming attacks or blows becomes second nature.",
+          "As a reaction to taking damage, you can expend a might point to mitigate that damage. The amount of damage you mitigate is equal to your Constitution modifier plus your Titan level."
+        ]
+      },
+      {
+        "name": "Staggering Strike",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 1,
+        "entries": [
+          "Putting your might behind your blows is essential to a Titan, be it making the ground quake, or even overpowering opponents larger than you are.",
+          "When you hit a creature with a melee weapon attack, you can expend a might point to attempt to force them down. The target must make a Strength saving throw, or be knocked prone. On a success, the target is not knocked prone."
+        ]
+      },
+      {
+        "name": "Living Weapon",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 2,
+        "entries": [
+          "At 2nd level, you begin to utilize more than your weapon of choice as a tool on the battlefield. As a bonus action, you may create one of the following effects.",
+          "You gain advantage on the next attack you make with a melee weapon this turn.",
+          "You stomp your foot down upon a creature that is prone and within 5 ft. of you. That creature must make a Constitution saving throw against your might save DC. On a fail, the target must use all of its movement instead of half to stand. This may only be done on creatures that are up to one size larger than you.",
+          "You fortify your body against incoming attacks. You gain an amount of temporary hit points equal to your constitution modifier plus half of your Titan level (rounded down)."
+        ]
+      },
+      {
+        "name": "Fighting Style",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 2,
+        "entries": [
+          "At 2nd level you adopt a particular style of fighting as your specialty. Choose one of the following options. You can't take a Fighting Style option more than once, even if you later get to choose again.",
+          {
+            "type": "options",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Blind Fighting",
+                "entries": [
+                  "You have blindsight with a range of 10 feet. Within that range, you can effectively see anything that isn't behind total cover, even if you're blinded or in darkness. Moreover, you can see an invisible creature within that range, unless the creature successfully hides from you."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Defense",
+                "entries": [
+                  "While you are wearing armor, you gain a +1 bonus to AC."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Dueling",
+                "entries": [
+                  "When you are wielding a melee weapon in one hand and no other weapons, you gain a +2 bonus to damage rolls with that weapon."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Great Weapon Fighting",
+                "entries": [
+                  "When you roll a 1 or 2 on a damage die for an attack you make with a melee weapon that you are wielding with two hands, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2. The weapon must have the two-handed or versatile property for you to gain this benefit."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Interception",
+                "entries": [
+                  "When a creature you can see hits a target, other than you, within 5 feet of you with an attack, you can use your reaction to reduce the damage the target takes by 1d10 + your proficiency bonus (to a minimum of 0 damage). You must be wielding a shield or a simple or martial weapon to use this reaction."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Pitch Hitter",
+                "entries": [
+                  "You gain a +2 bonus to attack rolls you make with melee weapons."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Protection",
+                "entries": [
+                  "When a creature you can see attacks a target other than you that is within 5 feet of you, you can use your reaction to impose disadvantage on the attack roll. You must be wielding a shield."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rocksteady",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 3,
+        "entries": [
+          "Beginning at level 3, you learn to solidify your position on the battlefield. Whenever you would be subject to an effect that would either knock you prone or move you, you may use your reaction to hold your ground. This feature does not work while you are grappled."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Codex",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 5,
+        "entries": [
+          "At 5th level, you reach a point in your training where you must adopt a codex to expand upon new horizons. A codex can be anything from a series of scrolls detailing physical growth techniques, to a highly militarized training regiment meant for shock troopers. There are three codexes available to you, which are Codex of the Arditi, Codex of the Oni, and Codex of the Wall, all of which are detailed at the end of the class description."
+        ],
+        "classFeature": "Codex|Titan|TheTitanClass|5",
+        "gainSubclassFeature": true,
+        "ENG_name": "Codex"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 6,
+        "entries": [
+          "When you reach 6th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Solemn Vigil",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 7,
+        "entries": [
+          "Beginning at 7th level, you can be the stalwart watch that protects your allies and companions. While you take a long rest, you can maintain light activity, such as keeping watch, for a number of hours equal to your Constitution modifier and still gain the benefits from that long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Earthshaker",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 9,
+        "entries": [
+          "When you reach 9th level, you begin to utilize your weight behind your strike to physically manipulate the battlefields you wage war upon. Once per round on your turn, when you make a melee weapon attack against a creature, you can expend two might points to create a shockwave originating from the point of contact. All creatures except for you within 10 ft of you must make a Dexterity saving throw against your might save DC, falling prone and taking force damage equal to a roll of your weapon's base damage on a fail, or staying upright and taking half of the damage on a success."
+        ]
+      },
+      {
+        "name": "Codex Feature",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 10,
+        "entries": [
+          "At 10th level, you gain a feature granted by your Titan Codex."
+        ],
+        "classFeature": "Codex Feature|Titan|TheTitanClass|10",
+        "gainSubclassFeature": true,
+        "ENG_name": "Codex Feature"
+      },
+      {
+        "name": "Martial Prowess",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 11,
+        "entries": [
+          "At 11th level, your ability to wield weapons goes far beyond that of the typical knight or soldier.",
+          "While wielding a melee weapon you are proficient with that has the two handed or heavy properties, but not the special property, your weapon's base damage die increases by one size to a maximum of d12, and you gain an additional damage die. Additionally, if you are small or smaller, your size increases to medium.",
+          "If you are wielding a one-handed weapon and shield, your capability also grows. If your weapon has the versatile property, you may use the damage die for attacking with two-hands while using a shield.",
+          "If you are wielding a weapon with grace and dexterity, your focus upon accuracy and precision becomes a key point to your fighting style. Whenever you hit an enemy with a melee weapon with the finesse property, if your attack roll exceeds the target's armor class, you deal additional damage equal to your Dexterity modifier.",
+          "When you reach 18th level, these features are upgraded again."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Strategos",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 13,
+        "entries": [
+          "Beginning at level 13, exploiting opportunities on the battlefield created by you or allies becomes natural, and its effects massive.",
+          "When you move adjacent to a creature that is prone and within your reach, or a creature is knocked prone within your reach, you may make a weapon attack against that creature as a reaction."
+        ]
+      },
+      {
+        "name": "Unbreakable Mind",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 14,
+        "entries": [
+          "Starting at 14th level, your training and mentality as a Titan harden your mind to influences that would make you stray from your purpose. You make saving throws against effects that would charm, stun, frighten, or make you unconscious at advantage."
+        ]
+      },
+      {
+        "name": "Codex Feature",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 15,
+        "entries": [
+          "At 15th level, you gain a feature granted by your Titan Codex."
+        ],
+        "classFeature": "Codex Feature|Titan|TheTitanClass|15",
+        "gainSubclassFeature": true,
+        "ENG_name": "Codex Feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Invigorated Existence",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 17,
+        "entries": [
+          "Beginning at 17th level, you begin to reach the cusp of physical aptitude. Once you reach this point, your body passively gains the following benefits:",
+          "You gain advantage on all Constitution Saving Throws.",
+          "You can hold your breath for a number of minutes equal to 2 times your constitution score even if you were not holding your breath when you began to suffocate.",
+          "You have advantage on all saving throws against exhaustion, and you cannot die from exhaustion.",
+          "You gain immunity to poison damage, and to all diseases.",
+          "A day's worth of food and water will keep you sustained for 3 days.",
+          "You do not suffer exhaustion from a lack of rest until you have not taken a long rest for 3 days"
+        ]
+      },
+      {
+        "name": "Martial Prowess (2)",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 17,
+        "entries": [
+          "Your two-handed or heavy weapons without the special property once again gain an additional die and the die size increases again to a maximum of d12.",
+          "Additionally, when you wield a shield and a weapon with the versatile property, in addition to using the versatile die when making one handed attacks, you gain an additional damage die.",
+          "Lastly, when you are wielding a weapon with the finesse property and hit a creature with a melee weapon attack, that creature is considered vulnerable to the attack's damage if your attack roll was greater than the target's armor class by 5 or more."
+        ]
+      },
+      {
+        "name": "Against All Odds",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 18,
+        "entries": [
+          "At 18th level, when you are reduced to 0 hit points but not killed outright, you may use your reaction to drop to 1 hit point instead.",
+          "When you use this ability, you consume all remaining might points. You gain temporary hit points equal to your Constitution modifier times the amount of might consumed. These temporary hit points last for one minute, and while you have them, you regain hit points equal to your Titan level plus your Constitution Modifier at the start of your turn.",
+          "You may use this feature once per long rest."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a feat."
+        ]
+      },
+      {
+        "name": "Codex Feature",
+        "source": "TheTitanClass",
+        "className": "Titan",
+        "classSource": "TheTitanClass",
+        "level": 20,
+        "entries": [
+          "At 20th level, you gain a feature granted by your Titan Codex."
+        ],
+        "classFeature": "Codex Feature|Titan|TheTitanClass|20",
+        "gainSubclassFeature": true,
+        "ENG_name": "Codex Feature"
+      }
+    ],
+    "subclassTitle": "Codex",
+    "hasFluff": true
+  },
+  "classes": [
+    "Codex of the Arditi|TheTitanClass",
+    "Codex of the Oni|TheTitanClass",
+    "Codex of the Wall|TheTitanClass"
+  ]
+}

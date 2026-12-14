@@ -1,0 +1,460 @@
+{
+  "dataType": "class",
+  "uid": "class_Dancer|TPDanc",
+  "id": "Dancer|TPDanc",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Dancer"
+  },
+  "mainSource": {
+    "source": "TPDanc",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TPDanc",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "hd": "",
+    "proficiency": "",
+    "startingProficiencies": "",
+    "startingEquipment": "",
+    "multiclassing": "",
+    "classTableGroups": "",
+    "classFeatures": "",
+    "subclassTitle": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Dancer",
+    "hd": {
+      "number": 1,
+      "faces": 8
+    },
+    "proficiency": [
+      "dex",
+      "cha"
+    ],
+    "startingProficiencies": {
+      "skills": [
+        {
+          "choose": {
+            "from": [
+              "acrobatics",
+              "athletics",
+              "deception",
+              "insight",
+              "performance",
+              "persuasion",
+              "sleight of hand",
+              "stealth"
+            ],
+            "count": 2
+          }
+        }
+      ],
+      "weapons": [
+        "simple",
+        "{@item whip|PHB|whips}"
+      ],
+      "tools": [
+        "{@item Disguise kit|PHB} and one {@item musical instrument}"
+      ]
+    },
+    "startingEquipment": {
+      "additionalFromBackground": true,
+      "default": [
+        "(a) a {@item whip|PHB} or (b) any {@filter simple weapon|items|source=phb|category=basic|type=simple weapon}",
+        "(a) a set of {@item fine clothes|PHB} or (b) {@item costume clothes|PHB|costume}",
+        "(a) an {@item entertainer's pack|PHB} or (b) an {@item explorer's pack|PHB}",
+        "{@item leather armor|PHB|Leather armor}, a set of {@item Traveler's Clothes|PHB}, a {@item disguise kit|PHB}, a {@item Perfume (vial)|PHB|vial of perfume}, and a {@item dagger|PHB}"
+      ],
+      "goldAlternative": "{@dice 5d4 × 10|5d4 × 10|Starting Gold}"
+    },
+    "multiclassing": {
+      "requirements": {
+        "dex": 13,
+        "cha": 13
+      },
+      "proficienciesGained": {
+        "weapons": [
+          "simple"
+        ],
+        "armor": [
+          "light"
+        ],
+        "armorProficiencies": [
+          {
+            "light": true
+          }
+        ]
+      }
+    },
+    "classTableGroups": [
+      {
+        "colLabels": [
+          "{@filter Flares Known|optionalfeatures|feature type=DF|source=TPDanc}"
+        ],
+        "rows": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            8
+          ],
+          [
+            8
+          ],
+          [
+            9
+          ],
+          [
+            9
+          ],
+          [
+            10
+          ],
+          [
+            10
+          ],
+          [
+            11
+          ],
+          [
+            11
+          ],
+          [
+            12
+          ],
+          [
+            12
+          ]
+        ]
+      }
+    ],
+    "classFeatures": [
+      {
+        "name": "Break a Leg",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 1,
+        "entries": [
+          "You can add your proficiency bonus to your initiative rolls and when you roll for initiative, you can use your reaction to grant a creature within 30 feet of you that can see you advantage on the first attack roll or ability check it makes before the end of its next turn.",
+          "Additionally, when you dance as a part of making a Charisma ({@skill Performance}) check, you are considered proficient with the skill and you can add your Dexterity modifier to the check."
+        ]
+      },
+      {
+        "name": "Dance Flares",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 1,
+        "entries": [
+          "You can use an action to captivate your audience with your enthusiasm, grace, and force of personality, performing a dazzling flare to support allies and distract foes.",
+          {
+            "type": "entries",
+            "name": "Flares Known",
+            "entries": [
+              "You learn three {@filter Flares|optionalfeatures|feature type=DF|source=TPDanc} of your choice, detailed at the end of the class description. When you reach certain dancer levels, you learn additional flares of your choice, as shown in the Flares Known column of the Dancer table. When you gain a level in this class, you can replace a flare you know with a different one."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Saving Throws",
+            "entries": [
+              " If a flare requires your target to make a saving throw to resist its effects, the saving throw DC is calculated as follows:",
+              {
+                "type": "abilityDc",
+                "name": "Flare",
+                "attributes": [
+                  "dex"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Feather Step",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 2,
+        "entries": [
+          "While you are not wearing medium or heavy armor or wielding a shield, your speed increases by 10 feet and you can take the Disengage action as a bonus action on your turn.",
+          "When you take the Disengage action, moving through nonmagical difficult terrain costs you no extra movement for the turn and you don't set off traps by walking on them."
+        ]
+      },
+      {
+        "name": "Step Up",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 2,
+        "entries": [
+          "You can use your action to perform an invigorating dance that enlivens your audience. When you do, choose one creature that can see you within 30 feet of you. The creature can immediately move up to half its speed and take one action, treating it as an action it would take on its turn. Afterwords, that creature can't benefit from this feature again until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Dancer's Choreo",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 3,
+        "entries": [
+          "You define your style of dancing, your Dancer's Choreo. Your choreo grants you features at 3rd level and again at 6th, 11th, and 17th levels.",
+          {
+            "type": "entries",
+            "name": "Choreo Flares",
+            "entries": [
+              "Each choreo has a signature dance flare, detailed in its feature. Choreo flares don't count against your number of flares known."
+            ]
+          }
+        ],
+        "classFeature": "Dancer's Choreo|Dancer|TPDanc|3",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dancer's Choreo"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 4,
+        "entries": [
+          "When you reach 4th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Double Time",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 5,
+        "entries": [
+          "You can perform a {@filter Dance Flare|optionalfeatures|feature type=DF|source=TPDanc} as a bonus action on your turn."
+        ]
+      },
+      {
+        "name": "Dancer's Choreo feature",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 6,
+        "entries": [
+          "At 6th level, you gain one feature granted by your Dancer's Choreo."
+        ],
+        "classFeature": "Dancer's Choreo feature|Dancer|TPDanc|6",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dancer's Choreo feature"
+      },
+      {
+        "name": "Endless Stamina",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 7,
+        "entries": [
+          "Your movement speed can't be reduced by exhaustion and, whenever you finish a short rest, your exhaustion level, if any, is decreased by 1 if you aren't dehydrated or starving."
+        ]
+      },
+      {
+        "name": "Evasion",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 7,
+        "entries": [
+          "Your poise allows you to stylishly avoid certain area effects, such as an ancient black dragon's acid breath or a {@spell call lightning } spell. When you are subjected to an effect that allows you to make a Dexterity saving throw to take only half damage, you instead take no damage if you succeed on the saving throw, and only half damage if you fail."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 8,
+        "entries": [
+          "When you reach 8th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Don't Stop Me Now",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 9,
+        "entries": [
+          "Your speed increases by an additional 10 feet and, when you make a contested check or saving throw against being {@condition grappled}, {@condition paralyzed}, {@condition petrified}, {@condition restrained}, or {@condition stunned}, you can make a Dexterity saving throw instead of the check or saving throw called for in the effect."
+        ]
+      },
+      {
+        "name": "Call and Response",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 10,
+        "entries": [
+          "When a creature misses you with an attack, you can use your reaction to perform a {@filter Dance Flare|optionalfeatures|feature type=DF|source=TPDanc}."
+        ]
+      },
+      {
+        "name": "Dancer's Choreo feature",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 11,
+        "entries": [
+          "At 11th level, you gain one feature granted by your Dancer's Choreo."
+        ],
+        "classFeature": "Dancer's Choreo feature|Dancer|TPDanc|11",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dancer's Choreo feature"
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 12,
+        "entries": [
+          "When you reach 12th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Allegro",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 13,
+        "entries": [
+          "When you use your {@classFeature Step Up|Dancer|TPDanc|2} feature on a creature, each of your and the target's speeds increases by 10 feet until the start of your next turn."
+        ]
+      },
+      {
+        "name": "Force of Personality",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 14,
+        "entries": [
+          "You have been instilled with a fervor for captivating audiences. You can add your Charisma modifier to the damage you deal with {@filter Dance Flare|optionalfeatures|feature type=DF|source=TPDanc}, and to saving throws you make against being {@condition charmed}, {@condition frightened}, and against spells that would cause you to act against your will through mental manipulation (such as the {@spell command} spell)."
+        ]
+      },
+      {
+        "name": "Rondo",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 15,
+        "entries": [
+          "When you use {@classFeature Step Up|Dancer|TPDanc|2}, you can perform a {@filter Dance Flare|optionalfeatures|feature type=DF|source=TPDanc} as a part of the same action."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 16,
+        "entries": [
+          "When you reach 16th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Dancer's Choreo feature",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 17,
+        "entries": [
+          "At 17th level, you gain one feature granted by your Dancer's Choreo."
+        ],
+        "classFeature": "Dancer's Choreo feature|Dancer|TPDanc|17",
+        "gainSubclassFeature": true,
+        "ENG_name": "Dancer's Choreo feature"
+      },
+      {
+        "name": "Elusive",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 18,
+        "entries": [
+          "You are so hard to pin-down that attackers rarely gain the upper hand against you. No attack roll has advantage against you while you aren't {@condition incapacitated}."
+        ]
+      },
+      {
+        "name": "Ability Score Improvement",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 19,
+        "entries": [
+          "When you reach 19th level you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.",
+          "If your DM allows the use of feats, you may instead take a {@5etools feat|feats.html}."
+        ]
+      },
+      {
+        "name": "Encore",
+        "source": "TPDanc",
+        "className": "Dancer",
+        "classSource": "TPDanc",
+        "level": 20,
+        "entries": [
+          "If the target of your {@classFeature Step Up|Dancer|TPDanc|2} feature rolls a 20 on the d20 for the action you grant them with {@classFeature Step Up|Dancer|TPDanc|2}, they can take one additional action."
+        ]
+      }
+    ],
+    "subclassTitle": "Dancer's Choreo",
+    "hasFluff": true
+  },
+  "classes": [
+    "Bladed Bravo|TPDanc",
+    "Danse Macabre|TPDanc",
+    "Idolized Superstar|TPDanc",
+    "Noble Waltz|TPDanc",
+    "Rallying Harbinger|TPDanc",
+    "Sylvan Mirth|TPDanc",
+    "Thrashing Pit|TPDanc",
+    "Weave Teaser|TPDanc"
+  ]
+}
