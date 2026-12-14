@@ -1,0 +1,613 @@
+{
+  "dataType": "background",
+  "uid": "background_Shipwright|GoS",
+  "id": "Shipwright|GoS",
+  "Rules2024": false,
+  "source": "GoS",
+  "page": 33,
+  "skillProficiencies": [
+    {
+      "history": true,
+      "perception": true
+    }
+  ],
+  "toolProficiencies": [
+    {
+      "carpenter's tools": true,
+      "vehicles (water)": true
+    }
+  ],
+  "hasFluff": true,
+  "displayName": {
+    "zh": "船木工",
+    "en": "Shipwright"
+  },
+  "mainSource": {
+    "source": "GoS",
+    "page": 33
+  },
+  "allSources": [
+    {
+      "source": "GoS",
+      "page": 33
+    }
+  ],
+  "isReprinted": false,
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "You have sailed into war on the decks of great ships, patching their hulls with soup bowls and prayers. You once helped build a fishing vessel that single-handedly saved a town from starvation. You have seen a majestic prow in your dreams that you have not been able to replicate in wood. Since childhood, you have loved the water and have been captivated by the many vessels that travel on it."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "你在大战中登上了巨舰的甲板，用汤碗和祈祷修补它们的船体。你曾经帮助建造了一艘渔船，它独自拯救了一个小镇免于饥饿。你在梦中见过一个你无法用木头复制的雄伟船首。从小，你就热爱水，并对在水上航行的众多船只着迷。"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "name": "船木工",
+    "startingEquipment": [
+      {
+        "_": [
+          {
+            "item": "木匠工具|phb",
+            "displayName": "一套备受喜爱的木工工具"
+          },
+          {
+            "item": "书籍|phb",
+            "displayName": "空白书"
+          },
+          "墨水(1盎司/瓶)|phb",
+          "墨水笔|phb",
+          "旅行服装|phb",
+          {
+            "item": "小包|phb",
+            "containsValue": 1000
+          }
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Skill Proficiencies:",
+            "name": "技能熟练项：",
+            "type": "item",
+            "entry": "{@skill 历史}, {@skill 察觉}"
+          },
+          {
+            "ENG_name": "Tool Proficiencies:",
+            "name": "工具熟练：",
+            "type": "item",
+            "entry": "{@item 木匠工具|phb}, {@filter 载具 (水上)|items|source=phb;dmg|miscellaneous=平凡的|type=载具(水上)}"
+          },
+          {
+            "ENG_name": "Equipment:",
+            "name": "装备：",
+            "type": "item",
+            "entry": "一套备受喜爱的{@item 木匠工具|phb}，一本空白的{@item 书籍|phb}，{@item 墨水(1盎司/瓶)|phb|1盎司墨水}，一支{@item 墨水笔|phb}，一套{@item 旅行服装|phb}，以及一个装有 10 gp 的皮革{@item 小包|phb}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Feature: I'll Patch It!",
+        "name": "特性：我来修好它！",
+        "type": "entries",
+        "entries": [
+          "只要你有木匠工具和木材，你就可以对水上交通工具进行修理。当你使用这个能力时，你可以恢复水上交通工具船体的命中点数，等于 5 乘以你的熟练加值。在你完全修理并将其拖上岸之前，你不能再以这种方式对交通工具进行修补。"
+        ],
+        "data": {
+          "isFeature": true
+        }
+      },
+      {
+        "ENG_name": "Life at Sea",
+        "name": "海上生活",
+        "type": "entries",
+        "entries": [
+          "你在海上和港口的生活塑造了你；你可以通过掷骰子来决定它对你的影响，或者选择最适合你角色的元素。",
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "海洋的影响"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "{@b 宏伟蓝图。} 你正在为一艘新的、非常快速的船只制定计划和图纸。你必须尽可能多地检查不同类型的船只，以帮助确保你的设计成功。"
+              ],
+              [
+                "2",
+                "{@b 坚实与稳固。} 你修补了一艘战船，防止了它沉没。当地海军把你视为朋友。"
+              ],
+              [
+                "3",
+                "{@b 受青睐的。} 你坚持为商船的船体使用更厚的木板，这在它撞上暗礁时救了它免于沉没。你有一封永久的邀请函，可以访问商人的遥远豪宅。"
+              ],
+              [
+                "4",
+                "{@b 军备大师。} 你专门从事设计和安装海军防御系统。你能够轻松识别并判断这类物品的质量。"
+              ],
+              [
+                "5",
+                "{@b 地下组织。} 你在沿海的走私团伙中有联系人；你偶尔会修理罪犯的船只，以换取金钱和人情。"
+              ],
+              [
+                "6",
+                "{@b 深海之谜。} 你在独自航行时遇到了一个可能是神性存在的生物。与你的游戏主持人合作，确定这个实体向你揭示的关于深海的秘密。"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Suggested Characteristics",
+        "name": "建议人物特征",
+        "type": "entries",
+        "entries": [
+          "造船师是足智多谋的木工和设计师。他们通常在当地酒馆有一个专门的座位，因为造船师对沿海社区来说是非常宝贵的。有些人随海军舰队旅行，如果他们的性格适合，可能会担任军官。造船师喜欢动手工作，并且经常表演木工技艺，其他人可能会认为这是奇迹。",
+          {
+            "type": "table",
+            "caption": "船木工个性特点",
+            "colLabels": [
+              "d8",
+              "性格特点"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "我喜欢说话和被人听到，胜过我喜欢倾听。"
+              ],
+              [
+                "2",
+                "我非常喜欢解谜。"
+              ],
+              [
+                "3",
+                "我在压力下成长。"
+              ],
+              [
+                "4",
+                "我喜欢素描和设计物品，特别是船只。"
+              ],
+              [
+                "5",
+                "我不怕艰苦的工作——实际上，我更喜欢它。"
+              ],
+              [
+                "6",
+                "一根烟斗，一杯啤酒，还有海的味道：这就是天堂。"
+              ],
+              [
+                "7",
+                "我有无穷无尽的与海洋相关的警示故事。"
+              ],
+              [
+                "8",
+                "我不介意弄脏手。"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "船木工理想",
+            "colLabels": [
+              "d6",
+              "理念"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "船员。如果甲板上的每个人都贡献力量，我们就永远不会沉没。（善良）"
+              ],
+              [
+                "2",
+                "细致的线条。一艘船必须根据宇宙法则保持平衡。（守序）"
+              ],
+              [
+                "3",
+                "发明。用手头上的任何东西制造你需要的东西。（混乱）"
+              ],
+              [
+                "4",
+                "完美。衡量一个存在，发现其不足，是最大的失望。（邪恶）"
+              ],
+              [
+                "5",
+                "反思。浑浊的水总会随时间澄清。（任意）"
+              ],
+              [
+                "6",
+                "希望。海上的地平线承载着最大的希望。（任何）"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "船木工牵挂",
+            "colLabels": [
+              "d6",
+              "牵挂"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "我必须游历世界上所有的海洋，并目睹那里航行的船只。"
+              ],
+              [
+                "2",
+                "我声称的大部分财宝将用于丰富我的社区。"
+              ],
+              [
+                "3",
+                "我必须找到一种据说具有魔法属性的木材。"
+              ],
+              [
+                "4",
+                "我修理破碎的东西，以弥补我自己内心的破碎。"
+              ],
+              [
+                "5",
+                "我将打造一艘能够穿越最危险风暴的船只。"
+              ],
+              [
+                "6",
+                "一只克拉肯摧毁了我的杰作；它的牙齿将装饰我的壁炉。"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "船木工缺点",
+            "colLabels": [
+              "d6",
+              "缺陷"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "我不知道什么时候该扔掉某样东西。你永远不知道它什么时候可能再次有用。"
+              ],
+              [
+                "2",
+                "我对粗制滥造的工艺感到非常沮丧，以至于分心。"
+              ],
+              [
+                "3",
+                "尽管我是一个出色的工匠，我的作品往往看起来像是船上的。"
+              ],
+              [
+                "4",
+                "我如此沉迷于为复杂的发明绘制草图，以至于有时会忘记像吃饭和睡觉这样的小事。"
+              ],
+              [
+                "5",
+                "我对那些不擅长使用某种工具的人很挑剔。"
+              ],
+              [
+                "6",
+                "我有时会拿走不属于我的东西，特别是那些制作得非常好的东西。"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Shipwright",
+    "html": "<ul class=\"parser-list parser-list-list-hang-notitle\"><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">技能熟练项：</span><span class=\"parser-list-item-eng-name\">Skill Proficiencies:</span><span class=\"parser-list-item-entry\">{@skill 历史|PHB}, {@skill 察觉|PHB}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">工具熟练：</span><span class=\"parser-list-item-eng-name\">Tool Proficiencies:</span><span class=\"parser-list-item-entry\">{@item 木匠工具|phb}, {@filter 载具 (水上)|items|source=phb;dmg|miscellaneous=平凡的|type=载具(水上)}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">装备：</span><span class=\"parser-list-item-eng-name\">Equipment:</span><span class=\"parser-list-item-entry\">一套备受喜爱的{@item 木匠工具|phb}，一本空白的{@item 书籍|phb}，{@item 墨水(1盎司/瓶)|phb|1盎司墨水}，一支{@item 墨水笔|phb}，一套{@item 旅行服装|phb}，以及一个装有 10 gp 的皮革{@item 小包|phb}</span></li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">特性：我来修好它！</div><div class=\"parser-entries-eng-name\">Feature: I'll Patch It!</div><div class=\"parser-entries-content\">只要你有木匠工具和木材，你就可以对水上交通工具进行修理。当你使用这个能力时，你可以恢复水上交通工具船体的命中点数，等于 5 乘以你的熟练加值。在你完全修理并将其拖上岸之前，你不能再以这种方式对交通工具进行修补。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">海上生活</div><div class=\"parser-entries-eng-name\">Life at Sea</div><div class=\"parser-entries-content\">你在海上和港口的生活塑造了你；你可以通过掷骰子来决定它对你的影响，或者选择最适合你角色的元素。<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">海洋的影响</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">{@b 宏伟蓝图。} 你正在为一艘新的、非常快速的船只制定计划和图纸。你必须尽可能多地检查不同类型的船只，以帮助确保你的设计成功。</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">{@b 坚实与稳固。} 你修补了一艘战船，防止了它沉没。当地海军把你视为朋友。</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">{@b 受青睐的。} 你坚持为商船的船体使用更厚的木板，这在它撞上暗礁时救了它免于沉没。你有一封永久的邀请函，可以访问商人的遥远豪宅。</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">{@b 军备大师。} 你专门从事设计和安装海军防御系统。你能够轻松识别并判断这类物品的质量。</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">{@b 地下组织。} 你在沿海的走私团伙中有联系人；你偶尔会修理罪犯的船只，以换取金钱和人情。</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">{@b 深海之谜。} 你在独自航行时遇到了一个可能是神性存在的生物。与你的游戏主持人合作，确定这个实体向你揭示的关于深海的秘密。</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">建议人物特征</div><div class=\"parser-entries-eng-name\">Suggested Characteristics</div><div class=\"parser-entries-content\">造船师是足智多谋的木工和设计师。他们通常在当地酒馆有一个专门的座位，因为造船师对沿海社区来说是非常宝贵的。有些人随海军舰队旅行，如果他们的性格适合，可能会担任军官。造船师喜欢动手工作，并且经常表演木工技艺，其他人可能会认为这是奇迹。<table class=\"wiki-table\"><caption>船木工个性特点</caption><tr><th class=\"parser-col-2 text-center\">d8</th><th class=\"parser-col-10\">性格特点</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">我喜欢说话和被人听到，胜过我喜欢倾听。</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">我非常喜欢解谜。</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">我在压力下成长。</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">我喜欢素描和设计物品，特别是船只。</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">我不怕艰苦的工作——实际上，我更喜欢它。</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">一根烟斗，一杯啤酒，还有海的味道：这就是天堂。</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">我有无穷无尽的与海洋相关的警示故事。</td></tr><tr><td class=\"parser-col-2 text-center\">8</td><td class=\"parser-col-10\">我不介意弄脏手。</td></tr></table><table class=\"wiki-table\"><caption>船木工理想</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">理念</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">船员。如果甲板上的每个人都贡献力量，我们就永远不会沉没。（善良）</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">细致的线条。一艘船必须根据宇宙法则保持平衡。（守序）</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">发明。用手头上的任何东西制造你需要的东西。（混乱）</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">完美。衡量一个存在，发现其不足，是最大的失望。（邪恶）</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">反思。浑浊的水总会随时间澄清。（任意）</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">希望。海上的地平线承载着最大的希望。（任何）</td></tr></table><table class=\"wiki-table\"><caption>船木工牵挂</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">牵挂</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">我必须游历世界上所有的海洋，并目睹那里航行的船只。</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">我声称的大部分财宝将用于丰富我的社区。</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">我必须找到一种据说具有魔法属性的木材。</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">我修理破碎的东西，以弥补我自己内心的破碎。</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">我将打造一艘能够穿越最危险风暴的船只。</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">一只克拉肯摧毁了我的杰作；它的牙齿将装饰我的壁炉。</td></tr></table><table class=\"wiki-table\"><caption>船木工缺点</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">缺陷</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">我不知道什么时候该扔掉某样东西。你永远不知道它什么时候可能再次有用。</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">我对粗制滥造的工艺感到非常沮丧，以至于分心。</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">尽管我是一个出色的工匠，我的作品往往看起来像是船上的。</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">我如此沉迷于为复杂的发明绘制草图，以至于有时会忘记像吃饭和睡觉这样的小事。</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">我对那些不擅长使用某种工具的人很挑剔。</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">我有时会拿走不属于我的东西，特别是那些制作得非常好的东西。</td></tr></table></div></div>"
+  },
+  "en": {
+    "name": "Shipwright",
+    "startingEquipment": [
+      {
+        "_": [
+          {
+            "item": "carpenter's tools|phb",
+            "displayName": "set of well-loved carpenter's tools"
+          },
+          {
+            "item": "book|phb",
+            "displayName": "blank book"
+          },
+          "ink (1-ounce bottle)|phb",
+          "ink pen|phb",
+          "traveler's clothes|phb",
+          {
+            "item": "pouch|phb",
+            "containsValue": 1000
+          }
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Skill Proficiencies:",
+            "entry": "{@skill History}, {@skill Perception}"
+          },
+          {
+            "type": "item",
+            "name": "Tool Proficiencies:",
+            "entry": "{@item Carpenter's tools|phb}, {@filter Vehicles (water)|items|source=phb;dmg|miscellaneous=mundane|type=vehicle (water)}"
+          },
+          {
+            "type": "item",
+            "name": "Equipment:",
+            "entry": "A set of well-loved {@item carpenter's tools|phb}, a blank {@item book|phb}, {@item Ink (1-ounce bottle)|phb|1 ounce of ink}, an {@item ink pen|phb}, a set of {@item traveler's clothes|phb}, and a leather {@item pouch|phb} with 10 gp"
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Feature: I'll Patch It!",
+        "entries": [
+          "Provided you have carpenter's tools and wood, you can perform repairs on a water vehicle. When you use this ability, you restore a number of hit points to the hull of a water vehicle equal to 5 × your proficiency modifier. A vehicle cannot be patched by you in this way again until after it has been pulled ashore and fully repaired."
+        ],
+        "data": {
+          "isFeature": true
+        }
+      },
+      {
+        "type": "entries",
+        "name": "Life at Sea",
+        "entries": [
+          "Your life at sea and in port has shaped you; you can roll on the following table to determine its impact or choose an element that best fits your character.",
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "Sea's Influence"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "{@b Grand Designs.} You are working on plans and schematics for a new, very fast ship. You must examine as many different kinds of vessels as possible to help ensure the success of your design."
+              ],
+              [
+                "2",
+                "{@b Solid and Sound.} You patched up a war galley and prevented it from sinking. The local navy regards you as a friend."
+              ],
+              [
+                "3",
+                "{@b Favored.} You insisted on thicker planking for a merchant vessel's hull, which saved it from sinking when it smashed against a reef. You have a standing invitation to visit the merchant's distant mansion."
+              ],
+              [
+                "4",
+                "{@b Master of Armaments.} You specialized in designing and mounting defenses for the navy. You easily recognize and determine the quality of such items."
+              ],
+              [
+                "5",
+                "{@b Low Places.} You have contacts in the smuggling outfits along the coast; you occasionally repair the criminals' ships in exchange for coin and favors."
+              ],
+              [
+                "6",
+                "{@b Mysteries of the Deep.} You experienced an encounter with a possibly divine being while sailing alone. Work with your DM to determine the secret about the deep waters of the sea that this entity revealed to you."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Suggested Characteristics",
+        "entries": [
+          "Shipwrights are resourceful carpenters and designers. They often have a dedicated spot at the local tavern, since shipwrights are invaluable to coastal communities. Some travel with naval fleets and might serve as officers if their temperament suits it. Shipwrights have an affinity for working with their hands and often perform feats of carpentry that others might deem miraculous.",
+          {
+            "type": "table",
+            "caption": "Shipwright Personality Traits",
+            "colLabels": [
+              "d8",
+              "Personality Trait"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "I love talking and being heard more than I like to listen."
+              ],
+              [
+                "2",
+                "I'm extremely fond of puzzles."
+              ],
+              [
+                "3",
+                "I thrive under pressure."
+              ],
+              [
+                "4",
+                "I love sketching and designing objects, especially boats."
+              ],
+              [
+                "5",
+                "I'm not afraid of hard work—in fact, I prefer it."
+              ],
+              [
+                "6",
+                "A pipe, an ale, and the smell of the sea: paradise."
+              ],
+              [
+                "7",
+                "I have an endless supply of cautionary tales related to the sea."
+              ],
+              [
+                "8",
+                "I don't mind getting my hands dirty."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Shipwright Ideals",
+            "colLabels": [
+              "d6",
+              "Ideal"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "Crew. If everyone on deck pitches in, we'll never sink. (Good)"
+              ],
+              [
+                "2",
+                "Careful Lines. A ship must be balanced according to the laws of the universe. (Lawful)"
+              ],
+              [
+                "3",
+                "Invention. Make what you need out of whatever is at hand. (Chaotic)"
+              ],
+              [
+                "4",
+                "Perfection. To measure a being and find it lacking is the greatest disappointment. (Evil)"
+              ],
+              [
+                "5",
+                "Reflection. Muddied water always clears in time. (Any)"
+              ],
+              [
+                "6",
+                "Hope. The horizon at sea holds the greatest promise. (Any)"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Shipwright Bonds",
+            "colLabels": [
+              "d6",
+              "Bond"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "I must visit all the oceans of the world and behold the ships that sail there."
+              ],
+              [
+                "2",
+                "Much of the treasure I claim will be used to enrich my community."
+              ],
+              [
+                "3",
+                "I must find a kind of wood rumored to possess magical qualities."
+              ],
+              [
+                "4",
+                "I repair broken things to redeem what's broken in myself."
+              ],
+              [
+                "5",
+                "I will craft a boat capable of sailing through the most dangerous of storms."
+              ],
+              [
+                "6",
+                "A kraken destroyed my masterpiece; its teeth shall adorn my hearth."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Shipwright Flaws",
+            "colLabels": [
+              "d6",
+              "Flaw"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                "1",
+                "I don't know when to throw something away. You never know when it might be useful again."
+              ],
+              [
+                "2",
+                "I get frustrated to the point of distraction by shoddy craftsmanship."
+              ],
+              [
+                "3",
+                "Though I am an excellent crafter, my work tends to look as though it belongs on a ship."
+              ],
+              [
+                "4",
+                "I am so obsessed with sketching my ideas for elaborate inventions that I sometimes forget little thing like eating and sleeping."
+              ],
+              [
+                "5",
+                "I'm judgmental of those who are not skilled with tools of some kind."
+              ],
+              [
+                "6",
+                "I sometimes take things that don't belong to me, especially if they are very well made."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "html": "<ul class=\"parser-list parser-list-list-hang-notitle\"><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Skill Proficiencies:</span><span class=\"parser-list-item-entry\">{@skill History|PHB}, {@skill Perception|PHB}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Tool Proficiencies:</span><span class=\"parser-list-item-entry\">{@item Carpenter's tools|phb}, {@filter Vehicles (water)|items|source=phb;dmg|miscellaneous=mundane|type=vehicle (water)}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Equipment:</span><span class=\"parser-list-item-entry\">A set of well-loved {@item carpenter's tools|phb}, a blank {@item book|phb}, {@item Ink (1-ounce bottle)|phb|1 ounce of ink}, an {@item ink pen|phb}, a set of {@item traveler's clothes|phb}, and a leather {@item pouch|phb} with 10 gp</span></li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Feature: I'll Patch It!</div><div class=\"parser-entries-content\">Provided you have carpenter's tools and wood, you can perform repairs on a water vehicle. When you use this ability, you restore a number of hit points to the hull of a water vehicle equal to 5 × your proficiency modifier. A vehicle cannot be patched by you in this way again until after it has been pulled ashore and fully repaired.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Life at Sea</div><div class=\"parser-entries-content\">Your life at sea and in port has shaped you; you can roll on the following table to determine its impact or choose an element that best fits your character.<table class=\"wiki-table\"><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">Sea's Influence</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">{@b Grand Designs.} You are working on plans and schematics for a new, very fast ship. You must examine as many different kinds of vessels as possible to help ensure the success of your design.</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">{@b Solid and Sound.} You patched up a war galley and prevented it from sinking. The local navy regards you as a friend.</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">{@b Favored.} You insisted on thicker planking for a merchant vessel's hull, which saved it from sinking when it smashed against a reef. You have a standing invitation to visit the merchant's distant mansion.</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">{@b Master of Armaments.} You specialized in designing and mounting defenses for the navy. You easily recognize and determine the quality of such items.</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">{@b Low Places.} You have contacts in the smuggling outfits along the coast; you occasionally repair the criminals' ships in exchange for coin and favors.</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">{@b Mysteries of the Deep.} You experienced an encounter with a possibly divine being while sailing alone. Work with your DM to determine the secret about the deep waters of the sea that this entity revealed to you.</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Suggested Characteristics</div><div class=\"parser-entries-content\">Shipwrights are resourceful carpenters and designers. They often have a dedicated spot at the local tavern, since shipwrights are invaluable to coastal communities. Some travel with naval fleets and might serve as officers if their temperament suits it. Shipwrights have an affinity for working with their hands and often perform feats of carpentry that others might deem miraculous.<table class=\"wiki-table\"><caption>Shipwright Personality Traits</caption><tr><th class=\"parser-col-2 text-center\">d8</th><th class=\"parser-col-10\">Personality Trait</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">I love talking and being heard more than I like to listen.</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">I'm extremely fond of puzzles.</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">I thrive under pressure.</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">I love sketching and designing objects, especially boats.</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">I'm not afraid of hard work—in fact, I prefer it.</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">A pipe, an ale, and the smell of the sea: paradise.</td></tr><tr><td class=\"parser-col-2 text-center\">7</td><td class=\"parser-col-10\">I have an endless supply of cautionary tales related to the sea.</td></tr><tr><td class=\"parser-col-2 text-center\">8</td><td class=\"parser-col-10\">I don't mind getting my hands dirty.</td></tr></table><table class=\"wiki-table\"><caption>Shipwright Ideals</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">Ideal</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">Crew. If everyone on deck pitches in, we'll never sink. (Good)</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">Careful Lines. A ship must be balanced according to the laws of the universe. (Lawful)</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">Invention. Make what you need out of whatever is at hand. (Chaotic)</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">Perfection. To measure a being and find it lacking is the greatest disappointment. (Evil)</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">Reflection. Muddied water always clears in time. (Any)</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">Hope. The horizon at sea holds the greatest promise. (Any)</td></tr></table><table class=\"wiki-table\"><caption>Shipwright Bonds</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">Bond</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">I must visit all the oceans of the world and behold the ships that sail there.</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">Much of the treasure I claim will be used to enrich my community.</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">I must find a kind of wood rumored to possess magical qualities.</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">I repair broken things to redeem what's broken in myself.</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">I will craft a boat capable of sailing through the most dangerous of storms.</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">A kraken destroyed my masterpiece; its teeth shall adorn my hearth.</td></tr></table><table class=\"wiki-table\"><caption>Shipwright Flaws</caption><tr><th class=\"parser-col-2 text-center\">d6</th><th class=\"parser-col-10\">Flaw</th></tr><tr><td class=\"parser-col-2 text-center\">1</td><td class=\"parser-col-10\">I don't know when to throw something away. You never know when it might be useful again.</td></tr><tr><td class=\"parser-col-2 text-center\">2</td><td class=\"parser-col-10\">I get frustrated to the point of distraction by shoddy craftsmanship.</td></tr><tr><td class=\"parser-col-2 text-center\">3</td><td class=\"parser-col-10\">Though I am an excellent crafter, my work tends to look as though it belongs on a ship.</td></tr><tr><td class=\"parser-col-2 text-center\">4</td><td class=\"parser-col-10\">I am so obsessed with sketching my ideas for elaborate inventions that I sometimes forget little thing like eating and sleeping.</td></tr><tr><td class=\"parser-col-2 text-center\">5</td><td class=\"parser-col-10\">I'm judgmental of those who are not skilled with tools of some kind.</td></tr><tr><td class=\"parser-col-2 text-center\">6</td><td class=\"parser-col-10\">I sometimes take things that don't belong to me, especially if they are very well made.</td></tr></table></div></div>"
+  }
+}

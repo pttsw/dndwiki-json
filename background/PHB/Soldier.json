@@ -1,0 +1,655 @@
+{
+  "dataType": "background",
+  "uid": "background_Soldier|PHB",
+  "id": "Soldier|PHB",
+  "Rules2024": false,
+  "source": "PHB",
+  "page": 140,
+  "basicRules": true,
+  "skillProficiencies": [
+    {
+      "athletics": true,
+      "intimidation": true
+    }
+  ],
+  "toolProficiencies": [
+    {
+      "anyGamingSet": 1,
+      "vehicles (land)": true
+    }
+  ],
+  "hasFluff": true,
+  "translator": "不全书",
+  "displayName": {
+    "zh": "士兵",
+    "en": "Soldier"
+  },
+  "mainSource": {
+    "source": "PHB",
+    "page": 140
+  },
+  "allSources": [
+    {
+      "source": "PHB",
+      "page": 140
+    },
+    {
+      "source": "XPHB",
+      "page": 185
+    }
+  ],
+  "relatedVersions": [
+    "Soldier|XPHB"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Soldier|XPHB"
+  ],
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "War has been your life for as long as you care to remember. You trained as a youth, studied the use of weapons and armor, learned basic survival techniques, including how to stay alive on the battlefield. You might have been part of a standing national army or a mercenary company, or perhaps a member of a local militia who rose to prominence during a recent war.",
+                "When you choose this background, work with your DM to determine which military organization you were a part of, how far through its ranks you progressed, and what kind of experiences you had during your military career. Was it a standing army, a town guard, or a village militia? Or it might have been a noble's or merchant's private army, or a mercenary company."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "你记忆中的生活就只有战争。由于自幼受训，你学习了各种武器与护甲的使用方式，掌握了各种求生技巧，因而也懂得如何在战场中存活。你可能曾是一支国家常规军或一支雇佣兵团中的一员，又或者是最近战场上一支战绩标榜的民兵部队中的一员。",
+                "当你选择此背景时，与你的 DM 一起讨论你所属军事组织的具体信息，以及你在其内的军衔高低，还有你在军事生涯所经历的具体事件。你曾出任于一支常规军、城市守卫，亦或乡村民兵？又或者是作为一名贵族或商人的私人保镖，或是一名雇佣兵。"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zh": {
+    "name": "士兵",
+    "reprintedAs": [
+      "士兵|XPHB"
+    ],
+    "startingEquipment": [
+      {
+        "_": [
+          {
+            "special": "军阶徽记"
+          },
+          {
+            "special": "一件从某个倒下的敌人身上得到的战利品（一把匕首，毁坏的武器或是军旗碎片）"
+          },
+          "普通服装|phb",
+          {
+            "item": "小包|phb",
+            "containsValue": 1000
+          }
+        ]
+      },
+      {
+        "a": [
+          {
+            "item": "骰子组|phb",
+            "displayName": "骨质骰子套装"
+          }
+        ],
+        "b": [
+          "整副纸牌|phb"
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Skill Proficiencies:",
+            "name": "技能熟练项：",
+            "type": "item",
+            "entry": "{@skill 运动}, {@skill 威吓}"
+          },
+          {
+            "ENG_name": "Tool Proficiencies:",
+            "name": "工具熟练：",
+            "type": "item",
+            "entry": "一种{@filter 赌具|items|source=phb|miscellaneous=平凡的|type=赌具}、{@filter 载具 (陆运)|items|source=phb;dmg|miscellaneous=平凡的|type=载具（陆运）}"
+          },
+          {
+            "ENG_name": "Equipment:",
+            "name": "装备：",
+            "type": "item",
+            "entry": "一枚军衔徽记，一件从某个倒下的敌人身上得到的战利品（一把{@item 匕首|phb}，毁坏的武器或是军旗碎片），一套{@item 骰子组|phb}或一组{@item 整副纸牌|phb}，一套普通{@item 普通服装|phb}，以及一个装有 10 gp 的{@item 小包|phb}"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Feature: Military Rank",
+        "name": "特性：军衔",
+        "type": "entries",
+        "entries": [
+          "你作为士兵时曾获得过军衔。那些忠于你之前所在组织的士兵仍会承认你的权威与影响，而其中军衔比你低的人甚至依然会遵从你的命令。凭借军衔的影响，你可以向其他士兵临时征用简单的装备或马匹。并且还可以凭此随意通过那些承认你军衔的友方军队大营和堡垒。"
+        ],
+        "data": {
+          "isFeature": true
+        }
+      },
+      {
+        "ENG_name": "Specialty",
+        "name": "手法",
+        "type": "entries",
+        "entries": [
+          "你在身为士兵的时期曾在你的小组或部队中任职一个特定的专职。参照下表投一个 d8 随机决定角色的专职，或是直接从表中自行选择：",
+          {
+            "type": "table",
+            "colLabels": [
+              "d8",
+              "职能"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "军官"
+              ],
+              [
+                "2",
+                "斥候"
+              ],
+              [
+                "3",
+                "步兵"
+              ],
+              [
+                "4",
+                "骑兵"
+              ],
+              [
+                "5",
+                "医疗师"
+              ],
+              [
+                "6",
+                "军需官"
+              ],
+              [
+                "7",
+                "旗手"
+              ],
+              [
+                "8",
+                "后勤人员（厨师、铁匠或类似职业）"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Suggested Characteristics",
+        "name": "建议人物特征",
+        "type": "entries",
+        "entries": [
+          "战争的恐怖连同兵役中的严苛纪律在所有的士兵心中刻下了印记，塑造了他们的理想，凝成了牢固的牵绊，甚至还会在他们身上留下伤疤，或是使他们变得对恐惧、羞愧和憎恨等情绪更加敏感。",
+          {
+            "type": "table",
+            "colLabels": [
+              "d8",
+              "性格特点"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "我总是表现的恭敬有礼。"
+              ],
+              [
+                "2",
+                "我的心中总是萦绕着战争时的记忆，那些残暴的画面总是挥之不去。"
+              ],
+              [
+                "3",
+                "我曾失去太多的朋友，而现在已经很难交个新的朋友了。"
+              ],
+              [
+                "4",
+                "我的军事生涯曾经历过各种情况，所以我能以此讲出许多鼓舞人心而又发人深省的故事。"
+              ],
+              [
+                "5",
+                "我能盯着一只地狱犬看而毫不畏缩。"
+              ],
+              [
+                "6",
+                "我喜欢强壮的感觉并且乐于打坏东西。"
+              ],
+              [
+                "7",
+                "我有着粗俗的幽默感。"
+              ],
+              [
+                "8",
+                "我迎难而上直面问题。一个简单直接的解决方案是通往成功的最佳路径。"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "理念"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "大义 Greater Good。我们的使命即是为保卫他人而献出自己的生命。（善良)"
+              ],
+              [
+                "2",
+                "责任 Responsibility。我服从权力，并且只做必须做的事。（守序）"
+              ],
+              [
+                "3",
+                "独立 Independence。盲目的服从命令，某种意义上就相当于接受暴君统治。（混乱）"
+              ],
+              [
+                "4",
+                "力量 Might。生活与战争一样，只有更强大的一方才能获胜。（邪恶）"
+              ],
+              [
+                "5",
+                "自持自重 Live and Let Live。不该以理想之名行杀戮之事，或是以其名义发动战争。（中立）"
+              ],
+              [
+                "6",
+                "国家 Nation。我的城市、国家和人民是最重要的事。（任意）"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "牵挂"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "我依然会以性命保护曾一起共事之人。"
+              ],
+              [
+                "2",
+                "有人在战场上救过我的命。因而现在我也不会丢下任何一个朋友。"
+              ],
+              [
+                "3",
+                "荣誉即吾命。"
+              ],
+              [
+                "4",
+                "我永远不会忘记队伍曾遭受到的惨败，以及当时的敌人。"
+              ],
+              [
+                "5",
+                "那些与我同袍的人值得为之豁出性命。"
+              ],
+              [
+                "6",
+                "我为那些无法为他们自己战斗的人而战。"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "缺陷"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "我们曾在战场上面对的凶暴的敌人依然会令我恐惧的发抖。"
+              ],
+              [
+                "2",
+                "除那些久经沙场的武士外，任何人都不值得我尊重。"
+              ],
+              [
+                "3",
+                "我曾在战场上犯了一个严重的错并为此伤害了许多生命——而我为了能守住这个秘密愿意做任何事。"
+              ],
+              [
+                "4",
+                "我对敌人的仇恨盲目而缺乏理性。"
+              ],
+              [
+                "5",
+                "我遵从法律，而不管其律条是否会招致不幸。"
+              ],
+              [
+                "6",
+                "我在犯错时宁可吞掉自己的护甲也不愿承认。"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Soldier",
+    "html": "<ul class=\"parser-list parser-list-list-hang-notitle\"><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">技能熟练项：</span><span class=\"parser-list-item-eng-name\">Skill Proficiencies:</span><span class=\"parser-list-item-entry\">{@skill 运动|PHB}, {@skill 威吓|PHB}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">工具熟练：</span><span class=\"parser-list-item-eng-name\">Tool Proficiencies:</span><span class=\"parser-list-item-entry\">一种{@filter 赌具|items|source=phb|miscellaneous=平凡的|type=赌具}、{@filter 载具 (陆运)|items|source=phb;dmg|miscellaneous=平凡的|type=载具（陆运）}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">装备：</span><span class=\"parser-list-item-eng-name\">Equipment:</span><span class=\"parser-list-item-entry\">一枚军衔徽记，一件从某个倒下的敌人身上得到的战利品（一把{@item 匕首|phb}，毁坏的武器或是军旗碎片），一套{@item 骰子组|phb}或一组{@item 整副纸牌|phb}，一套普通{@item 普通服装|phb}，以及一个装有 10 gp 的{@item 小包|phb}</span></li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">特性：军衔</div><div class=\"parser-entries-eng-name\">Feature: Military Rank</div><div class=\"parser-entries-content\">你作为士兵时曾获得过军衔。那些忠于你之前所在组织的士兵仍会承认你的权威与影响，而其中军衔比你低的人甚至依然会遵从你的命令。凭借军衔的影响，你可以向其他士兵临时征用简单的装备或马匹。并且还可以凭此随意通过那些承认你军衔的友方军队大营和堡垒。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">手法</div><div class=\"parser-entries-eng-name\">Specialty</div><div class=\"parser-entries-content\">你在身为士兵的时期曾在你的小组或部队中任职一个特定的专职。参照下表投一个 d8 随机决定角色的专职，或是直接从表中自行选择：<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d8</th><th class=\"parser-col-11\">职能</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">军官</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">斥候</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">步兵</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">骑兵</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">医疗师</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">军需官</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-11\">旗手</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-11\">后勤人员（厨师、铁匠或类似职业）</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">建议人物特征</div><div class=\"parser-entries-eng-name\">Suggested Characteristics</div><div class=\"parser-entries-content\">战争的恐怖连同兵役中的严苛纪律在所有的士兵心中刻下了印记，塑造了他们的理想，凝成了牢固的牵绊，甚至还会在他们身上留下伤疤，或是使他们变得对恐惧、羞愧和憎恨等情绪更加敏感。<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d8</th><th class=\"parser-col-11\">性格特点</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">我总是表现的恭敬有礼。</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">我的心中总是萦绕着战争时的记忆，那些残暴的画面总是挥之不去。</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">我曾失去太多的朋友，而现在已经很难交个新的朋友了。</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">我的军事生涯曾经历过各种情况，所以我能以此讲出许多鼓舞人心而又发人深省的故事。</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">我能盯着一只地狱犬看而毫不畏缩。</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">我喜欢强壮的感觉并且乐于打坏东西。</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-11\">我有着粗俗的幽默感。</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-11\">我迎难而上直面问题。一个简单直接的解决方案是通往成功的最佳路径。</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">理念</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">大义 Greater Good。我们的使命即是为保卫他人而献出自己的生命。（善良)</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">责任 Responsibility。我服从权力，并且只做必须做的事。（守序）</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">独立 Independence。盲目的服从命令，某种意义上就相当于接受暴君统治。（混乱）</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">力量 Might。生活与战争一样，只有更强大的一方才能获胜。（邪恶）</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">自持自重 Live and Let Live。不该以理想之名行杀戮之事，或是以其名义发动战争。（中立）</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">国家 Nation。我的城市、国家和人民是最重要的事。（任意）</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">牵挂</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">我依然会以性命保护曾一起共事之人。</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">有人在战场上救过我的命。因而现在我也不会丢下任何一个朋友。</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">荣誉即吾命。</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">我永远不会忘记队伍曾遭受到的惨败，以及当时的敌人。</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">那些与我同袍的人值得为之豁出性命。</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">我为那些无法为他们自己战斗的人而战。</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">缺陷</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">我们曾在战场上面对的凶暴的敌人依然会令我恐惧的发抖。</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">除那些久经沙场的武士外，任何人都不值得我尊重。</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">我曾在战场上犯了一个严重的错并为此伤害了许多生命——而我为了能守住这个秘密愿意做任何事。</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">我对敌人的仇恨盲目而缺乏理性。</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">我遵从法律，而不管其律条是否会招致不幸。</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">我在犯错时宁可吞掉自己的护甲也不愿承认。</td></tr></table></div></div>"
+  },
+  "en": {
+    "name": "Soldier",
+    "reprintedAs": [
+      "Soldier|XPHB"
+    ],
+    "startingEquipment": [
+      {
+        "_": [
+          {
+            "special": "insignia of rank"
+          },
+          {
+            "special": "trophy taken from a fallen enemy (a dagger, broken blade, or piece of a banner)"
+          },
+          "common clothes|phb",
+          {
+            "item": "pouch|phb",
+            "containsValue": 1000
+          }
+        ]
+      },
+      {
+        "a": [
+          {
+            "item": "dice set|phb",
+            "displayName": "bone dice set"
+          }
+        ],
+        "b": [
+          "playing card set|phb"
+        ]
+      }
+    ],
+    "entries": [
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Skill Proficiencies:",
+            "entry": "{@skill Athletics}, {@skill Intimidation}"
+          },
+          {
+            "type": "item",
+            "name": "Tool Proficiencies:",
+            "entry": "One type of {@filter gaming set|items|source=phb|miscellaneous=mundane|type=gaming set}, {@filter vehicles (land)|items|source=phb;dmg|miscellaneous=mundane|type=vehicle (land)}"
+          },
+          {
+            "type": "item",
+            "name": "Equipment:",
+            "entry": "An insignia of rank, a trophy taken from a fallen enemy (a {@item dagger|phb}, broken blade, or piece of a banner), a bone {@item dice set|phb} or {@item playing card set|phb}, a set of {@item common clothes|phb}, and a belt {@item pouch|phb} containing 10 gp"
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Feature: Military Rank",
+        "entries": [
+          "You have a military rank from your career as a soldier. Soldiers loyal to your former military organization still recognize your authority and influence, and they defer to you if they are of a lower rank. You can invoke your rank to exert influence over other soldiers and requisition simple equipment or horses for temporary use. You can also usually gain access to friendly military encampments and fortresses where your rank is recognized."
+        ],
+        "data": {
+          "isFeature": true
+        }
+      },
+      {
+        "type": "entries",
+        "name": "Specialty",
+        "entries": [
+          "During your time as a soldier, you had a specific role to play in your unit or army. Roll a d8 or choose from the options in the table below to determine your role:",
+          {
+            "type": "table",
+            "colLabels": [
+              "d8",
+              "Role"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "Officer"
+              ],
+              [
+                "2",
+                "Scout"
+              ],
+              [
+                "3",
+                "Infantry"
+              ],
+              [
+                "4",
+                "Cavalry"
+              ],
+              [
+                "5",
+                "Healer"
+              ],
+              [
+                "6",
+                "Quartermaster"
+              ],
+              [
+                "7",
+                "Standard-bearer"
+              ],
+              [
+                "8",
+                "Support staff (cook, blacksmith, or the like)"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Suggested Characteristics",
+        "entries": [
+          "The horrors of war combined with the rigid discipline of military service leave their mark on all soldiers, shaping their ideals, creating strong bonds, and often leaving them scarred and vulnerable to fear, shame, and hatred.",
+          {
+            "type": "table",
+            "colLabels": [
+              "d8",
+              "Personality Trait"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "I'm always polite and respectful."
+              ],
+              [
+                "2",
+                "I'm haunted by memories of war. I can't get the images of violence out of my mind."
+              ],
+              [
+                "3",
+                "I've lost too many friends, and I'm slow to make new ones."
+              ],
+              [
+                "4",
+                "I'm full of inspiring and cautionary tales from my military experience relevant to almost every combat situation."
+              ],
+              [
+                "5",
+                "I can stare down a hell hound without flinching."
+              ],
+              [
+                "6",
+                "I enjoy being strong and like breaking things."
+              ],
+              [
+                "7",
+                "I have a crude sense of humor."
+              ],
+              [
+                "8",
+                "I face problems head-on. A simple, direct solution is the best path to success."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "Ideal"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "Greater Good. Our lot is to lay down our lives in defense of others. (Good)"
+              ],
+              [
+                "2",
+                "Responsibility. I do what I must and obey just authority. (Lawful)"
+              ],
+              [
+                "3",
+                "Independence. When people follow orders blindly, they embrace a kind of tyranny. (Chaotic)"
+              ],
+              [
+                "4",
+                "Might. In life as in war, the stronger force wins. (Evil)"
+              ],
+              [
+                "5",
+                "Live and Let Live. Ideals aren't worth killing over or going to war for. (Neutral)"
+              ],
+              [
+                "6",
+                "Nation. My city, nation, or people are all that matter. (Any)"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "Bond"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "I would still lay down my life for the people I served with."
+              ],
+              [
+                "2",
+                "Someone saved my life on the battlefield. To this day, I will never leave a friend behind."
+              ],
+              [
+                "3",
+                "My honor is my life."
+              ],
+              [
+                "4",
+                "I'll never forget the crushing defeat my company suffered or the enemies who dealt it."
+              ],
+              [
+                "5",
+                "Those who fight beside me are those worth dying for."
+              ],
+              [
+                "6",
+                "I fight for those who cannot fight for themselves."
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "d6",
+              "Flaw"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "1",
+                "The monstrous enemy we faced in battle still leaves me quivering with fear."
+              ],
+              [
+                "2",
+                "I have little respect for anyone who is not a proven warrior."
+              ],
+              [
+                "3",
+                "I made a terrible mistake in battle that cost many lives—and I would do anything to keep that mistake secret."
+              ],
+              [
+                "4",
+                "My hatred of my enemies is blinding and unreasoning."
+              ],
+              [
+                "5",
+                "I obey the law, even if the law causes misery."
+              ],
+              [
+                "6",
+                "I'd rather eat my armor than admit when I'm wrong."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "html": "<ul class=\"parser-list parser-list-list-hang-notitle\"><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Skill Proficiencies:</span><span class=\"parser-list-item-entry\">{@skill Athletics|PHB}, {@skill Intimidation|PHB}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Tool Proficiencies:</span><span class=\"parser-list-item-entry\">One type of {@filter gaming set|items|source=phb|miscellaneous=mundane|type=gaming set}, {@filter vehicles (land)|items|source=phb;dmg|miscellaneous=mundane|type=vehicle (land)}</span></li><li class=\"parser-list-item\"><span class=\"parser-list-item-name\">Equipment:</span><span class=\"parser-list-item-entry\">An insignia of rank, a trophy taken from a fallen enemy (a {@item dagger|phb}, broken blade, or piece of a banner), a bone {@item dice set|phb} or {@item playing card set|phb}, a set of {@item common clothes|phb}, and a belt {@item pouch|phb} containing 10 gp</span></li></ul>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Feature: Military Rank</div><div class=\"parser-entries-content\">You have a military rank from your career as a soldier. Soldiers loyal to your former military organization still recognize your authority and influence, and they defer to you if they are of a lower rank. You can invoke your rank to exert influence over other soldiers and requisition simple equipment or horses for temporary use. You can also usually gain access to friendly military encampments and fortresses where your rank is recognized.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Specialty</div><div class=\"parser-entries-content\">During your time as a soldier, you had a specific role to play in your unit or army. Roll a d8 or choose from the options in the table below to determine your role:<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d8</th><th class=\"parser-col-11\">Role</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">Officer</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">Scout</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">Infantry</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">Cavalry</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">Healer</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">Quartermaster</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-11\">Standard-bearer</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-11\">Support staff (cook, blacksmith, or the like)</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Suggested Characteristics</div><div class=\"parser-entries-content\">The horrors of war combined with the rigid discipline of military service leave their mark on all soldiers, shaping their ideals, creating strong bonds, and often leaving them scarred and vulnerable to fear, shame, and hatred.<table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d8</th><th class=\"parser-col-11\">Personality Trait</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">I'm always polite and respectful.</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">I'm haunted by memories of war. I can't get the images of violence out of my mind.</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">I've lost too many friends, and I'm slow to make new ones.</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">I'm full of inspiring and cautionary tales from my military experience relevant to almost every combat situation.</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">I can stare down a hell hound without flinching.</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">I enjoy being strong and like breaking things.</td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-col-11\">I have a crude sense of humor.</td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-col-11\">I face problems head-on. A simple, direct solution is the best path to success.</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">Ideal</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">Greater Good. Our lot is to lay down our lives in defense of others. (Good)</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">Responsibility. I do what I must and obey just authority. (Lawful)</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">Independence. When people follow orders blindly, they embrace a kind of tyranny. (Chaotic)</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">Might. In life as in war, the stronger force wins. (Evil)</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">Live and Let Live. Ideals aren't worth killing over or going to war for. (Neutral)</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">Nation. My city, nation, or people are all that matter. (Any)</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">Bond</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">I would still lay down my life for the people I served with.</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">Someone saved my life on the battlefield. To this day, I will never leave a friend behind.</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">My honor is my life.</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">I'll never forget the crushing defeat my company suffered or the enemies who dealt it.</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">Those who fight beside me are those worth dying for.</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">I fight for those who cannot fight for themselves.</td></tr></table><table class=\"wiki-table\"><tr><th class=\"parser-col-1 text-center\">d6</th><th class=\"parser-col-11\">Flaw</th></tr><tr><td class=\"parser-col-1 text-center\">1</td><td class=\"parser-col-11\">The monstrous enemy we faced in battle still leaves me quivering with fear.</td></tr><tr><td class=\"parser-col-1 text-center\">2</td><td class=\"parser-col-11\">I have little respect for anyone who is not a proven warrior.</td></tr><tr><td class=\"parser-col-1 text-center\">3</td><td class=\"parser-col-11\">I made a terrible mistake in battle that cost many lives—and I would do anything to keep that mistake secret.</td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-col-11\">My hatred of my enemies is blinding and unreasoning.</td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-col-11\">I obey the law, even if the law causes misery.</td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-col-11\">I'd rather eat my armor than admit when I'm wrong.</td></tr></table></div></div>"
+  }
+}
