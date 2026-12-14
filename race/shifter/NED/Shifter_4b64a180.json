@@ -1,0 +1,105 @@
+{
+  "dataType": "race",
+  "uid": "race_Shifter|NED",
+  "id": "Shifter|NED",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Shifter"
+  },
+  "mainSource": {
+    "source": "NED",
+    "page": 12
+  },
+  "allSources": [
+    {
+      "source": "NED",
+      "page": 12
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "_copy": "",
+    "ability": "",
+    "languageProficiencies": ""
+  },
+  "en": {
+    "name": "Shifter",
+    "_copy": {
+      "name": "Shifter",
+      "source": "MPMM",
+      "_mod": {
+        "lineage": "remove",
+        "entries": [
+          {
+            "mode": "prependArr",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Ability Score Info",
+                "page": 12,
+                "entries": [
+                  "If you choose the option to increase two ability scores by two, you must also decrease your Dexterity, Constitution or Charisma score by 2."
+                ]
+              }
+            ]
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "additional benefit based on one of the following options",
+            "with": "additional benefit based on two of the following options",
+            "flags": "i"
+          },
+          {
+            "mode": "appendArr",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Languages",
+                "page": 1,
+                "entries": [
+                  "You can speak, read and write Common and one standard language of your choice."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ability": [
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "int",
+              "wis"
+            ],
+            "weights": [
+              2,
+              2
+            ]
+          },
+          "amount": 1
+        }
+      },
+      {
+        "str": 1,
+        "int": 1,
+        "wis": 1
+      }
+    ],
+    "languageProficiencies": [
+      {
+        "common": true,
+        "anyStandard": 1
+      }
+    ]
+  },
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "races": []
+}

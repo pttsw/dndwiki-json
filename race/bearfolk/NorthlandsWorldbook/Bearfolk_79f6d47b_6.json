@@ -1,0 +1,313 @@
+{
+  "dataType": "race",
+  "uid": "race_Bearfolk|NorthlandsWorldbook",
+  "id": "Bearfolk|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "size": [
+    "M"
+  ],
+  "speed": 30,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "resist": [
+    "cold"
+  ],
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "displayName": {
+    "zh": "熊民",
+    "en": "Bearfolk"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "熊民",
+    "sizeEntry": {
+      "ENG_name": "Size:",
+      "type": "item",
+      "name": "体型：",
+      "entries": [
+        "中型。熊民通常高大健壮，身高可达7尺以上，体重在250到350磅之间。"
+      ]
+    },
+    "entries": [
+      {
+        "type": "entries",
+        "name": "顶级掠食者",
+        "ENG_name": "Apex Predator",
+        "entries": [
+          "当你进行魅力检定时，你可以将你的力量或体质调整值加到其上（在角色创建时决定用哪一项）。你可以使用此特性等同于{@variantrule 熟练|XPHB|熟练加值}的次数，并在完成一次{@variantrule 长休|XPHB}后重获所有已耗次数。"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "野性之心",
+        "ENG_name": "Wild Heart",
+        "entries": [
+          "当你有意识且未处于{@condition 失能|XPHB}状态时，你和5尺内的盟友生物对抗{@condition 恐慌|XPHB}状态的豁免具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "厚实毛皮",
+        "ENG_name": "Thick Coat",
+        "entries": [
+          "你对冷冻伤害具有{@variantrule 抗性|XPHB}，并对极度寒冷的影响具有{@variantrule 免疫|XPHB}。"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "熊民血脉",
+        "ENG_name": "Bearfolk Lineage",
+        "entries": [
+          "你属于一个赋予你超自然能力的血脉。从熊民血脉表中选择一门传承。依据你的选择——安达里或加尔哈姆尔——你将获得不同的收益。",
+          {
+            "type": "table",
+            "caption": "熊民血脉",
+            "colLabels": [
+              "血脉",
+              "收益"
+            ],
+            "colStyles": [
+              "col-4 text-left",
+              "col-8 text-left"
+            ],
+            "rows": [
+              [
+                "安达里",
+                {
+                  "type": "item",
+                  "name": "自然之赐",
+                  "ENG_name": "Nature's Gift",
+                  "entries": [
+                    "你知晓一个来自{@filter 德鲁伊法术列表|spells|level=0|class=druid}的自选戏法。感知是你施展该戏法的施法属性。"
+                  ]
+                }
+              ],
+              [
+                "加尔哈姆尔",
+                {
+                  "type": "item",
+                  "name": "熊抱",
+                  "ENG_name": "Bear Hug",
+                  "entries": [
+                    "当你以攻击检定命中目标并对其造成伤害时，你可以用一个{@variantrule 附赠动作|XPHB}进行一次{@variantrule 徒手打击|XPHB}。你可以使用此能力等同于你体质调整值的次数（最低为1次），并在完成一次{@variantrule 长休|XPHB}后重获所有已耗次数。"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "熊民；安达里",
+        "ENG_name": "Bearfolk; Andari",
+        "source": "NorthlandsWorldbook",
+        "_mod": {
+          "entries": [
+            {
+              "mode": "replaceArr",
+              "replace": "熊民血脉",
+              "items": [
+                {
+                  "type": "entries",
+                  "name": "自然之赐",
+                  "ENG_name": "Nature's Gift",
+                  "entries": [
+                    "你知晓一个来自{@filter 德鲁伊法术列表|spells|level=0|class=Druid}的自选戏法。感知是你施展该戏法的施法属性。"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "additionalSpells": [
+          {
+            "known": {
+              "1": {
+                "_": [
+                  {
+                    "choose": "level=0|class=Druid"
+                  }
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ]
+      },
+      {
+        "name": "熊民；加尔哈姆尔",
+        "ENG_name": "Bearfolk; Garhamr",
+        "source": "NorthlandsWorldbook",
+        "_mod": {
+          "entries": [
+            {
+              "mode": "replaceArr",
+              "replace": "熊民血脉",
+              "items": [
+                {
+                  "type": "entries",
+                  "name": "熊抱",
+                  "ENG_name": "Bear Hug",
+                  "entries": [
+                    "当你以攻击检定命中目标并对其造成伤害时，你可以用一个{@variantrule 附赠动作|XPHB}进行一次{@variantrule 徒手打击|XPHB}。你可以使用此能力等同于你体质调整值的次数（最低为1次），并在完成一次{@variantrule 长休|XPHB}后重获所有已耗次数。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "ENG_name": "Bearfolk",
+    "html": "<div class=\"parser-entries\"><div class=\"parser-entries-name\">顶级掠食者</div><div class=\"parser-entries-eng-name\">Apex Predator</div><div class=\"parser-entries-content\">当你进行魅力检定时，你可以将你的力量或体质调整值加到其上（在角色创建时决定用哪一项）。你可以使用此特性等同于{@variantrule 熟练|XPHB|熟练加值}的次数，并在完成一次{@variantrule 长休|XPHB}后重获所有已耗次数。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">野性之心</div><div class=\"parser-entries-eng-name\">Wild Heart</div><div class=\"parser-entries-content\">当你有意识且未处于{@condition 失能|XPHB}状态时，你和5尺内的盟友生物对抗{@condition 恐慌|XPHB}状态的豁免具有{@variantrule 优势|XPHB}。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">厚实毛皮</div><div class=\"parser-entries-eng-name\">Thick Coat</div><div class=\"parser-entries-content\">你对冷冻伤害具有{@variantrule 抗性|XPHB}，并对极度寒冷的影响具有{@variantrule 免疫|XPHB}。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">熊民血脉</div><div class=\"parser-entries-eng-name\">Bearfolk Lineage</div><div class=\"parser-entries-content\">你属于一个赋予你超自然能力的血脉。从熊民血脉表中选择一门传承。依据你的选择——安达里或加尔哈姆尔——你将获得不同的收益。<table class=\"wiki-table\"><caption>熊民血脉</caption><tr><th class=\"parser-col-4 text-left\">血脉</th><th class=\"parser-col-8 text-left\">收益</th></tr><tr><td class=\"parser-col-4 text-left\">安达里</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-4 text-left\">加尔哈姆尔</td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table></div></div>"
+  },
+  "en": {
+    "name": "Bearfolk",
+    "sizeEntry": {
+      "type": "item",
+      "name": "Size:",
+      "entries": [
+        "Medium. Bearfolk are typically large and muscular, reaching a height of over 7 feet and weighing anywhere between 250 and 350 pounds."
+      ]
+    },
+    "entries": [
+      {
+        "type": "entries",
+        "name": "Apex Predator",
+        "entries": [
+          "When you make a Charisma check, you can add your Strength or Constitution modifier to it (choose which during character creation). You can use this trait a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Wild Heart",
+        "entries": [
+          "You and allied creatures within 5 feet of you have {@variantrule Advantage|XPHB} on saving throws against the {@condition Frightened|XPHB} condition while you are conscious and do not have the {@condition Incapacitated|XPHB} condition."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Thick Coat",
+        "entries": [
+          "You have {@variantrule Resistance|XPHB} to Cold damage and {@variantrule Immunity|XPHB} to the effects of extreme cold."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Bearfolk Lineage",
+        "entries": [
+          "You are part of a lineage that grants you supernatural abilities. Choose a legacy from the Bearfolk Lineages table. You gain a different benefit depending on your choice: Andari or Garhamr.",
+          {
+            "type": "table",
+            "caption": "Bearfolk Lineages",
+            "colLabels": [
+              "Lineage",
+              "Benefit"
+            ],
+            "colStyles": [
+              "col-4 text-left",
+              "col-8 text-left"
+            ],
+            "rows": [
+              [
+                "Andari",
+                {
+                  "type": "item",
+                  "name": "Nature's Gift",
+                  "entries": [
+                    "You know one cantrip of your choice from the {@filter druid spell list|spells|level=0|class=druid}. Wisdom is your spellcasting ability score for it."
+                  ]
+                }
+              ],
+              [
+                "Garhamr",
+                {
+                  "type": "item",
+                  "name": "Bear Hug",
+                  "entries": [
+                    "When you hit a target with an attack roll and deal damage to it, you can make an {@variantrule Unarmed Strike|XPHB} as a {@variantrule Bonus Action|XPHB}. You can use this ability a number of times equal to your Constitution modifier (minimum of 1), and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Bearfolk; Andari",
+        "source": "NorthlandsWorldbook",
+        "_mod": {
+          "entries": [
+            {
+              "mode": "replaceArr",
+              "replace": "Bearfolk Lineage",
+              "items": [
+                {
+                  "type": "entries",
+                  "name": "Nature's Gift",
+                  "entries": [
+                    "You know one cantrip of your choice from the {@filter Druid spell list|spells|level=0|class=Druid}. Wisdom is your spellcasting ability score for it."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "additionalSpells": [
+          {
+            "known": {
+              "1": {
+                "_": [
+                  {
+                    "choose": "level=0|class=Druid"
+                  }
+                ]
+              }
+            },
+            "ability": "wis"
+          }
+        ]
+      },
+      {
+        "name": "Bearfolk; Garhamr",
+        "source": "NorthlandsWorldbook",
+        "_mod": {
+          "entries": [
+            {
+              "mode": "replaceArr",
+              "replace": "Bearfolk Lineage",
+              "items": [
+                {
+                  "type": "entries",
+                  "name": "Bear Hug",
+                  "entries": [
+                    "When you hit a target with an attack roll and deal damage to it, you can make an {@variantrule Unarmed Strike|XPHB} as a {@variantrule Bonus Action|XPHB}. You can use this ability a number of times equal to your Constitution modifier (minimum of 1), and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "html": "<div class=\"parser-entries\"><div class=\"parser-entries-name\">Apex Predator</div><div class=\"parser-entries-content\">When you make a Charisma check, you can add your Strength or Constitution modifier to it (choose which during character creation). You can use this trait a number of times equal to your {@variantrule Proficiency|XPHB|Proficiency Bonus}, and you regain all expended uses when you finish a {@variantrule Long Rest|XPHB}.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Wild Heart</div><div class=\"parser-entries-content\">You and allied creatures within 5 feet of you have {@variantrule Advantage|XPHB} on saving throws against the {@condition Frightened|XPHB} condition while you are conscious and do not have the {@condition Incapacitated|XPHB} condition.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Thick Coat</div><div class=\"parser-entries-content\">You have {@variantrule Resistance|XPHB} to Cold damage and {@variantrule Immunity|XPHB} to the effects of extreme cold.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Bearfolk Lineage</div><div class=\"parser-entries-content\">You are part of a lineage that grants you supernatural abilities. Choose a legacy from the Bearfolk Lineages table. You gain a different benefit depending on your choice: Andari or Garhamr.<table class=\"wiki-table\"><caption>Bearfolk Lineages</caption><tr><th class=\"parser-col-4 text-left\">Lineage</th><th class=\"parser-col-8 text-left\">Benefit</th></tr><tr><td class=\"parser-col-4 text-left\">Andari</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-4 text-left\">Garhamr</td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table></div></div>"
+  },
+  "races": []
+}

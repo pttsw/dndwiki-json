@@ -1,0 +1,151 @@
+{
+  "dataType": "race",
+  "uid": "race_Locathah|detect-greater-balance",
+  "id": "Locathah|detect-greater-balance",
+  "Rules2024": false,
+  "traitTags": [
+    "Natural Armor",
+    "Skill Proficiency"
+  ],
+  "age": {
+    "mature": 10,
+    "max": 80
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Locathah"
+  },
+  "mainSource": {
+    "source": "detect-greater-balance",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "detect-greater-balance",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "lineage": "",
+    "size": "",
+    "speed": "",
+    "ability": "",
+    "skillProficiencies": "",
+    "languageProficiencies": "",
+    "entries": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Locathah",
+    "lineage": "VRGR",
+    "size": [
+      "M"
+    ],
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "ability": [
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              2,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      },
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              1,
+              1,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      }
+    ],
+    "skillProficiencies": [
+      {
+        "athletics": true,
+        "perception": true
+      }
+    ],
+    "languageProficiencies": [
+      {
+        "common": true,
+        "anyStandard": 1
+      }
+    ],
+    "entries": [
+      {
+        "name": "Natural Armor",
+        "entries": [
+          "You have tough, scaly skin. When you aren't wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield's benefits apply as normal while you use your natural armor."
+        ],
+        "type": "entries"
+      },
+      {
+        "name": "Observant & Athletic",
+        "entries": [
+          "You have proficiency in the {@skill Athletics|PHB} and {@skill Perception|PHB} skills."
+        ],
+        "type": "entries"
+      },
+      {
+        "name": "Leviathan Will",
+        "entries": [
+          "You have advantage on saving throws against being {@condition charmed|PHB}, {@condition frightened|PHB}, {@condition paralyzed|PHB}, {@condition poisoned|PHB}, {@condition stunned|PHB}, or put to sleep."
+        ],
+        "type": "entries"
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Natural Armor",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "system.attributes.ac.formula",
+            "mode": "OVERRIDE",
+            "value": "max(12, @attributes.ac.armor) + @attributes.ac.dex"
+          },
+          {
+            "key": "system.attributes.ac.calc",
+            "mode": "OVERRIDE",
+            "value": "custom"
+          }
+        ]
+      }
+    ],
+    "html": "<div class=\"parser-entries\"><div class=\"parser-entries-name\">Natural Armor</div><div class=\"parser-entries-content\">You have tough, scaly skin. When you aren't wearing armor, your AC is 12 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield's benefits apply as normal while you use your natural armor.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Observant & Athletic</div><div class=\"parser-entries-content\">You have proficiency in the {@skill Athletics|PHB} and {@skill Perception|PHB} skills.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Leviathan Will</div><div class=\"parser-entries-content\">You have advantage on saving throws against being {@condition charmed|PHB}, {@condition frightened|PHB}, {@condition paralyzed|PHB}, {@condition poisoned|PHB}, {@condition stunned|PHB}, or put to sleep.</div></div>"
+  },
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "races": []
+}

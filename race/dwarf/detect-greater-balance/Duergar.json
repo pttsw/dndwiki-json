@@ -1,0 +1,156 @@
+{
+  "baserace": "Dwarf",
+  "dataType": "race",
+  "uid": "race_Duergar|detect-greater-balance",
+  "id": "Duergar|detect-greater-balance",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Duergar"
+  },
+  "mainSource": {
+    "source": "detect-greater-balance",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "detect-greater-balance",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "darkvision": "",
+    "additionalSpells": "",
+    "entries": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Duergar",
+    "darkvision": 120,
+    "additionalSpells": [
+      {
+        "ability": "int",
+        "innate": {
+          "3": {
+            "daily": {
+              "1e": [
+                "enlarge/reduce"
+              ]
+            }
+          },
+          "5": {
+            "daily": {
+              "1e": [
+                "invisibility"
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "entries": [
+      {
+        "name": "Superior Darkvision",
+        "entries": [
+          "Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 120 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+        ],
+        "data": {
+          "overwrite": "Darkvision"
+        },
+        "type": "entries"
+      },
+      {
+        "name": "Duergar Resilience",
+        "entries": [
+          "You have advantage on saving throws against poison, and you have resistance against poison damage. You also have advantage on saving throws against illusions and against being {@condition charmed|PHB} or {@condition paralyzed|PHB}."
+        ],
+        "data": {
+          "overwrite": "Dwarven Resilience"
+        },
+        "type": "entries"
+      },
+      {
+        "name": "Duergar Magic",
+        "entries": [
+          "When you reach 3rd level, you can cast the {@spell Enlarge/Reduce|PHB} spell on yourself once with this trait, using only the spell's enlarge option. When you reach 5th level, you can cast the {@spell Invisibility|PHB} spell on yourself once with this trait. You don't need material components for either spell, and you can't cast them while you're in direct sunlight, although sunlight has no effect on them once cast. You regain the ability to cast these spells with this trait when you finish a long rest. Intelligence is your spellcasting ability for these spells."
+        ],
+        "type": "entries"
+      },
+      {
+        "name": "Light Sensitivity",
+        "entries": [
+          "You have disadvantage on Wisdom ({@skill Perception|PHB}) checks that rely on sight when trying to perceive something in an area of bright light."
+        ],
+        "type": "entries"
+      }
+    ],
+    "html": "<div class=\"parser-entries\"><div class=\"parser-entries-name\">Superior Darkvision</div><div class=\"parser-entries-content\">Accustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 120 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Duergar Resilience</div><div class=\"parser-entries-content\">You have advantage on saving throws against poison, and you have resistance against poison damage. You also have advantage on saving throws against illusions and against being {@condition charmed|PHB} or {@condition paralyzed|PHB}.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Duergar Magic</div><div class=\"parser-entries-content\">When you reach 3rd level, you can cast the {@spell Enlarge/Reduce|PHB} spell on yourself once with this trait, using only the spell's enlarge option. When you reach 5th level, you can cast the {@spell Invisibility|PHB} spell on yourself once with this trait. You don't need material components for either spell, and you can't cast them while you're in direct sunlight, although sunlight has no effect on them once cast. You regain the ability to cast these spells with this trait when you finish a long rest. Intelligence is your spellcasting ability for these spells.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Light Sensitivity</div><div class=\"parser-entries-content\">You have disadvantage on Wisdom ({@skill Perception|PHB}) checks that rely on sight when trying to perceive something in an area of bright light.</div></div>"
+  },
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "superiorfork": {
+    "superior": "Dwarf|detect-greater-balance",
+    "fork": 1
+  },
+  "superiorcore": {
+    "size": [
+      "M"
+    ],
+    "speed": 30,
+    "ability": [
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              2,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      },
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              1,
+              1,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      }
+    ],
+    "lineage": "VRGR",
+    "languageProficiencies": [
+      {
+        "common": true,
+        "anyStandard": 1
+      }
+    ],
+    "age": {
+      "mature": 20,
+      "max": 350
+    }
+  }
+}

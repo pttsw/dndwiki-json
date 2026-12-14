@@ -1,0 +1,593 @@
+{
+  "dataType": "text",
+  "uid": "book_103|PHB",
+  "id": "103|PHB",
+  "textid": "103",
+  "source": "PHB",
+  "page": 173,
+  "type": "chapter",
+  "identifier": 7,
+  "ordinal": {
+    "type": "chapter",
+    "identifier": 7
+  },
+  "displayName": {
+    "zh": "属性值应用",
+    "en": "Using Ability Scores"
+  },
+  "zh": {
+    "ENG_name": "Using Ability Scores",
+    "name": "属性值应用",
+    "type": "section",
+    "id": "103",
+    "page": 173,
+    "entries": [
+      "六项属性值是生物个体身心特色的核心指标：",
+      {
+        "type": "list",
+        "columns": 3,
+        "items": [
+          "{@b 力量，}体能的量化",
+          "{@b 敏捷，}灵活度的量化",
+          "{@b 体质，}耐受力的量化",
+          "{@b 智力，}记忆与思维能力的量化",
+          "{@b 感知，}直觉与感受能力的量化",
+          "{@b 魅力，}个性气质的量化"
+        ]
+      },
+      "一个角色是否聪敏强壮？是否才智兼备？是否灵敏结实？这些素质皆由属性值进行定义，这其中的项目可能会作为其强项或是短板。",
+      "游戏中的三种主要掷骰（属性检定、豁免检定和攻击检定），均依赖六项属性值进行。而其掷骰的基本规则为：掷一粒 d20，加上从六项属性值之一所导出的调整值，然后将总结果与目标值相比较。",
+      "本章将详细说明属性检定和豁免检定的应用方式，其中还囊括了游戏里怪物进行活动时的基本规则。关于攻击检定的规则将在第 9 章中进行说明。",
+      {
+        "type": "image",
+        "href": {
+          "type": "internal",
+          "path": "book/PHB/ch7.webp"
+        },
+        "width": 1314,
+        "height": 1700
+      },
+      {
+        "type": "subpage",
+        "id": "104|PHB"
+      },
+      {
+        "type": "subpage",
+        "id": "105|PHB"
+      },
+      {
+        "type": "section",
+        "id": "106",
+        "page": 173,
+        "entries": [
+          "如本书{@area 第一章|00e|x}所述，每个角色都具有一项由等级决定的熟练加值。对于怪物的情况，同样类型的加值则是直接注明在其属性数据中。该加值适用于属性检定、豁免检定和攻击检定。",
+          "你的熟练加值不能在同一次掷骰或同一数值上应用多于一次。例如，当有两条不同的规则项允许你将熟练加值加给某感知豁免时，你依然只能在此豁免中使用一次熟练加值。",
+          "有时候，你的熟练加值会在进行乘除运算后（比如加倍或减半）再作应用。例如，游荡者的职业特性\"专精 Expertise\"就会将某类属性检定的熟练加值翻倍。如果有情况允许你在一次掷骰多次使用熟练加值，则你依然只使用一次加值，也只作一次倍率运算。",
+          "另一种情况是：当某项特性或效应让你对熟练加值进行运算，而你所进行的属性检定不允许应用熟练加值时，则你依然无法将熟练加值加上。换言之，你进行该检定时的熟练加值为 0，而 0 乘任何数都为 0。例如，不具有{@skill 历史|PHB}技能熟练项的角色，就算拥有加倍熟练加值的特性，其进行智力（{@skill 历史|PHB}）检定时，也不能加上双倍的熟练加值。",
+          "一般情况下，攻击检定和豁免检定的熟练加值不会有倍率运算。而当某些特性或效应产生相似作用时，则以上规则同样适用。"
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "ENG_title": "Proficiency Bonus",
+        "title": "熟练加值"
+      },
+      {
+        "type": "section",
+        "id": "107",
+        "page": 174,
+        "entries": [
+          "属性检定用以判定角色或怪物的天赋和训练是否足以克服某项考验。当角色或怪物试图执行一个动作（非攻击动作）时，如果 DM 认为其结果有可能失败，则需要进行属性检定。即让未知的未来交由掷骰决定。",
+          "每当需要进行属性检定时，DM 会先选定一项适合当前状况的属性，再确定该事件的难度，即事件的难度等级（DC）。事件越难完成，则其 DC 越高。表格\"常用难度等级\"中列出了最常见的各项 DC 数值。",
+          {
+            "type": "table",
+            "caption": "范例难度等级",
+            "srd": true,
+            "basicRules": true,
+            "colLabels": [
+              "任务难度",
+              "DC"
+            ],
+            "colStyles": [
+              "col-9",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "非常容易",
+                "5"
+              ],
+              [
+                "容易",
+                "10"
+              ],
+              [
+                "中型",
+                "15"
+              ],
+              [
+                "困难",
+                "20"
+              ],
+              [
+                "非常困难",
+                "25"
+              ],
+              [
+                "近乎不可能",
+                "30"
+              ]
+            ],
+            "data": {
+              "genTables": {
+                "reprintedAs": [
+                  "范例难度等级|XPHB"
+                ]
+              }
+            }
+          },
+          "进行属性检定的过程如下：你掷一粒 d20 并加上适用的属性调整值。",
+          "跟其他 d20 掷骰一样，加上各种适用的加值或减值后，再将总结果跟 DC 相比。如果你的总值大于等于 DC，则检定成功。即意味着进行检定的生物克服了眼前的难关。否则就是检定失败，即意味着该角色或怪物在该事件上可能没有进展，也可能是进展缓慢，其具体情况则由 DM 作最终判定。",
+          {
+            "type": "entries",
+            "id": "108",
+            "page": 174,
+            "entries": [
+              "角色或怪物的活动有时候会出现互相对立的状况。这种检定对抗，会发生在双方都想做同一件事而只有一人可以成功时（比如两人同时抢夺掉一只落地上的魔法戒指）。另一种情况即是一方在积极阻拦另一方达成某种目的时（比如有怪物想推开门而冒险者在另一边顶着门不给推）。这些情况由一种特别的属性检定决定结果，称为对抗。",
+              "参与对抗的双方必须先分别进行其活动相关的属性检定。适用于一般属性检定的加值和减值都适用于对抗，只是其结果不与 DC 作比较，而是将双方的检定结果相比。检定总值较高的一方角色胜出该对抗，即其成功完成行动或成功阻止对手。",
+              "如果结果出现平局，则情况维持跟对抗前一样不变。其中的某方可能会在此预设情况下默认为胜出。在抢夺戒指的情况下，大家都抢不到。而在互相推门的情况下，则是依然如顶门一方所愿紧闭着门。"
+            ],
+            "data": {
+              "quickrefIndex": true
+            },
+            "title_fork": 1,
+            "ENG_title": "Contests",
+            "title": "对抗"
+          },
+          {
+            "type": "entries",
+            "id": "109",
+            "page": 174,
+            "entries": [
+              "每项属性涵盖了广泛的能力范畴，其中包括角色或怪物可以熟练掌握的技能项。每项技能都代表了一项属性在某方面的特定表现，而技能熟练项则反映了该角色在这方面的专注培养。角色的起始技能熟练项在创造角色时决定，而怪物的技能熟练项则会在其属性数据中说明。",
+              "例如，敏捷检定可能代表角色尝试进行特技、藏起一个物件或者躲起来等行动的能力。此三项敏捷相关的活动都有对应的技能，即{@skill 特技|PHB}、{@skill 巧手|PHB}和{@skill 隐匿|PHB}。因此，拥有{@skill 隐匿|PHB}技能熟练项的角色会特别擅长进行躲藏相关的敏捷检定。",
+              "以下列出每项属性值的相关技能（体质没有相关技能）。其后的属性值描述中还会列出使用各技能的应用范例。",
+              {
+                "type": "table",
+                "colLabels": [
+                  "属性",
+                  "技能"
+                ],
+                "colStyles": [
+                  "col-2",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "力量",
+                    "{@skill 运动|PHB}"
+                  ],
+                  [
+                    "敏捷",
+                    "{@skill 特技|PHB}, {@skill 巧手|PHB}, {@skill 隐匿|PHB}"
+                  ],
+                  [
+                    "智力",
+                    "{@skill 奥秘|PHB}, {@skill 历史|PHB}, {@skill 调查|PHB}, {@skill 自然|PHB}, {@skill 宗教|PHB}"
+                  ],
+                  [
+                    "感知",
+                    "{@skill 驯兽|PHB}, {@skill 洞悉|PHB}, {@skill 医药|PHB}, {@skill 察觉|PHB}, {@skill 求生|PHB}"
+                  ],
+                  [
+                    "魅力",
+                    "{@skill 欺瞒|PHB}, {@skill 威吓|PHB}, {@skill 表演|PHB}, {@skill 游说|PHB}"
+                  ]
+                ],
+                "data": {
+                  "genTables": {
+                    "reprintedAs": [
+                      "技能表；技能|XPHB"
+                    ]
+                  }
+                }
+              },
+              "有时候，DM 会在进行属性检定时指名所关联的特定技能，例如\"进行一次感知（{@skill 察觉|PHB}）检定\"。另外，玩家也可以主动向 DM 提出使用某项技能进行某次特定的属性检定。两种情况下，拥有相应技能熟练项的角色都可以将其熟练加值加到相应技能的属性检定中。不具有相应熟练项时，该角色只进行普通的属性检定。",
+              "例如，想要爬上危险峭壁的角色可能要应 DM 要求进行一次力量（{@skill 运动|PHB}）检定。如果该角色具有{@skill 运动|PHB}技能的熟练项，则他可以将其熟练加值加到这次力量检定中。如果没有该熟练项，则他只进行普通的力量检定。",
+              {
+                "type": "entries",
+                "id": "10a",
+                "page": 175,
+                "entries": [
+                  "一般情况下，你拥有熟练项的技能只作用于特定的属性检定。例如，{@skill 运动|PHB}技能的熟练项，通常只在力量检定时生效。但某种情况下，你所拥有的熟练项同样适用于另一种检定。此时，DM 会要求你进行一次不同技能和属性组合的检定，又或者你可以主动向 DM 提出这种检定。例如，当你想要从大陆游泳到某个离岸小岛时，DM 可能会要求你进行一次体质检定，以用来判定你是否具有足够的耐力到达彼岸。此时，你的 DM 也可能会允许你使用{@skill 运动|PHB}技能的熟练项，并让你进行一次体质（{@skill 运动|PHB}）检定。如果你拥有{@skill 运动|PHB}技能的熟练项，则你可以将你的熟练加值加入此次体质检定中，就像做力量（{@skill 运动|PHB}）检定一样。",
+                  "相似的情况下，当你的半兽人野蛮人故意在威吓对象时显示其强壮粗野时，你的 DM 可能会允许你进行一次力量（{@skill 威吓|PHB}）检定，哪怕通常{@skill 威吓|PHB}技能的关联属性是魅力此时也可以成立。"
+                ],
+                "title_fork": 2,
+                "ENG_title": "Variant: Skills with Different Abilities",
+                "title": "属性检定：变体：技能搭配其他属性"
+              }
+            ],
+            "data": {
+              "quickref": 3
+            },
+            "title_fork": 1,
+            "ENG_title": "Skills",
+            "title": "技能"
+          },
+          {
+            "type": "entries",
+            "id": "10b",
+            "page": 175,
+            "entries": [
+              "被动检定是一种不需要掷骰的特殊属性检定。这种检定可以反映一些频繁重覆行为的平均结果，例如，再三地搜索密门，或者当 DM 想秘密地判定某角色是否成功而不便掷骰时（比如察觉躲藏起来的怪物）。",
+              "以下是角色的被动检定总值：",
+              {
+                "type": "abilityGeneric",
+                "entry": "10＋所有一般情况下能适用于相应类型检定的加值"
+              },
+              "如果该角色进行相应类型检定时具有优势，则其被动检定值加上 5，劣势则减去 5。在游戏进行时，被动检定的总数值将作为一个可以直接应用的值 score。",
+              "例如，一名 1 级角色感知值为 15，并且拥有{@skill 察觉|PHB}技能的熟练项，则其被动感知（{@skill 察觉|PHB}）值为 14。",
+              "后文中\"敏捷\"栏的躲藏规则，以及第 8 章的探索规则都会用上被动检定。"
+            ],
+            "data": {
+              "quickrefIndex": true
+            },
+            "title_fork": 1,
+            "ENG_title": "Passive Checks",
+            "title": "被动检定"
+          },
+          {
+            "type": "entries",
+            "id": "10c",
+            "page": 175,
+            "entries": [
+              "有时候，多名角色会一起合作完成一件事。合作的领导者（或是众人中属性调整值最高者）可以进行一次具有优势的属性检定，反映了其他人的援助。在战斗中，完成这种协作则需要执行{@action 协助|PHB}动作（见第 9 章）。",
+              "提供协助的必要条件是该角色必须能够独立进行所协助的行为。例如，撬锁需要具有盗贼工具的熟练项，因此不具有该熟练项的角色不能协助其他人进行撬锁作业。而且，只有人多好办事的活动才能得益。不过，某些工作（例如穿针引线）有再多的帮手也是徒劳无功。",
+              {
+                "type": "entries",
+                "id": "10d",
+                "page": 175,
+                "entries": [
+                  "当一伙人以一个整体去做某件事时，DM 可以要求其进行一次团体检定。此时擅长此事的人会协助不擅长的人。",
+                  "进行团体检定时，团体中的每一成员都要进行检定。如果其中最少一半人检定成功，则团体检定成功。否则团体检定失败。",
+                  "团体检定并不是常见的事，比较适用于全体一起成功或一起失败的情况。例如，冒险者们在沼泽中寻路时，DM 可以要求进行团体感知（{@skill 求生|PHB}）检定，以判断他们能否避开路上的流沙、渗坑及其他在该环境下的自然危害物。如果最少一半人成功，则这些成功的人能够带领大家离开险境。否则大家将一同受困于这些危害物。",
+                  {
+                    "type": "image",
+                    "href": {
+                      "type": "internal",
+                      "path": "book/PHB/c71.webp"
+                    },
+                    "width": 1000,
+                    "height": 948
+                  }
+                ],
+                "data": {
+                  "quickrefIndex": true
+                },
+                "title_fork": 2,
+                "ENG_title": "Group Checks",
+                "title": "团体检定"
+              }
+            ],
+            "title_fork": 1,
+            "ENG_title": "Working Together",
+            "title": "合作"
+          }
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "ENG_title": "Ability Checks",
+        "title": "属性检定"
+      },
+      {
+        "type": "subpage",
+        "id": "10e|PHB"
+      },
+      {
+        "type": "section",
+        "id": "143",
+        "page": 179,
+        "entries": [
+          "豁免检定或简称豁免。它代表你面对法术、陷阱、毒素、疾病或其他类似威胁时所作的抵抗。一般情况下，你不能随意进行豁免。所谓的豁免检定是当你的角色或怪物受到威胁时被迫作出的行为。",
+          "进行豁免检定过程如下：掷一粒 d20，并加上适用的属性调整值（例如敏捷豁免用敏捷调整值）。",
+          "豁免检定可以由 DM 决定是否具有优势或劣势，以作为其增益或减益。",
+          "每种职业都会拥有至少两种豁免熟练项（比如法师有智力豁免的熟练项）。豁免熟练项的作用与技能熟练项一样，具有某属性豁免熟练项的角色进行相应属性豁免时，可以将其熟练加值加入豁免检定结果中。另外，某些怪物也有特定的豁免熟练项。",
+          "豁免检定的难度等级由引发豁免的效应决定。例如，法术引发豁免时，其 DC 取决于施术者的施法属性和熟练加值。",
+          "豁免成功或失败的后果也会在引发它的效应中进行说明。通常豁免成功的生物都能回避或减低可能需要承受的伤害。"
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "ENG_title": "Saving Throws",
+        "title": "豁免检定"
+      }
+    ]
+  },
+  "en": {
+    "type": "section",
+    "name": "Using Ability Scores",
+    "id": "103",
+    "page": 173,
+    "entries": [
+      "Six abilities provide a quick description of every creature's physical and mental characteristics",
+      {
+        "type": "list",
+        "columns": 3,
+        "items": [
+          "{@b Strength,} measuring physical power",
+          "{@b Dexterity,} measuring agility",
+          "{@b Constitution,} measuring endurance",
+          "{@b Intelligence,} measuring reasoning and memory",
+          "{@b Wisdom,} measuring perception and insight",
+          "{@b Charisma,} measuring force of personality"
+        ]
+      },
+      "Is a character muscle-bound and insightful? Brilliant and charming? Nimble and hardy? Ability scores define these qualities—a creature's assets as well as weaknesses.",
+      "The three main rolls of the game—the ability check, the saving throw, and the attack roll—rely on the six ability scores. The book's introduction describes the basic rule behind these rolls: roll a d20, add an ability modifier derived from one of the six ability scores, and compare the total to a target number.",
+      "This chapter focuses on how to use ability checks and saving throws, covering the fundamental activities that creatures attempt in the game. Rules for attack rolls appear in chapter 9.",
+      {
+        "type": "image",
+        "href": {
+          "type": "internal",
+          "path": "book/PHB/ch7.webp"
+        },
+        "width": 1314,
+        "height": 1700
+      },
+      {
+        "type": "subpage",
+        "id": "104|PHB"
+      },
+      {
+        "type": "subpage",
+        "id": "105|PHB"
+      },
+      {
+        "type": "section",
+        "id": "106",
+        "page": 173,
+        "entries": [
+          "Characters have a proficiency bonus determined by level, as detailed in {@area chapter 1|00e|x}. Monsters also have this bonus, which is incorporated in their stat blocks. The bonus is used in the rules on ability checks, saving throws, and attack rolls.",
+          "Your proficiency bonus can't be added to a single die roll or other number more than once. For example, if two different rules say you can add your proficiency bonus to a Wisdom saving throw, you nevertheless add the bonus only once when you make the save.",
+          "Occasionally, your proficiency bonus might be multiplied or divided (doubled or halved, for example) before you apply it. For example, the rogue's Expertise feature doubles the proficiency bonus for certain ability checks. If a circumstance suggests that your proficiency bonus applies more than once to the same roll, you still add it only once and multiply or divide it only once.",
+          "By the same token, if a feature or effect allows you to multiply your proficiency bonus when making an ability check that wouldn't normally benefit from your proficiency bonus, you still don't add the bonus to the check. For that check your proficiency bonus is 0, given the fact that multiplying 0 by any number is still 0. For instance, if you lack proficiency in the {@skill History|PHB} skill, you gain no benefit from a feature that lets you double your proficiency bonus when you make Intelligence ({@skill History|PHB}) checks.",
+          "In general, you don't multiply your proficiency bonus for attack rolls or saving throws. If a feature or effect allows you to do so, these same rules apply."
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "title": "Proficiency Bonus"
+      },
+      {
+        "type": "section",
+        "id": "107",
+        "page": 174,
+        "entries": [
+          "An ability check tests a character's or monster's innate talent and training in an effort to overcome a challenge. The DM calls for an ability check when a character or monster attempts an action (other than an attack) that has a chance of failure. When the outcome is uncertain, the dice determine the results.",
+          "For every ability check, the DM decides which of the six abilities is relevant to the task at hand and the difficulty of the task, represented by a Difficulty Class. The more difficult a task, the higher its DC. The Typical Difficulty Classes table shows the most common DCs.",
+          {
+            "type": "table",
+            "caption": "Typical Difficulty Classes",
+            "srd": true,
+            "basicRules": true,
+            "colLabels": [
+              "Task Difficulty",
+              "DC"
+            ],
+            "colStyles": [
+              "col-9",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "Very easy",
+                "5"
+              ],
+              [
+                "Easy",
+                "10"
+              ],
+              [
+                "Medium",
+                "15"
+              ],
+              [
+                "Hard",
+                "20"
+              ],
+              [
+                "Very hard",
+                "25"
+              ],
+              [
+                "Nearly impossible",
+                "30"
+              ]
+            ],
+            "data": {
+              "genTables": {
+                "reprintedAs": [
+                  "Typical Difficulty Classes|XPHB"
+                ]
+              }
+            }
+          },
+          "To make an ability check, roll a d20 and add the relevant ability modifier.",
+          "As with other d20 rolls, apply bonuses and penalties, and compare the total to the DC. If the total equals or exceeds the DC, the ability check is a success—the creature overcomes the challenge at hand. Otherwise, it's a failure, which means the character or monster makes no progress toward the objective or makes progress combined with a setback determined by the DM.",
+          {
+            "type": "entries",
+            "id": "108",
+            "page": 174,
+            "entries": [
+              "Sometimes one character's or monster's efforts are directly opposed to another's. This can occur when both of them are trying to do the same thing and only one can succeed, such as attempting to snatch up a magic ring that has fallen to the floor. This situation also applies when one of them is trying to prevent the other one from accomplishing a goal—for example, when a monster tries to force open a door that an adventurer is holding closed. In situations like these, the outcome is determined by a special form of ability check, called a contest.",
+              "Both participants in a contest make ability checks appropriate to their efforts. They apply all appropriate bonuses and penalties, but instead of comparing the total to a DC, they compare the totals of their two checks. The participant with the higher check total wins the contest. That character or monster either succeeds at the action or prevents the other one from succeeding.",
+              "If the contest results in a tie, the situation remains the same as it was before the contest. Thus, one contestant might win the contest by default. If two characters tie in a contest to snatch a ring off the floor, neither character grabs it. In a contest between a monster trying to open a door and an adventurer trying to keep the door closed, a tie means that the door remains shut."
+            ],
+            "data": {
+              "quickrefIndex": true
+            },
+            "title_fork": 1,
+            "title": "Contests"
+          },
+          {
+            "type": "entries",
+            "id": "109",
+            "page": 174,
+            "entries": [
+              "Each ability covers a broad range of capabilities, including skills that a character or a monster can be proficient in. A skill represents a specific aspect of an ability score, and an individual's proficiency in a skill demonstrates a focus on that aspect. (A character's starting skill proficiencies are determined at character creation, and a monster's skill proficiencies appear in the monster's stat block.)",
+              "For example, a Dexterity check might reflect a character's attempt to pull off an acrobatic stunt, to palm an object, or to stay hidden. Each of these aspects of Dexterity has an associated skill: {@skill Acrobatics|PHB}, {@skill Sleight of Hand|PHB}, and {@skill Stealth|PHB}, respectively. So a character who has proficiency in the {@skill Stealth|PHB} skill is particularly good at Dexterity checks related to sneaking and hiding.",
+              "The skills related to each ability score are shown in the following list. (No skills are related to Constitution.) See an ability's description in the later sections of this chapter for examples of how to use a skill associated with an ability.",
+              {
+                "type": "table",
+                "colLabels": [
+                  "Ability",
+                  "Skills"
+                ],
+                "colStyles": [
+                  "col-2",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "Strength",
+                    "{@skill Athletics|PHB}"
+                  ],
+                  [
+                    "Dexterity",
+                    "{@skill Acrobatics|PHB}, {@skill Sleight of Hand|PHB}, {@skill Stealth|PHB}"
+                  ],
+                  [
+                    "Intelligence",
+                    "{@skill Arcana|PHB}, {@skill History|PHB}, {@skill Investigation|PHB}, {@skill Nature|PHB}, {@skill Religion|PHB}"
+                  ],
+                  [
+                    "Wisdom",
+                    "{@skill Animal Handling|PHB}, {@skill Insight|PHB}, {@skill Medicine|PHB}, {@skill Perception|PHB}, {@skill Survival|PHB}"
+                  ],
+                  [
+                    "Charisma",
+                    "{@skill Deception|PHB}, {@skill Intimidation|PHB}, {@skill Performance|PHB}, {@skill Persuasion|PHB}"
+                  ]
+                ],
+                "data": {
+                  "genTables": {
+                    "reprintedAs": [
+                      "Skill List; Skills|XPHB"
+                    ]
+                  }
+                }
+              },
+              "Sometimes, the DM might ask for an ability check using a specific skill—for example, \"Make a Wisdom ({@skill Perception|PHB}) check.\" At other times, a player might ask the DM if proficiency in a particular skill applies to a check. In either case, proficiency in a skill means an individual can add his or her proficiency bonus to ability checks that involve that skill. Without proficiency in the skill, the individual makes a normal ability check.",
+              "For example, if a character attempts to climb up a dangerous cliff, the Dungeon Master might ask for a Strength ({@skill Athletics|PHB}) check. If the character is proficient in {@skill Athletics|PHB}, the character's proficiency bonus is added to the Strength check. If the character lacks that proficiency, he or she just makes a Strength check.",
+              {
+                "type": "entries",
+                "id": "10a",
+                "page": 175,
+                "entries": [
+                  "Normally, your proficiency in a skill applies only to a specific kind of ability check. Proficiency in {@skill Athletics|PHB}, for example, usually applies to Strength checks. In some situations, though, your proficiency might reasonably apply to a different kind of check. In such cases, the DM might ask for a check using an unusual combination of ability and skill, or you might ask your DM if you can apply a proficiency to a different check. For example, if you have to swim from an offshore island to the mainland, your DM might call for a Constitution check to see if you have the stamina to make it that far. In this case, your DM might allow you to apply your proficiency in {@skill Athletics|PHB} and ask for a Constitution ({@skill Athletics|PHB}) check. So if you're proficient in {@skill Athletics|PHB}, you apply your proficiency bonus to the Constitution check just as you would normally do for a Strength ({@skill Athletics|PHB}) check.",
+                  "Similarly, when your dwarf fighter uses a display of raw strength to intimidate an enemy, your DM might ask for a Strength ({@skill Intimidation|PHB}) check, even though {@skill Intimidation|PHB} is normally associated with Charisma."
+                ],
+                "title_fork": 2,
+                "title": "Variant: Skills with Different Abilities"
+              }
+            ],
+            "data": {
+              "quickref": 3
+            },
+            "title_fork": 1,
+            "title": "Skills"
+          },
+          {
+            "type": "entries",
+            "id": "10b",
+            "page": 175,
+            "entries": [
+              "A passive check is a special kind of ability check that doesn't involve any die rolls. Such a check can represent the average result for a task done repeatedly, such as searching for secret doors over and over again, or can be used when the DM wants to secretly determine whether the characters succeed at something without rolling dice, such as noticing a hidden monster.",
+              "Here's how to determine a character's total for a passive check:",
+              {
+                "type": "abilityGeneric",
+                "entry": "10 + all modifiers that normally apply to the check"
+              },
+              "If the character has advantage on the check, add 5. For disadvantage, subtract 5. The game refers to a passive check total as a score.",
+              "For example, if a 1st-level character has a Wisdom of 15 and proficiency in {@skill Perception|PHB}, he or she has a passive Wisdom ({@skill Perception|PHB}) score of 14.",
+              "The rules on hiding in the \"Dexterity\" section below rely on passive checks, as do the exploration rules in chapter 8."
+            ],
+            "data": {
+              "quickrefIndex": true
+            },
+            "title_fork": 1,
+            "title": "Passive Checks"
+          },
+          {
+            "type": "entries",
+            "id": "10c",
+            "page": 175,
+            "entries": [
+              "Sometimes two or more characters team up to attempt a task. The character who's leading the effort—or the one with the highest ability modifier—can make an ability check with advantage, reflecting the help provided by the other characters. In combat, this requires the {@action Help|PHB} action (see chapter 9).",
+              "A character can only provide help if the task is one that he or she could attempt alone. For example, trying to open a lock requires proficiency with thieves' tools, so a character who lacks that proficiency can't help another character in that task. Moreover, a character can help only when two or more individuals working together would actually be productive. Some tasks, such as threading a needle, are no easier with help.",
+              {
+                "type": "entries",
+                "id": "10d",
+                "page": 175,
+                "entries": [
+                  "When a number of individuals are trying to accomplish something as a group, the DM might ask for a group ability check. In such a situation, the characters who are skilled at a particular task help cover those who aren't.",
+                  "To make a group ability check, everyone in the group makes the ability check. If at least half the group succeeds, the whole group succeeds. Otherwise, the group fails.",
+                  "Group checks don't come up very often, and they're most useful when all the characters succeed or fail as a group. For example, when adventurers are navigating a swamp, the DM might call for a group Wisdom ({@skill Survival|PHB}) check to see if the characters can avoid the quicksand, sinkholes, and other natural hazards of the environment. If at least half the group succeeds, the successful characters are able to guide their companions out of danger. Otherwise, the group stumbles into one of these hazards.",
+                  {
+                    "type": "image",
+                    "href": {
+                      "type": "internal",
+                      "path": "book/PHB/c71.webp"
+                    },
+                    "width": 1000,
+                    "height": 948
+                  }
+                ],
+                "data": {
+                  "quickrefIndex": true
+                },
+                "title_fork": 2,
+                "title": "Group Checks"
+              }
+            ],
+            "title_fork": 1,
+            "title": "Working Together"
+          }
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "title": "Ability Checks"
+      },
+      {
+        "type": "subpage",
+        "id": "10e|PHB"
+      },
+      {
+        "type": "section",
+        "id": "143",
+        "page": 179,
+        "entries": [
+          "A saving throw—also called a save—represents an attempt to resist a spell, a trap, a poison, a disease, or a similar threat. You don't normally decide to make a saving throw; you are forced to make one because your character or monster is at risk of harm.",
+          "To make a saving throw, roll a d20 and add the appropriate ability modifier. For example, you use your Dexterity modifier for a Dexterity saving throw.",
+          "A saving throw can be modified by a situational bonus or penalty and can be affected by advantage and disadvantage, as determined by the DM.",
+          "Each class gives proficiency in at least two saving throws. The wizard, for example, is proficient in Intelligence saves. As with skill proficiencies, proficiency in a saving throw lets a character add his or her proficiency bonus to saving throws made using a particular ability score. Some monsters have saving throw proficiencies as well.",
+          "The Difficulty Class for a saving throw is determined by the effect that causes it. For example, the DC for a saving throw allowed by a spell is determined by the caster's spellcasting ability and proficiency bonus.",
+          "The result of a successful or failed saving throw is also detailed in the effect that allows the save. Usually, a successful save means that a creature suffers no harm, or reduced harm, from an effect."
+        ],
+        "data": {
+          "quickref": 3
+        },
+        "title_fork": 1,
+        "title": "Saving Throws"
+      }
+    ]
+  },
+  "translator": "不全书"
+}

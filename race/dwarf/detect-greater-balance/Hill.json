@@ -1,0 +1,119 @@
+{
+  "baserace": "Dwarf",
+  "dataType": "race",
+  "uid": "race_Hill|detect-greater-balance",
+  "id": "Hill|detect-greater-balance",
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Hill"
+  },
+  "mainSource": {
+    "source": "detect-greater-balance",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "detect-greater-balance",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "entries": "",
+    "foundryEffects": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Hill",
+    "entries": [
+      {
+        "type": "entries",
+        "name": "Dwarven Toughness",
+        "entries": [
+          "Your hit point maximum increases by 1, and it increases by 1 every time you gain a level."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Dwarven Toughness",
+        "changes": [
+          {
+            "key": "system.attributes.hp.bonuses.level",
+            "mode": "ADD",
+            "value": 1
+          }
+        ],
+        "transfer": true
+      }
+    ],
+    "html": "<div class=\"parser-entries\"><div class=\"parser-entries-name\">Dwarven Toughness</div><div class=\"parser-entries-content\">Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.</div></div>"
+  },
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "superiorfork": {
+    "superior": "Dwarf|detect-greater-balance",
+    "fork": 1
+  },
+  "superiorcore": {
+    "size": [
+      "M"
+    ],
+    "speed": 30,
+    "ability": [
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              2,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      },
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "weights": [
+              1,
+              1,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      }
+    ],
+    "lineage": "VRGR",
+    "languageProficiencies": [
+      {
+        "common": true,
+        "anyStandard": 1
+      }
+    ],
+    "age": {
+      "mature": 20,
+      "max": 350
+    }
+  }
+}

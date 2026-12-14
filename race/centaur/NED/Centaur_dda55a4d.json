@@ -1,0 +1,118 @@
+{
+  "dataType": "race",
+  "uid": "race_Centaur|NED",
+  "id": "Centaur|NED",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "displayName": {
+    "zh": null,
+    "en": "Centaur"
+  },
+  "mainSource": {
+    "source": "NED",
+    "page": 11
+  },
+  "allSources": [
+    {
+      "source": "NED",
+      "page": 11
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "_copy": "",
+    "ability": "",
+    "languageProficiencies": "",
+    "foundryEffects": ""
+  },
+  "en": {
+    "name": "Centaur",
+    "_copy": {
+      "name": "Centaur",
+      "source": "MPMM",
+      "_mod": {
+        "lineage": "remove",
+        "entries": [
+          {
+            "mode": "insertArr",
+            "index": -1,
+            "items": [
+              {
+                "type": "entries",
+                "name": "I'm not a Horse!",
+                "page": 11,
+                "entries": [
+                  "A creature mounting the Centaur has disadvantage on attacks and saving throws. The Centaur has -2 AC if mounted."
+                ]
+              }
+            ]
+          },
+          {
+            "mode": "appendArr",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Languages",
+                "page": 1,
+                "entries": [
+                  "You can speak, read and write Common or Goblin and one standard language of your choice."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "ability": [
+      {
+        "choose": {
+          "weighted": {
+            "from": [
+              "str",
+              "con",
+              "int"
+            ],
+            "weights": [
+              2,
+              1
+            ]
+          },
+          "amount": 1
+        }
+      },
+      {
+        "str": 1,
+        "con": 1,
+        "int": 1
+      }
+    ],
+    "languageProficiencies": [
+      {
+        "goblin": true,
+        "anyStandard": 1
+      },
+      {
+        "common": true,
+        "anyStandard": 1
+      }
+    ],
+    "foundryEffects": [
+      {
+        "name": "Centaur Mounting AC Debuff",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "data.attributes.ac.value",
+            "mode": "ADD",
+            "value": "-2"
+          }
+        ]
+      }
+    ]
+  },
+  "creatureTypes": [
+    "humanoid"
+  ],
+  "races": []
+}
