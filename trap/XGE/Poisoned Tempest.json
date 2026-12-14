@@ -1,0 +1,260 @@
+{
+  "dataType": "trap",
+  "uid": "trap_Poisoned Tempest|XGE",
+  "id": "Poisoned Tempest|XGE",
+  "Rules2024": false,
+  "source": "XGE",
+  "page": 120,
+  "trapHazType": "CMPX",
+  "initiative": 3,
+  "translator": "不全书",
+  "displayName": {
+    "zh": "剧毒风暴",
+    "en": "Poisoned Tempest"
+  },
+  "mainSource": {
+    "source": "XGE",
+    "page": 120
+  },
+  "allSources": [
+    {
+      "source": "XGE",
+      "page": 120
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "剧毒风暴",
+    "rating": [
+      {
+        "tier": 3,
+        "threat": "致命"
+      }
+    ],
+    "trigger": [
+      "这个陷阱会随着一个红宝石被从雕像中撬出而启动。每个雕像的嘴会悄悄地移动着打开，接着从他的喉咙里露出一个 1 尺宽的管口。"
+    ],
+    "eActive": [
+      "剧毒风暴会将房间填充满毒素与其他致命的效果。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Locked Doors (Initiative 20)",
+            "name": "锁住的门（先攻20）",
+            "type": "item",
+            "entry": "房间的四扇门将会猛地关闭，并被魔法锁住。此效果仅在陷阱第一次被触发时激活一次。"
+          },
+          {
+            "ENG_name": "Poison Gas (Initiative 20)",
+            "name": "毒气（先攻20）",
+            "type": "item",
+            "entry": "毒气会淹没整个房间。每个在其中的生物必须进行一次{@dc 20}的体质豁免，失败会受到 33（{@damage 6d10}）点毒素伤害，成功则伤害减半。"
+          },
+          {
+            "ENG_name": "Tempest (Initiative 10)",
+            "name": "风暴（先攻10）",
+            "type": "item",
+            "entries": [
+              "空气与毒气的混合气体会从陷阱中奔腾涌出。掷一个 d6 并查阅风暴效果表。",
+              {
+                "type": "table",
+                "caption": "风暴效果",
+                "colLabels": [
+                  "d6",
+                  "效应"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "致幻气体会扰乱思维与感官。在房间里进行的所有的智力与感知检定将遭受劣势，直到风暴的机关再次被触发。"
+                  ],
+                  [
+                    "2",
+                    "爆炸气体会充满房间。如果有人持有明火，他就会爆炸并对房间里的每个人造成 22（{@damage 4d10}）点火焰伤害，成功地通过{@dc 20}的敏捷检定只受一半的伤害。接着明火将熄灭。"
+                  ],
+                  [
+                    "3",
+                    "衰弱性的气体会充斥房间。在房间里进行的所有的力量与敏捷检定将遭受劣势，直到风暴的机关再次被触发。"
+                  ],
+                  [
+                    "4",
+                    "冲击性的风会迫使房间里的每个生物进行{@dc 20}的力量豁免，失败者会被{@condition 倒地}。"
+                  ],
+                  [
+                    "5",
+                    "烟雾充斥房间。房间内的能见度被降低到 1 尺，直到风暴的机关再次被触发。"
+                  ],
+                  [
+                    "6",
+                    "毒气涌入房间，迫使生物进行豁免，效果如同毒气元素。"
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "在这片毒气中拖得越久，它的致命性就会越高。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Increased Potency",
+            "name": "提升效能",
+            "type": "item",
+            "entry": "来自毒性气体的伤害会随着每次激活增加 11（{@damage 2d10}），最大增加 55（{@damage 10d10}）。"
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "有一些方法可以战胜这个机关。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Open the Doors",
+            "name": "开门",
+            "type": "item",
+            "entry": "把门打开是逃离陷阱的最快途径，但他们都被魔法守护着。如果要打开这些门，角色们必须首先进行一次{@dc 20}的感知（{@skill 察觉}）检定来找到门锁机关。接着通过一个{@dc 20}的智力（{@skill 奥秘}）检定可以使环绕着锁的力场球失去效力（{@spell 解除魔法}对其无效）。再通过{@dc 20}的敏捷检定来使用盗贼工具开锁，最终通过一个{@dc 20}的力量（{@skill 运动}）检定来将门推开。每一次检定都需要一个动作。"
+          },
+          {
+            "ENG_name": "Disable the Statues",
+            "name": "禁用雕像",
+            "type": "item",
+            "entry": "雕像机关可以通过阻止气体从其口中流出来阻止。破坏雕像是一个糟糕的主义，因为这会使得气体的漏孔敞开。通过一次{@dc 20}的力量检定或者一次对雕像造成的超过 20 点伤害的攻击会将其击碎，并且增加毒性气体 5（{@damage 1d10}）的伤害。成功地通过一次{@dc 20}的使用盗贼工具的敏捷检定，或者一次{@dc 15}的试图用斗篷或相似的物品来阻塞雕像的力量检定，会降低毒素伤害 5（{@damage 1d10}）点。一旦角色检定成功，就需要一个人站在雕像旁边来维持阻塞。当四座雕像都被用这种方法阻塞了，陷阱也就解除了。"
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "这个狠毒到精妙的陷阱为了消灭潜入蛇人寺庙的入侵者而建。这个陷阱是一整间方形房间，边长 60 尺，每面墙的中心就一扇 5 尺宽的石门。在房间的每个角落都有一个 10 尺高的大型蛇形雕像，盘旋着作进攻之势。每座雕像的每只眼睛都是价值 200 金币的红宝石。"
+    ],
+    "ENG_name": "Poisoned Tempest",
+    "html": "这个狠毒到精妙的陷阱为了消灭潜入蛇人寺庙的入侵者而建。这个陷阱是一整间方形房间，边长 60 尺，每面墙的中心就一扇 5 尺宽的石门。在房间的每个角落都有一个 10 尺高的大型蛇形雕像，盘旋着作进攻之势。每座雕像的每只眼睛都是价值 200 金币的红宝石。"
+  },
+  "en": {
+    "name": "Poisoned Tempest",
+    "rating": [
+      {
+        "tier": 3,
+        "threat": "deadly"
+      }
+    ],
+    "trigger": [
+      "This trap activates when a ruby is pried from one of the statues. Each statue's mouth slides open, revealing a 1-foot-wide pipe that runs down its throat."
+    ],
+    "eActive": [
+      "The trap fills the room with poison and other deadly effects.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Locked Doors (Initiative 20)",
+            "entry": "The four doors to this room slam shut and are locked in place by magic. This effect activates only once, the first time the trap is triggered."
+          },
+          {
+            "type": "item",
+            "name": "Poison Gas (Initiative 20)",
+            "entry": "Poison gas floods the room. Each creature inside must make a {@dc 20} Constitution saving throw, taking 33 ({@damage 6d10}) poison damage on a failed save, or half as much damage on a successful one."
+          },
+          {
+            "type": "item",
+            "name": "Tempest (Initiative 10)",
+            "entries": [
+              "Air and gas boils from the trap. Roll a d6, and consult the following table.",
+              {
+                "type": "table",
+                "caption": "Tempest Effects",
+                "colLabels": [
+                  "d6",
+                  "Effect"
+                ],
+                "colStyles": [
+                  "col-2 text-center",
+                  "col-10"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "Hallucinatory gas scrambles the mind and senses. All Intelligence and Wisdom checks made in the room have disadvantage until the Tempest element activates again."
+                  ],
+                  [
+                    "2",
+                    "Explosive gas fills the area. If anyone holds an open flame, it causes an explosion. All creatures in the area must make a {@dc 20} Dexterity saving throw, taking 22 ({@damage 4d10}) fire damage on a failed save, or half as much damage on a successful one. The flame is then extinguished."
+                  ],
+                  [
+                    "3",
+                    "Weakening gas fills the room. All Strength and Dexterity checks made in the room have disadvantage until the Tempest element activates again."
+                  ],
+                  [
+                    "4",
+                    "Buffeting winds force each creature in the room to succeed on a {@dc 20} Strength saving throw or be knocked {@condition prone}."
+                  ],
+                  [
+                    "5",
+                    "Smoke fills the room. Visibility is reduced to 1 foot until the next time the Tempest element activates."
+                  ],
+                  [
+                    "6",
+                    "Poison floods the room, forcing creatures to make saving throws as for the Poison Gas element."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "The longer the poison gas remains in the room, the more lethal it becomes.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Increased Potency",
+            "entry": "The damage from the Poison Gas element increases by 11 ({@damage 2d10}) each round after it activates, to a maximum of 55 ({@damage 10d10})."
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "There are a few ways that the trap can be overcome.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Open the Doors",
+            "entry": "Opening the doors is the quickest way to circumvent the trap, but they are warded with magic. To open the doors, a character must first succeed on a {@dc 20} Wisdom ({@skill Perception}) check to find the locking mechanism. A successful {@dc 20} Intelligence ({@skill Arcana}) check is then required to disable the sphere of force that surrounds the lock ({@spell dispel magic} is ineffective against it). Success on a {@dc 20} Dexterity check using thieves' tools picks the lock. Finally, a successful {@dc 20} Strength ({@skill Athletics}) check is needed to push the door open. Each check requires an action."
+          },
+          {
+            "type": "item",
+            "name": "Disable the Statues",
+            "entry": "A statue can be disabled by blocking the flow of gas from its mouth. Heavily damaging a statue is a bad idea, for doing so leaves the gas vents open. Reducing a statue to 0 hit points (AC 17; 20 hp; resistance to fire, piercing, and slashing damage; immune to poison and psychic damage) or making a successful {@dc 20} Strength check to break it cracks the statue and increases the Poison Gas damage by 5 ({@damage 1d10}). A successful {@dc 20} Dexterity check using thieves' tools, or a successful {@dc 15} Strength check made to block up the statue with a cloak or similar object, decreases the poison damage by 5 ({@damage 1d10}). Once a character succeeds on the check, someone must remain next to the statue to keep it blocked up. When all four statues are blocked in this manner, the trap deactivates."
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "This fiendish trap was built to eliminate intruders who infiltrate a yuan-ti temple. The trap is a room, 60 feet on a side, with 5-foot-wide stone doors in the middle of each wall. In each corner of the room stands a 10-foot-tall statue of a great serpent, coiled and ready to strike. The eyes in each statue are rubies worth 200 gp apiece."
+    ],
+    "html": "This fiendish trap was built to eliminate intruders who infiltrate a yuan-ti temple. The trap is a room, 60 feet on a side, with 5-foot-wide stone doors in the middle of each wall. In each corner of the room stands a 10-foot-tall statue of a great serpent, coiled and ready to strike. The eyes in each statue are rubies worth 200 gp apiece."
+  },
+  "vrtype": "Hazard"
+}

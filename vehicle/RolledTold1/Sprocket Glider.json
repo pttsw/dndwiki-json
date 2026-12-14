@@ -1,0 +1,140 @@
+{
+  "dataType": "vehicle",
+  "uid": "vehicle_Sprocket Glider|RolledTold1",
+  "id": "Sprocket Glider|RolledTold1",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "RolledTold1",
+  "page": 14,
+  "displayName": {
+    "zh": null,
+    "en": "Sprocket Glider"
+  },
+  "mainSource": {
+    "source": "RolledTold1",
+    "page": 14
+  },
+  "allSources": [
+    {
+      "source": "RolledTold1",
+      "page": 14
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "vehicleType": "",
+    "size": "",
+    "dimensions": "",
+    "capCrew": "",
+    "capPassenger": "",
+    "pace": "",
+    "hull": "",
+    "weapon": "",
+    "action": ""
+  },
+  "en": {
+    "name": "Sprocket Glider",
+    "source": "RolledTold1",
+    "page": 14,
+    "vehicleType": "SHIP",
+    "size": "L",
+    "dimensions": [
+      "10 ft.",
+      "5 ft."
+    ],
+    "capCrew": 2,
+    "capPassenger": 1,
+    "pace": 8,
+    "hull": {
+      "ac": 11,
+      "hp": 50,
+      "dt": 5
+    },
+    "weapon": [
+      {
+        "name": "Swivel Mounted Side-by-Side Repeating Heavy Crossbows",
+        "entries": [
+          "{@item Heavy Crossbow|phb}. {@atk rw} {@h} ({@damage 2d10}) piercing damage. Loads 20 single or 2 stutter-fire shots at once. The Sprocket Glider has 5 reloads (100 shots) in total.",
+          {
+            "name": "Stutter-Fire.",
+            "type": "entries",
+            "entries": [
+              "{@atk rw} A 10-foot cube area within range; uses 5 shots of ammunition. Any targets within the target area suffer weapon damage unless they can succeed a {@dc 12} Dexterity Saving Throw to avoid it."
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Duck & Cover.",
+        "type": "entries",
+        "entries": [
+          "Any medium-sized creature or smaller in one of the three seats counts as having half cover (+2 to AC and Dexterity saving throws against attacks and effects). A creature in the seats can use an action to take three-quarters cover (increasing the bonus to +5 until their next turn)."
+        ]
+      },
+      {
+        "name": "Damage Flaws",
+        "type": "entries",
+        "entries": [
+          "Once a Sprocket Glider suffers damage equal to half or more of its total hit points it gains a flaw, and gains another flaw every time it loses a hit point thereafter until destroyed. If not possible to gain another of the generated flaws, the Glider takes 5 ({@damage 1d10}) extra damage of the appropriate type.",
+          {
+            "type": "table",
+            "caption": "Sprocket Glider Damage Flaws",
+            "colLabels": [
+              "{@dice d10}",
+              "Flaw"
+            ],
+            "colStyles": [
+              "col-1 text-center"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1
+                  }
+                },
+                "{@b Weapon Hit}—The first time this occurs the weapon is jammed and requires a Dexterity check ({@item Tinker's Tools|phb} or {@item Thieves' Tools|phb}) to allow it to be used again. After the second such hit, the swivel mounted crossbow is destroyed. Treat any further results of a weapon hit thereafter as Structural Damage result."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 2,
+                    "max": 4
+                  }
+                },
+                "{@b Engine Hit}—The fly speed of the sprocket glider is reduced by 5 ft. This result is cumulative until it is reduced to 0, whereupon it drops from the sky like a stone."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 5,
+                    "max": 8
+                  }
+                },
+                "{@b Structural Damage}—The Damage Threshold of the Sprocket Glider is reduced by 1. This result is cumulative until the Damage Threshold is reduced to 0, whereupon no creature in the glider will be granted cover."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 9,
+                    "max": 10
+                  }
+                },
+                "{@b Rudder and Flaps}—All Vehicle (Air) checks are made at disadvantage. Any further result of 9-10 on this chart counts as Structural Damage instead."
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

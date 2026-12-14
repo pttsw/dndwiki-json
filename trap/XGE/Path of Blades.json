@@ -1,0 +1,275 @@
+{
+  "dataType": "trap",
+  "uid": "trap_Path of Blades|XGE",
+  "id": "Path of Blades|XGE",
+  "Rules2024": false,
+  "source": "XGE",
+  "page": 118,
+  "trapHazType": "CMPX",
+  "initiative": 3,
+  "translator": "不全书",
+  "displayName": {
+    "zh": "刀刃之路",
+    "en": "Path of Blades"
+  },
+  "mainSource": {
+    "source": "XGE",
+    "page": 118
+  },
+  "allSources": [
+    {
+      "source": "XGE",
+      "page": 118
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "刀刃之路",
+    "rating": [
+      {
+        "tier": 1,
+        "threat": "危险"
+      }
+    ],
+    "trigger": [
+      "非亡灵一进入走廊，就会触发这里的陷阱，并且只要非亡灵继续待在走廊里，陷阱就会保持激活。"
+    ],
+    "eActive": [
+      "刀刃之路在走廊的前 80 尺的路上布置了一组旋转刀刃；在接下来的 50 尺路上，毁灭性的石柱会先上升回天花板，再从天花板狠狠地砸向地板；最后的 30 尺路上，恐惧符文会迎接冒险者的到来。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Whirling Blades (Initiative 20)",
+            "name": "旋转刀刃（先攻20）",
+            "type": "item",
+            "entry": "这些刀刃会攻击处在前 80 尺路段上的每一个生物，他有着+5 的攻击加值，并且每一下攻击会造成 11（{@damage 2d10}）的挥砍伤害。"
+          },
+          {
+            "ENG_name": "Crushing Pillars (Initiative 10)",
+            "name": "毁灭石柱（先攻10）",
+            "type": "item",
+            "entry": "每个处于走廊第 81-130 尺的生物必须进行一次{@dc 15}的敏捷豁免，一旦失败将受到 11（{@damage 2d10}）的钝击伤害并{@condition 倒地}，成功豁免{@condition 倒地}且伤害减半。"
+          },
+          {
+            "ENG_name": "Rune of Fear (Initiative 10)",
+            "name": "恐惧符文（先攻10）",
+            "type": "item",
+            "entry": "每个来到走廊最后 30 尺的生物必须进行一次{@dc 15}的感知豁免。豁免失败会导致生物被符文所{@condition 恐慌}，同时其必须立刻使用其反应全速远离走廊的尽头。{@condition 恐慌}的生物无法靠近走廊的尽头，除非他用一个动作成功通过{@dc 15}的感知豁免来停止自身的{@condition 恐慌}状态。"
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "陷阱的刀刃与符文会随着时间而增加它们的威胁性。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Blades Accelerate",
+            "name": "刀刃加速",
+            "type": "item",
+            "entry": "刀刃会带着加速度移动，只有在击中目标时减慢一些速度。每一次刀刃攻击被闪避，会增加他 3（{@damage 1d6}）的伤害和 +2 的攻击加值。这份加成持续到刀刃命中目标为止。"
+          },
+          {
+            "ENG_name": "Rune's Defense",
+            "name": "符文防御",
+            "type": "item",
+            "entry": "尝试以干扰的方式阻止恐惧符文运作会反过来增强他的威力。每一次成功的检定会增加刀刃与石柱各 5（{@damage 1d10}）的伤害，并且增加符文 1 的豁免 DC。"
+          }
+        ]
+      }
+    ],
+    "eConstant": [
+      "旋转着的刀刃和符文会使得在回合结束时仍处于其作用范围里的生物受到其效果。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Whirling Blades",
+            "name": "旋转刀刃",
+            "type": "item",
+            "entry": "任何在回合结束时仍处于其刀刃区域的生物会被指定为攻击目标，其具有+5 的攻击加值，成功击中会造成 5 (1d10)的挥砍伤害。"
+          },
+          {
+            "ENG_name": "Rune of Fear",
+            "name": "恐惧符文",
+            "type": "item",
+            "entry": "任何在回合结束时仍处于最后 30 尺路程的生物必须通过一个对抗恐惧符文效果的豁免。"
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "陷阱的每个主动部分都提供了潜在的反制手段。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Whirling Blades",
+            "name": "旋转刀刃",
+            "type": "item",
+            "entry": "角色可以攻击刀刃来对陷阱造成损害，或者观察刀刃的攻击模式来避开他们。刀刃会在其攻击加值被降为-8 时停用，角色可以做出如下努力来停用刀刃："
+          },
+          {
+            "ENG_name": "Intelligence (Investigation), {@dc 15}",
+            "name": "智力（调查），{@dc 15}",
+            "type": "itemSub",
+            "entry": "这一检定可以揭示刀刃的行动模式。能看到刀刃的生物可以使用一个动作来尝试{@skill 调查}检定。成功的检定可以使刀刃在对该生物的攻击上取劣势，直到生物{@condition 失能}。"
+          },
+          {
+            "ENG_name": "Attack",
+            "name": "攻击",
+            "type": "itemSub",
+            "entry": "处在刀刃区域的生物可以准备一个动作来切割刀刃。刀刃将在对该生物的攻击上取得优势，在刀刃进行攻击后，生物即可攻击刀刃。刀刃拥有 15 AC 和 15 点生命值。成功的击毁刀刃会降低其 2 点攻击价值。"
+          },
+          {
+            "ENG_name": "Dexterity check using thieves' tools, {@dc 15}",
+            "name": "使用盗贼工具进行敏捷检定，{@dc 15}",
+            "type": "itemSub",
+            "entry": "处在刀刃攻击范围内的生物可以使用{@item 盗贼工具|phb}来破坏刀刃的机械装置。一次成功的检定可以使旋转刀刃的攻击加值降低 2。"
+          },
+          {
+            "ENG_name": "Crushing Pillars",
+            "name": "毁灭石柱",
+            "type": "item",
+            "entry": "石柱没有有效的反制手段。"
+          },
+          {
+            "ENG_name": "Rune of Fear",
+            "name": "恐惧符文",
+            "type": "item",
+            "entry": "符文可以通过三次成功的{@dc 15}智力（{@skill 奥秘}）检定来停用。每次检定都需要一个动作。生物必须身处走廊尽头才能进行检定，并且同一时间只能由一个生物进行检定。一旦一个生物尝试检定，直到该生物的下一回合结束为止，其他角色都无法进行同样的检定。或者，符文也可以通过三次成功的{@spell 解除魔法}（{@dc 13}）来停用。"
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "深埋着的金字塔标记出失落之城 悉尼德西亚 Cynidicea 的所在，金字塔中亦隐藏着 亚历山大国王 King Alexander 与 芝诺比阿女王 Queen Zenobia 的坟墓。通向坟墓的入口是一条充斥着陷阱的长廊，只有通过巧妙地隐藏起来的密门才能进入此处。走廊宽 20 尺，长 160 尺，整体看起来非常干净。在 80 尺到 130 尺之间的地板已经坏了，走起来会发出咯吱咯吱的声音，视作{@quickref 困难地形||3}。"
+    ],
+    "ENG_name": "Path of Blades",
+    "html": "深埋着的金字塔标记出失落之城 悉尼德西亚 Cynidicea 的所在，金字塔中亦隐藏着 亚历山大国王 King Alexander 与 芝诺比阿女王 Queen Zenobia 的坟墓。通向坟墓的入口是一条充斥着陷阱的长廊，只有通过巧妙地隐藏起来的密门才能进入此处。走廊宽 20 尺，长 160 尺，整体看起来非常干净。在 80 尺到 130 尺之间的地板已经坏了，走起来会发出咯吱咯吱的声音，视作{@quickref 困难地形|PHB|3}。"
+  },
+  "en": {
+    "name": "Path of Blades",
+    "rating": [
+      {
+        "tier": 1,
+        "threat": "dangerous"
+      }
+    ],
+    "trigger": [
+      "This trap activates as soon as a non-undead creature enters the hallway, and it remains active while any non-undead creature is within the hall."
+    ],
+    "eActive": [
+      "The Path of Blades includes a set of whirling blades along the first 80 feet of the trap, crushing pillars that slam down from the ceiling to the floor before rising back up to the ceiling in the next 50 feet, and a rune of fear in its final 30 feet.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Whirling Blades (Initiative 20)",
+            "entry": "The blades attack each creature in the first 80 feet of the hallway, with a +5 bonus to the attack roll and dealing 11 ({@damage 2d10}) slashing damage on a hit."
+          },
+          {
+            "type": "item",
+            "name": "Crushing Pillars (Initiative 10)",
+            "entry": "Each creature in the 50-foot-long area beyond the first 80 feet of the hallway must make a {@dc 15} Dexterity saving throw. On a failed save, a creature takes 11 ({@damage 2d10}) bludgeoning damage and is knocked {@condition prone}. On a successful save, the creature takes half as much damage and isn't knocked {@condition prone}."
+          },
+          {
+            "type": "item",
+            "name": "Rune of Fear (Initiative 10)",
+            "entry": "Each creature in the 30-foot-long area beyond the Crushing Pillars must make a {@dc 15} Wisdom saving throw. On a failed saving throw, the creature becomes {@condition frightened} by the rune, and it must immediately use its reaction to move its speed in the direction of the pillars. The {@condition frightened} creature can't move closer to the far end of the hallway until it uses its action to make a {@dc 15} Wisdom saving throw, which ends the {@condition frightened} condition on itself on a success."
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "The blades and the rune become more dangerous the longer the trap remains active.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Blades Accelerate",
+            "entry": "The blades move with increasing speed, slowing only when they hit a target. Each time the blades miss with an attack, their next attack becomes harder to avoid. After each miss, the blades' attack bonus increases by 2, and their damage increases by 3 ({@damage 1d6}). These benefits apply until the blades hit a target, after which the values return to normal."
+          },
+          {
+            "type": "item",
+            "name": "Rune's Defense",
+            "entry": "Tampering with the Rune of Fear increases the trap's power. Each successful check on an attempt to disable the rune increases the damage of the blades and the crushing pillars by 5 ({@damage 1d10}) and increases the rune's saving throw DC by 1."
+          }
+        ]
+      }
+    ],
+    "eConstant": [
+      "The Whirling Blades and the Rune of Fear affect each creature that ends its turn in an area affected by these elements.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Whirling Blades",
+            "entry": "Any creature that ends its turn in the blades' area is targeted by an attack: +5 attack bonus; 5 (1d10) slashing damage on a hit."
+          },
+          {
+            "type": "item",
+            "name": "Rune of Fear",
+            "entry": "Any creature that ends its turn within 30 feet of the far end of the corridor must make a saving throw against the Rune of Fear effect."
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "Each of the trap's active elements can be thwarted by particular countermeasures.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Whirling Blades",
+            "entry": "Characters can smash the blades, damage their components, or discern how to avoid them. The blades are disabled if their attack bonus is reduced to -8. Ways to reduce it are described below."
+          },
+          {
+            "type": "itemSub",
+            "name": "Intelligence (Investigation), {@dc 15}",
+            "entry": "As an action, a creature that can see the blades can attempt an Intelligence ({@skill Investigation}) check. A successful check means that the character has learned how to anticipate the blades' movement, imposing disadvantage on the blades' attacks against the creature while it isn't {@condition incapacitated}."
+          },
+          {
+            "type": "itemSub",
+            "name": "Attack",
+            "entry": "A creature in the area can ready an attack to strike at one of the blades as it goes by. The blade gains advantage on its attack against the creature. The creature then attacks. Each blade has AC 15 and 15 hit points. Destroying a blade reduces the Whirling Blades attack bonus by 2."
+          },
+          {
+            "type": "itemSub",
+            "name": "Dexterity check using thieves' tools, {@dc 15}",
+            "entry": "Creatures can use {@item thieves' tools|phb} in the area attacked by the blades to foil their mechanism. A successful check reduces the Whirling Blades attack bonus by 2."
+          },
+          {
+            "type": "item",
+            "name": "Crushing Pillars",
+            "entry": "The pillars are not susceptible to countermeasures."
+          },
+          {
+            "type": "item",
+            "name": "Rune of Fear",
+            "entry": "The rune can be disabled with three successful {@dc 15} Intelligence ({@skill Arcana}) checks. Each check requires an action. A creature must be at the end of the hallway to attempt the check, and only one creature can work on this task at once. Once a creature attempts a check for this purpose, no other character can do so until the end of that creature's next turn. Alternatively, the rune can be disabled with three successful castings of {@spell dispel magic} ({@dc 13}) targeting the rune."
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "Hidden within a buried pyramid that marks the location of the Lost City of Cynidicea is the tomb of King Alexander and Queen Zenobia. The entrance to their tomb is a long hallway riddled with traps, accessible only by cunningly hidden secret doors. The hallway is 20 feet wide and 160 feet long. It is mostly clear. After 80 feet, the floor is broken and cracked, becoming {@quickref difficult terrain||3} until the 130-foot mark."
+    ],
+    "html": "Hidden within a buried pyramid that marks the location of the Lost City of Cynidicea is the tomb of King Alexander and Queen Zenobia. The entrance to their tomb is a long hallway riddled with traps, accessible only by cunningly hidden secret doors. The hallway is 20 feet wide and 160 feet long. It is mostly clear. After 80 feet, the floor is broken and cracked, becoming {@quickref difficult terrain|PHB|3} until the 130-foot mark."
+  },
+  "vrtype": "Hazard"
+}

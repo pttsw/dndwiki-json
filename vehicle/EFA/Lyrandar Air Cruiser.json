@@ -1,0 +1,326 @@
+{
+  "dataType": "vehicle",
+  "uid": "vehicle_Lyrandar Air Cruiser|EFA",
+  "id": "Lyrandar Air Cruiser|EFA",
+  "Rules2024": true,
+  "source": "EFA",
+  "page": 106,
+  "vehicleType": "ELEMENTAL_AIRSHIP",
+  "capCrew": 10,
+  "capPassenger": 40,
+  "cost": 5000000,
+  "pace": {
+    "fly": 10
+  },
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "displayName": {
+    "zh": "黎兰达巡天舰",
+    "en": "Lyrandar Air Cruiser"
+  },
+  "mainSource": {
+    "source": "EFA",
+    "page": 106
+  },
+  "allSources": [
+    {
+      "source": "EFA",
+      "page": 106
+    }
+  ],
+  "isReprinted": false,
+  "full": {
+    "en": {
+      "entries": [
+        "Haloed by their enormous rings of elemental energy, Lyrandar Air Cruisers cast imposing shadows as they sail through the skies. These airships are the largest and most iconic means of air travel in {@book Khorvaire|ERLW|5|Nations of Khorvaire}, ferrying the wealthy and elite across the {@book Five Nations|ERLW|0|The Five Nations} and beyond. Though airships have become marginally more common since their introduction a few years ago, a fully operational air cruiser is still an impressive sight."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "vehicles/EFA/Lyrandar Air Cruiser.webp"
+          },
+          "width": 850,
+          "height": 465,
+          "credit": "Dave Sarabia"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        "黎兰达巡天舰周身环绕着巨大的元素能量环，于天穹之上向大地投下令人敬畏的阴影。这些飞艇是{@book 科瓦雷|ERLW|5|科瓦雷诸国}最大且最具标志性的空中交通工具，将富人与精英运往{@book 五国|ERLW|0|五国}乃至更远的地方。尽管相比几年前首次推出时，飞艇已经变得更加普遍，但一艘完整运行中的巡天舰仍是令人难忘的风景。"
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "vehicles/EFA/Lyrandar Air Cruiser.webp"
+          },
+          "width": 850,
+          "height": 465,
+          "credit": "Dave Sarabia"
+        }
+      ]
+    }
+  },
+  "zh": {
+    "name": "黎兰达巡天舰",
+    "terrain": [
+      "空气"
+    ],
+    "capCargo": 2,
+    "speed": {
+      "fly": {
+        "number": 100,
+        "condition": "[悬浮]"
+      },
+      "canHover": true
+    },
+    "hull": {
+      "ac": 16,
+      "hp": 600,
+      "dt": 20
+    },
+    "weapon": [
+      {
+        "ENG_name": "Lightning Turret",
+        "name": "闪电炮塔",
+        "size": [
+          "M"
+        ],
+        "ac": 17,
+        "hp": 50,
+        "count": 6,
+        "crew": 1,
+        "entries": [
+          "这座可动炮塔能够发射一道闪电能量爆裂，且至多容纳一个中型生物。",
+          "位于炮塔中的生物在对抗源自炮塔之外的攻击和其它效应时具有{@table 掩护|XPHB|四分之三掩护}，且该生物可以执行闪能爆动作来瞄准并使炮塔开火。"
+        ],
+        "action": [
+          {
+            "ENG_name": "Lightning Blast (Requires Elemental Core)",
+            "name": "闪能爆（需元素核心）",
+            "entries": [
+              "{@atkr rw} {@hit 9} 命中，射程 80/320 尺 {@h}22（{@damage 4d10}）闪电伤害。"
+            ]
+          }
+        ]
+      }
+    ],
+    "station": [
+      {
+        "ENG_name": "Helm",
+        "name": "舵板",
+        "size": [
+          "S"
+        ],
+        "ac": 15,
+        "hp": 20,
+        "crew": 1,
+        "entries": [
+          "飞艇的舵台由一个特制的舵轮、操纵杆以及其它控制装置组成。该操作站同时只能有一人操纵。",
+          "驾驶员（即操纵飞艇舵台的船员）必须具有{@feat 暴风龙纹|EFA}才能接入其控制系统。船员在操纵舵台期间可以执行该操作站的驾驶与切换引擎状态动作。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Tilt and Roll",
+                "name": "倾斜与翻转",
+                "type": "entries",
+                "entries": [
+                  "船员在执行舵台的驾驶动作时可以花费等于船只飞行速度一半的移动力来令船身沿其主轴旋转，可以将其上下翻转，也可以将其重新摆正。船只以此法移动时，所有位于船只上且未被固定的生物和物件都将坠落。一名生物可在此时进行一次{@dc 15}敏捷豁免，抓住身边的一个固定物件，以此避免坠落。"
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "ENG_name": "Drive (Requires Mark of Storm)",
+            "name": "驾驶（需暴风龙纹）",
+            "entries": [
+              "飞艇向任意方向移动至多等于其飞行速度的距离。"
+            ]
+          },
+          {
+            "ENG_name": "Shift Engine (Requires Mark of Storm)",
+            "name": "切换引擎状态（需暴风龙纹）",
+            "entries": [
+              "飞艇的元素核心被压制或重启。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Shield Station",
+        "name": "护盾中枢",
+        "size": [
+          "L"
+        ],
+        "ac": 15,
+        "hp": 25,
+        "crew": 2,
+        "entries": [
+          "该操作站位于飞艇尾部控制区，用于增幅船只的风障。它最多容纳两名中型生物。",
+          "操纵该操作站的船员可以执行校准动作，并在之后执行启动护盾动作。该飞艇同一时间内只能从一个护盾中枢享受一次 AC 加成。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Mark of Warding",
+                "name": "守御龙纹",
+                "type": "entries",
+                "entries": [
+                  "若操纵该操作站的生物带有{@feat 守御龙纹|EFA}，则其可以用一个{@variantrule 附赠动作|XPHB}执行启动护盾动作。"
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "ENG_name": "Calibrate (Requires Elemental Core)",
+            "name": "校准（需元素核心）",
+            "entries": [
+              "该动作将调整飞艇的风障，使其准备化作护盾，从而允许执行启动护盾动作。"
+            ]
+          },
+          {
+            "ENG_name": "Activate Shields (Requires Elemental Core and Calibrate)",
+            "name": "启动护盾（需元素核心且需校准）",
+            "entries": [
+              "飞艇及其操作站的 AC+5，且飞艇甲板上的所有生物获得{@table 掩护|XPHB|半身掩护}。这些效果将持续 1 分钟，直到该操作站被摧毁，或执行该动作的船员失去其专注或离开该操作站时提前结束。"
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Lyrandar Air Cruiser"
+  },
+  "en": {
+    "name": "Lyrandar Air Cruiser",
+    "terrain": [
+      "air"
+    ],
+    "capCargo": 2,
+    "speed": {
+      "fly": {
+        "number": 100,
+        "condition": "[hover]"
+      },
+      "canHover": true
+    },
+    "hull": {
+      "ac": 16,
+      "hp": 600,
+      "dt": 20
+    },
+    "weapon": [
+      {
+        "name": "Lightning Turret",
+        "size": [
+          "M"
+        ],
+        "ac": 17,
+        "hp": 50,
+        "count": 6,
+        "crew": 1,
+        "entries": [
+          "This turret swivels to shoot lightning blasts and can accommodate up to one Medium creature.",
+          "A creature inside the turret has {@table Cover|XPHB|Three-Quarters Cover} against attacks and other effects that originate outside it. While inside, a creature can take the Lightning Blast action to aim and fire the turret."
+        ],
+        "action": [
+          {
+            "name": "Lightning Blast (Requires Elemental Core)",
+            "entries": [
+              "{@atkr rw} {@hit 9} to hit, range 80/320 ft. {@h}22 ({@damage 4d10}) Lightning damage."
+            ]
+          }
+        ]
+      }
+    ],
+    "station": [
+      {
+        "name": "Helm",
+        "size": [
+          "S"
+        ],
+        "ac": 15,
+        "hp": 20,
+        "crew": 1,
+        "entries": [
+          "The helm of an airship consists of a specialized wheel, levers, and other controls. One creature can operate this station at a time.",
+          "The pilot (the crew member operating an airship's Helm) must have the {@feat Mark of Storm|EFA} to interface with the controls. While operating the Helm, a crew member can take the station's Drive and Shift Engine actions.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Tilt and Roll",
+                "entries": [
+                  "When taking the Helm's Drive action, a crew member can spend an amount of movement equal to half the ship's Fly Speed to invert the ship on its axis, either turning it upside down or righting it. All creatures and objects on the ship that aren't anchored fall when the ship moves in this way. A creature that succeeds on a {@dc 15} Dexterity saving throw can grab a fixed object within reach to avoid falling."
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Drive (Requires Mark of Storm)",
+            "entries": [
+              "The ship moves up to its Fly Speed in any direction."
+            ]
+          },
+          {
+            "name": "Shift Engine (Requires Mark of Storm)",
+            "entries": [
+              "The ship's elemental core is suppressed or reengaged."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shield Station",
+        "size": [
+          "L"
+        ],
+        "ac": 15,
+        "hp": 25,
+        "crew": 2,
+        "entries": [
+          "This station is located on the airship's aft controls and augments the ship's wind wards. It can accommodate up to two Medium creatures.",
+          "The crew member operating this station can take the Calibrate action and then take the Activate Shields action. The ship can benefit from only one bonus to AC from a Shield Station at a time.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Mark of Warding",
+                "entries": [
+                  "If a creature with the {@feat Mark of Warding|EFA} occupies this crew station, that creature can take the Activate Shields action as a {@variantrule Bonus Action|XPHB}."
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Calibrate (Requires Elemental Core)",
+            "entries": [
+              "This action prepares the ship's wind wards to become shields, enabling the Activate Shields action."
+            ]
+          },
+          {
+            "name": "Activate Shields (Requires Elemental Core and Calibrate)",
+            "entries": [
+              "The ship and its crew stations gain a +5 bonus to AC, and all creatures on the ship's deck have {@table Cover|XPHB|Half Cover}. These effects last for 1 minute, until this station is destroyed, or until the crew member that took this action loses Concentration or leaves this station."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "dataType": "trap",
+  "uid": "trap_Malfunctioning Phase Transference Emitter|AZfyT",
+  "id": "Malfunctioning Phase Transference Emitter|AZfyT",
+  "Rules2024": false,
+  "source": "AZfyT",
+  "page": 9,
+  "trapHazType": "CMPX",
+  "initiative": 3,
+  "translator": "Kiwee",
+  "displayName": {
+    "zh": "故障的相位转移发射器",
+    "en": "Malfunctioning Phase Transference Emitter"
+  },
+  "mainSource": {
+    "source": "AZfyT",
+    "page": 9
+  },
+  "allSources": [
+    {
+      "source": "AZfyT",
+      "page": 9
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "故障的相位转移发射器",
+    "rating": [
+      {
+        "tier": 1,
+        "threat": "危险"
+      }
+    ],
+    "trigger": [
+      "一旦拨动这个陷阱的能源开关，陷阱就已经触发。"
+    ],
+    "eActive": [
+      "相位转移发射器正在过载。发射器的射线和线圈矩阵都是危险的。发射器的外壳因为大量电流的涌入而变得极其炽热。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Phase Beam (Initiative 20)",
+            "name": "相位光束（先攻值20）",
+            "type": "item",
+            "entry": "相位光束随机射向房间内的某个生物。光束在攻击检定时有{@hit +5}的加值。命中时，目标及其所有装备都会变得{@condition 隐形}并且非物质化，持续一分钟。目标唯一的移动方式是飞行速度 10 尺。目标对非魔法伤害有抗性，并且在力量、敏捷和体质豁免检定上有优势。目标可以穿过固体表面和液体。即使被{@condition 震慑}或以其他方式{@condition 失能}，目标也不会坠落，而是保持在空中悬浮。在受到相位光束影响时，目标不能操纵、物理攻击或与未受相位光束影响的物体和生物互动。目标仍然可以说话和施法。"
+          },
+          {
+            "ENG_name": "Coil Discharge (Initiative 10)",
+            "name": "线圈放电（先攻10）",
+            "type": "item",
+            "entry": "电弧从矩阵中闪现而出。在能量矩阵 30 英尺范围内的每个生物必须进行一次{@dc 11}敏捷豁免，否则受到 10（{@damage 3d6}）点闪电伤害。"
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "从第四回合开始，相位光束在先攻 10 和先攻 20 时进行攻击。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Phase Beam Fires More Often",
+            "name": "相位光束加速开火",
+            "type": "item",
+            "entry": "从第四回合开始，相位光束在先攻 10 和先攻 20 时都会进行攻击。"
+          },
+          {
+            "ENG_name": "Room Heats Up",
+            "name": "房间变热",
+            "type": "item",
+            "entry": "发射器散发的热量使房间达到了难以忍受的温度。在陷阱的第三回合开始时，房间的温度明显升高。在陷阱的第六回合开始时（先攻为 20），所有生物必须成功通过一次 {@dc 10} 体质豁免，否则将获得一级 {@condition 力竭}。穿着中型或重型护甲的生物在此豁免中处于劣势，而具有火焰免疫或抗性的生物则不需要进行此豁免。在陷阱的第九回合开始时（先攻为 20），此豁免将在 {@dc 13} 下重复进行。"
+          },
+          {
+            "ENG_name": "Explosion",
+            "name": "爆炸",
+            "type": "item",
+            "entry": "在陷阱的第十回合开始时，整个系统过载，能量矩阵爆炸，对房间内的每个人造成 35（{@damage 10d6}）点火焰伤害，整个设施的电力中断，并且导致俄佐立反应小组被派出查明发生了什么。陷阱被摧毁，Delrim 从棱镜大学毕业的希望也随之破灭。"
+          }
+        ]
+      }
+    ],
+    "eConstant": [
+      "发射器和电源线圈矩阵在附近都是危险的。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Coil Discharge",
+            "name": "线圈放电",
+            "type": "item",
+            "entry": "任何在能量矩阵 5 英尺内结束其回合的生物必须进行一次{@dc 11}敏捷豁免检定，否则将受到 7（{@damage 2d6}）点闪电伤害。穿着金属盔甲的生物在此豁免检定中具有劣势。"
+          },
+          {
+            "ENG_name": "Emitter Heat",
+            "name": "发射器热量",
+            "type": "item",
+            "entry": "发射器触感非常热。任何触摸发射器的生物都会受到 3（{@damage 1d6}）点火焰伤害。"
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "有方法可以挫败陷阱的活跃元素，防止爆炸发生。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "ENG_name": "Phase Beam",
+            "name": "相位光束",
+            "type": "item",
+            "entry": "智力（侦查），DC 15"
+          },
+          {
+            "ENG_name": "Intelligence (Investigation), {@dc 15}",
+            "name": "智力（调查），{@dc 15}",
+            "type": "itemSub",
+            "entry": "作为一个动作，能够看到发射器的生物可以尝试进行一次智力（{@skill 调查}）检定。成功的检定意味着该生物现在可以预见发射器的发射序列。针对该生物的相位光束攻击将处于不利状态。"
+          },
+          {
+            "ENG_name": "Dexterity check using thieves' tools or Strength check, {@dc 15}",
+            "name": "使用盗贼工具的敏捷检定或力量检定，{@dc 15}",
+            "type": "itemSub",
+            "entry": "生物可以尝试锁定发射器上的旋转装置，使光束只指向一个点，从而使得光束容易被躲避。成功的检定意味着相位光束攻击被认为已失效。尝试这么做的生物必须触摸发射器，承受发射器的热能伤害。"
+          },
+          {
+            "ENG_name": "Attack",
+            "name": "攻击",
+            "type": "itemSub",
+            "entry": "作为一个动作，一个生物可以切断连接到发射器的十个电源线中的一个。每根电源线的 AC 为 5，生命值为 3 点。每切断两根电源线（向下取整），相位光束攻击加值减少 1。一旦第十根电源线被切断，发射器将停止工作，相位光束攻击以及发射器的持续热量元素也将被禁用。"
+          },
+          {
+            "ENG_name": "Coil Discharge",
+            "name": "线圈放电",
+            "type": "item",
+            "entry": "智力（奥术），DC 15"
+          },
+          {
+            "ENG_name": "Intelligence (Arcana), {@dc 15}",
+            "name": "智力（奥秘），{@dc 15}",
+            "type": "itemSub",
+            "entry": "增强力量矩阵的魔法可以通过三次成功的检定来解除。或者，可以通过一次成功的{@spell 解除魔法}（{@dc 13}）施法来解除，目标为线圈。如果线圈被解除，它也会禁用线圈放电元件以及爆炸动态元件。发射器仍然处于活动状态，从矩阵接收一些能量。尝试此操作的生物如果在其回合结束时位于力量矩阵附近，将受到线圈放电常驻元件的影响。"
+          },
+          {
+            "ENG_name": "Shut off the main power cable",
+            "name": "关闭主电源线",
+            "type": "itemSub",
+            "entry": "在能量矩阵附近的墙上有一个用秘银加固的金属外壳，里面装有矩阵的主电源断路器。如果有人在实验室里寻找其他值得注意的东西，可以通过一次成功的 {@dc 10} 感知（{@skill 察觉}）检定发现它。它被牢牢锁住，需要两次成功的 {@dc 20} 敏捷检定并使用 {@item 盗贼工具|phb}，两次成功的 {@dc 16} 智力（{@skill 奥秘}）检定，或用魔法武器造成 20 点伤害才能打开。一旦打开，可以拨动开关关闭矩阵，从而解除陷阱的所有部分。"
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "故障的相位转移发射器由两个主要部分组成。电源电池是一个 10 尺直径的传导线圈矩阵，通过一根安全电源电缆直接连接到发电机。线圈有十个节点，连接到一个大型的 8 尺高的圆柱形钢制发射器上，该发射器安装在一个旋转装置上。"
+    ],
+    "ENG_name": "Malfunctioning Phase Transference Emitter",
+    "html": "故障的相位转移发射器由两个主要部分组成。电源电池是一个 10 尺直径的传导线圈矩阵，通过一根安全电源电缆直接连接到发电机。线圈有十个节点，连接到一个大型的 8 尺高的圆柱形钢制发射器上，该发射器安装在一个旋转装置上。"
+  },
+  "en": {
+    "name": "Malfunctioning Phase Transference Emitter",
+    "rating": [
+      {
+        "tier": 1,
+        "threat": "dangerous"
+      }
+    ],
+    "trigger": [
+      "The trap has already been sprung once the power switch was thrown."
+    ],
+    "eActive": [
+      "The Phase Transference Emitter is overloading. Both the emitter's ray and the coil matrix are dangerous. The emitter's housing is extremely hot from the massive influx of electricity.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Phase Beam (Initiative 20)",
+            "entry": "The phase beam shoots at a random creature within the room. The beam has a {@hit +5} bonus to the attack roll. On a hit, the target and all its gear become both {@condition invisible} and incorporeal for one minute. The target's only method of movement is a fly speed of 10 feet. The target has resistance to nonmagical damage, and it has advantage on Strength, Dexterity, and Constitution saving throws. The target can pass through solid surfaces and liquids. The target can't fall and remains hovering in the air even when {@condition stunned} or otherwise {@condition incapacitated}. While affected by the phase beam, the target can't manipulate, physically attack, or interact with objects and creatures not affected by the phase beam. The target can still talk and cast spells."
+          },
+          {
+            "type": "item",
+            "name": "Coil Discharge (Initiative 10)",
+            "entry": "Arc bolts of electricity flash out of the matrix. Each creature within 30 feet of the power matrix must make a {@dc 11} Dexterity saving throw or take 10 ({@damage 3d6}) lightning damage."
+          }
+        ]
+      }
+    ],
+    "eDynamic": [
+      "As time passes, the device becomes more erratic and eventually explodes.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Phase Beam Fires More Often",
+            "entry": "Starting on its fourth turn, the phase beam attacks on initiative 10 as well as initiative 20."
+          },
+          {
+            "type": "item",
+            "name": "Room Heats Up",
+            "entry": "The heat from the emitter brings the room to unbearable temperatures. At the beginning of the trap's third turn, the room's temperature is noticeably hotter. At the beginning of the trap's sixth turn on initiative 20, all creatures must succeed on a {@dc 10} Constitution saving throw or gain one level of {@condition exhaustion}. Creatures wearing medium or heavy armor have disadvantage on the saving throw, and creatures with fire immunity or resistance do not need to make this saving throw. This saving throw is repeated at {@dc 13} at the beginning of the trap's ninth turn on initiative 20."
+          },
+          {
+            "type": "item",
+            "name": "Explosion",
+            "entry": "At the beginning of the trap's tenth turn, the entire system overloads and the power matrix explodes, dealing 35 ({@damage 10d6}) fire damage to everyone in the room, shorting out the power for the whole facility, and causing an Azorius response team to be sent out to find out what happened. The trap is destroyed, along with Delrim's prospects of ever graduating from Prism University."
+          }
+        ]
+      }
+    ],
+    "eConstant": [
+      "The emitter and power coil matrix are both dangerous to be near.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Coil Discharge",
+            "entry": "Any creature that ends its turn within 5 feet of the power matrix must make a {@dc 11} Dexterity saving throw or take 7 ({@damage 2d6}) lightning damage. Creatures wearing metal armor have disadvantage on the saving throw."
+          },
+          {
+            "type": "item",
+            "name": "Emitter Heat",
+            "entry": "The emitter is hot to the touch. Any creature touching the emitter takes 3 ({@damage 1d6}) fire damage."
+          }
+        ]
+      }
+    ],
+    "countermeasures": [
+      "There are ways to thwart the trap's active elements and prevent the explosion from occurring.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          {
+            "type": "item",
+            "name": "Phase Beam",
+            "entry": "Characters can anticipate the beam's firing sequence, lock the swivel, or sever the power cables connecting the emitter to the power matrix."
+          },
+          {
+            "type": "itemSub",
+            "name": "Intelligence (Investigation), {@dc 15}",
+            "entry": "As an action, a creature that can see the emitter can attempt an Intelligence ({@skill Investigation}) check. A successful check means that the creature now can anticipate the emitter's firing sequence. Phase beam attacks that target that creature have disadvantage."
+          },
+          {
+            "type": "itemSub",
+            "name": "Dexterity check using thieves' tools or Strength check, {@dc 15}",
+            "entry": "Creatures can attempt to lock the swivel on the emitter to keep the beam pointed at only one spot, thus making the beam easily avoidable. A successful check means the phase beam attack is considered disabled. Creatures that attempt this must touch the emitter, taking the emitter heat damage."
+          },
+          {
+            "type": "itemSub",
+            "name": "Attack",
+            "entry": "As an action, a creature can sever one of the ten power cables connected to the emitter. Each power cable has AC 5 and 3 hit points. For every two power cables severed (round down), the phase beam attack bonus is reduced by 1. Once the tenth power cable is severed, the emitter ceases to function and the phase beam attack as well as the emitter heat constant element are disabled."
+          },
+          {
+            "type": "item",
+            "name": "Coil Discharge",
+            "entry": "The coils can be shut down by dispelling or disabling the magic that amplifies their energy or by shutting off the power source."
+          },
+          {
+            "type": "itemSub",
+            "name": "Intelligence (Arcana), {@dc 15}",
+            "entry": "The magic augmenting the power matrix can be disabled with three successful checks. Alternatively, it can be disabled with one successful casting of {@spell dispel magic} ({@dc 13}) targeting the coils. If the coils are disabled, it disables the coil discharge elements as well as the explosion dynamic element. The emitter is still active, receiving some power from the matrix. Creatures that attempt this are subject to the coil discharge constant element if they end their turn next to the power matrix."
+          },
+          {
+            "type": "itemSub",
+            "name": "Shut off the main power cable",
+            "entry": "On the wall near the power matrix is a mizzium-reinforced metal casing that holds the main power breaker for the matrix. It can be spotted with a successful {@dc 10} Wisdom ({@skill Perception}) check if someone is looking for something else notable in the lab. This is securely locked, requiring two successful {@dc 20} Dexterity checks with {@item thieves' tools|phb}, two successful {@dc 16} Intelligence ({@skill Arcana}) checks, or 20 points of damage with a magic weapon to break open. Once opened, a switch can be thrown to shut down the matrix, disabling all elements of the trap."
+          }
+        ]
+      }
+    ],
+    "entries": [
+      "The malfunctioning Phase Transference Emitter consists of two primary components. The power battery is a 10-foot circular matrix of conduction coils wired directly to a generator via a secure power cable. The coils have ten nodes that connect to a large eight-foot tall cylindrical steel emitter rigged on a swivel."
+    ],
+    "html": "The malfunctioning Phase Transference Emitter consists of two primary components. The power battery is a 10-foot circular matrix of conduction coils wired directly to a generator via a secure power cable. The coils have ten nodes that connect to a large eight-foot tall cylindrical steel emitter rigged on a swivel."
+  },
+  "vrtype": "Hazard"
+}

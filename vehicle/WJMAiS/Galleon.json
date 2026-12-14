@@ -1,0 +1,175 @@
+{
+  "dataType": "vehicle",
+  "uid": "vehicle_Galleon|WJMAiS",
+  "id": "Galleon|WJMAiS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "WJMAiS",
+  "page": 52,
+  "displayName": {
+    "zh": null,
+    "en": "Galleon"
+  },
+  "mainSource": {
+    "source": "WJMAiS",
+    "page": 52
+  },
+  "allSources": [
+    {
+      "source": "WJMAiS",
+      "page": 52
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "vehicleType": "",
+    "size": "",
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "hull": "",
+    "other": "",
+    "trait": "",
+    "tokenUrl": "",
+    "fluff": "",
+    "foundrySystem": "",
+    "foundryFlags": ""
+  },
+  "en": {
+    "name": "Galleon",
+    "source": "WJMAiS",
+    "page": 52,
+    "vehicleType": "SHIP",
+    "size": "M",
+    "str": 10,
+    "dex": 10,
+    "con": 10,
+    "int": 10,
+    "wis": 10,
+    "cha": 10,
+    "hull": {
+      "ac": 15,
+      "hp": 180,
+      "hpNote": "{@b Bulwark Points} 18"
+    },
+    "other": [
+      {
+        "name": "Attributes",
+        "entries": [
+          {
+            "type": "entries",
+            "entries": [
+              "{@b Speed} 3000ft. (45°)",
+              "{@b Crew (Min/Max)} 20/40",
+              "{@b Cargo Hold} 20 tons",
+              "{@b Days Of Air} 4800 days",
+              "{@b Landing} Water",
+              "{@b Cost} 40,000gp",
+              "{@b Hardpoints} 2 Medium, 1 Small",
+              "{@b Fore Mantle} Ram"
+            ]
+          }
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Ram",
+        "entries": [
+          "This ship is designed to directly collide with another ship or mega creature and survive (mostly) unscathed.  When the Helmsman takes the {@optfeature Collide|WJMAiS} bridge crew action and hits, the damage this ship takes is reduced to d4s instead of d10s."
+        ]
+      },
+      {
+        "name": "Customizable Design",
+        "entries": [
+          "This ship can be fitted with either one additional medium hardpoint or 6 extra tons of cargo storage."
+        ]
+      }
+    ],
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/WJMAiS/galleon-token.webp",
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/WJMAiS/galleon.webp"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "entries",
+          "name": "Description",
+          "entries": [
+            "The Galleon is a wildjammer only in the most technical sense. These wildjammers are generally created when an adventuring party finds a crashed wildjammer and affixes the Helm to a seafaring ship, giving it the ability to sail up into the stars. These ships lack the same grace and maneuverability of other wildjammers found in space, as they weren't really built for it. This leads to the Galleon being a starter wildjammer that is quickly scuttled.",
+            "Although the Galleon has this bad reputation, it can still do what seafaring vessels do quite well: It can carry a lot of cargo or it can be loaded up with weaponry. This versatility makes the Galleon not an entirely useless wildjammer, though still not an ideal one. The Galleon is often a clear sign that you're a visitor to jamming space.",
+            {
+              "type": "entries",
+              "name": "Example Weapons",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "2x {@item 12-Pounder Long Gun|WJMAiS}, 1x front + 1x rear",
+                    "{@item Light Ballista|WJMAiS}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Model Variations",
+          "entries": [
+            "The Galleon is a fairly standard trading ship for groundling nations, though every so often they are repurposed.",
+            {
+              "type": "entries",
+              "name": "The Gunship",
+              "entries": [
+                "This variation sees the Galleon's cargo storage reduced to 5 tons, its normal hardpoints removed, and it loses the Customizable Design feature. In their stead, the Galleon is fitted with ten special medium hardpoints designed for use with 12-pounder long guns. Two of these are positioned in the forecastle, aiming at a 45° so they can fire forward or to the side. Another two are set in the aft castle to provide similar coverage for the rear. The remaining 6 are arranged along the main deck for broadside attacks.",
+                "This variation of the Galleon generally has at least 60 crew members, well above its normal maximum. Cargo storage is removed to make room for living quarters and ammunition.",
+                "This configuration has earned a bit of respect in jamming space, especially from the Giff."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "foundrySystem": {
+      "attributes.ac": {
+        "calc": "custom",
+        "formula": "15"
+      },
+      "attributes.hp.temp": 18,
+      "attributes.hp.tempmax": 18
+    },
+    "foundryFlags": {
+      "core": {
+        "sheetClass": "wjmais.WildjammerSheet"
+      },
+      "wjmais": {
+        "air": 4800,
+        "cargo": 20,
+        "crew.min": 20,
+        "crew.max": 40,
+        "hardpoints.sm": 1,
+        "hardpoints.med": 2,
+        "traits.lt.value": [
+          "spacedock",
+          "water"
+        ],
+        "model": "Galleon",
+        "speed.tactical": 3000,
+        "speed.mnv": 45
+      }
+    }
+  }
+}

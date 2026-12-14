@@ -1,0 +1,193 @@
+{
+  "dataType": "vehicle",
+  "uid": "vehicle_Tradesman|WJMAiS",
+  "id": "Tradesman|WJMAiS",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "WJMAiS",
+  "page": 51,
+  "displayName": {
+    "zh": null,
+    "en": "Tradesman"
+  },
+  "mainSource": {
+    "source": "WJMAiS",
+    "page": 51
+  },
+  "allSources": [
+    {
+      "source": "WJMAiS",
+      "page": 51
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "vehicleType": "",
+    "size": "",
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "hull": "",
+    "other": "",
+    "trait": "",
+    "tokenUrl": "",
+    "fluff": "",
+    "foundrySystem": "",
+    "foundryFlags": ""
+  },
+  "en": {
+    "name": "Tradesman",
+    "source": "WJMAiS",
+    "page": 51,
+    "vehicleType": "SHIP",
+    "size": "M",
+    "str": 10,
+    "dex": 10,
+    "con": 10,
+    "int": 10,
+    "wis": 10,
+    "cha": 10,
+    "hull": {
+      "ac": 15,
+      "hp": 127,
+      "hpNote": "{@b Bulwark Points} 14"
+    },
+    "other": [
+      {
+        "name": "Attributes",
+        "entries": [
+          {
+            "type": "entries",
+            "entries": [
+              "{@b Speed} 3000ft. (90°)",
+              "{@b Crew (Min/Max)} 10/25",
+              "{@b Cargo Hold} 13 tons",
+              "{@b Days Of Air} 3000 days",
+              "{@b Landing} Space Docks",
+              "{@b Cost} 25,000gp",
+              "{@b Hardpoints} 1 Medium, 1 Small",
+              "{@b Fore Mantle} Couatl Figurehead"
+            ]
+          }
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Couatl Figurehead",
+        "entries": [
+          "As an action, the Helmsman may unleash the power of the figurehead to repair the ship for {@damage 4d4} + their spellcasting ability modifier. Once this feature has been used, it can't be used again for 24 hours."
+        ]
+      },
+      {
+        "name": "Nimble Design",
+        "entries": [
+          "On any round that this ship doesn't fire its weapons, its speed increases by 1,000ft. for that round. If this movement is used, weapons can't be fired until the next round."
+        ]
+      }
+    ],
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/WJMAiS/tradesman-token.webp",
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/WJMAiS/tradesman.webp"
+          }
+        }
+      ],
+      "entries": [
+        {
+          "type": "entries",
+          "name": "Description",
+          "entries": [
+            "The standard Tradesman has quickly become the standard ship for all short-ranged hauling and mercantile endeavors around the known spheres. Although it was created by humans, it has become popular with almost every species, with even the illithids using them from time to time when there is a need.",
+            "Its large cargo storage and speed make it a great choice for port-to-port trading. It can also be surprisingly durable and hosts a pair of hardpoints that, while not particularly great for attacking something, should make pirates think twice.",
+            {
+              "type": "entries",
+              "name": "Example Weapons",
+              "entries": [
+                {
+                  "type": "list",
+                  "items": [
+                    "{@item Medium Catapult|WJMAiS}, 1x rear",
+                    "{@item Light Ballista|WJMAiS}"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Model Variations",
+          "entries": [
+            "The Tradesman is generally just a merchant ship, but that hasn't stopped people from doing some major revisions.",
+            {
+              "type": "entries",
+              "name": "Light Cruister",
+              "entries": [
+                "This variant seeks to turn a Tradesman into a far more defensible trading ship. This variant has its armor class increased to 16, the small hardpoint becomes a medium hardpoint, and it gains a 3rd medium hardpoint. In exchange, the light cruiser has a speed of 2,500ft (45°) and loses 3 tons of cargo storage."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Pirate",
+              "entries": [
+                "This variant is usually put together by a merchant crew that has turned to piracy and is looking to make some quick money before trading up to a better wildjammer. This variant loses 3 tons of cargo storage but its small hardpoint is upgraded to a medium hardpoint."
+              ]
+            },
+            {
+              "type": "entries",
+              "name": "Adventuring",
+              "entries": [
+                "This variant is designed for a new adventuring group traveling out among the stars. This variant loses the Nimble Design feature and instead gains the Thick Hull feature.  This makes the Tradesman significantly more resilient against attack while adventuring.",
+                {
+                  "type": "entries",
+                  "name": "Thick Hull",
+                  "entries": [
+                    "Once per turn when this ship takes mega damage, it is reduced by 5 ({@dice 1d10})."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "foundrySystem": {
+      "attributes.ac": {
+        "calc": "custom",
+        "formula": "15"
+      },
+      "attributes.hp.temp": 14,
+      "attributes.hp.tempmax": 14
+    },
+    "foundryFlags": {
+      "core": {
+        "sheetClass": "wjmais.WildjammerSheet"
+      },
+      "wjmais": {
+        "air": 3000,
+        "cargo": 13,
+        "crew.min": 10,
+        "crew.max": 25,
+        "hardpoints.sm": 1,
+        "hardpoints.med": 1,
+        "traits.lt.value": [
+          "spacedock"
+        ],
+        "model": "Tradesman",
+        "speed.tactical": 3000,
+        "speed.mnv": 90
+      }
+    }
+  }
+}

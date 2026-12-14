@@ -1,0 +1,296 @@
+{
+  "dataType": "psionic",
+  "uid": "psionic_Mastery of Force|UATheMysticClass",
+  "id": "Mastery of Force|UATheMysticClass",
+  "Rules2024": false,
+  "source": "UATheMysticClass",
+  "page": 18,
+  "type": "D",
+  "displayName": {
+    "zh": "原力精通",
+    "en": "Mastery of Force"
+  },
+  "mainSource": {
+    "source": "UATheMysticClass",
+    "page": 18
+  },
+  "allSources": [
+    {
+      "source": "UATheMysticClass",
+      "page": 18
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "原力精通",
+    "order": "巫觋",
+    "entries": [
+      "作为灵能的学生，你感知到贯穿万物的潜能量。你用心灵去触摸，将潜能转化为现实。物体和生物在你的命令下移动。"
+    ],
+    "focus": "专注于这个学派时，你在力量检定上拥有优势。",
+    "modes": [
+      {
+        "ENG_name": "Push",
+        "name": "推离",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "作为一个动作，选择一个你能在 60 尺内看到的生物。目标必须进行一次力量豁免。豁免失败，它每花费一点精神力就会受到{@scaledamage 1d8|1-7|1d8|PSI}力场伤害，并被沿着直线远离你的方向推动最多 5 尺每点花费。豁免成功，它受到的伤害减半。"
+        ]
+      },
+      {
+        "ENG_name": "Move",
+        "name": "移动",
+        "cost": {
+          "min": 2,
+          "max": 7
+        },
+        "entries": [
+          "选择一个你能看到的 60 尺范围内的物体，该物体不能被其他生物穿戴或携带，也不能固定在某个地方。它的每一边不能超过 20 尺，其最大重量取决于你在此能力上花费的 psi 点，如下所示。",
+          "作为一个动作，你可以将物体移动最多 60 英尺，并且在移动期间必须保持物体在视线内。如果物体在空中结束移动，它会坠落。如果物体坠落时会落在生物上，该生物必须成功通过一个 {@dc 10} 敏捷豁免检定，否则将受到如下表所列的伤害。",
+          {
+            "type": "table",
+            "colLabels": [
+              "消耗的灵能",
+              "最大重量",
+              "钝击伤害"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-6 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "2",
+                "25 磅。",
+                "{@damage 2d6}"
+              ],
+              [
+                "3",
+                "50 磅。",
+                "{@damage 4d6}"
+              ],
+              [
+                "5",
+                "250 磅",
+                "{@damage 6d6}"
+              ],
+              [
+                "6",
+                "500 磅",
+                "{@damage 7d6}"
+              ],
+              [
+                "7",
+                "1000 磅",
+                "{@damage 8d6}"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Inertial Armor",
+        "name": "惰性护甲",
+        "cost": {
+          "min": 2,
+          "max": 2
+        },
+        "entries": [
+          "作为一个动作，你被包裹在一个无形的魔法力场中。在接下来的 8 小时内，你的基础 AC 是 14 加上你的敏捷调整值，并且你对力场伤害有抗性。如果你穿戴或脱下护甲，这个效果会结束。"
+        ]
+      },
+      {
+        "ENG_name": "Telekinetic Barrier",
+        "name": "念控屏障",
+        "cost": {
+          "min": 3,
+          "max": 3
+        },
+        "concentration": {
+          "duration": 10,
+          "unit": "min"
+        },
+        "entries": [
+          "作为动作，你创造了一堵透明的精神动能墙，其中至少一部分必须在你 60 尺范围内。这堵墙长 40 尺，高 10 尺，厚 1 英寸。这堵墙将持续存在，直到你的{@status 专注}结束。每 10 尺的墙段有一个 AC（护甲等级）为 10，生命值为 10。"
+        ]
+      },
+      {
+        "ENG_name": "Grasp",
+        "name": "攫取",
+        "cost": {
+          "min": 3,
+          "max": 3
+        },
+        "concentration": {
+          "duration": 1,
+          "unit": "min"
+        },
+        "entries": [
+          "你试图用心灵能量抓住一个生物并将其囚禁。作为一个动作，选择一个你能看到的 60 尺范围内的生物。目标必须进行一次力量豁免，否则直到你的{@status 专注}结束或直到目标离开你的范围，即 60 尺的范围内，它将被你{@condition 受擒}。",
+          "{@condition 受擒}的目标可以通过成功进行一次力量（运动）或敏捷（杂技）检定，与你的心灵能力加上你的熟练加值进行对抗，以尝试逃脱。当目标以这种方式尝试逃脱时，你可以花费灵能点数来增强你的检定，遵守你的灵能限制。每花费一个灵能点数，你将获得+1 的加值。",
+          "当目标以这种方式{@condition 受擒}时，你可以作为一个动作创造以下效果之一："
+        ]
+      },
+      {
+        "ENG_name": "Crush",
+        "name": "碾压",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "目标每花费一点精神力就会受到{@scaledamage 1d6|1-7|1d6|PSI}钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Move",
+        "name": "移动",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "你将目标移动最多 5 尺乘以消耗的 psi 点数。你可以在空中移动它并保持在那里。如果抓握结束，它将掉落。"
+        ]
+      }
+    ],
+    "ENG_name": "Mastery of Force",
+    "html": "作为灵能的学生，你感知到贯穿万物的潜能量。你用心灵去触摸，将潜能转化为现实。物体和生物在你的命令下移动。"
+  },
+  "en": {
+    "name": "Mastery of Force",
+    "order": "Wu Jen",
+    "entries": [
+      "As a student of psionic power, you perceive the potential energy that flows through all things. You reach out with your mind, transforming the potential into the actual. Objects and creatures move at your command."
+    ],
+    "focus": "While focused on this discipline, you have advantage on Strength checks.",
+    "modes": [
+      {
+        "name": "Push",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "As an action, choose one creature you can see within 60 feet of you. The target must make a Strength saving throw. On a failed save, it takes {@scaledamage 1d8|1-7|1d8|psi} force damage per psi point spent and is pushed up to 5 feet per point spent in a straight line away from you. On a successful save, it takes half as much damage."
+        ]
+      },
+      {
+        "name": "Move",
+        "cost": {
+          "min": 2,
+          "max": 7
+        },
+        "entries": [
+          "Choose one object you can see within 60 feet of you that isn't being worn or carried by another creature and that isn't secured in place. It can't be larger than 20 feet on a side, and its maximum weight depends on the psi points spent on this ability, as shown below.",
+          "As an action, you move the object up to 60 feet, and you must keep the object within sight during this movement. If the object ends this movement in the air, it falls. If the object would fall on a creature, the creature must succeed on a {@dc 10} Dexterity saving throw or take damage as listed on the table below.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Psi Spent",
+              "Maximum Weight",
+              "Bludgeoning Damage"
+            ],
+            "colStyles": [
+              "col-3 text-center",
+              "col-6 text-center",
+              "col-3 text-center"
+            ],
+            "rows": [
+              [
+                "2",
+                "25 lbs.",
+                "{@damage 2d6}"
+              ],
+              [
+                "3",
+                "50 lbs.",
+                "{@damage 4d6}"
+              ],
+              [
+                "5",
+                "250 lbs.",
+                "{@damage 6d6}"
+              ],
+              [
+                "6",
+                "500 lbs.",
+                "{@damage 7d6}"
+              ],
+              [
+                "7",
+                "1,000 lbs.",
+                "{@damage 8d6}"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inertial Armor",
+        "cost": {
+          "min": 2,
+          "max": 2
+        },
+        "entries": [
+          "As an action, you sheathe yourself in an intangible field of magical force. For 8 hours, your base AC is 14 + your Dexterity modifier, and you gain resistance to force damage. This effect ends if you are wearing or don armor."
+        ]
+      },
+      {
+        "name": "Telekinetic Barrier",
+        "cost": {
+          "min": 3,
+          "max": 3
+        },
+        "concentration": {
+          "duration": 10,
+          "unit": "min"
+        },
+        "entries": [
+          "As an action, you create a transparent wall of telekinetic energy, at least one portion of which must be within 60 feet of you. The wall is 40 feet long, 10 feet high, and 1 inch thick. The wall lasts until your {@status concentration} ends. Each 10-foot section of the wall has an AC of 10 and 10 hit points."
+        ]
+      },
+      {
+        "name": "Grasp",
+        "cost": {
+          "min": 3,
+          "max": 3
+        },
+        "concentration": {
+          "duration": 1,
+          "unit": "min"
+        },
+        "entries": [
+          "You attempt to grasp a creature in telekinetic energy and hold it captive. As an action, choose one creature you can see within 60 feet of you. The target must succeed on a Strength saving throw or be {@condition grappled} by you until your {@status concentration} ends or until the target leaves your reach, which is 60 feet for this grapple.",
+          "The {@condition grappled} target can escape by succeeding on a Strength (Athletics) or Dexterity (Acrobatics) check contested by your psionic ability plus your proficiency bonus. When a target attempts to escape in this way, you can spend psi points to boost your check, abiding by your psi limit. You gain a +1 bonus per psi point spent.",
+          "While a target is {@condition grappled} in this manner, you create one of the following effects as an action:"
+        ]
+      },
+      {
+        "name": "Crush",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "The target takes {@scaledamage 1d6|1-7|1d6|psi} bludgeoning damage per psi point spent."
+        ]
+      },
+      {
+        "name": "Move",
+        "cost": {
+          "min": 1,
+          "max": 7
+        },
+        "entries": [
+          "You move the target up to 5 feet per psi point spent. You can move it in the air and hold it there. It falls if the grapple ends."
+        ]
+      }
+    ],
+    "html": "As a student of psionic power, you perceive the potential energy that flows through all things. You reach out with your mind, transforming the potential into the actual. Objects and creatures move at your command."
+  }
+}

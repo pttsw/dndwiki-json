@@ -1,0 +1,228 @@
+{
+  "dataType": "vehicle",
+  "uid": "vehicle_Lyrandar Skyskiff|EFA",
+  "id": "Lyrandar Skyskiff|EFA",
+  "Rules2024": true,
+  "source": "EFA",
+  "page": 107,
+  "vehicleType": "ELEMENTAL_AIRSHIP",
+  "capCrew": 2,
+  "capPassenger": 2,
+  "cost": 2000000,
+  "pace": {
+    "fly": 7
+  },
+  "hasToken": true,
+  "hasFluff": true,
+  "displayName": {
+    "zh": "黎兰达天梭",
+    "en": "Lyrandar Skyskiff"
+  },
+  "mainSource": {
+    "source": "EFA",
+    "page": 107
+  },
+  "allSources": [
+    {
+      "source": "EFA",
+      "page": 107
+    }
+  ],
+  "isReprinted": false,
+  "full": {
+    "en": {
+      "entries": [
+        "A recent innovation, the Lyrandar Skyskiff is a nimble and compact airship used for short-range travel and rescue missions. When larger airships are marooned in the sky due to elemental engine failures or other malfunctions, crews often enlist a fleet of skyskiffs to tow the marooned ships to a docking tower for maintenance."
+      ]
+    },
+    "zh": {
+      "entries": [
+        "黎兰达天梭是近期的一项创新成果，这是一种灵活紧凑的飞艇，用于执行短程旅行和救援任务。当更大的飞艇因元素引擎故障或其它故障而被困在空中时，船员们通常会召集一队天梭，将被困的飞艇拖回停泊塔进行维护。"
+      ]
+    }
+  },
+  "zh": {
+    "name": "黎兰达天梭",
+    "terrain": [
+      "空气"
+    ],
+    "capCargo": 0.5,
+    "speed": {
+      "fly": {
+        "number": 70,
+        "condition": "[悬浮]"
+      },
+      "canHover": true
+    },
+    "hull": {
+      "ac": 18,
+      "hp": 150,
+      "dt": 5
+    },
+    "weapon": [
+      {
+        "ENG_name": "Tow Cable",
+        "name": "拖缆",
+        "size": [
+          "S"
+        ],
+        "ac": 10,
+        "hp": 40,
+        "crew": 1,
+        "entries": [
+          "该操作站由一个小型抓钩、强化过的缆绳与发射器组成。该操作站同时只能有一人操纵。操纵该操作站的船员可以执行缆枪与拖曳动作。"
+        ],
+        "action": [
+          {
+            "ENG_name": "Harpoon",
+            "name": "缆枪",
+            "entries": [
+              "{@atkr rw} {@hit 6}，射程 50/100 尺。{@h}5（{@damage 2d4}）穿刺伤害，且目标被缆枪钩住。被钩住期间，目标和该飞艇彼此之间不能移动超过 100 尺距离，且若目标为中型或更小的生物，则其还会陷入{@condition 受擒|XPHB}状态。操纵该操作站的船员可以放开被钩住的目标（无需动作）。"
+            ]
+          },
+          {
+            "ENG_name": "Reel (Requires Elemental Core)",
+            "name": "拖曳（需元素核心）",
+            "entries": [
+              "被该操作站的缆枪擒住的目标将沿直线被拉向该船只至多 50 尺。"
+            ]
+          }
+        ]
+      }
+    ],
+    "station": [
+      {
+        "ENG_name": "Helm",
+        "name": "舵板",
+        "size": [
+          "S"
+        ],
+        "ac": 15,
+        "hp": 20,
+        "crew": 1,
+        "entries": [
+          "飞艇的舵台由一个特制的舵轮、操纵杆以及其它控制装置组成。该操作站同时只能有一人操纵。",
+          "驾驶员（即操纵飞艇舵台的船员）必须具有{@feat 暴风龙纹|EFA}才能接入其控制系统。船员在操纵舵台期间可以执行该操作站的驾驶与切换引擎状态动作。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "ENG_name": "Tilt and Roll",
+                "name": "倾斜与翻转",
+                "type": "entries",
+                "entries": [
+                  "船员在执行舵台的驾驶动作时可以花费等于船只飞行速度一半的移动力来令船身沿其主轴旋转，可以将其上下翻转，也可以将其重新摆正。船只以此法移动时，所有位于船只上且未被固定的生物和物件都将坠落。一名生物可在此时进行一次{@dc 15}敏捷豁免，抓住身边的一个固定物件，以此避免坠落。"
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "ENG_name": "Drive (Requires Mark of Storm)",
+            "name": "驾驶（需暴风龙纹）",
+            "entries": [
+              "飞艇向任意方向移动至多等于其飞行速度的距离。"
+            ]
+          },
+          {
+            "ENG_name": "Shift Engine (Requires Mark of Storm)",
+            "name": "切换引擎状态（需暴风龙纹）",
+            "entries": [
+              "飞艇的元素核心被压制或重启。"
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Lyrandar Skyskiff"
+  },
+  "en": {
+    "name": "Lyrandar Skyskiff",
+    "terrain": [
+      "air"
+    ],
+    "capCargo": 0.5,
+    "speed": {
+      "fly": {
+        "number": 70,
+        "condition": "[hover]"
+      },
+      "canHover": true
+    },
+    "hull": {
+      "ac": 18,
+      "hp": 150,
+      "dt": 5
+    },
+    "weapon": [
+      {
+        "name": "Tow Cable",
+        "size": [
+          "S"
+        ],
+        "ac": 10,
+        "hp": 40,
+        "crew": 1,
+        "entries": [
+          "This station consists of a compact grappling hook, reinforced rope, and launcher. One creature can operate this station at a time. The crew member operating this station can take the Harpoon and Reel actions."
+        ],
+        "action": [
+          {
+            "name": "Harpoon",
+            "entries": [
+              "{@atkr rw} {@hit 6}, range 50/100 ft. {@h}5 ({@damage 2d4}) Piercing damage, and the target is harpooned. While harpooned, the target and the ship can't move more than 100 feet away from each other, and if the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition. The crew member operating this station can release a harpooned target (no action required)."
+            ]
+          },
+          {
+            "name": "Reel (Requires Elemental Core)",
+            "entries": [
+              "A target Grappled by this station's Harpoon is pulled up to 50 feet in a straight line toward the ship."
+            ]
+          }
+        ]
+      }
+    ],
+    "station": [
+      {
+        "name": "Helm",
+        "size": [
+          "S"
+        ],
+        "ac": 15,
+        "hp": 20,
+        "crew": 1,
+        "entries": [
+          "The helm of an airship consists of a specialized wheel, levers, and other controls. One creature can operate this station at a time.",
+          "The pilot (the crew member operating an airship's Helm) must have the {@feat Mark of Storm|EFA} to interface with the controls. While operating the Helm, a crew member can take the station's Drive and Shift Engine actions.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Tilt and Roll",
+                "entries": [
+                  "When taking the Helm's Drive action, a crew member can spend an amount of movement equal to half the ship's Fly Speed to invert the ship on its axis, either turning it upside down or righting it. All creatures and objects on the ship that aren't anchored fall when the ship moves in this way. A creature that succeeds on a {@dc 15} Dexterity saving throw can grab a fixed object within reach to avoid falling."
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Drive (Requires Mark of Storm)",
+            "entries": [
+              "The ship moves up to its Fly Speed in any direction."
+            ]
+          },
+          {
+            "name": "Shift Engine (Requires Mark of Storm)",
+            "entries": [
+              "The ship's elemental core is suppressed or reengaged."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
