@@ -1,0 +1,366 @@
+{
+  "dataType": "variantrule",
+  "uid": "variantrule_Monster Features Revisited|BMG",
+  "id": "Monster Features Revisited|BMG",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "BMG",
+  "page": 8,
+  "displayName": {
+    "zh": null,
+    "en": "Monster Features Revisited"
+  },
+  "mainSource": {
+    "source": "BMG",
+    "page": 8
+  },
+  "allSources": [
+    {
+      "source": "BMG",
+      "page": 8
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "ruleType": "",
+    "type": "",
+    "entries": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Monster Features Revisited",
+    "source": "BMG",
+    "page": 8,
+    "ruleType": "VO",
+    "type": "section",
+    "entries": [
+      "The DMG has plenty of information on the effects of certain traits and features on a monster's Challenge Rating. These effects are mostly phrased in terms of effective HP, effective attack bonus, effective AC, etcetera. But if all of these were translated into their direct effects on a monster's CR, while also making adjustments to inaccurate information, perhaps it would be easier to parse.",
+      "When reading this section, remember that Challenge Rating is a median, rather than an actual average. Adding 1 to a monster's OCR or DCR is equivalent to moving one row down on the Monster Statistics by Challenge Rating table in the DMG. Additionally, if you are left with a fractional value for CR, you are free to round up or down as appropriate.",
+      "Finally, know that I don't personally use most of the information in the tables below, but some of you might find them useful depending on how you prefer to make monsters.",
+      {
+        "type": "entries",
+        "name": "Essential Information",
+        "entries": [
+          "In order to make this translation, we can recognize that most traits either increase a monster's effective attack bonus or its effective armor class. In turn, the DMG says that when a monster's effective AC or attack bonus is 2 points too high (or low), its DCR or OCR (respectively) becomes 1 point higher (or lower). In other words, traits like Magic Resistance that add +2 to a monster's effective AC directly increase the monster's DCR by 1. We can summarize these essential statistics as follows:",
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Effect on Challenge Rating"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Effective AC +2",
+                "DCR +1"
+              ],
+              [
+                "Effective Attack Bonus/Save DC +2",
+                "OCR +1"
+              ],
+              [
+                "Save proficiencies",
+                "DCR +1/2 for each save above 2"
+              ],
+              [
+                "Consistent advantage on a save",
+                "Counts as an extra save proficiency"
+              ]
+            ],
+            "caption": "Essential Statistics"
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Conditions",
+        "entries": [
+          "As discussed earlier, WotC often treats conditions as dealing \"virtual damage\" to a monster. Because damage scales linearly with OCR, and because conditions are equally relevant at all levels, we can take this one step further by translating this \"virtual damage\" into increments of a monster's CR.",
+          "Conditions that make it easier to attack a creature (e.g. {@condition stunned}) add to a monster's OCR. Conditions that only make it harder for a creature to attack (e.g. {@condition poisoned}) add to a monster's DCR. Both effects are derived by comparing the spells that inflict them (e.g. {@condition frightened} or {@condition paralyzed}) to equivalent spells of the same level (e.g. {@spell shield of faith} or {@spell scorching ray}), or to equivalent effects on a single monster that can inflict such conditions (e.g. a beholder's eye rays).",
+          "Assume that each condition below only targets one creature, and can be imposed once every round. If a condition is applied in an area of effect, you can assume that it will apply to two creatures, allowing you to double the effect on CR listed below. If a condition isn't listed, its effect on CR is negligible or otherwise isn't worth quantifying.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Duration",
+              "Effect on Challenge Rating"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "{@condition Blinded}",
+                "1 minute, save ends",
+                "OCR +1"
+              ],
+              [
+                "{@condition Charmed}",
+                "1 minute, save ends",
+                "DCR +1"
+              ],
+              [
+                "{@condition Exhaustion}",
+                "Instantaneous",
+                "CR +1"
+              ],
+              [
+                "{@condition Frightened}",
+                "1 minute, save ends",
+                "DCR +1"
+              ],
+              [
+                "{@condition Incapacitated}",
+                "1 minute, save ends",
+                "OCR +1"
+              ],
+              [
+                "{@condition Paralyzed}",
+                "1 minute, save ends",
+                "OCR +2"
+              ],
+              [
+                "{@condition Petrified}",
+                "Until dispelled",
+                "OCR +3"
+              ],
+              [
+                "{@condition Poisoned}",
+                "1 minute, save ends",
+                "OCR +1/2"
+              ],
+              [
+                "{@condition Restrained}",
+                "Until escaped",
+                "OCR +1/2"
+              ],
+              [
+                "{@condition Stunned}",
+                "1 minute, save ends",
+                "OCR +3/2"
+              ],
+              [
+                "{@condition Unconscious}",
+                "1 minute, damage ends",
+                "OCR +2"
+              ]
+            ],
+            "caption": "Conditions"
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Generic Monster Features",
+        "entries": [
+          "Now that we have all of this information, let's make a new version of the Monster Features table on DMG 280. First, we can add extra traits like Improved Critical to the list. Next, we can translate each feature's effect on Challenge Rating to its fractional effect on CR using the tables above. Finally, we can also make one or two adjustments to these effects based on the discussions in the previous sections.",
+          "In general, {@b a feature's effect on CR weakens as the monster's CR goes up.} A trait like Magic Resistance is a strong feature for a CR 3 bearded devil to have, but it is reasonable to expect that a CR 21 creature like a solar would have access to it. This mirrors the fact that for any given party, balance tends to be thrown out the window once they reach the fourth tier of play.",
+          "If a monster feature isn't listed in the following table, then you should reference its original entry in the DMG.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Example Monster",
+              "Effect on Challenge Rating"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Aggressive",
+                "{@creature Orc}",
+                "Round the total OCR up, instead of down (if relevant)."
+              ],
+              [
+                "Ambusher",
+                "{@creature Doppelganger}",
+                "OCR +1/2"
+              ],
+              [
+                "Avoidance",
+                "{@creature Demilich}",
+                "DCR +1"
+              ],
+              [
+                "Blood Frenzy",
+                "{@creature Sahuagin}",
+                "OCR +2"
+              ],
+              [
+                "Constrict",
+                "{@creature Constrictor snake}",
+                "DCR +1/2"
+              ],
+              [
+                "Elusive",
+                "{@creature Lazav|ggr}",
+                "DCR +1/2"
+              ],
+              [
+                "Frightful Presence",
+                "{@creature Ancient black dragon}",
+                "DCR +2"
+              ],
+              [
+                "Improved Critical",
+                "—",
+                "Round the total OCR up, instead of down (if relevant)."
+              ],
+              [
+                "Indomitable",
+                "{@creature Champion|vgm}",
+                "DCR +1/2 per available use"
+              ],
+              [
+                "Invisibility",
+                "{@creature Imp}",
+                "DCR +1/2"
+              ],
+              [
+                "Leadership",
+                "{@creature Hobgoblin captain}",
+                "CR +1/2"
+              ],
+              [
+                "Legendary Resistance",
+                "{@creature Ancient black dragon}",
+                "DCR +1 per available use"
+              ],
+              [
+                "Magic Resistance",
+                "{@creature Balor}",
+                "DCR +1"
+              ],
+              [
+                "Nimble Escape",
+                "{@creature Goblin}",
+                "CR +2 (assuming the monster hides every round)"
+              ],
+              [
+                "Pack Tactics",
+                "{@creature Kobold}",
+                "OCR +1/2"
+              ],
+              [
+                "Parry",
+                "{@creature Hobgoblin warlord}",
+                "DCR +1/2"
+              ],
+              [
+                "Rampage",
+                "{@creature Gnoll}",
+                "Round the total OCR up, instead of down (if relevant)."
+              ],
+              [
+                "Reactive",
+                "{@creature Marilith}",
+                "CR +1/2"
+              ],
+              [
+                "Redirect Attack",
+                "{@creature Goblin boss}",
+                "DCR +1/2"
+              ],
+              [
+                "Relentless",
+                "{@creature Wereboar}",
+                "DCR +1"
+              ],
+              [
+                "Shadow Stealth",
+                "{@creature Shadow demon}",
+                "DCR +2 (assuming the monster hides every round)"
+              ],
+              [
+                "Slow",
+                "{@creature Stone golem}",
+                "DCR +1"
+              ],
+              [
+                "Stench",
+                "{@creature Troglodyte}",
+                "DCR +1/2"
+              ],
+              [
+                "Superior Invisibility",
+                "{@creature Faerie dragon}",
+                "DCR +1"
+              ],
+              [
+                "Uncanny Dodge",
+                "{@creature Master thief|vgm}",
+                "DCR +1/2"
+              ],
+              [
+                "Undead Fortitude",
+                "{@creature Zombie}",
+                "DCR +1"
+              ],
+              [
+                "Web",
+                "{@creature Giant spider}",
+                "DCR +1/2"
+              ]
+            ],
+            "caption": "Monster Features"
+          },
+          "We can also apply this to some miscellaneous effects that aren't defined by any one feature, such as imposing disadvantage on saves or automatically reducing a creature to 0 HP if it fails a single saving throw.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Feature",
+              "Duration",
+              "Effect on Challenge Rating"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Can't be mentally influenced",
+                "—",
+                "DCR +1/2"
+              ],
+              [
+                "Imposes -{@dice 1d4} on saves",
+                "1 round",
+                "OCR +1/2"
+              ],
+              [
+                "Imposes disadvantage on saves",
+                "1 round",
+                "OCR +1"
+              ],
+              [
+                "Instant reduction to 0 HP",
+                "Instantaneous",
+                "Equivalent to three times the damage of the monster's strongest attack"
+              ],
+              [
+                "Lets an ally make an attack",
+                "Instantaneous",
+                "Equivalent to the damage of the monster's weakest attack"
+              ]
+            ],
+            "caption": "Other Features"
+          }
+        ]
+      }
+    ],
+    "html": "The DMG has plenty of information on the effects of certain traits and features on a monster's Challenge Rating. These effects are mostly phrased in terms of effective HP, effective attack bonus, effective AC, etcetera. But if all of these were translated into their direct effects on a monster's CR, while also making adjustments to inaccurate information, perhaps it would be easier to parse.\nWhen reading this section, remember that Challenge Rating is a median, rather than an actual average. Adding 1 to a monster's OCR or DCR is equivalent to moving one row down on the Monster Statistics by Challenge Rating table in the DMG. Additionally, if you are left with a fractional value for CR, you are free to round up or down as appropriate.\nFinally, know that I don't personally use most of the information in the tables below, but some of you might find them useful depending on how you prefer to make monsters.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Essential Information</div><div class=\"parser-entries-content\">In order to make this translation, we can recognize that most traits either increase a monster's effective attack bonus or its effective armor class. In turn, the DMG says that when a monster's effective AC or attack bonus is 2 points too high (or low), its DCR or OCR (respectively) becomes 1 point higher (or lower). In other words, traits like Magic Resistance that add +2 to a monster's effective AC directly increase the monster's DCR by 1. We can summarize these essential statistics as follows:<table class=\"wiki-table\"><caption>Essential Statistics</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Effect on Challenge Rating</th></tr><tr><td class=\"parser-text-align-left\">Effective AC +2</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Effective Attack Bonus/Save DC +2</td><td class=\"parser-text-align-left\">OCR +1</td></tr><tr><td class=\"parser-text-align-left\">Save proficiencies</td><td class=\"parser-text-align-left\">DCR +1/2 for each save above 2</td></tr><tr><td class=\"parser-text-align-left\">Consistent advantage on a save</td><td class=\"parser-text-align-left\">Counts as an extra save proficiency</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Conditions</div><div class=\"parser-entries-content\">As discussed earlier, WotC often treats conditions as dealing \"virtual damage\" to a monster. Because damage scales linearly with OCR, and because conditions are equally relevant at all levels, we can take this one step further by translating this \"virtual damage\" into increments of a monster's CR.Conditions that make it easier to attack a creature (e.g. {@condition stunned|PHB}) add to a monster's OCR. Conditions that only make it harder for a creature to attack (e.g. {@condition poisoned|PHB}) add to a monster's DCR. Both effects are derived by comparing the spells that inflict them (e.g. {@condition frightened|PHB} or {@condition paralyzed|PHB}) to equivalent spells of the same level (e.g. {@spell shield of faith|PHB} or {@spell scorching ray|PHB}), or to equivalent effects on a single monster that can inflict such conditions (e.g. a beholder's eye rays).Assume that each condition below only targets one creature, and can be imposed once every round. If a condition is applied in an area of effect, you can assume that it will apply to two creatures, allowing you to double the effect on CR listed below. If a condition isn't listed, its effect on CR is negligible or otherwise isn't worth quantifying.<table class=\"wiki-table\"><caption>Conditions</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Duration</th><th class=\"parser-text-align-left\">Effect on Challenge Rating</th></tr><tr><td class=\"parser-text-align-left\">{@condition Blinded|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">OCR +1</td></tr><tr><td class=\"parser-text-align-left\">{@condition Charmed|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">{@condition Exhaustion|PHB}</td><td class=\"parser-text-align-left\">Instantaneous</td><td class=\"parser-text-align-left\">CR +1</td></tr><tr><td class=\"parser-text-align-left\">{@condition Frightened|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">{@condition Incapacitated|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">OCR +1</td></tr><tr><td class=\"parser-text-align-left\">{@condition Paralyzed|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">OCR +2</td></tr><tr><td class=\"parser-text-align-left\">{@condition Petrified|PHB}</td><td class=\"parser-text-align-left\">Until dispelled</td><td class=\"parser-text-align-left\">OCR +3</td></tr><tr><td class=\"parser-text-align-left\">{@condition Poisoned|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">OCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">{@condition Restrained|PHB}</td><td class=\"parser-text-align-left\">Until escaped</td><td class=\"parser-text-align-left\">OCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">{@condition Stunned|PHB}</td><td class=\"parser-text-align-left\">1 minute, save ends</td><td class=\"parser-text-align-left\">OCR +3/2</td></tr><tr><td class=\"parser-text-align-left\">{@condition Unconscious|PHB}</td><td class=\"parser-text-align-left\">1 minute, damage ends</td><td class=\"parser-text-align-left\">OCR +2</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Generic Monster Features</div><div class=\"parser-entries-content\">Now that we have all of this information, let's make a new version of the Monster Features table on DMG 280. First, we can add extra traits like Improved Critical to the list. Next, we can translate each feature's effect on Challenge Rating to its fractional effect on CR using the tables above. Finally, we can also make one or two adjustments to these effects based on the discussions in the previous sections.In general, {@b a feature's effect on CR weakens as the monster's CR goes up.} A trait like Magic Resistance is a strong feature for a CR 3 bearded devil to have, but it is reasonable to expect that a CR 21 creature like a solar would have access to it. This mirrors the fact that for any given party, balance tends to be thrown out the window once they reach the fourth tier of play.If a monster feature isn't listed in the following table, then you should reference its original entry in the DMG.<table class=\"wiki-table\"><caption>Monster Features</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Example Monster</th><th class=\"parser-text-align-left\">Effect on Challenge Rating</th></tr><tr><td class=\"parser-text-align-left\">Aggressive</td><td class=\"parser-text-align-left\">{@creature Orc|MM}</td><td class=\"parser-text-align-left\">Round the total OCR up, instead of down (if relevant).</td></tr><tr><td class=\"parser-text-align-left\">Ambusher</td><td class=\"parser-text-align-left\">{@creature Doppelganger|MM}</td><td class=\"parser-text-align-left\">OCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Avoidance</td><td class=\"parser-text-align-left\">{@creature Demilich|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Blood Frenzy</td><td class=\"parser-text-align-left\">{@creature Sahuagin|MM}</td><td class=\"parser-text-align-left\">OCR +2</td></tr><tr><td class=\"parser-text-align-left\">Constrict</td><td class=\"parser-text-align-left\">{@creature Constrictor snake|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Elusive</td><td class=\"parser-text-align-left\">{@creature Lazav|ggr}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Frightful Presence</td><td class=\"parser-text-align-left\">{@creature Ancient black dragon|MM}</td><td class=\"parser-text-align-left\">DCR +2</td></tr><tr><td class=\"parser-text-align-left\">Improved Critical</td><td class=\"parser-text-align-left\">—</td><td class=\"parser-text-align-left\">Round the total OCR up, instead of down (if relevant).</td></tr><tr><td class=\"parser-text-align-left\">Indomitable</td><td class=\"parser-text-align-left\">{@creature Champion|vgm}</td><td class=\"parser-text-align-left\">DCR +1/2 per available use</td></tr><tr><td class=\"parser-text-align-left\">Invisibility</td><td class=\"parser-text-align-left\">{@creature Imp|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Leadership</td><td class=\"parser-text-align-left\">{@creature Hobgoblin captain|MM}</td><td class=\"parser-text-align-left\">CR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Legendary Resistance</td><td class=\"parser-text-align-left\">{@creature Ancient black dragon|MM}</td><td class=\"parser-text-align-left\">DCR +1 per available use</td></tr><tr><td class=\"parser-text-align-left\">Magic Resistance</td><td class=\"parser-text-align-left\">{@creature Balor|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Nimble Escape</td><td class=\"parser-text-align-left\">{@creature Goblin|MM}</td><td class=\"parser-text-align-left\">CR +2 (assuming the monster hides every round)</td></tr><tr><td class=\"parser-text-align-left\">Pack Tactics</td><td class=\"parser-text-align-left\">{@creature Kobold|MM}</td><td class=\"parser-text-align-left\">OCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Parry</td><td class=\"parser-text-align-left\">{@creature Hobgoblin warlord|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Rampage</td><td class=\"parser-text-align-left\">{@creature Gnoll|MM}</td><td class=\"parser-text-align-left\">Round the total OCR up, instead of down (if relevant).</td></tr><tr><td class=\"parser-text-align-left\">Reactive</td><td class=\"parser-text-align-left\">{@creature Marilith|MM}</td><td class=\"parser-text-align-left\">CR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Redirect Attack</td><td class=\"parser-text-align-left\">{@creature Goblin boss|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Relentless</td><td class=\"parser-text-align-left\">{@creature Wereboar|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Shadow Stealth</td><td class=\"parser-text-align-left\">{@creature Shadow demon|MM}</td><td class=\"parser-text-align-left\">DCR +2 (assuming the monster hides every round)</td></tr><tr><td class=\"parser-text-align-left\">Slow</td><td class=\"parser-text-align-left\">{@creature Stone golem|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Stench</td><td class=\"parser-text-align-left\">{@creature Troglodyte|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Superior Invisibility</td><td class=\"parser-text-align-left\">{@creature Faerie dragon|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Uncanny Dodge</td><td class=\"parser-text-align-left\">{@creature Master thief|vgm}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Undead Fortitude</td><td class=\"parser-text-align-left\">{@creature Zombie|MM}</td><td class=\"parser-text-align-left\">DCR +1</td></tr><tr><td class=\"parser-text-align-left\">Web</td><td class=\"parser-text-align-left\">{@creature Giant spider|MM}</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr></table>We can also apply this to some miscellaneous effects that aren't defined by any one feature, such as imposing disadvantage on saves or automatically reducing a creature to 0 HP if it fails a single saving throw.<table class=\"wiki-table\"><caption>Other Features</caption><tr><th class=\"parser-text-align-left\">Feature</th><th class=\"parser-text-align-left\">Duration</th><th class=\"parser-text-align-left\">Effect on Challenge Rating</th></tr><tr><td class=\"parser-text-align-left\">Can't be mentally influenced</td><td class=\"parser-text-align-left\">—</td><td class=\"parser-text-align-left\">DCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Imposes -{@dice 1d4} on saves</td><td class=\"parser-text-align-left\">1 round</td><td class=\"parser-text-align-left\">OCR +1/2</td></tr><tr><td class=\"parser-text-align-left\">Imposes disadvantage on saves</td><td class=\"parser-text-align-left\">1 round</td><td class=\"parser-text-align-left\">OCR +1</td></tr><tr><td class=\"parser-text-align-left\">Instant reduction to 0 HP</td><td class=\"parser-text-align-left\">Instantaneous</td><td class=\"parser-text-align-left\">Equivalent to three times the damage of the monster's strongest attack</td></tr><tr><td class=\"parser-text-align-left\">Lets an ally make an attack</td><td class=\"parser-text-align-left\">Instantaneous</td><td class=\"parser-text-align-left\">Equivalent to the damage of the monster's weakest attack</td></tr></table></div></div>"
+  },
+  "vrtype": "Other"
+}

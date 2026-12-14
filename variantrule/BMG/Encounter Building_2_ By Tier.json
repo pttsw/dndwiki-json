@@ -1,0 +1,375 @@
+{
+  "dataType": "variantrule",
+  "uid": "variantrule_Encounter Building: By Tier|BMG",
+  "id": "Encounter Building: By Tier|BMG",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "BMG",
+  "page": 30,
+  "displayName": {
+    "zh": null,
+    "en": "Encounter Building: By Tier"
+  },
+  "mainSource": {
+    "source": "BMG",
+    "page": 30
+  },
+  "allSources": [
+    {
+      "source": "BMG",
+      "page": 30
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "ruleType": "",
+    "type": "",
+    "entries": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Encounter Building: By Tier",
+    "source": "BMG",
+    "page": 30,
+    "ruleType": "V",
+    "type": "section",
+    "entries": [
+      "With the above factors in mind, let's create some encounter building systems you can use instead of the official ones. This first system leverages the tier system created",
+      {
+        "type": "entries",
+        "name": "Acquire Monster Points",
+        "entries": [
+          "Lets use a modified form of {@b Giffyglyph's monster points (MP)} to build this encounter. First, let's determine our basic budget. We are going to take the number of characters in the party, add a constant based on other factors, and multiply this result by another constant determined by difficulty of the encounter:",
+          {
+            "type": "entries",
+            "name": "Party Strength",
+            "entries": [
+              "Start by giving yourself an amount of MP equal to the number of characters in your party.",
+              "Now, go through each character in the party (including allied NPCs, if any). If the character has access to powerful area of effect abilities or other powers that are especially strong {@i when compared to the rest of the party}, you can add an additional 1 MP to the pool. This adjustment accounts for the character's larger influence on the action economy."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Difficulty Multiplier",
+            "entries": [
+              "Now that you have adjusted your budget based on your party's strength, we will take this amount of MP and multiply it by a constant based on the encounter difficulty.",
+              {
+                "type": "table",
+                "colLabels": [
+                  "Difficulty",
+                  "Multiplier"
+                ],
+                "colStyles": [
+                  "text-align-left",
+                  "text-align-center"
+                ],
+                "rows": [
+                  [
+                    "Easy",
+                    "1/2"
+                  ],
+                  [
+                    "Medium",
+                    "1"
+                  ],
+                  [
+                    "Hard",
+                    "3/2"
+                  ],
+                  [
+                    "Deadly",
+                    "2"
+                  ]
+                ],
+                "caption": "MP Multiplier by Encounter Difficulty"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Add Monsters",
+        "entries": [
+          "Next, we spend these monster points to add monsters to the encounter. Monsters with higher tiers cost more MP, as shown in the table below. Keep adding monsters until you've spent all of your MP.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Tier",
+              "Cost"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-center"
+            ],
+            "rows": [
+              [
+                "Minion",
+                "1/4*"
+              ],
+              [
+                "Standard",
+                "1"
+              ],
+              [
+                "Elite",
+                "2"
+              ],
+              [
+                "Champion",
+                "4**"
+              ]
+            ],
+            "caption": "MP Cost by Monster Tier"
+          },
+          "*By default, this cost assumes that four minions are roughly equivalent to one character. The first section already accounts for characters with access to particuarly potent abilities that can take out large groups of minions, so we don't have to consider that here. Instead, note that if you are using minions that are particularly weak or strong, you can change this cost to be 1/5 MP or 1/3 MP, respectively.",
+          "The following quote from the DMG is relevant here: \"When making this calculation, don't count any monsters whose challenge rating is significantly below the average challenge rating of the other monsters in the group unless you think the weak monsters significantly contribute to the difficulty of the encounter.\"",
+          "**If a monster of this tier has legendary actions, you can calculate its cost to be 1 MP plus 1 MP for each legendary action it has (typically a total of 4 MP).",
+          {
+            "type": "inset",
+            "name": "DMG Reprint: Challenge Rating and Difficulty",
+            "entries": [
+              "When putting together an encounter or adventure, especially at lower levels, exercise caution when using monsters whose challenge rating is higher than the party's average level. Such a creature might deal enough damage with a single action to take out adventurers of a lower level. For example, an ogre has a challenge rating of 2, but it can kill a 1st-level wizard with a single blow.",
+              "",
+              "In addition, some monsters have features that might be difficult or impossible for lower-level characters to overcome. For example, a rakshasa has a challenge rating of 13 and is immune to spells of 6th level and lower. Spellcasters of 12th level or lower have no spells higher than 6th level, meaning that they won't be able to affect the rakshasa with their magic, putting the adventurers at a serious disadvantage. Such an encounter would be significantly tougher for the party than the monster's challenge rating might suggest."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Other Costs",
+        "entries": [
+          "Rather than having Lair Actions and terrain features increase the difficulty of an encounter, you can choose to have these factors be accounted for by assigning an MP cost to them. Adding Lair Actions to an encounter, whether they are attached to a single monster or are associated with a group of monsters or even the environment itself, costs 1 additional MP.",
+          "Additionally, note that reinforcements and summoned creatures influence MP just as normal monsters do, regardless of their stance in the fight. For example, if you have a druid in the party that can cast Conjure Animals, you can increase your MP budget based on how many creatures you anticipate will be summoned. Meanwhile, a demon that is summoned by a warlock or some other fiend costs MP as normal."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Customize Your Encounter",
+        "entries": [
+          "Feel free to personalize your encounter as much as you'd like. Most of the time, you will have a general idea of what kind of monsters the encounter will consist of based on the narrative of your game. Other times, you will already know what kind of monsters will be involved in the fight, so you will use the MP system above purely to figure out how many monsters a balanced encounter will consist of.",
+          {
+            "type": "entries",
+            "name": "Fine Adjustments",
+            "entries": [
+              "The more you use this system, the better you will be at making approximations and changes as needed. Ideally, you won't need this system once you get the hang of balancing encounters for your specific party. As such, feel free to experiment: create an encounter, and make judgements as needed. If you find an encounter to be too weak or too strong, make sure to remember what to change for next time."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Monster Roles",
+            "entries": [
+              "If you'd like, choose monsters with roles that you feel will adequately challenge your party. For example, an encounter consisting of a brute, a group of soldiers, and a few snipers will have multiple layers of tactical thinking to it: taking out the brute with single target attacks might be important, but if the soldiers aren't taken out in time, they have the potential to overwhelm the party via their numbers. Perhaps it would also be a good idea to take out the snipers, preventing them from dealing too much extra damage with impunity; with them gone, it might be much easier to take down the brute and the soldiers. Knowing what you know about your party's abilities (and their combat roles, if you will), encounter creation along these lines can allow for fun tactical thinking on both sides of the DM screen."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Sample Encounter Compositions",
+        "entries": [
+          "All of the sample encounters below assume a party of four party members, with a base budget of four MP. Feel free to use these sample encounter setups in your own game, making adjustments as appropriate.",
+          "Remember that in any encounter, especially one that includes minions, you are free to add monsters that are much weaker than a normal minion as appropriate. For example, a Fragile Boss fight for a party of 15th level characters might be include four wights as minions, but you can also include a horde of twenty zombies if you feel the wights won't be able to pull their own weight.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Role",
+              "Tier",
+              "Amount"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Boss",
+                "Brute",
+                "Champion",
+                "1"
+              ],
+              [
+                "The Asshole",
+                "Sniper/Skirmisher",
+                "Elite",
+                "1"
+              ],
+              [
+                "Fodder",
+                "Soldier",
+                "Minion",
+                "4"
+              ],
+              [
+                "Wild Card",
+                "Any",
+                "Standard",
+                "1"
+              ]
+            ],
+            "caption": "Beefy Boss: Deadly Encounter"
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Role",
+              "Tier",
+              "Amount"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Boss",
+                "Striker or Controller",
+                "Champion",
+                "1"
+              ],
+              [
+                "Guardians",
+                "Brutes",
+                "Standard",
+                "2"
+              ],
+              [
+                "Fodder",
+                "Soldier",
+                "Minion",
+                "4"
+              ],
+              [
+                "Wild Card",
+                "Any",
+                "Standard",
+                "1"
+              ]
+            ],
+            "caption": "Fragile Boss: Deadly Encounter"
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Role",
+              "Tier",
+              "Amount"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "The Heart",
+                "Brute",
+                "Elite",
+                "1"
+              ],
+              [
+                "The Body",
+                "Soldier",
+                "Minion",
+                "12"
+              ],
+              [
+                "Wild Card",
+                "Any",
+                "Standard",
+                "1"
+              ]
+            ],
+            "caption": "The Pack: Hard Encounter"
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Role",
+              "Tier",
+              "Amount"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Lockdown",
+                "Controller",
+                "Elite",
+                "1"
+              ],
+              [
+                "Enforcer",
+                "Brute",
+                "Standard",
+                "3"
+              ],
+              [
+                "Clean-Up",
+                "Sniper",
+                "Standard",
+                "1"
+              ]
+            ],
+            "caption": "Kill or Capture Squad: Hard Encounter"
+          },
+          {
+            "type": "table",
+            "colLabels": [
+              "Name",
+              "Role",
+              "Tier",
+              "Amount"
+            ],
+            "colStyles": [
+              "text-align-left",
+              "text-align-left",
+              "text-align-left",
+              "text-align-left"
+            ],
+            "rows": [
+              [
+                "Summoner",
+                "Striker or Controller",
+                "Standard",
+                "1"
+              ],
+              [
+                "Big Summon",
+                "Brute",
+                "Standard",
+                "1"
+              ],
+              [
+                "Small Summon",
+                "Soldier",
+                "Minion",
+                "4"
+              ]
+            ],
+            "caption": "Summoner: Medium Encounter"
+          }
+        ]
+      }
+    ],
+    "html": "With the above factors in mind, let's create some encounter building systems you can use instead of the official ones. This first system leverages the tier system created\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Acquire Monster Points</div><div class=\"parser-entries-content\">Lets use a modified form of {@b Giffyglyph's monster points (MP)} to build this encounter. First, let's determine our basic budget. We are going to take the number of characters in the party, add a constant based on other factors, and multiply this result by another constant determined by difficulty of the encounter:<div class=\"parser-entries\"><div class=\"parser-entries-name\">Party Strength</div><div class=\"parser-entries-content\">Start by giving yourself an amount of MP equal to the number of characters in your party.Now, go through each character in the party (including allied NPCs, if any). If the character has access to powerful area of effect abilities or other powers that are especially strong {@i when compared to the rest of the party}, you can add an additional 1 MP to the pool. This adjustment accounts for the character's larger influence on the action economy.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Difficulty Multiplier</div><div class=\"parser-entries-content\">Now that you have adjusted your budget based on your party's strength, we will take this amount of MP and multiply it by a constant based on the encounter difficulty.<table class=\"wiki-table\"><caption>MP Multiplier by Encounter Difficulty</caption><tr><th class=\"parser-text-align-left\">Difficulty</th><th class=\"parser-text-align-center\">Multiplier</th></tr><tr><td class=\"parser-text-align-left\">Easy</td><td class=\"parser-text-align-center\">1/2</td></tr><tr><td class=\"parser-text-align-left\">Medium</td><td class=\"parser-text-align-center\">1</td></tr><tr><td class=\"parser-text-align-left\">Hard</td><td class=\"parser-text-align-center\">3/2</td></tr><tr><td class=\"parser-text-align-left\">Deadly</td><td class=\"parser-text-align-center\">2</td></tr></table></div></div></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Add Monsters</div><div class=\"parser-entries-content\">Next, we spend these monster points to add monsters to the encounter. Monsters with higher tiers cost more MP, as shown in the table below. Keep adding monsters until you've spent all of your MP.<table class=\"wiki-table\"><caption>MP Cost by Monster Tier</caption><tr><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-center\">Cost</th></tr><tr><td class=\"parser-text-align-left\">Minion</td><td class=\"parser-text-align-center\">1/4*</td></tr><tr><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-center\">1</td></tr><tr><td class=\"parser-text-align-left\">Elite</td><td class=\"parser-text-align-center\">2</td></tr><tr><td class=\"parser-text-align-left\">Champion</td><td class=\"parser-text-align-center\">4**</td></tr></table>*By default, this cost assumes that four minions are roughly equivalent to one character. The first section already accounts for characters with access to particuarly potent abilities that can take out large groups of minions, so we don't have to consider that here. Instead, note that if you are using minions that are particularly weak or strong, you can change this cost to be 1/5 MP or 1/3 MP, respectively.The following quote from the DMG is relevant here: \"When making this calculation, don't count any monsters whose challenge rating is significantly below the average challenge rating of the other monsters in the group unless you think the weak monsters significantly contribute to the difficulty of the encounter.\"**If a monster of this tier has legendary actions, you can calculate its cost to be 1 MP plus 1 MP for each legendary action it has (typically a total of 4 MP).<div class=\"parser-inset\"><div class=parser-inset-name>DMG Reprint: Challenge Rating and Difficulty</div><div class=parser-inset-entries><div class=\"parser-inset-page\">Page: N/A</div><div class=\"parser-inset-content\">When putting together an encounter or adventure, especially at lower levels, exercise caution when using monsters whose challenge rating is higher than the party's average level. Such a creature might deal enough damage with a single action to take out adventurers of a lower level. For example, an ogre has a challenge rating of 2, but it can kill a 1st-level wizard with a single blow.In addition, some monsters have features that might be difficult or impossible for lower-level characters to overcome. For example, a rakshasa has a challenge rating of 13 and is immune to spells of 6th level and lower. Spellcasters of 12th level or lower have no spells higher than 6th level, meaning that they won't be able to affect the rakshasa with their magic, putting the adventurers at a serious disadvantage. Such an encounter would be significantly tougher for the party than the monster's challenge rating might suggest.</div></div></div></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Other Costs</div><div class=\"parser-entries-content\">Rather than having Lair Actions and terrain features increase the difficulty of an encounter, you can choose to have these factors be accounted for by assigning an MP cost to them. Adding Lair Actions to an encounter, whether they are attached to a single monster or are associated with a group of monsters or even the environment itself, costs 1 additional MP.Additionally, note that reinforcements and summoned creatures influence MP just as normal monsters do, regardless of their stance in the fight. For example, if you have a druid in the party that can cast Conjure Animals, you can increase your MP budget based on how many creatures you anticipate will be summoned. Meanwhile, a demon that is summoned by a warlock or some other fiend costs MP as normal.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Customize Your Encounter</div><div class=\"parser-entries-content\">Feel free to personalize your encounter as much as you'd like. Most of the time, you will have a general idea of what kind of monsters the encounter will consist of based on the narrative of your game. Other times, you will already know what kind of monsters will be involved in the fight, so you will use the MP system above purely to figure out how many monsters a balanced encounter will consist of.<div class=\"parser-entries\"><div class=\"parser-entries-name\">Fine Adjustments</div><div class=\"parser-entries-content\">The more you use this system, the better you will be at making approximations and changes as needed. Ideally, you won't need this system once you get the hang of balancing encounters for your specific party. As such, feel free to experiment: create an encounter, and make judgements as needed. If you find an encounter to be too weak or too strong, make sure to remember what to change for next time.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Monster Roles</div><div class=\"parser-entries-content\">If you'd like, choose monsters with roles that you feel will adequately challenge your party. For example, an encounter consisting of a brute, a group of soldiers, and a few snipers will have multiple layers of tactical thinking to it: taking out the brute with single target attacks might be important, but if the soldiers aren't taken out in time, they have the potential to overwhelm the party via their numbers. Perhaps it would also be a good idea to take out the snipers, preventing them from dealing too much extra damage with impunity; with them gone, it might be much easier to take down the brute and the soldiers. Knowing what you know about your party's abilities (and their combat roles, if you will), encounter creation along these lines can allow for fun tactical thinking on both sides of the DM screen.</div></div></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sample Encounter Compositions</div><div class=\"parser-entries-content\">All of the sample encounters below assume a party of four party members, with a base budget of four MP. Feel free to use these sample encounter setups in your own game, making adjustments as appropriate.Remember that in any encounter, especially one that includes minions, you are free to add monsters that are much weaker than a normal minion as appropriate. For example, a Fragile Boss fight for a party of 15th level characters might be include four wights as minions, but you can also include a horde of twenty zombies if you feel the wights won't be able to pull their own weight.<table class=\"wiki-table\"><caption>Beefy Boss: Deadly Encounter</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Role</th><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-left\">Amount</th></tr><tr><td class=\"parser-text-align-left\">Boss</td><td class=\"parser-text-align-left\">Brute</td><td class=\"parser-text-align-left\">Champion</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">The Asshole</td><td class=\"parser-text-align-left\">Sniper/Skirmisher</td><td class=\"parser-text-align-left\">Elite</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">Fodder</td><td class=\"parser-text-align-left\">Soldier</td><td class=\"parser-text-align-left\">Minion</td><td class=\"parser-text-align-left\">4</td></tr><tr><td class=\"parser-text-align-left\">Wild Card</td><td class=\"parser-text-align-left\">Any</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr></table><table class=\"wiki-table\"><caption>Fragile Boss: Deadly Encounter</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Role</th><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-left\">Amount</th></tr><tr><td class=\"parser-text-align-left\">Boss</td><td class=\"parser-text-align-left\">Striker or Controller</td><td class=\"parser-text-align-left\">Champion</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">Guardians</td><td class=\"parser-text-align-left\">Brutes</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">2</td></tr><tr><td class=\"parser-text-align-left\">Fodder</td><td class=\"parser-text-align-left\">Soldier</td><td class=\"parser-text-align-left\">Minion</td><td class=\"parser-text-align-left\">4</td></tr><tr><td class=\"parser-text-align-left\">Wild Card</td><td class=\"parser-text-align-left\">Any</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr></table><table class=\"wiki-table\"><caption>The Pack: Hard Encounter</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Role</th><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-left\">Amount</th></tr><tr><td class=\"parser-text-align-left\">The Heart</td><td class=\"parser-text-align-left\">Brute</td><td class=\"parser-text-align-left\">Elite</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">The Body</td><td class=\"parser-text-align-left\">Soldier</td><td class=\"parser-text-align-left\">Minion</td><td class=\"parser-text-align-left\">12</td></tr><tr><td class=\"parser-text-align-left\">Wild Card</td><td class=\"parser-text-align-left\">Any</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr></table><table class=\"wiki-table\"><caption>Kill or Capture Squad: Hard Encounter</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Role</th><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-left\">Amount</th></tr><tr><td class=\"parser-text-align-left\">Lockdown</td><td class=\"parser-text-align-left\">Controller</td><td class=\"parser-text-align-left\">Elite</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">Enforcer</td><td class=\"parser-text-align-left\">Brute</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">3</td></tr><tr><td class=\"parser-text-align-left\">Clean-Up</td><td class=\"parser-text-align-left\">Sniper</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr></table><table class=\"wiki-table\"><caption>Summoner: Medium Encounter</caption><tr><th class=\"parser-text-align-left\">Name</th><th class=\"parser-text-align-left\">Role</th><th class=\"parser-text-align-left\">Tier</th><th class=\"parser-text-align-left\">Amount</th></tr><tr><td class=\"parser-text-align-left\">Summoner</td><td class=\"parser-text-align-left\">Striker or Controller</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">Big Summon</td><td class=\"parser-text-align-left\">Brute</td><td class=\"parser-text-align-left\">Standard</td><td class=\"parser-text-align-left\">1</td></tr><tr><td class=\"parser-text-align-left\">Small Summon</td><td class=\"parser-text-align-left\">Soldier</td><td class=\"parser-text-align-left\">Minion</td><td class=\"parser-text-align-left\">4</td></tr></table></div></div>"
+  },
+  "vrtype": "Other"
+}

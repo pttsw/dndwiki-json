@@ -1,0 +1,702 @@
+{
+  "dataType": "variantrule",
+  "uid": "variantrule_Ships and Sea Combat|NorthlandsWorldbook",
+  "id": "Ships and Sea Combat|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "NorthlandsWorldbook",
+  "ruleType": "O",
+  "page": 0,
+  "displayName": {
+    "zh": "船只与海战",
+    "en": "Ships and Sea Combat"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "船只与海战",
+    "entries": [
+      "此处的海战规则，旨在让船只在任何冲突中都成为一个动感十足、扣人心弦的角色。",
+      {
+        "type": "entries",
+        "name": "舰载攻城武器",
+        "ENG_name": "Ship Siege Weapons",
+        "entries": [
+          "在为北地提供灵感的现实文化中，单帆长船通常不使用舰载攻城武器。船上的武士使用的是随身可携的近战与远程武器，而不倚赖武器化的机械来作战。视你选择的设定而定，若符合你的游玩风格，也可以把床弩或投石机之类的武器装上单帆长船。为应对这类情形，第 5 章的单帆长船条目中附有攻城武器，若其不适合你的特定游戏，可将之移除。",
+          "舰载武器的攻击掷骰等于船只的力量或敏捷调整值（取较高者）。伤害加值同样等于船只力量或敏捷调整值中较高者。发射舰载武器的 PC 若愿意，可以改用自身的远程武器攻击加值与伤害加值，取其自身力量或敏捷中较高者计算。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "entries",
+                "entries": [
+                  {
+                    "type": "entries",
+                    "name": "床弩",
+                    "ENG_name": "Ballista",
+                    "entries": [
+                      "一张发射配重弩矢的巨型弩。船员可以使用\"操纵舰载武器\"行动来装填并瞄准舰载床弩。"
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "舰首撞角",
+                    "ENG_name": "Naval Ram",
+                    "entries": [
+                      "这一金属与木质撞角安装于船首，位于水面或水下。它可用来在另一艘船的船身撞出破洞。若船只先行移动超过 30 尺，撞角额外造成{@dice 1d10}点穿刺伤害。"
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "舰载投石机",
+                    "ENG_name": "Ship Catapult",
+                    "entries": [
+                      "一部小型舰载投石机，用于向敌船投掷石块。装填和瞄准舰载投石机需要一个{@action 操作|XPHB}动作，发射还需再耗费一个。多名船员可操作同一件攻城武器，在同一轮内完成这些动作。"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "这里描述其中一些可用的攻城武器。",
+          {
+            "type": "table",
+            "caption": "舰载攻城武器",
+            "colLabels": [
+              "武器",
+              "射程",
+              "伤害",
+              "价格"
+            ],
+            "colStyles": [
+              "col-2",
+              "col-2 text-center",
+              "col-6",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "{@vehupgrade 床弩|NorthlandsWorldbook}",
+                "120/480 尺",
+                "{@dice 3d10} + 船只力量/敏捷调整值的穿刺伤害",
+                "1,500 GP"
+              ],
+              [
+                "{@vehupgrade 舰首撞角|NorthlandsWorldbook}",
+                "—",
+                "{@dice 2d10} + 船只力量/敏捷调整值的穿刺伤害",
+                "500 GP"
+              ],
+              [
+                "{@vehupgrade 舰载投石机|NorthlandsWorldbook}",
+                "200/800 尺",
+                "{@dice 3d10} + 船只力量/敏捷调整值的钝击伤害",
+                "750 GP"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "移动（帆行与划桨）",
+        "ENG_name": "Movement (Sail and Rowing)",
+        "entries": [
+          "使用载具数据中提供的{@variantrule 速度|XPHB}。如果你采用其他来源，而某载具只标明了以里/小时计的{@variantrule 速度|XPHB}，一个便捷的估算是：将船只每小时行驶的里数乘以 10，即得其每轮移动的尺数。这假定船只正被驾驶。例如，一艘桨帆船在常风下时速 4 英里，即每轮 40 尺。若在网格上游玩，数格时四舍五入到最近的 5 的倍数。单帆长船列出的{@variantrule 速度|XPHB}同时包含其帆行速度与划桨{@variantrule 速度|XPHB}。",
+          {
+            "type": "entries",
+            "name": "变向",
+            "ENG_name": "Changing Direction",
+            "entries": [
+              "帆船转向并不迅捷。未完成某个舰船行动而变向的船只，先沿其面向方向移动一半{@variantrule 速度|XPHB}，旋转 45°，再移动另一半移动距离。例如，一艘正在转向的桨帆船会先沿其本轮起始方向移动 20 尺，再沿与原航向成 45°斜角的方向移动 20 尺。"
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "风向与漂流",
+            "ENG_name": "Direction of Wind and Drifting",
+            "entries": [
+              "风向对驾驶帆船至关重要，它决定了船只能否轻松直线行进，还是被迫抢风调向、之字前行。这些规则简化了风向的影响，假定船员正在抢风调帆并作出其他相应的调整。若船只不受操控，则在其每回合开始时顺风漂移：轻风 5 尺，常风 10 尺，强风 15 尺。若船只以桨划行，除非身处风暴，否则通常无视风与漂流的影响。"
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "顶风转向",
+            "ENG_name": "Turning Into the wind",
+            "entries": [
+              "船只最不想去的方向就是正顶风。转向顶风并试图朝该方向移动的船只，其{@variantrule 速度|XPHB}减半。若船在顶风移动时速度大于 0 尺，舵位上的船员必须通过一次{@dc 12}的力量（{@skill 运动|XPHB}）或感知（{@skill 求生|XPHB}）检定才能转动船身。若该船员未能转船，或船只的{@variantrule 速度|XPHB}已降至 0 尺，则船只顺风漂移，困在原地，直至风向改变。"
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "风速",
+            "ENG_name": "Wind Speed",
+            "entries": [
+              "行程距离按常风计算。以天计的旅程大抵如此；但在战斗轮中却未必。若无风，帆船不动。若是轻风，船只的{@variantrule 速度|XPHB}减半；若是强风，则加倍。单帆长船还可以使用桨手。",
+              {
+                "type": "statblock",
+                "tag": "table",
+                "source": "NorthlandsWorldbook",
+                "name": "风势",
+                "ENG_name": "Wind"
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "海上天气",
+            "ENG_name": "Sea Weather",
+            "entries": [
+              "在奇幻世界航海，意味着除了常规的风势与能见度变化之外，还会遭遇奇异的天气。使用风势与降水表来决定天气状况。对移动的影响以帆力船只为准。若船以桨划行或以其他方式获得动力，某些效果或许并不适用。",
+              {
+                "type": "statblock",
+                "tag": "table",
+                "source": "NorthlandsWorldbook",
+                "name": "降水",
+                "ENG_name": "Precipitation"
+              },
+              {
+                "type": "statblock",
+                "tag": "table",
+                "source": "NorthlandsWorldbook",
+                "name": "异常天气",
+                "ENG_name": "Unusual Weather"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "name": "海战",
+        "ENG_name": "Naval Combat",
+        "entries": [
+          "一场船对船的战斗能为你的冒险增添惊心动魄的一笔。不使用本节规则时，GM 可以像处理其他战斗一样处理船只遭遇：每轮结束时，遭遇中的所有船只都可以随玩家或 GM 之意机动。这无疑是最快捷的海战处理方式。",
+          "对想要更深入船只遭遇的 GM 和玩家，这里提供一套可选规则，帮助营造惊险刺激的海战。",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "船员数据块",
+                "ENG_name": "Crew Member Stat Blocks",
+                "entries": [
+                  "普通水手使用{@creature 匪徒|XMM}或{@creature 海盗|XMM}的数据。军官可以用{@creature 海盗|XMM}或{@creature 维京人|NorthlandsWorldbook}（见{@book 第8章|NorthlandsWorldbook|8|巨魔裔}）的数据快速代用，船长则可以使用{@creature 矮人狼掠者|ToB1-2023}或{@creature 海盗船长|XMM}的数据块。"
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "先攻",
+                "ENG_name": "Initiative",
+                "entries": [
+                  "船只在{@variantrule 先攻|XPHB}顺序中最后移动和行动，并假定由其船员执行所选行动。不参与操船的玩家角色与独特敌人照常掷{@variantrule 先攻|XPHB}。不过，相互竞争的船只之间每轮都要另行决定{@variantrule 先攻|XPHB}。",
+                  "要决定哪艘船先行行动，由每艘船的舵手进行一次力量（{@skill 运动|XPHB}）或感知（{@skill 求生|XPHB}）检定，以判定哪艘船占据阵位之利。胜者可选择先行动或延后。若舵位无人值守，该船自动未通过此检定。"
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "使用舰载武器",
+                "ENG_name": "Using Ship-Mounted Weapons",
+                "entries": [
+                  "与标准攻城武器不同，大型舰载武器需要分别耗费{@action 操作|XPHB}动作来装填、瞄准与发射。在劫掠队中，可假定已雇有足够船员操控所有舰载武器。{@action 操纵舰载武器|NorthlandsWorldbook}行动让船员重新装填并瞄准武器，但发射仍需另一个动作。若敌人处于某武器的射界之内（通常为其安装方向起 90°的范围），炮组可以尝试向其开火。"
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "船只受损",
+                "ENG_name": "Ship Damage",
+                "entries": [
+                  "战斗中受损的船只可能遭受各种效果。这些伤害可能来自武器射击、法术，或与实体物的撞击。查阅{@table 船只受损|NorthlandsWorldbook}表以了解船壳受损的效果。",
+                  {
+                    "type": "statblock",
+                    "tag": "table",
+                    "source": "NorthlandsWorldbook",
+                    "name": "船只受损",
+                    "ENG_name": "Damage to the Ship"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "攻击船员与伤亡",
+            "ENG_name": "Targeting Crew and Casualties",
+            "entries": [
+              "舰炮通常不用来对付敌方水手——敌舰才是容易得多的目标。不过，水手可能作为攻击的附带损伤而受伤。当一次攻击造成{@variantrule 重击|XPHB}时，除伤害骰掷两次外，还需按\"瘫痪部位\"舰船行动确定船只被击中的部位。",
+              "掷{@dice d6}，决定该区域有多少名船员陷入{@condition 昏迷|XPHB}并濒死。若没有具备医疗技术或魔法治疗的 PC 或 NPC 出手施救，其中 75%会在{@dice 1d4}轮内死亡。若有 PC 身处被击中的区域，他们会因飞溅的弹片受到该次攻击伤害的一半。若该 PC 通过一次敏捷豁免，其 DC 等于敌方炮手的攻击掷骰结果，则不因弹片受到伤害。"
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "海战中的行动",
+            "ENG_name": "Actions During Ship Combat",
+            "entries": [
+              "海战交锋期间，PC 可以独立于船只及船员行动，也可以与之协作，由玩家自行决定。",
+              {
+                "type": "entries",
+                "name": "战斗中的 PC",
+                "ENG_name": "PCs During Combat",
+                "entries": [
+                  "PC 可以选择像在其他任何战斗中那样行动。投掷{@spell 火球术|XPHB|火球术}、倾泻箭雨依然是有效的战术。但要注意，大多数交锋始于{@dice (2d6 + 2) * 100|(2d6 + 2) x 100}尺之外，因此交锋开始时 PC 的攻击通常不在射程之内。PC 也可以用自己的回合执行舰船行动。如此做的 PC 必须在自己的回合使用{@action 预备|XPHB}动作；随后，一旦船只在轮末移动完毕，他们便可用自己的{@variantrule 反应|XPHB}执行预备好的舰船行动。"
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "战斗中的船只与船员",
+                "ENG_name": "Ship and Crew During Combat",
+                "entries": [
+                  "船只与船员在{@variantrule 先攻|XPHB}轮的末尾行动。在自己的回合，载具可以移动至多其{@variantrule 速度|XPHB}并使用一个舰船行动。玩家应当共同决定这一船只行动是什么。在自己回合延后行动的 PC 可以执行额外的舰船行动。除非另有说明，同一个舰船行动每回合只能执行一次。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "name": "舰船行动",
+        "ENG_name": "Shipboard Actions",
+        "entries": [
+          "在船对船的战斗中，船员（以及可能的 PC）可以采取多种行动。",
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "全体停船",
+            "ENG_name": "All Stop"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "抢风转向",
+            "ENG_name": "Come About"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "瘫痪部位",
+            "ENG_name": "Disable Station"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "结束擒抱",
+            "ENG_name": "Escape a Grapple"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "规避机动",
+            "ENG_name": "Evasive Maneuver"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "强占阵位",
+            "ENG_name": "Force Position"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "全速前进",
+            "ENG_name": "Full Speed Ahead"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "擒抱",
+            "ENG_name": "Grapple"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "稳住船身",
+            "ENG_name": "Hold Her Steady"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "激励",
+            "ENG_name": "Motivate"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "操纵舰载武器",
+            "ENG_name": "Operate Ship Weapon"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "应急修补",
+            "ENG_name": "Patch"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "冲撞",
+            "ENG_name": "Ram"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "source": "NorthlandsWorldbook",
+            "name": "削桨",
+            "ENG_name": "Sheer"
+          },
+          {
+            "type": "statblock",
+            "tag": "table",
+            "source": "NorthlandsWorldbook",
+            "name": "瘫痪部位",
+            "ENG_name": "Disable Station"
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Ships and Sea Combat",
+    "html": "此处的海战规则，旨在让船只在任何冲突中都成为一个动感十足、扣人心弦的角色。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">舰载攻城武器</div><div class=\"parser-entries-eng-name\">Ship Siege Weapons</div><div class=\"parser-entries-content\">在为北地提供灵感的现实文化中，单帆长船通常不使用舰载攻城武器。船上的武士使用的是随身可携的近战与远程武器，而不倚赖武器化的机械来作战。视你选择的设定而定，若符合你的游玩风格，也可以把床弩或投石机之类的武器装上单帆长船。为应对这类情形，第 5 章的单帆长船条目中附有攻城武器，若其不适合你的特定游戏，可将之移除。舰载武器的攻击掷骰等于船只的力量或敏捷调整值（取较高者）。伤害加值同样等于船只力量或敏捷调整值中较高者。发射舰载武器的 PC 若愿意，可以改用自身的远程武器攻击加值与伤害加值，取其自身力量或敏捷中较高者计算。<ul class=\"parser-list parser-list-list-hang-notitle\"><div class=\"parser-entries\"><div class=\"parser-entries-content\"><div class=\"parser-entries\"><div class=\"parser-entries-name\">床弩</div><div class=\"parser-entries-eng-name\">Ballista</div><div class=\"parser-entries-content\">一张发射配重弩矢的巨型弩。船员可以使用\"操纵舰载武器\"行动来装填并瞄准舰载床弩。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">舰首撞角</div><div class=\"parser-entries-eng-name\">Naval Ram</div><div class=\"parser-entries-content\">这一金属与木质撞角安装于船首，位于水面或水下。它可用来在另一艘船的船身撞出破洞。若船只先行移动超过 30 尺，撞角额外造成{@dice 1d10}点穿刺伤害。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">舰载投石机</div><div class=\"parser-entries-eng-name\">Ship Catapult</div><div class=\"parser-entries-content\">一部小型舰载投石机，用于向敌船投掷石块。装填和瞄准舰载投石机需要一个{@action 操作|XPHB}动作，发射还需再耗费一个。多名船员可操作同一件攻城武器，在同一轮内完成这些动作。</div></div></div></div></ul>这里描述其中一些可用的攻城武器。<table class=\"wiki-table\"><caption>舰载攻城武器</caption><tr><th class=\"parser-col-2\">武器</th><th class=\"parser-col-2 text-center\">射程</th><th class=\"parser-col-6\">伤害</th><th class=\"parser-col-2 text-center\">价格</th></tr><tr><td class=\"parser-col-2\">{@vehupgrade 床弩|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">120/480 尺</td><td class=\"parser-col-6\">{@dice 3d10} + 船只力量/敏捷调整值的穿刺伤害</td><td class=\"parser-col-2 text-center\">1,500 GP</td></tr><tr><td class=\"parser-col-2\">{@vehupgrade 舰首撞角|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">—</td><td class=\"parser-col-6\">{@dice 2d10} + 船只力量/敏捷调整值的穿刺伤害</td><td class=\"parser-col-2 text-center\">500 GP</td></tr><tr><td class=\"parser-col-2\">{@vehupgrade 舰载投石机|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">200/800 尺</td><td class=\"parser-col-6\">{@dice 3d10} + 船只力量/敏捷调整值的钝击伤害</td><td class=\"parser-col-2 text-center\">750 GP</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">移动（帆行与划桨）</div><div class=\"parser-entries-eng-name\">Movement (Sail and Rowing)</div><div class=\"parser-entries-content\">使用载具数据中提供的{@variantrule 速度|XPHB}。如果你采用其他来源，而某载具只标明了以里/小时计的{@variantrule 速度|XPHB}，一个便捷的估算是：将船只每小时行驶的里数乘以 10，即得其每轮移动的尺数。这假定船只正被驾驶。例如，一艘桨帆船在常风下时速 4 英里，即每轮 40 尺。若在网格上游玩，数格时四舍五入到最近的 5 的倍数。单帆长船列出的{@variantrule 速度|XPHB}同时包含其帆行速度与划桨{@variantrule 速度|XPHB}。<div class=\"parser-entries\"><div class=\"parser-entries-name\">变向</div><div class=\"parser-entries-eng-name\">Changing Direction</div><div class=\"parser-entries-content\">帆船转向并不迅捷。未完成某个舰船行动而变向的船只，先沿其面向方向移动一半{@variantrule 速度|XPHB}，旋转 45°，再移动另一半移动距离。例如，一艘正在转向的桨帆船会先沿其本轮起始方向移动 20 尺，再沿与原航向成 45°斜角的方向移动 20 尺。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">风向与漂流</div><div class=\"parser-entries-eng-name\">Direction of Wind and Drifting</div><div class=\"parser-entries-content\">风向对驾驶帆船至关重要，它决定了船只能否轻松直线行进，还是被迫抢风调向、之字前行。这些规则简化了风向的影响，假定船员正在抢风调帆并作出其他相应的调整。若船只不受操控，则在其每回合开始时顺风漂移：轻风 5 尺，常风 10 尺，强风 15 尺。若船只以桨划行，除非身处风暴，否则通常无视风与漂流的影响。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">顶风转向</div><div class=\"parser-entries-eng-name\">Turning Into the wind</div><div class=\"parser-entries-content\">船只最不想去的方向就是正顶风。转向顶风并试图朝该方向移动的船只，其{@variantrule 速度|XPHB}减半。若船在顶风移动时速度大于 0 尺，舵位上的船员必须通过一次{@dc 12}的力量（{@skill 运动|XPHB}）或感知（{@skill 求生|XPHB}）检定才能转动船身。若该船员未能转船，或船只的{@variantrule 速度|XPHB}已降至 0 尺，则船只顺风漂移，困在原地，直至风向改变。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">风速</div><div class=\"parser-entries-eng-name\">Wind Speed</div><div class=\"parser-entries-content\">行程距离按常风计算。以天计的旅程大抵如此；但在战斗轮中却未必。若无风，帆船不动。若是轻风，船只的{@variantrule 速度|XPHB}减半；若是强风，则加倍。单帆长船还可以使用桨手。<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">风势</div><div class=\"parser-statblock-entries\"></div></div></div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">海上天气</div><div class=\"parser-entries-eng-name\">Sea Weather</div><div class=\"parser-entries-content\">在奇幻世界航海，意味着除了常规的风势与能见度变化之外，还会遭遇奇异的天气。使用风势与降水表来决定天气状况。对移动的影响以帆力船只为准。若船以桨划行或以其他方式获得动力，某些效果或许并不适用。<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">降水</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">异常天气</div><div class=\"parser-statblock-entries\"></div></div></div></div></div></div>\n<div class=\"parser-section\"><div class=\"parser-section-name\">海战</div><div class=\"parser-section-entries\">一场船对船的战斗能为你的冒险增添惊心动魄的一笔。不使用本节规则时，GM 可以像处理其他战斗一样处理船只遭遇：每轮结束时，遭遇中的所有船只都可以随玩家或 GM 之意机动。这无疑是最快捷的海战处理方式。对想要更深入船只遭遇的 GM 和玩家，这里提供一套可选规则，帮助营造惊险刺激的海战。<div class=\"parser-entries\"><div class=\"parser-entries-content\"><div class=\"parser-entries\"><div class=\"parser-entries-name\">船员数据块</div><div class=\"parser-entries-eng-name\">Crew Member Stat Blocks</div><div class=\"parser-entries-content\">普通水手使用{@creature 匪徒|XMM}或{@creature 海盗|XMM}的数据。军官可以用{@creature 海盗|XMM}或{@creature 维京人|NorthlandsWorldbook}（见{@book 第8章|NorthlandsWorldbook|8|巨魔裔}）的数据快速代用，船长则可以使用{@creature 矮人狼掠者|ToB1-2023}或{@creature 海盗船长|XMM}的数据块。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">先攻</div><div class=\"parser-entries-eng-name\">Initiative</div><div class=\"parser-entries-content\">船只在{@variantrule 先攻|XPHB}顺序中最后移动和行动，并假定由其船员执行所选行动。不参与操船的玩家角色与独特敌人照常掷{@variantrule 先攻|XPHB}。不过，相互竞争的船只之间每轮都要另行决定{@variantrule 先攻|XPHB}。要决定哪艘船先行行动，由每艘船的舵手进行一次力量（{@skill 运动|XPHB}）或感知（{@skill 求生|XPHB}）检定，以判定哪艘船占据阵位之利。胜者可选择先行动或延后。若舵位无人值守，该船自动未通过此检定。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">使用舰载武器</div><div class=\"parser-entries-eng-name\">Using Ship-Mounted Weapons</div><div class=\"parser-entries-content\">与标准攻城武器不同，大型舰载武器需要分别耗费{@action 操作|XPHB}动作来装填、瞄准与发射。在劫掠队中，可假定已雇有足够船员操控所有舰载武器。{@action 操纵舰载武器|NorthlandsWorldbook}行动让船员重新装填并瞄准武器，但发射仍需另一个动作。若敌人处于某武器的射界之内（通常为其安装方向起 90°的范围），炮组可以尝试向其开火。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">船只受损</div><div class=\"parser-entries-eng-name\">Ship Damage</div><div class=\"parser-entries-content\">战斗中受损的船只可能遭受各种效果。这些伤害可能来自武器射击、法术，或与实体物的撞击。查阅{@table 船只受损|NorthlandsWorldbook}表以了解船壳受损的效果。<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">船只受损</div><div class=\"parser-statblock-entries\"></div></div></div></div></div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">攻击船员与伤亡</div><div class=\"parser-entries-eng-name\">Targeting Crew and Casualties</div><div class=\"parser-entries-content\">舰炮通常不用来对付敌方水手——敌舰才是容易得多的目标。不过，水手可能作为攻击的附带损伤而受伤。当一次攻击造成{@variantrule 重击|XPHB}时，除伤害骰掷两次外，还需按\"瘫痪部位\"舰船行动确定船只被击中的部位。掷{@dice d6}，决定该区域有多少名船员陷入{@condition 昏迷|XPHB}并濒死。若没有具备医疗技术或魔法治疗的 PC 或 NPC 出手施救，其中 75%会在{@dice 1d4}轮内死亡。若有 PC 身处被击中的区域，他们会因飞溅的弹片受到该次攻击伤害的一半。若该 PC 通过一次敏捷豁免，其 DC 等于敌方炮手的攻击掷骰结果，则不因弹片受到伤害。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">海战中的行动</div><div class=\"parser-entries-eng-name\">Actions During Ship Combat</div><div class=\"parser-entries-content\">海战交锋期间，PC 可以独立于船只及船员行动，也可以与之协作，由玩家自行决定。<div class=\"parser-entries\"><div class=\"parser-entries-name\">战斗中的 PC</div><div class=\"parser-entries-eng-name\">PCs During Combat</div><div class=\"parser-entries-content\">PC 可以选择像在其他任何战斗中那样行动。投掷{@spell 火球术|XPHB|火球术}、倾泻箭雨依然是有效的战术。但要注意，大多数交锋始于{@dice (2d6 + 2) * 100|(2d6 + 2) x 100}尺之外，因此交锋开始时 PC 的攻击通常不在射程之内。PC 也可以用自己的回合执行舰船行动。如此做的 PC 必须在自己的回合使用{@action 预备|XPHB}动作；随后，一旦船只在轮末移动完毕，他们便可用自己的{@variantrule 反应|XPHB}执行预备好的舰船行动。</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">战斗中的船只与船员</div><div class=\"parser-entries-eng-name\">Ship and Crew During Combat</div><div class=\"parser-entries-content\">船只与船员在{@variantrule 先攻|XPHB}轮的末尾行动。在自己的回合，载具可以移动至多其{@variantrule 速度|XPHB}并使用一个舰船行动。玩家应当共同决定这一船只行动是什么。在自己回合延后行动的 PC 可以执行额外的舰船行动。除非另有说明，同一个舰船行动每回合只能执行一次。</div></div></div></div></div></div>\n<div class=\"parser-section\"><div class=\"parser-section-name\">舰船行动</div><div class=\"parser-section-entries\">在船对船的战斗中，船员（以及可能的 PC）可以采取多种行动。<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">全体停船</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">抢风转向</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">瘫痪部位</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">结束擒抱</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">规避机动</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">强占阵位</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">全速前进</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">擒抱</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">稳住船身</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">激励</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">操纵舰载武器</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">应急修补</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">冲撞</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">削桨</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">瘫痪部位</div><div class=\"parser-statblock-entries\"></div></div></div></div>"
+  },
+  "en": {
+    "name": "Ships and Sea Combat",
+    "entries": [
+      "The naval combat rules presented here are intended to make the ship a dynamic and exciting part of any conflict.",
+      {
+        "type": "entries",
+        "name": "Ship Siege Weapons",
+        "entries": [
+          "In the real-world cultures that inspired the Northlands, longships typically didn't utilize ship-mounted siege weapons. Instead, the warriors aboard them made use of melee and ranged weapons they could carry, not relying on weaponized machinery to do their battles. Depending on your setting of choice, weapons such as ballistae or mangonels may be loaded onto a longship if it suits your style of play. For such times, siege weapons are included in longship entries in Chapter 5, which can be removed if they do not make sense for your particular game.",
+          "Ship-mounted weapon attack rolls are equal to the Strength or Dexterity modifier of the ship (whichever is higher). The damage bonus is also equal to the higher of the ships Strength or Dexterity modifier. A PC firing a ship-mounted weapon can choose to use their own ranged weapon attack bonus and damage bonus instead of the ship's if they wish, using the higher of their Strength or Dexterity.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "entries",
+                "entries": [
+                  {
+                    "type": "entries",
+                    "name": "Ballista",
+                    "entries": [
+                      "A massive crossbow that fires weighted bolts. A ship-mounted ballista can be loaded and aimed by the crew using the Operate Ship Weapon action."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Naval Ram",
+                    "entries": [
+                      "This metal and wood ram is mounted to the front of the ship at or below the water level. It can be used to smash a hole in the side of another vessel. If the ship moves more than 30 feet first, a ram deals an additional {@dice 1d10} Piercing damage."
+                    ]
+                  },
+                  {
+                    "type": "entries",
+                    "name": "Ship Catapult",
+                    "entries": [
+                      "A small ship-mounted catapult used to throw stones at enemy vessels. Loading and aiming a ship catapult requires a {@action Utilize|XPHB} action, and firing it uses another. Multiple crew can operate the same siege weapon to perform these actions in the same round."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "Some of the possible siege weapons are described here.",
+          {
+            "type": "table",
+            "caption": "Ship-Mounted Siege Weapons",
+            "colLabels": [
+              "Weapon",
+              "Range",
+              "Damage",
+              "Cost"
+            ],
+            "colStyles": [
+              "col-2",
+              "col-2 text-center",
+              "col-6",
+              "col-2 text-center"
+            ],
+            "rows": [
+              [
+                "{@vehupgrade Ballista|NorthlandsWorldbook}",
+                "120/480 ft.",
+                "{@dice 3d10} + ship's Strength/Dexterity modifier Piercing damage",
+                "1,500 GP"
+              ],
+              [
+                "{@vehupgrade Naval Ram|NorthlandsWorldbook}",
+                "—",
+                "{@dice 2d10} + ship's Strength/Dexterity modifier Piercing damage",
+                "500 GP"
+              ],
+              [
+                "{@vehupgrade Ship Catapult|NorthlandsWorldbook}",
+                "200/800 ft.",
+                "{@dice 3d10} + ship's Strength/Dexterity modifier Bludgeoning damage",
+                "750 GP"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Movement (Sail and Rowing)",
+        "entries": [
+          "Use the {@variantrule Speed|XPHB} statistic provided with the vehicle. If you draw from another source, and the only {@variantrule Speed|XPHB} provided for a vehicle is in miles per hour, a handy approximation of the number of feet the ship moves per round is to take the value given for the vessel's miles per hour and multiply it by 10. This assumes the ship is being piloted. For example, a galley moves at 4 mph with average winds, or 40 ft. per round. If you are playing on a grid, round to the nearest multiple of 5 when counting squares. The {@variantrule Speed|XPHB} listed for longships includes its sail speed and its Rowing {@variantrule Speed|XPHB}.",
+          {
+            "type": "entries",
+            "name": "Changing Direction",
+            "entries": [
+              "Sailing vessels don't quickly turn. A ship changing direction without completing a shipboard action moves the first half of its {@variantrule Speed|XPHB} in the direction it is facing and rotates 45° before moving the second half of its movement. For example, a turning galley would move 20 ft. in the direction it began the round and then another 20 feet at a 45° diagonal to its previous course."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Direction of Wind and Drifting",
+            "entries": [
+              "The direction of the wind is of critical importance to sailing a ship, determining if it can easily move in a straight line or is forced to tack back and forth. These rules simplify the importance of wind direction, assuming that the crew is tacking and making other appropriate adjustments to the sails. If a ship is not controlled, it drifts in the direction of the wind at the start of each of its turns: 5 feet for light wind, 10 feet for average wind, and 15 feet for strong wind. If the ship is being rowed, it generally ignores the effects of wind and drift, unless in storm conditions."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Turning Into the wind",
+            "entries": [
+              "The one direction ships never want to go is directly into the wind. A vessel that turns into the wind and tries to move in that direction has its {@variantrule Speed|XPHB} halved. If the ship's speed is greater than 0 feet while moving into the wind, the crew member at the helm must succeed on a {@dc 12} Strength ({@skill Athletics|XPHB}) or Wisdom ({@skill Survival|XPHB}) check to turn the ship. If the crew member fails to turn the ship, or the ship's {@variantrule Speed|XPHB} was reduced to 0 feet., it drifts in the direction of the wind and is stuck until the wind changes."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Wind Speed",
+            "entries": [
+              "Distance traveled assumes average wind speeds. Over the course of days, this is likely to be the case. During a combat round however, that doesn't have to be the case. If there is no wind, sailing ships don't move. If there are light winds, halve the ship's {@variantrule Speed|XPHB}, and if there are strong winds, double it. Longships also make use of rowers.",
+              {
+                "type": "statblock",
+                "tag": "table",
+                "name": "Wind",
+                "source": "NorthlandsWorldbook"
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Sea Weather",
+            "entries": [
+              "Traveling by sea in a fantasy world means encountering strange weather in addition to the normal variations of wind and visibility. Use the Wind and Precipitation tables to determine weather conditions. Effects on movement assume the ship is powered by sails. If it is rowed or derives its power from some other source, an effect might not be relevant.",
+              {
+                "type": "statblock",
+                "tag": "table",
+                "name": "Precipitation",
+                "source": "NorthlandsWorldbook"
+              },
+              {
+                "type": "statblock",
+                "tag": "table",
+                "name": "Unusual Weather",
+                "source": "NorthlandsWorldbook"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "name": "Naval Combat",
+        "entries": [
+          "A ship-to-ship battle can be a thrilling addition to your adventure. Without using the rules in this section, GMs can run ship encounters like any other combat. At the end of each round, all ships involved in the encounter can maneuver as the players or GM wishes. This is certainly the quickest method of handling naval combat.",
+          "For GMs and players who want more involved ship encounters, here is an optional set of rules to help create electrifying ship combats.",
+          {
+            "type": "entries",
+            "entries": [
+              {
+                "type": "entries",
+                "name": "Crew Member Stat Blocks",
+                "entries": [
+                  "The average sailor has the statistics of a {@creature Bandit|XMM} or {@creature Pirate|XMM}. A quick stat block for an officer could be a {@creature Pirate|XMM} or a {@creature Viking|NorthlandsWorldbook} (see {@book Chapter 8|NorthlandsWorldbook|8|Trollkin}), while the captain might use a {@creature Wolf Reaver Dwarf|ToB1-2023} or {@creature Pirate Captain|ToB1-2023} stat block."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Initiative",
+                "entries": [
+                  "Ships move and act last in {@variantrule Initiative|XPHB}, and their crews are assumed to be the ones performing the chosen action. Player characters and unique foes not concerned with running a ship roll {@variantrule Initiative|XPHB} as normal. However, determine {@variantrule Initiative|XPHB} between competing vessels each round.",
+                  "To decide which ship acts first, determine which ship has the advantage of position by having the person at the helm of each ship make a Strength ({@skill Athletics|XPHB}) or Wisdom ({@skill Survival|XPHB}) check. The winner chooses whether to act first or delay. If the helm has no one assigned, that ship automatically fails the check."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Using Ship-Mounted Weapons",
+                "entries": [
+                  "Unlike a standard siege weapon, large shipboard weapons require separate {@action Utilize|XPHB} actions to load, aim, and fire. In a raiding party, it's assumed that sufficient crew members have been hired to operate all ship-mounted weapons. The {@action Operate Ship Weapon|NorthlandsWorldbook} action allows the crew to reload and aim the weapon, but it still requires another action to fire it. If an enemy is in the firing arc of a weapon, generally 90° from the direction it is mounted, the gunnery crew can attempt to fire on it."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Ship Damage",
+                "entries": [
+                  "A ship taking damage in combat can suffer various effects. This damage can come as the result of weapon fire, spells, or impacts with physical objects. Consult the {@table Damage to the Ship|NorthlandsWorldbook} table for the effects of damage to the hull.",
+                  {
+                    "type": "statblock",
+                    "tag": "table",
+                    "name": "Damage to the Ship",
+                    "source": "NorthlandsWorldbook"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Targeting Crew and Casualties",
+            "entries": [
+              "Ship weapons typically aren't used against enemy sailors. The opposing vessel is a much easier target. However, sailors might be injured as collateral damage from an attack. When an attack scores a {@variantrule Critical Hit|XPHB}, in addition to rolling the damage dice twice, determine the location of the ship that was hit using the Disable Station shipboard action.",
+              "Roll a {@dice d6} to determine how many crew members in that area are {@condition Unconscious|XPHB} and dying. If a PC or NPC with medical skill or magical healing does not take action to save them, 75 percent of them die in {@dice 1d4} rounds. If a PC is in the area hit, they take half the damage dealt by the attack from flying shrapnel. If the PC succeeds on a Dexterity save with a DC equal to the enemy gunner's attack roll, they instead take no damage from shrapnel."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Actions During Ship Combat",
+            "entries": [
+              "During a naval engagement, the PCs can act independently from the ship with its crew, or they can work with them as determined by the players.",
+              {
+                "type": "entries",
+                "name": "PCs During Combat",
+                "entries": [
+                  "PCs can choose to act as they would in any other combat. Throwing {@spell Fireball|XPHB|Fireballs} and raining down a volley of arrows remain effective tactics. Note however, that most engagements begin at {@dice (2d6 + 2) * 100|(2d6 + 2) x 100} feet, so PC attacks are not generally in range when engagements commence. PCs can also use their turn to perform a shipboard action. A PC doing so must use the {@action Ready|XPHB} action on their turn. Then, once the ship has moved at the end of the round, they can use their {@variantrule Reaction|XPHB} to do their readied shipboard action."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Ship and Crew During Combat",
+                "entries": [
+                  "Ships and crew act at the end of the {@variantrule Initiative|XPHB} round. On its turn, a vehicle can move up to its {@variantrule Speed|XPHB} and use a shipboard action. The players should decide together what this ship action is going to be. PCs who delayed their actions on their turns can make additional shipboard actions. Unless noted otherwise, the same shipboard action can only be performed once per turn."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "section",
+        "name": "Shipboard Actions",
+        "entries": [
+          "There are a number of actions the crew of the ship (and potentially the PCs) can take in ship-to-ship combat.",
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "All Stop",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Come About",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Disable Station",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Escape a Grapple",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Evasive Maneuver",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Force Position",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Full Speed Ahead",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Grapple",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Hold Her Steady",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Motivate",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Operate Ship Weapon",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Patch",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Ram",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "action",
+            "name": "Sheer",
+            "source": "NorthlandsWorldbook"
+          },
+          {
+            "type": "statblock",
+            "tag": "table",
+            "name": "Disable Station",
+            "source": "NorthlandsWorldbook"
+          }
+        ]
+      }
+    ],
+    "html": "The naval combat rules presented here are intended to make the ship a dynamic and exciting part of any conflict.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Ship Siege Weapons</div><div class=\"parser-entries-content\">In the real-world cultures that inspired the Northlands, longships typically didn't utilize ship-mounted siege weapons. Instead, the warriors aboard them made use of melee and ranged weapons they could carry, not relying on weaponized machinery to do their battles. Depending on your setting of choice, weapons such as ballistae or mangonels may be loaded onto a longship if it suits your style of play. For such times, siege weapons are included in longship entries in Chapter 5, which can be removed if they do not make sense for your particular game.Ship-mounted weapon attack rolls are equal to the Strength or Dexterity modifier of the ship (whichever is higher). The damage bonus is also equal to the higher of the ships Strength or Dexterity modifier. A PC firing a ship-mounted weapon can choose to use their own ranged weapon attack bonus and damage bonus instead of the ship's if they wish, using the higher of their Strength or Dexterity.<ul class=\"parser-list parser-list-list-hang-notitle\"><div class=\"parser-entries\"><div class=\"parser-entries-content\"><div class=\"parser-entries\"><div class=\"parser-entries-name\">Ballista</div><div class=\"parser-entries-content\">A massive crossbow that fires weighted bolts. A ship-mounted ballista can be loaded and aimed by the crew using the Operate Ship Weapon action.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Naval Ram</div><div class=\"parser-entries-content\">This metal and wood ram is mounted to the front of the ship at or below the water level. It can be used to smash a hole in the side of another vessel. If the ship moves more than 30 feet first, a ram deals an additional {@dice 1d10} Piercing damage.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Ship Catapult</div><div class=\"parser-entries-content\">A small ship-mounted catapult used to throw stones at enemy vessels. Loading and aiming a ship catapult requires a {@action Utilize|XPHB} action, and firing it uses another. Multiple crew can operate the same siege weapon to perform these actions in the same round.</div></div></div></div></ul>Some of the possible siege weapons are described here.<table class=\"wiki-table\"><caption>Ship-Mounted Siege Weapons</caption><tr><th class=\"parser-col-2\">Weapon</th><th class=\"parser-col-2 text-center\">Range</th><th class=\"parser-col-6\">Damage</th><th class=\"parser-col-2 text-center\">Cost</th></tr><tr><td class=\"parser-col-2\">{@vehupgrade Ballista|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">120/480 ft.</td><td class=\"parser-col-6\">{@dice 3d10} + ship's Strength/Dexterity modifier Piercing damage</td><td class=\"parser-col-2 text-center\">1,500 GP</td></tr><tr><td class=\"parser-col-2\">{@vehupgrade Naval Ram|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">—</td><td class=\"parser-col-6\">{@dice 2d10} + ship's Strength/Dexterity modifier Piercing damage</td><td class=\"parser-col-2 text-center\">500 GP</td></tr><tr><td class=\"parser-col-2\">{@vehupgrade Ship Catapult|NorthlandsWorldbook}</td><td class=\"parser-col-2 text-center\">200/800 ft.</td><td class=\"parser-col-6\">{@dice 3d10} + ship's Strength/Dexterity modifier Bludgeoning damage</td><td class=\"parser-col-2 text-center\">750 GP</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Movement (Sail and Rowing)</div><div class=\"parser-entries-content\">Use the {@variantrule Speed|XPHB} statistic provided with the vehicle. If you draw from another source, and the only {@variantrule Speed|XPHB} provided for a vehicle is in miles per hour, a handy approximation of the number of feet the ship moves per round is to take the value given for the vessel's miles per hour and multiply it by 10. This assumes the ship is being piloted. For example, a galley moves at 4 mph with average winds, or 40 ft. per round. If you are playing on a grid, round to the nearest multiple of 5 when counting squares. The {@variantrule Speed|XPHB} listed for longships includes its sail speed and its Rowing {@variantrule Speed|XPHB}.<div class=\"parser-entries\"><div class=\"parser-entries-name\">Changing Direction</div><div class=\"parser-entries-content\">Sailing vessels don't quickly turn. A ship changing direction without completing a shipboard action moves the first half of its {@variantrule Speed|XPHB} in the direction it is facing and rotates 45° before moving the second half of its movement. For example, a turning galley would move 20 ft. in the direction it began the round and then another 20 feet at a 45° diagonal to its previous course.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Direction of Wind and Drifting</div><div class=\"parser-entries-content\">The direction of the wind is of critical importance to sailing a ship, determining if it can easily move in a straight line or is forced to tack back and forth. These rules simplify the importance of wind direction, assuming that the crew is tacking and making other appropriate adjustments to the sails. If a ship is not controlled, it drifts in the direction of the wind at the start of each of its turns: 5 feet for light wind, 10 feet for average wind, and 15 feet for strong wind. If the ship is being rowed, it generally ignores the effects of wind and drift, unless in storm conditions.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Turning Into the wind</div><div class=\"parser-entries-content\">The one direction ships never want to go is directly into the wind. A vessel that turns into the wind and tries to move in that direction has its {@variantrule Speed|XPHB} halved. If the ship's speed is greater than 0 feet while moving into the wind, the crew member at the helm must succeed on a {@dc 12} Strength ({@skill Athletics|XPHB}) or Wisdom ({@skill Survival|XPHB}) check to turn the ship. If the crew member fails to turn the ship, or the ship's {@variantrule Speed|XPHB} was reduced to 0 feet., it drifts in the direction of the wind and is stuck until the wind changes.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Wind Speed</div><div class=\"parser-entries-content\">Distance traveled assumes average wind speeds. Over the course of days, this is likely to be the case. During a combat round however, that doesn't have to be the case. If there is no wind, sailing ships don't move. If there are light winds, halve the ship's {@variantrule Speed|XPHB}, and if there are strong winds, double it. Longships also make use of rowers.<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Wind</div><div class=\"parser-statblock-entries\"></div></div></div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Sea Weather</div><div class=\"parser-entries-content\">Traveling by sea in a fantasy world means encountering strange weather in addition to the normal variations of wind and visibility. Use the Wind and Precipitation tables to determine weather conditions. Effects on movement assume the ship is powered by sails. If it is rowed or derives its power from some other source, an effect might not be relevant.<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Precipitation</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Unusual Weather</div><div class=\"parser-statblock-entries\"></div></div></div></div></div></div>\n<div class=\"parser-section\"><div class=\"parser-section-name\">Naval Combat</div><div class=\"parser-section-entries\">A ship-to-ship battle can be a thrilling addition to your adventure. Without using the rules in this section, GMs can run ship encounters like any other combat. At the end of each round, all ships involved in the encounter can maneuver as the players or GM wishes. This is certainly the quickest method of handling naval combat.For GMs and players who want more involved ship encounters, here is an optional set of rules to help create electrifying ship combats.<div class=\"parser-entries\"><div class=\"parser-entries-content\"><div class=\"parser-entries\"><div class=\"parser-entries-name\">Crew Member Stat Blocks</div><div class=\"parser-entries-content\">The average sailor has the statistics of a {@creature Bandit|XMM} or {@creature Pirate|XMM}. A quick stat block for an officer could be a {@creature Pirate|XMM} or a {@creature Viking|NorthlandsWorldbook} (see {@book Chapter 8|NorthlandsWorldbook|8|Trollkin}), while the captain might use a {@creature Wolf Reaver Dwarf|ToB1-2023} or {@creature Pirate Captain|ToB1-2023} stat block.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Initiative</div><div class=\"parser-entries-content\">Ships move and act last in {@variantrule Initiative|XPHB}, and their crews are assumed to be the ones performing the chosen action. Player characters and unique foes not concerned with running a ship roll {@variantrule Initiative|XPHB} as normal. However, determine {@variantrule Initiative|XPHB} between competing vessels each round.To decide which ship acts first, determine which ship has the advantage of position by having the person at the helm of each ship make a Strength ({@skill Athletics|XPHB}) or Wisdom ({@skill Survival|XPHB}) check. The winner chooses whether to act first or delay. If the helm has no one assigned, that ship automatically fails the check.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Using Ship-Mounted Weapons</div><div class=\"parser-entries-content\">Unlike a standard siege weapon, large shipboard weapons require separate {@action Utilize|XPHB} actions to load, aim, and fire. In a raiding party, it's assumed that sufficient crew members have been hired to operate all ship-mounted weapons. The {@action Operate Ship Weapon|NorthlandsWorldbook} action allows the crew to reload and aim the weapon, but it still requires another action to fire it. If an enemy is in the firing arc of a weapon, generally 90° from the direction it is mounted, the gunnery crew can attempt to fire on it.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Ship Damage</div><div class=\"parser-entries-content\">A ship taking damage in combat can suffer various effects. This damage can come as the result of weapon fire, spells, or impacts with physical objects. Consult the {@table Damage to the Ship|NorthlandsWorldbook} table for the effects of damage to the hull.<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Damage to the Ship</div><div class=\"parser-statblock-entries\"></div></div></div></div></div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Targeting Crew and Casualties</div><div class=\"parser-entries-content\">Ship weapons typically aren't used against enemy sailors. The opposing vessel is a much easier target. However, sailors might be injured as collateral damage from an attack. When an attack scores a {@variantrule Critical Hit|XPHB}, in addition to rolling the damage dice twice, determine the location of the ship that was hit using the Disable Station shipboard action.Roll a {@dice d6} to determine how many crew members in that area are {@condition Unconscious|XPHB} and dying. If a PC or NPC with medical skill or magical healing does not take action to save them, 75 percent of them die in {@dice 1d4} rounds. If a PC is in the area hit, they take half the damage dealt by the attack from flying shrapnel. If the PC succeeds on a Dexterity save with a DC equal to the enemy gunner's attack roll, they instead take no damage from shrapnel.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Actions During Ship Combat</div><div class=\"parser-entries-content\">During a naval engagement, the PCs can act independently from the ship with its crew, or they can work with them as determined by the players.<div class=\"parser-entries\"><div class=\"parser-entries-name\">PCs During Combat</div><div class=\"parser-entries-content\">PCs can choose to act as they would in any other combat. Throwing {@spell Fireball|XPHB|Fireballs} and raining down a volley of arrows remain effective tactics. Note however, that most engagements begin at {@dice (2d6 + 2) * 100|(2d6 + 2) x 100} feet, so PC attacks are not generally in range when engagements commence. PCs can also use their turn to perform a shipboard action. A PC doing so must use the {@action Ready|XPHB} action on their turn. Then, once the ship has moved at the end of the round, they can use their {@variantrule Reaction|XPHB} to do their readied shipboard action.</div></div><div class=\"parser-entries\"><div class=\"parser-entries-name\">Ship and Crew During Combat</div><div class=\"parser-entries-content\">Ships and crew act at the end of the {@variantrule Initiative|XPHB} round. On its turn, a vehicle can move up to its {@variantrule Speed|XPHB} and use a shipboard action. The players should decide together what this ship action is going to be. PCs who delayed their actions on their turns can make additional shipboard actions. Unless noted otherwise, the same shipboard action can only be performed once per turn.</div></div></div></div></div></div>\n<div class=\"parser-section\"><div class=\"parser-section-name\">Shipboard Actions</div><div class=\"parser-section-entries\">There are a number of actions the crew of the ship (and potentially the PCs) can take in ship-to-ship combat.<div class=\"parser-statblock\"><div class=\"parser-statblock-name\">All Stop</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Come About</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Disable Station</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Escape a Grapple</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Evasive Maneuver</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Force Position</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Full Speed Ahead</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Grapple</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Hold Her Steady</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Motivate</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Operate Ship Weapon</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Patch</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Ram</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Sheer</div><div class=\"parser-statblock-entries\"></div></div><div class=\"parser-statblock\"><div class=\"parser-statblock-name\">Disable Station</div><div class=\"parser-statblock-entries\"></div></div></div></div>"
+  },
+  "vrtype": "Other"
+}

@@ -1,0 +1,428 @@
+{
+  "dataType": "variantrule",
+  "uid": "variantrule_Grievous Wounds|GrimHollowCG24",
+  "id": "Grievous Wounds|GrimHollowCG24",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "GrimHollowCG24",
+  "page": 289,
+  "ruleType": "O",
+  "displayName": {
+    "zh": "极恶创伤",
+    "en": "Grievous Wounds"
+  },
+  "mainSource": {
+    "source": "GrimHollowCG24",
+    "page": 289
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowCG24",
+      "page": 289
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "极恶创伤",
+    "entries": [
+      "生命之脆弱与行为之后果，是暗黑奇幻及相关题材一贯的主题。队伍抉择在角色扮演层面的后果，可以借故事结局来凸显，而战斗层面的后果落实起来则稍难。",
+      "极恶创伤为战斗遭遇平添粗粝的真实感，把一场恶战的后果推上叙事的前台。",
+      {
+        "type": "entries",
+        "ENG_name": "Implementing Grievous Wounds",
+        "name": "实施极恶创伤",
+        "entries": [
+          "每当角色的{@variantrule 生命值|XPHB}降至0，极恶创伤便会生效。角色{@variantrule 生命值|XPHB}降至0时，掷2d10并将两骰相加，再从结果中减去其已有的{@table 极恶创伤|GrimHollowCG24}数量。",
+          "依该结果查阅极恶创伤表。如果玩家掷出的结果与已患有创伤的结果相同，则跳过该结果，改选其尚未患有创伤的下一个更低结果。标注{@sup *}的结果可以多次获得。",
+          "例如，若修正后的结果为6，而角色已患有结果6对应的极恶创伤，则其获得结果5对应的极恶创伤。",
+          "完成{@variantrule 长休|XPHB}后，若角色或协助者的一次感知（{@skill 医药|XPHB}）检定成功，玩家即可移除极恶创伤的所有效应，但{@variantrule 永久性创伤|GrimHollowCG24}除外。该属性检定的DC等于10加上角色所患极恶创伤的数量。携带{@item 医疗包|XPHB}的角色消耗{@item 医疗包|XPHB}的一次使用次数，即可自动通过该检定。",
+          {
+            "type": "table",
+            "caption": "极恶创伤",
+            "colLabels": [
+              "2d10",
+              "极恶创伤"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11 text-left "
+            ],
+            "rows": [
+              [
+                "2-3",
+                {
+                  "type": "item",
+                  "ENG_name": "Permanent Wound",
+                  "name": "永久性创伤",
+                  "entries": [
+                    "你承受了一道可能终生纠缠你的可怕创伤。在{@table 永久性创伤|GrimHollowCG24}表上掷1d10并应用结果。"
+                  ]
+                }
+              ],
+              [
+                "4",
+                {
+                  "type": "item",
+                  "ENG_name": "Festering Wound",
+                  "name": "溃烂创伤",
+                  "entries": [
+                    "你的伤口受到感染，引发高烧。你处于{@condition 中毒|XPHB}状态。处于{@condition 中毒|XPHB}状态时，你的体质豁免检定具有{@variantrule 劣势|XPHB}。生物无法通过{@variantrule 免疫|XPHB}忽略此{@condition 中毒|XPHB}状态实例。"
+                  ]
+                }
+              ],
+              [
+                "5",
+                {
+                  "type": "item",
+                  "ENG_name": "Internal Bleeding{@sup *}",
+                  "name": "内出血{@sup *}",
+                  "entries": [
+                    "你遭受了内出血与瘀伤。你的{@variantrule 生命值|XPHB|生命值}上限降低，数值等于你的角色等级的三倍。"
+                  ]
+                }
+              ],
+              [
+                "6",
+                {
+                  "type": "item",
+                  "ENG_name": "Wracked With Pain",
+                  "name": "剧痛折磨",
+                  "entries": [
+                    "你的伤处引发剧痛，限制了你的敏捷。你的敏捷豁免检定具有{@variantrule 劣势|XPHB}。"
+                  ]
+                }
+              ],
+              [
+                "7",
+                {
+                  "type": "item",
+                  "ENG_name": "Concussion",
+                  "name": "脑震荡",
+                  "entries": [
+                    "脑部挫伤令你难以集中精神。你获得{@condition 恍惚|GrimHollowCG24}状态。"
+                  ]
+                }
+              ],
+              [
+                "8",
+                {
+                  "type": "item",
+                  "ENG_name": "Laceration",
+                  "name": "撕裂伤",
+                  "entries": [
+                    "鲜血从深深的伤口中不断涌出。你获得{@condition 流血|GrimHollowCG24}状态。"
+                  ]
+                }
+              ],
+              [
+                "9",
+                {
+                  "type": "item",
+                  "ENG_name": "Deep Wound{@sup *}",
+                  "name": "深度创伤{@sup *}",
+                  "entries": [
+                    "你挨下了一记足以杀死许多人的重击，却只是踉跄了一下。当你{@variantrule 生命值|XPHB}降至0时，你以一项已失败的{@variantrule 死亡豁免检定|XPHB}开始。"
+                  ]
+                }
+              ],
+              [
+                "10",
+                {
+                  "type": "item",
+                  "ENG_name": "Battered{@sup *}",
+                  "name": "遍体鳞伤{@sup *}",
+                  "entries": [
+                    "你肌肉酸痛，呼吸也被打得紊乱。你获得1级{@condition 力竭|XPHB}。"
+                  ]
+                }
+              ],
+              [
+                "11",
+                {
+                  "type": "item",
+                  "ENG_name": "Injured Wrist{@sup *}",
+                  "name": "腕部受伤{@sup *}",
+                  "entries": [
+                    "你的手腕严重扭伤，或手臂骨折，无法有效使用。你无法用其中一只手持握物品，也无法采取需要用到那条手臂的动作。"
+                  ]
+                }
+              ],
+              [
+                "12",
+                {
+                  "type": "item",
+                  "ENG_name": "Damaged Eardrum",
+                  "name": "鼓膜破损",
+                  "entries": [
+                    "头部遭受的一击损害了你的听力。你处于{@condition 耳聋|XPHB}状态。"
+                  ]
+                }
+              ],
+              [
+                "13",
+                {
+                  "type": "item",
+                  "ENG_name": "System Shock",
+                  "name": "神经性休克",
+                  "entries": [
+                    "你遭受了严重的神经性休克。你的{@variantrule 先攻|XPHB}掷骰具有{@variantrule 劣势|XPHB}。"
+                  ]
+                }
+              ],
+              [
+                "14",
+                {
+                  "type": "item",
+                  "ENG_name": "Injured Leg{@sup *}",
+                  "name": "腿部受伤{@sup *}",
+                  "entries": [
+                    "腿部或脚部的伤势拖慢了你的移动。你的{@variantrule 速度|XPHB}降低10尺，最低降至5尺。你的{@variantrule 速度|XPHB}无法被提升，且你不能采取{@action 疾走|XPHB}动作。"
+                  ]
+                }
+              ],
+              [
+                "15",
+                {
+                  "type": "item",
+                  "ENG_name": "Torn Muscle{@sup *}",
+                  "name": "肌肉撕裂{@sup *}",
+                  "entries": [
+                    "这处伤势削弱了你的战斗能力。当你以武器攻击或{@variantrule 徒手打击|XPHB}造成伤害时，掷{@dice 1d4;1d6;1d8;1d10;1d12|1d4}并从造成的伤害中减去该结果。你每再次获得此创伤，所掷骰子便增大一号（至1d6、1d8、1d10和1d12）。达到所列最大骰型后，进一步得出的肌肉撕裂结果改按腿部受伤处理。"
+                  ]
+                }
+              ],
+              [
+                "16",
+                {
+                  "type": "item",
+                  "ENG_name": "Stymied Recovery",
+                  "name": "恢复受阻",
+                  "entries": [
+                    "你的伤势拖慢了整体恢复。你在{@variantrule 短休|XPHB|短}或{@variantrule 替代休整系统|GrimHollowCG24|快速休整}期间能消耗的{@variantrule 生命值骰|XPHB}总数，等于你的体质调整值（最少为1）。"
+                  ]
+                }
+              ],
+              [
+                "17",
+                {
+                  "type": "item",
+                  "ENG_name": "Severe Swelling",
+                  "name": "严重肿胀",
+                  "entries": [
+                    "肿胀的伤处令你相貌粗鄙。你的魅力（{@skill 表演|XPHB}）与魅力（{@skill 游说|XPHB}）检定具有{@variantrule 劣势|XPHB}。"
+                  ]
+                }
+              ],
+              [
+                "18-20",
+                {
+                  "type": "item",
+                  "ENG_name": "Close Call{@sup *}",
+                  "name": "千钧一发{@sup *}",
+                  "entries": [
+                    "你险之又险地躲过一记本应危险的重击。你不是{@variantrule 生命值|XPHB}降至0，而是保有1点{@variantrule 生命值|XPHB|生命值}并处于{@condition 倒地|XPHB}状态。"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Grievous Wounds",
+    "html": "生命之脆弱与行为之后果，是暗黑奇幻及相关题材一贯的主题。队伍抉择在角色扮演层面的后果，可以借故事结局来凸显，而战斗层面的后果落实起来则稍难。\n极恶创伤为战斗遭遇平添粗粝的真实感，把一场恶战的后果推上叙事的前台。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">实施极恶创伤</div><div class=\"parser-entries-eng-name\">Implementing Grievous Wounds</div><div class=\"parser-entries-content\">每当角色的{@variantrule 生命值|XPHB}降至0，极恶创伤便会生效。角色{@variantrule 生命值|XPHB}降至0时，掷2d10并将两骰相加，再从结果中减去其已有的{@table 极恶创伤|GrimHollowCG24}数量。依该结果查阅极恶创伤表。如果玩家掷出的结果与已患有创伤的结果相同，则跳过该结果，改选其尚未患有创伤的下一个更低结果。标注{@sup *}的结果可以多次获得。例如，若修正后的结果为6，而角色已患有结果6对应的极恶创伤，则其获得结果5对应的极恶创伤。完成{@variantrule 长休|XPHB}后，若角色或协助者的一次感知（{@skill 医药|XPHB}）检定成功，玩家即可移除极恶创伤的所有效应，但{@variantrule 永久性创伤|GrimHollowCG24}除外。该属性检定的DC等于10加上角色所患极恶创伤的数量。携带{@item 医疗包|XPHB}的角色消耗{@item 医疗包|XPHB}的一次使用次数，即可自动通过该检定。<table class=\"wiki-table\"><caption>极恶创伤</caption><tr><th class=\"parser-col-1 text-center\">2d10</th><th class=\"parser-col-11 text-left \">极恶创伤</th></tr><tr><td class=\"parser-col-1 text-center\">2-3</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">9</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">10</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">11</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">12</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">13</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">14</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">15</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">16</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">17</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">18-20</td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table></div></div>"
+  },
+  "en": {
+    "name": "Grievous Wounds",
+    "entries": [
+      "A consistent theme throughout dark fantasy and related genres is the fragility of life and the consequences of actions. While the roleplaying ramifications of a party's decision can be highlighted through story outcomes, combat ramifications can be a little harder to implement.",
+      "Grievous Wounds add grit and realism to combat encounters, bringing the consequences of a difficult fight to the forefront of storytelling.",
+      {
+        "type": "entries",
+        "name": "Implementing Grievous Wounds",
+        "entries": [
+          "Grievous Wounds come into play whenever a character is reduced to 0 {@variantrule Hit Points|XPHB}. When a character is reduced to 0 {@variantrule Hit Points|XPHB}, they roll 2d10 and add them together. Then they subtract from the result the number of existing {@table Grievous Wounds|GrimHollowCG24} they have.",
+          "With that result, consult the Grievous Wound table. If a player rolls the same result as one they already have a wound for, they skip this result and select the next lowest result they do not have as a wound. Results with a {@sup *} next to them can be taken more than once.",
+          "For example, if the modified result is a 6, and the character already has the Grievous Wound listed as result 6, they gain the Grievous Wound listed as result 5.",
+          "Upon completing a {@variantrule Long Rest|XPHB}, if the character or someone helping them succeeds at a Wisdom ({@skill Medicine|XPHB}) check, a player can remove all effects from Grievous Wounds, but not {@variantrule Permanent Wounds|GrimHollowCG24}. The DC for the Ability Check equals 10 plus the number of Grievous Wounds the character has. A character with a {@item Healer's Kit|XPHB} automatically succeeds the check by expending one use of a {@item Healer's Kit|XPHB}.",
+          {
+            "type": "table",
+            "caption": "Grievous Wounds",
+            "colLabels": [
+              "2d10",
+              "Grievous Wound"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11 text-left "
+            ],
+            "rows": [
+              [
+                "2-3",
+                {
+                  "type": "item",
+                  "name": "Permanent Wound",
+                  "entries": [
+                    "You sustain a grisly wound that may haunt you forever.. Roll 1d10 on the {@table Permanent Wounds|GrimHollowCG24} table and apply the result."
+                  ]
+                }
+              ],
+              [
+                "4",
+                {
+                  "type": "item",
+                  "name": "Festering Wound",
+                  "entries": [
+                    "Your injury becomes infected, causing a fever. You have the {@condition Poisoned|XPHB} condition. While {@condition Poisoned|XPHB}, you have {@variantrule Disadvantage|XPHB} on Constitution saving throws. A creature cannot ignore this instance of the {@condition Poisoned|XPHB} condition through {@variantrule Immunity|XPHB}."
+                  ]
+                }
+              ],
+              [
+                "5",
+                {
+                  "type": "item",
+                  "name": "Internal Bleeding{@sup *}",
+                  "entries": [
+                    "You suffer an internal hemorrhage and bruising. Your {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced by three times your character level."
+                  ]
+                }
+              ],
+              [
+                "6",
+                {
+                  "type": "item",
+                  "name": "Wracked With Pain",
+                  "entries": [
+                    "Your injury causes intense pain that limits your agility. You have {@variantrule Disadvantage|XPHB} on Dexterity saving throws."
+                  ]
+                }
+              ],
+              [
+                "7",
+                {
+                  "type": "item",
+                  "name": "Concussion",
+                  "entries": [
+                    "A brain contusion leaves you struggling to focus. You gain the {@condition Dazed|GrimHollowCG24} condition."
+                  ]
+                }
+              ],
+              [
+                "8",
+                {
+                  "type": "item",
+                  "name": "Laceration",
+                  "entries": [
+                    "Blood wells unabaited from a deep injury. You gain the {@condition Bleeding|GrimHollowCG24} condition."
+                  ]
+                }
+              ],
+              [
+                "9",
+                {
+                  "type": "item",
+                  "name": "Deep Wound{@sup *}",
+                  "entries": [
+                    "You endure a blow that would kill many, but merely staggers you. When you are reduced to 0 {@variantrule Hit Points|XPHB}, you start with one failed {@variantrule Death Saving Throw|XPHB}."
+                  ]
+                }
+              ],
+              [
+                "10",
+                {
+                  "type": "item",
+                  "name": "Battered{@sup *}",
+                  "entries": [
+                    "Your muscles ache and you have had the wind knocked out of you. You gain 1 {@condition Exhaustion|XPHB} level."
+                  ]
+                }
+              ],
+              [
+                "11",
+                {
+                  "type": "item",
+                  "name": "Injured Wrist{@sup *}",
+                  "entries": [
+                    "You have badly sprained your wrist or fractured a bone in your arm and are unable to use it effectively. You are unable to hold objects in one of your hands and you cannot take actions that require that arm."
+                  ]
+                }
+              ],
+              [
+                "12",
+                {
+                  "type": "item",
+                  "name": "Damaged Eardrum",
+                  "entries": [
+                    "A blow to your head impairs your hearing. You have the {@condition Deafened|XPHB} condition."
+                  ]
+                }
+              ],
+              [
+                "13",
+                {
+                  "type": "item",
+                  "name": "System Shock",
+                  "entries": [
+                    "You suffer a severe nervous shock. You have {@variantrule Disadvantage|XPHB} on {@variantrule Initiative|XPHB} rolls."
+                  ]
+                }
+              ],
+              [
+                "14",
+                {
+                  "type": "item",
+                  "name": "Injured Leg{@sup *}",
+                  "entries": [
+                    "An injury to your leg or foot slows your movement. Reduce your {@variantrule Speed|XPHB} by 10 feet, to a minimum of 5 feet. Your {@variantrule Speed|XPHB} can't be increased, and you can't take the {@action Dash|XPHB} action."
+                  ]
+                }
+              ],
+              [
+                "15",
+                {
+                  "type": "item",
+                  "name": "Torn Muscle{@sup *}",
+                  "entries": [
+                    "This injury reduces your combat prowess. When you deal damage with a Weapon Attack or an {@variantrule Unarmed Strike|XPHB}, roll {@dice 1d4;1d6;1d8;1d10;1d12|1d4} and subtract the result from the damage dealt. Each additional time you receive this wound, increase the size of the die rolled (to 1d6, 1d8, 1d10, and 1d12). After reaching the maximum die size listed, replace further Torn Muscle results with Injured Leg."
+                  ]
+                }
+              ],
+              [
+                "16",
+                {
+                  "type": "item",
+                  "name": "Stymied Recovery",
+                  "entries": [
+                    "Your injury slows your overall recovery. The total number of {@variantrule Hit Point Dice|XPHB} you can spend during a {@variantrule Short Rest|XPHB|Short} or {@variantrule Alternative Rest System|GrimHollowCG24|Quick Rest} is equal to your Constitution modifier (minimum of 1)."
+                  ]
+                }
+              ],
+              [
+                "17",
+                {
+                  "type": "item",
+                  "name": "Severe Swelling",
+                  "entries": [
+                    "Your swollen injuries give you an uncouth appearance. You have {@variantrule Disadvantage|XPHB} on Charisma ({@skill Performance|XPHB}) and Charisma ({@skill Persuasion|XPHB}) checks."
+                  ]
+                }
+              ],
+              [
+                "18-20",
+                {
+                  "type": "item",
+                  "name": "Close Call{@sup *}",
+                  "entries": [
+                    "You narrowly miss an otherwise dangerous blow. Instead of being reduced to 0 {@variantrule Hit Points|XPHB}, you have 1 {@variantrule Hit Points|XPHB|Hit Point} and have the {@condition Prone|XPHB} condition."
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "html": "A consistent theme throughout dark fantasy and related genres is the fragility of life and the consequences of actions. While the roleplaying ramifications of a party's decision can be highlighted through story outcomes, combat ramifications can be a little harder to implement.\nGrievous Wounds add grit and realism to combat encounters, bringing the consequences of a difficult fight to the forefront of storytelling.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Implementing Grievous Wounds</div><div class=\"parser-entries-content\">Grievous Wounds come into play whenever a character is reduced to 0 {@variantrule Hit Points|XPHB}. When a character is reduced to 0 {@variantrule Hit Points|XPHB}, they roll 2d10 and add them together. Then they subtract from the result the number of existing {@table Grievous Wounds|GrimHollowCG24} they have.With that result, consult the Grievous Wound table. If a player rolls the same result as one they already have a wound for, they skip this result and select the next lowest result they do not have as a wound. Results with a {@sup *} next to them can be taken more than once.For example, if the modified result is a 6, and the character already has the Grievous Wound listed as result 6, they gain the Grievous Wound listed as result 5.Upon completing a {@variantrule Long Rest|XPHB}, if the character or someone helping them succeeds at a Wisdom ({@skill Medicine|XPHB}) check, a player can remove all effects from Grievous Wounds, but not {@variantrule Permanent Wounds|GrimHollowCG24}. The DC for the Ability Check equals 10 plus the number of Grievous Wounds the character has. A character with a {@item Healer's Kit|XPHB} automatically succeeds the check by expending one use of a {@item Healer's Kit|XPHB}.<table class=\"wiki-table\"><caption>Grievous Wounds</caption><tr><th class=\"parser-col-1 text-center\">2d10</th><th class=\"parser-col-11 text-left \">Grievous Wound</th></tr><tr><td class=\"parser-col-1 text-center\">2-3</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">4</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">5</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">6</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">7</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">8</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">9</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">10</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">11</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">12</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">13</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">14</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">15</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">16</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">17</td><td class=\"parser-cell\" data-roll=\"\"></td></tr><tr><td class=\"parser-col-1 text-center\">18-20</td><td class=\"parser-cell\" data-roll=\"\"></td></tr></table></div></div>"
+  },
+  "vrtype": "Other"
+}

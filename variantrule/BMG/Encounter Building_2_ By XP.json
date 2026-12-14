@@ -1,0 +1,87 @@
+{
+  "dataType": "variantrule",
+  "uid": "variantrule_Encounter Building: By XP|BMG",
+  "id": "Encounter Building: By XP|BMG",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "BMG",
+  "page": 30,
+  "displayName": {
+    "zh": null,
+    "en": "Encounter Building: By XP"
+  },
+  "mainSource": {
+    "source": "BMG",
+    "page": 30
+  },
+  "allSources": [
+    {
+      "source": "BMG",
+      "page": 30
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "ruleType": "",
+    "type": "",
+    "entries": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Encounter Building: By XP",
+    "source": "BMG",
+    "page": 30,
+    "ruleType": "V",
+    "type": "section",
+    "entries": [
+      "You may have noticed that the {@variantrule Encounter Building: By Tier|BMG} optional rule covers a wide range of Challenge Ratings with its tiers. This creates more wiggle room for the CRs of your monsters to be adjusted. But it also obfuscates a much larger flaw with the system, which we will discuss and address below.",
+      {
+        "type": "entries",
+        "name": "One Versus Many",
+        "entries": [
+          "As discussed earlier, action economy matters a lot. A solo monster without legendary actions will get overwhelmed by the party, while a large swarm of weaker monsters can do the opposite. Thus, it is necessary to take it into account when balancing your encounters.",
+          "The thing is, the encounter building system in the previous section, as well as the one presented in {@book Xanathar's Guide to Everything|xge}, doesn't account for it at all. In my case, one champion is weighed the same as two elites, four standards, or sixteen minions. But in an actual encounter, including four standard monsters might make the fight much harder for the party than including two elites would. And even with area of effect spells like {@spell fireball} taken into account, sixteen minions can present a huge threat to the party if the conditions are right. If you don't balance the action economy separately while using these systems, using either of these systems haphazardly can lead to a party wipe."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "The Original System",
+        "entries": [
+          "The {@book Dungeon Master's Guide|dmg} presents a precise system for encounter balancing based on the XP values of the monsters in the encounter. To account for the action economy, they add an extra step to the process labeled \"Modify Total XP for Multiple Monsters\". During this final step, the DMG tells you to multiply the total XP of the monsters by a multiplier determined by the number of monsters in the encounter.",
+          "While this concept is a good one, the multipliers themselves make no sense. They start with one monster being times 1, scaling upwards as you add more monsters. But, we already know that solo monsters generally tend to get dogpiled. Shouldn't the multiplier of 1 apply when there are an equal number of combatants on both sides? Speaking of, why don't these multipliers account for varying party sizes at all? Finally, why are the multipliers presented for specific ranges of CRs, causing significant gaps to form between them all?"
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Tweaking the System",
+        "entries": [
+          "Let's tweak step 4 of the DMG's encounter creation process by creating our own multipliers, taking into account the grievances presented above.",
+          "First, let's account for party size. Whatever multipliers we come up with should be divided by the number of party members.",
+          "Next, let's establish a multiplier of 1 for when the number of monsters equals the number of players. Having less monsters should yield a multiplier of less than 1, and having more should yield a multiplier that is greater than 1.",
+          "Finally, let's make this new multiplier formula more precise by not using ranges of monsters, instead creating a continuous function: the function's main input will be the number of monsters, and its output will be the XP multiplier we need.",
+          "With all of these facts, we can replace step 4 of the \"Creating a Combat Encounter\" process in the DMG with the calculation presented below."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Revised: Modify Total XP for Multiple Monsters",
+        "entries": [
+          "The more monsters there are in the encounter, the more attack rolls you're making against the characters in a given round, and the more dangerous the encounter becomes. To correctly gauge an encounter's difficulty, multiply the total XP of all the monsters in the encounter by the value given below:",
+          {
+            "type": "list",
+            "items": [
+              "If the encounter includes only 1 or 2 monsters, the multiplier is equal to 3 ÷ the number of characters in the party.",
+              "If the encounter includes 3 or more monsters, the multiplier is equal to the number of monsters ÷ the number of characters in the party."
+            ]
+          },
+          "When making this calculation, don't count any monsters whose challenge rating is significantly below the average challenge rating of the other monsters in the group unless you think the weak monsters significantly contribute to the difficulty of the encounter."
+        ]
+      }
+    ],
+    "html": "You may have noticed that the {@variantrule Encounter Building: By Tier|BMG} optional rule covers a wide range of Challenge Ratings with its tiers. This creates more wiggle room for the CRs of your monsters to be adjusted. But it also obfuscates a much larger flaw with the system, which we will discuss and address below.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">One Versus Many</div><div class=\"parser-entries-content\">As discussed earlier, action economy matters a lot. A solo monster without legendary actions will get overwhelmed by the party, while a large swarm of weaker monsters can do the opposite. Thus, it is necessary to take it into account when balancing your encounters.The thing is, the encounter building system in the previous section, as well as the one presented in {@book Xanathar's Guide to Everything|xge}, doesn't account for it at all. In my case, one champion is weighed the same as two elites, four standards, or sixteen minions. But in an actual encounter, including four standard monsters might make the fight much harder for the party than including two elites would. And even with area of effect spells like {@spell fireball|PHB} taken into account, sixteen minions can present a huge threat to the party if the conditions are right. If you don't balance the action economy separately while using these systems, using either of these systems haphazardly can lead to a party wipe.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">The Original System</div><div class=\"parser-entries-content\">The {@book Dungeon Master's Guide|dmg} presents a precise system for encounter balancing based on the XP values of the monsters in the encounter. To account for the action economy, they add an extra step to the process labeled \"Modify Total XP for Multiple Monsters\". During this final step, the DMG tells you to multiply the total XP of the monsters by a multiplier determined by the number of monsters in the encounter.While this concept is a good one, the multipliers themselves make no sense. They start with one monster being times 1, scaling upwards as you add more monsters. But, we already know that solo monsters generally tend to get dogpiled. Shouldn't the multiplier of 1 apply when there are an equal number of combatants on both sides? Speaking of, why don't these multipliers account for varying party sizes at all? Finally, why are the multipliers presented for specific ranges of CRs, causing significant gaps to form between them all?</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Tweaking the System</div><div class=\"parser-entries-content\">Let's tweak step 4 of the DMG's encounter creation process by creating our own multipliers, taking into account the grievances presented above.First, let's account for party size. Whatever multipliers we come up with should be divided by the number of party members.Next, let's establish a multiplier of 1 for when the number of monsters equals the number of players. Having less monsters should yield a multiplier of less than 1, and having more should yield a multiplier that is greater than 1.Finally, let's make this new multiplier formula more precise by not using ranges of monsters, instead creating a continuous function: the function's main input will be the number of monsters, and its output will be the XP multiplier we need.With all of these facts, we can replace step 4 of the \"Creating a Combat Encounter\" process in the DMG with the calculation presented below.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Revised: Modify Total XP for Multiple Monsters</div><div class=\"parser-entries-content\">The more monsters there are in the encounter, the more attack rolls you're making against the characters in a given round, and the more dangerous the encounter becomes. To correctly gauge an encounter's difficulty, multiply the total XP of all the monsters in the encounter by the value given below:<ul class=\"parser-list parser-list-default\"><li>If the encounter includes only 1 or 2 monsters, the multiplier is equal to 3 ÷ the number of characters in the party.</li><li>If the encounter includes 3 or more monsters, the multiplier is equal to the number of monsters ÷ the number of characters in the party.</li></ul>When making this calculation, don't count any monsters whose challenge rating is significantly below the average challenge rating of the other monsters in the group unless you think the weak monsters significantly contribute to the difficulty of the encounter.</div></div>"
+  },
+  "vrtype": "Other"
+}
