@@ -1,0 +1,723 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gammoth|MHMM",
+  "id": "Gammoth|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Fanged Beasts"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "巨兽",
+    "en": "Gammoth"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "G"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "fanged"
+    ]
+  },
+  "str": 22,
+  "dex": 10,
+  "con": 23,
+  "int": 8,
+  "wis": 12,
+  "cha": 6,
+  "save": {
+    "str": "+11",
+    "con": "+11",
+    "wis": "+6",
+    "cha": "+3"
+  },
+  "cr": "16",
+  "environment": [
+    "arctic"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/xLSNbca.png",
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "C",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "巨兽",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 198,
+      "formula": "12d20 + 72"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "passive": 11,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自魔法攻击",
+        "cond": true
+      }
+    ],
+    "immune": [
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "践踏冲锋",
+        "ENG_name": "Trampling Charge",
+        "entries": [
+          "如果巨兽向一个生物直线移动至少 20 尺，随后在同一回合内以獠牙命中该生物，该目标必须通过一次{@dc 19}力量豁免，否则陷入{@condition 倒地}状态。如果目标已处于{@condition 倒地}状态，巨兽可以用附赠动作对其进行一次践踏攻击。"
+        ]
+      },
+      {
+        "name": "冰上行走",
+        "ENG_name": "Ice Walk",
+        "entries": [
+          "巨兽可以在冰面上穿行和攀爬而无需进行属性检定。此外，由冰或雪组成的困难地形也不会使其消耗额外移动力。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "巨兽进行两次攻击：一次獠牙攻击和一次长鼻攻击。"
+        ]
+      },
+      {
+        "name": "獠牙",
+        "ENG_name": "Tusk",
+        "entries": [
+          "{@atk mw} 命中{@hit 11}，触及 10 尺，单一目标。{@h}13（{@damage 2d6 + 6}）点穿刺伤害。"
+        ]
+      },
+      {
+        "name": "践踏",
+        "ENG_name": "Stomp",
+        "entries": [
+          "{@atk mw} 命中{@hit 11}，触及 5 尺，单一目标。{@h}24（{@damage 4d8 + 6}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "长鼻",
+        "ENG_name": "Trunk",
+        "entries": [
+          "{@atk mw} 命中{@hit 11}，触及 15 尺，单一目标。{@h}15（{@damage 2d8 + 6}）点钝击伤害，且目标被{@condition 受擒}（逃脱{@dc 19}）。"
+        ]
+      },
+      {
+        "name": "投掷",
+        "ENG_name": "Fling",
+        "entries": [
+          "巨兽将一个它持有或以长鼻{@condition 受擒}的大型或更小的物体或生物朝随机方向掷出至多 60 尺，并将其击{@condition 倒地}。如果被掷出的目标撞上坚实表面，目标每被掷出 10 尺就受到 3（{@damage 1d6}）点钝击伤害。如果目标被掷向另一个生物，那个生物必须通过一次{@dc 21}敏捷豁免，否则受到相同伤害并陷入{@condition 倒地}状态。"
+        ]
+      },
+      {
+        "name": "冷冻吐息{@recharge 5}",
+        "ENG_name": "Cold Breath {@recharge 5}",
+        "entries": [
+          "巨兽在一个 60 尺锥状区域内呼出凛冽寒气。该区域内的每个生物必须进行一次{@dc 19}体质豁免，失败时受到 41（{@damage 9d8}）点寒冷伤害，成功时伤害减半。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "侦查",
+        "ENG_name": "Detect",
+        "entries": [
+          "巨兽进行一次感知（{@skill 察觉}）检定。"
+        ]
+      },
+      {
+        "name": "碾压",
+        "ENG_name": "Crush",
+        "entries": [
+          "巨兽进行一次践踏攻击。"
+        ]
+      },
+      {
+        "name": "投掷（消耗 2 个动作）",
+        "ENG_name": "Fling (Costs 2 Actions)",
+        "entries": [
+          "巨兽使用其投掷。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "{@i \"在世界最严寒的地域可以见到巨兽的身影，这种巨兽长着巨大的獠牙。虽然它们是草食动物，但一旦被激怒，就会凭借惊人的体重和长鼻粉碎威胁。它们还能震碎覆盖腿部的积雪，伤害附近的敌人。\"}",
+            "巨兽形似真猛犸，是迄今已知最大的牙兽种。覆盖其庞大身躯的毛发大部分呈蓝色，但鼻子、腿部、背部和腹部也夹杂着白色和红色。它的头部和足部大部分覆盖着褐色甲板，两根獠牙似乎也是同样的材质，据说这层甲板极其抗损。它的长鼻强壮有力，用来拾取食物等物体。不过，也曾有人目睹巨兽凶猛地抓起较小的怪物，只要它们构成威胁，就将它们狠狠摔在地上。据估计，它的长鼻强壮到足以举起大型飞龙。这条长鼻也用于保护自己，甚至用来为自己的腿部裹上积雪。",
+            "巨兽是领地意识极强的物种。如果一只巨兽在领地内发现掠食者，据说它会以一记强有力的打击当场杀死对方。虽然成年巨兽是没有天敌的庞然大物，幼年巨兽却是许多掠食者的潜在猎物。因此，幼年巨兽通体雪白，使它们能在雪地环境中伪装自己。",
+            "当巨兽带着{@creature young gammoth|MHMM|幼崽}时，已知它们会与{@creature Popo|MHMM|波波}群和谐共处，直到幼崽长大到足以保护自己。在波波群中时，巨兽不仅是自己幼崽的护卫，也是整个波波群对抗掠食者的卫士。幼年时期，{@creature Tigrex|MHMM|轰龙}是巨兽最主要的天敌，也是它们最恐惧的对象；但随着幼崽步入成年，这种恐惧会转化为对轰龙的攻击性与狂怒。巨兽有领地意识，母巨兽护犊心切，而一只饥饿的巨兽则极端危险。饥饿的巨兽几乎会攻击任何东西，甚至到了啃食房屋木料来填饱肚子的地步。",
+            {
+              "type": "inset",
+              "name": "巨兽",
+              "ENG_name": "Gammoth",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "16",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-6",
+                      "1-3",
+                      "巨兽的毛",
+                      "(甲，武)"
+                    ],
+                    [
+                      "7-11",
+                      "4-10",
+                      "巨兽的甲壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "12-14",
+                      "11-15",
+                      "巨兽的红毛",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-17",
+                      "--",
+                      "巨兽的鼻棘",
+                      "(甲，武)"
+                    ],
+                    [
+                      "18-19",
+                      "16-18",
+                      "巨兽的牙",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "19-20",
+                      "巨兽的头壳",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "name": "巨兽的毛",
+                      "ENG_name": "Gammoth Pelt",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你在无额外防护的情况下可耐受低至华氏-50 度的低温。如果身着厚重的衣物，你可耐受低至华氏-100 度的低温。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的甲壳",
+                      "ENG_name": "Gammoth Shell",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你可以无视由冰或雪造成的困难地形。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的红毛",
+                      "ENG_name": "Gammoth Redfur",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你具有寒冷伤害抗性。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的鼻棘",
+                      "ENG_name": "Trunkspine",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 植生学+。}当你成功采集一项{@table plants|AGMH|植物}资源时，你额外多采集 1d4 份。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的牙",
+                      "ENG_name": "Gammoth Fang",
+                      "type": "entries",
+                      "entries": [
+                        "与此护甲同调期间，你可以用附赠动作进行智力（{@skill 历史}）检定。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的头壳",
+                      "ENG_name": "Gammoth Scalp",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你免疫寒冷伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "name": "巨兽的毛",
+                      "ENG_name": "Gammoth Pelt",
+                      "type": "entries",
+                      "entries": [
+                        "与此武器同调期间，你可以说出其命令语，使其被冰所笼罩。它接触物体时，会慢慢在物体表面覆上一层薄冰。此武器贴着某生物皮肤期间，该生物每分钟受到 1 点寒冷伤害。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的甲壳",
+                      "ENG_name": "Gammoth Shell",
+                      "type": "entries",
+                      "entries": [
+                        "你的武器造成额外 1d6 点寒冷伤害。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的红毛",
+                      "ENG_name": "Gammoth Redfur",
+                      "type": "entries",
+                      "entries": [
+                        "当你施放一个造成寒冷伤害的法术时，该法术的法术攻击掷骰获得+3 加值，且你进行法术攻击时可以无视半身掩护。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的鼻棘",
+                      "ENG_name": "Trunkspine",
+                      "type": "entries",
+                      "entries": [
+                        "与此武器同调期间，你可以用一个动作说出其命令语，在一个 30 尺锥状区域内呼出冰碎片。该区域内的每个生物必须进行一次{@dc 17}敏捷豁免，失败时受到{@damage 5d6}点寒冷伤害，成功时伤害减半。",
+                        "此属性一经使用，直到你完成一次长休前不能再次使用。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的牙",
+                      "ENG_name": "Gammoth Fang",
+                      "type": "entries",
+                      "entries": [
+                        "{@i （仅德鲁伊、术士、邪术士与法师）}此武器拥有 10 枚符文。持握它时，你可以用一个动作消耗 1 枚或更多符文，使用你的法术豁免 DC 从中施放以下法术之一：{@spell 寒冰锥}（5 枚）、{@spell 云雾术}（1 枚）、{@spell 冰风暴}（4 枚）或{@spell 冰墙术}（4 枚）。",
+                        "此武器每天黎明恢复 1d6 + 4 枚已消耗的符文。如果你消耗了此武器的最后一枚符文，掷一颗 d20。掷出 1 时，这些符文将有一周时间无法充能。"
+                      ]
+                    },
+                    {
+                      "name": "巨兽的头壳",
+                      "ENG_name": "Gammoth Scalp",
+                      "type": "entries",
+                      "entries": [
+                        "你的武器造成额外{@damage 1d8}点寒冷伤害。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Gammoth"
+  },
+  "en": {
+    "name": "Gammoth",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 198,
+      "formula": "12d20 + 72"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "passive": 11,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from magical attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Trampling Charge",
+        "entries": [
+          "If the gammoth moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a {@dc 19} Strength saving throw or be knocked {@condition prone}. If the target is {@condition prone}, the gammoth can make one stomp attack against it as a bonus action."
+        ]
+      },
+      {
+        "name": "Ice Walk",
+        "entries": [
+          "The gammoth can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra moment."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The gammoth makes two attacks: one tusk attack and one trunk attack."
+        ]
+      },
+      {
+        "name": "Tusk",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 10 ft., one target. {@h}13 ({@damage 2d6 + 6}) piercing damage."
+        ]
+      },
+      {
+        "name": "Stomp",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 5 ft., one target. {@h}24 ({@damage 4d8 + 6}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Trunk",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 15 ft., one target. {@h}15 ({@damage 2d8 + 6}) bludgeoning damage and the target is {@condition grappled} (escape {@dc 19})."
+        ]
+      },
+      {
+        "name": "Fling",
+        "entries": [
+          "One Large or smaller object held or creature {@condition grappled} by the gammoth is thrown up to 60 feet in a random direction and knocked {@condition prone}. If a thrown target strikes a solid surface, the target takes 3 ({@damage 1d6}) bludgeoning damage for every 10 feet it was thrown. If the target is thrown at another creature, that creature must succeed on a {@dc 21} Dexterity saving throw or take the same damage and be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Cold Breath {@recharge 5}",
+        "entries": [
+          "The gammoth exhales an icy blast in a 60-foot cone. Each creature in that area must make a {@dc 19} Constitution saving throw, taking 41 ({@damage 9d8}) cold damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Detect",
+        "entries": [
+          "The gammoth makes a Wisdom ({@skill Perception}) Check."
+        ]
+      },
+      {
+        "name": "Crush",
+        "entries": [
+          "The gammoth makes a stomp attack."
+        ]
+      },
+      {
+        "name": "Fling (Costs 2 Actions)",
+        "entries": [
+          "The gammoth uses its fling."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "{@i \"Found in the most frigid regions of the world, Gammoths are behemoths with massive tusks. Though they are herbivores, when provoked they will leverage their enormous weight and trunks to crush a threat. They can also shatter the snow covering their legs to damage nearby foes.\"}",
+            "Gammoth resembles a woolly mammoth. It is by far the largest Fanged Beast known to date. The fur covering its huge body is mostly bluish, although it's also white and red on its trunk, legs, back and underside. It has brown plating covering most of its head and feet, as well as two tusks seemingly made of the same material. This plating is said to be extremely resistant to damage. Its trunk is strong and used for picking up objects like certain foods. However, Gammoth have been seen violently grabbing smaller monsters and slamming them down on the ground if they threatened it. Its trunk is estimated to be strong enough to lift up large Flying Wyverns. The trunk is also used to protect itself or even to coat its legs.",
+            "Gammoth are a highly territorial species. If a Gammoth finds a predator in its territory, it is known to kill the predator instantly with one powerful blow. Though adult Gammoth are giants with no major predators, young Gammoth are potential prey for many predators. From this young Gammoth are snowy white in color, allowing them to camouflage themselves in snowy environments.",
+            "When Gammoth have {@creature young gammoth|MHMM|young} with them, they are known to live in harmony with herds of {@creature Popo|MHMM} until their young are large enough to protect themselves. While in the herd of Popo, Gammoth act as guards for not just their young but for the whole Popo herd against predators. While young, {@creature Tigrex|MHMM} is the most major predator for Gammoth, and the one that they most fear, but as the young Gammoth reaches adulthood, that fear is replaced with aggression and rage towards Tigrex. A Gammoth is territorial and a mother Gammoth is protective, while a starving Gammoth is extremely violent. A starving Gammoth is known to attack just about anything, even going as far as eating wood off homes to satisfy its own hunger.",
+            {
+              "type": "inset",
+              "name": "Gammoth",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "16",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-6",
+                      "1-3",
+                      "Gammoth Pelt",
+                      "(A,W)"
+                    ],
+                    [
+                      "7-11",
+                      "4-10",
+                      "Gammoth Shell",
+                      "(A,W)"
+                    ],
+                    [
+                      "12-14",
+                      "11-15",
+                      "Gammoth Redfur",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-17",
+                      "-",
+                      "Trunkspine",
+                      "(A,W)"
+                    ],
+                    [
+                      "18-19",
+                      "16-18",
+                      "Gammoth Fang",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "19-20",
+                      "Gammoth Scalp",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Pelt",
+                      "entries": [
+                        "While you wear this armor, you can tolerate temperatures as low as -50 degrees Fahrenheit without any additional protection. If you wear heavy clothes, you can tolerate temperatures as low as -100 degrees Fahrenheit."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Shell",
+                      "entries": [
+                        "You ignore difficult terrain created by ice or snow while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Redfur",
+                      "entries": [
+                        "You have resistance to cold damage while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Trunkspine",
+                      "entries": [
+                        "{@i Botanist+.} When you successfully gather a {@table plants|AGMH|plant} resource, you gather an extra 1d4 more."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Fang",
+                      "entries": [
+                        "While you are attuned to this armor, you can make Intelligence ({@skill History}) checks as a bonus action."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Scalp",
+                      "entries": [
+                        "You are immune to cold damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Pelt",
+                      "entries": [
+                        "While you are attuned to this weapon you can speak its command word to shroud it in ice. When touched to an object it will slowly cover it in a thin sheet of ice. A creature takes 1 cold damage every minute this weapon is touching their skin."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Shell",
+                      "entries": [
+                        "Your weapon deals an extra 1d6 cold damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Redfur",
+                      "entries": [
+                        "When you cast a spell that deals cold damage, you gain a +3 bonus to its spell attack roll and you ignore half cover when making a spell attack."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Trunkspine",
+                      "entries": [
+                        "While attuned to this weapon you can use an action to speak its command word to exhale shards of ice in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking {@damage 5d6} cold damage on a failed save, or half as much damage on a successful one.",
+                        "Once used, this property cannot be used again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Fang",
+                      "entries": [
+                        "{@i (Druid, Sorcerer, Warlock, & Wizard only)} This weapon has 10 runes. While holding it, you can use an action to expend 1 or more of its runes to cast one of the following spells from it, using your spell save DC: {@spell Cone of Cold} (5 runes), {@spell Fog Cloud} (1 runes), {@spell Ice Storm} (4 runes), or {@spell Wall of Ice} (4 runes).",
+                        "This weapon regains 1d6 + 4 expended runes daily at dawn. If you expend the weapon's last rune, roll a d20. On a 1, the runes cannot recharge for a week."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gammoth Scalp",
+                      "entries": [
+                        "Your weapon deals an extra {@damage 1d8} cold damage."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

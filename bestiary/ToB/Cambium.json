@@ -1,0 +1,478 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Cambium|ToB",
+  "id": "Cambium|ToB",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB",
+  "page": 51,
+  "displayName": {
+    "zh": "易液者",
+    "en": "Cambium"
+  },
+  "mainSource": {
+    "source": "ToB",
+    "page": 51
+  },
+  "allSources": [
+    {
+      "source": "ToB",
+      "page": 51
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "fiend",
+  "str": 21,
+  "dex": 16,
+  "con": 23,
+  "int": 17,
+  "wis": 16,
+  "cha": 18,
+  "save": {
+    "dex": "+8",
+    "con": "+11",
+    "int": "+8",
+    "wis": "+8",
+    "cha": "+9"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "cr": "14",
+  "environment": [
+    "ruins",
+    "underground",
+    "urban"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DR",
+    "I"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "damageTagsSpell": [
+    "B",
+    "I",
+    "N",
+    "P",
+    "S"
+  ],
+  "spellcastingTags": [
+    "I"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "exhaustion",
+    "incapacitated",
+    "unconscious"
+  ],
+  "conditionInflictSpell": [
+    "paralyzed",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "易液者",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 264,
+      "formula": "23d10 + 138"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "arcana": "+8",
+      "deception": "+9",
+      "insight": "+8",
+      "medicine": "+8",
+      "perception": "+8",
+      "stealth": "+8"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 18,
+    "languages": [
+      "通用语",
+      "龙语",
+      "炼狱语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Innate Spellcasting",
+        "name": "天生施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "易液者的天生施法关键属性是魅力（法术豁免{@dc 17}，法术攻击命中加值为{@hit 9}）。易液者天生可施展以下法术，且不需要任何材料成分："
+        ],
+        "constant": [
+          "{@spell 浮空术}"
+        ],
+        "will": [
+          "{@spell 变身术}",
+          "{@spell 侦测思想}",
+          "{@spell 定身类人}",
+          "{@spell 位面转移}",
+          "{@spell 维生术}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell 疗伤术}",
+              "{@spell 致病射线}",
+              "{@spell 防护毒素}",
+              "{@spell 医疗术}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 死亡一指}"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "易液者进行四次针指攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Needle Fingers",
+        "name": "针指",
+        "entries": [
+          "{@atk mw} {@hit 10} 命中，触及 10 尺，单一目标。{@h}21（{@damage 3d10 + 5}）穿刺伤害。此外，目标必须进行一次{@dc 19}体质豁免；若失败，易液者可以选择造成属性伤害或体液失衡。目标每回合只需进行一次此豁免，即使被多次针指攻击命中。"
+        ]
+      },
+      {
+        "ENG_name": "Ability Damage (3/Day)",
+        "name": "属性伤害（3/日）",
+        "entries": [
+          "当易液者的针指目标未能通过其体质豁免时，其一项属性值（由易液者选择）减少{@dice 1d4}，直到完成一次长休。如果该属性值因此降至 0，该生物将陷入{@condition 昏迷}状态，直到恢复至少 1 点。"
+        ]
+      },
+      {
+        "ENG_name": "Imbalance Humors (3/Day)",
+        "name": "体液失衡（3/日）",
+        "entries": [
+          "当易液者的针指目标未能通过其体质豁免时，应用以下效应之一：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Sanguine Flux:",
+                "name": "血性通量:",
+                "type": "item",
+                "entry": "目标在下次长休前无法被治愈——无论是自然还是魔法方式。"
+              },
+              {
+                "ENG_name": "Choleric Flux:",
+                "name": "胆汁逆流：",
+                "type": "item",
+                "entry": "目标陷入困惑（如同{@spell 困惑术|phb|法术}法术）持续{@dice 3d6}轮。目标可以在其每回合结束时重复豁免检定以在持续时间结束前摆脱这种状态。"
+              },
+              {
+                "ENG_name": "Melancholic Flux:",
+                "name": "忧郁波动：",
+                "type": "item",
+                "entry": "目标陷入{@condition 失能}状态{@dice 1d4}轮，并受到{@spell 缓慢术|PHB|缓慢术}影响{@dice 3d6}轮。目标可以在其每回合结束时重复豁免检定以在持续时间结束前摆脱这种流动。"
+              },
+              {
+                "ENG_name": "Phlegmatic Flux:",
+                "name": "黏液质失调：",
+                "type": "item",
+                "entry": "一次成功的{@dc 18}体质豁免可以抵消此效应。豁免失败意味着目标获得一级{@condition 力竭}，持续{@dice 3d6}轮。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB/token/Cambium.png"
+    },
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB/Cambium.webp"
+          },
+          "width": 604,
+          "height": 800
+        }
+      ],
+      "entries": [
+        "{@i 从宽大的长袍下不可思议地展开，这个生物的布满麻点、细长的手臂末端是一簇簇狭窄的尖刺。它那长长的、中空的、针状的手指和多关节的手臂，对于这样一个瘦弱的生物来说，动作速度和力量都出人意料。}",
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "ENG_name": "Hunched and Robed",
+                  "name": "驼背和长袍",
+                  "type": "entries",
+                  "entries": [
+                    "树皮层潜行在凡人社会中，弯腰驼背，隐藏着它九尺的身高和多余的手臂。"
+                  ]
+                },
+                {
+                  "ENG_name": "Devours Bodily Humors",
+                  "name": "吞噬体液",
+                  "type": "entries",
+                  "entries": [
+                    "易液者兴趣的源头在于每个凡人的身体：四种体液，它会精确地汲取这些体液，有时是为了纠正自身的不平衡，有时是为了配制在地狱市场中出售的药剂。它的受害者会陷入绝望的状态，渴望得到纠正，并愿意服从易液者的每一个突发奇想，成为仆从和走狗。"
+                  ]
+                },
+                {
+                  "ENG_name": "Abandons Victims",
+                  "name": "遗弃受害者",
+                  "type": "entries",
+                  "entries": [
+                    "在收获了足够的作物之后，树皮层抛弃了这些沉迷者，让他们慢慢死于剧烈的戒断反应，并允许当地人口休耕大约十年左右。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Cambium"
+  },
+  "en": {
+    "name": "Cambium",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 264,
+      "formula": "23d10 + 138"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "arcana": "+8",
+      "deception": "+9",
+      "insight": "+8",
+      "medicine": "+8",
+      "perception": "+8",
+      "stealth": "+8"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 18,
+    "languages": [
+      "Common",
+      "Draconic",
+      "Infernal"
+    ],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The cambium's innate spellcasting ability is Charisma (spell save {@dc 17}, {@hit 9} to hit with spell attacks). The cambium can innately cast the following spells, requiring no material components:"
+        ],
+        "constant": [
+          "{@spell levitate}"
+        ],
+        "will": [
+          "{@spell alter self}",
+          "{@spell detect thoughts}",
+          "{@spell hold person}",
+          "{@spell plane shift}",
+          "{@spell spare the dying}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell cure wounds}",
+              "{@spell ray of sickness}",
+              "{@spell protection from poison}",
+              "{@spell heal}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell finger of death}"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The cambium makes four needle fingers attacks."
+        ]
+      },
+      {
+        "name": "Needle Fingers",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}21 ({@damage 3d10 + 5}) piercing damage. In addition, the target must make a {@dc 19} Constitution saving throw; if it fails, the cambium can either inflict Ability Damage or Imbalance Humors. A target makes this saving throw just once per turn, even if struck by more than one needle fingers attack."
+        ]
+      },
+      {
+        "name": "Ability Damage (3/Day)",
+        "entries": [
+          "When the target of the cambium's needle fingers fails its Constitution saving throw, one of its ability scores (cambium's choice) is reduced by {@dice 1d4} until it finishes a long rest. If this reduces a score to 0, the creature is {@condition unconscious} until it regains at least one point."
+        ]
+      },
+      {
+        "name": "Imbalance Humors (3/Day)",
+        "entries": [
+          "When the target of the cambium's needle fingers fails its Constitution saving throw, apply one of the following effects:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Sanguine Flux:",
+                "entry": "The target cannot be healed—naturally or magically—until after their next long rest."
+              },
+              {
+                "type": "item",
+                "name": "Choleric Flux:",
+                "entry": "The target becomes confused (as the {@spell confusion|phb|spell}) for {@dice 3d6} rounds. The target can repeat the saving throw at the end of each of its turns to shrug off the flux before the duration ends."
+              },
+              {
+                "type": "item",
+                "name": "Melancholic Flux:",
+                "entry": "The target is {@condition incapacitated} for {@dice 1d4} rounds and slowed (as the {@spell slow|PHB|slow spell}) for {@dice 3d6} rounds. The target can repeat the saving throw at the end of each of its turns to shrug off the flux before the duration ends."
+              },
+              {
+                "type": "item",
+                "name": "Phlegmatic Flux:",
+                "entry": "A successful {@dc 18} Constitution saving throw negates this effect. A failed saving throw means the target gains one level of {@condition exhaustion} which lasts for {@dice 3d6} rounds."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB/bestiary/tokens/Cambium.webp"
+    },
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB/Cambium.webp"
+          },
+          "width": 604,
+          "height": 800
+        }
+      ],
+      "entries": [
+        "{@i Unfolding impossibly from beneath voluminous robes, this creature's pockmarked, spindly arms end in clusters of narrow spikes. Its long, hollow, needle-like fingers and its many-jointed arms move with surprising speed and strength for such an emaciated creature.}",
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Hunched and Robed",
+                  "entries": [
+                    "The cambium skulks through mortal society, hunched and contorted, concealing its nine-foot height and its supernumerary arms."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Devours Bodily Humors",
+                  "entries": [
+                    "The source of a cambium's interest lies in every mortal body: the four humors, which it drains in precise amounts, sometimes to fix its own imbalances, sometimes to concoct serums meant for sale in hellish markets. Its victims are left in a desperate state, eager for a corrective fix and willing to obey the cambium's every whim as servants and toadies."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Abandons Victims",
+                  "entries": [
+                    "After a sufficient crop has been harvested, the cambium abandons these addicts to die slowly from violent withdrawals, and allows the local population to lie fallow for a decade or so."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

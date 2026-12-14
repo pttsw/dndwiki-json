@@ -1,0 +1,429 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Dinosaur Spirit|AU",
+  "id": "Dinosaur Spirit|AU",
+  "Rules2024": true,
+  "source": "AU",
+  "page": 43,
+  "displayName": {
+    "zh": "恐龙灵魄",
+    "en": "Dinosaur Spirit"
+  },
+  "mainSource": {
+    "source": "AU",
+    "page": 43
+  },
+  "allSources": [
+    {
+      "source": "AU",
+      "page": 43
+    }
+  ],
+  "summonedBySpellLevel": 6,
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "dinosaur"
+    ]
+  },
+  "str": 21,
+  "dex": 11,
+  "con": 15,
+  "int": 4,
+  "wis": 12,
+  "cha": 9,
+  "tokenCredit": "FluffyDragon101",
+  "tokenCustom": true,
+  "traitTags": [
+    "Siege Monster"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "P"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "恐龙灵魄",
+    "summonedBySpell": "恐龙召唤术|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶 + 2（仅甲龙）"
+      }
+    ],
+    "hp": {
+      "special": "60 + 每比六环高一法术环阶 10"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "passive": 11,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Siege Monster (Ankylosaur Only)",
+        "name": "Siege Monster (Ankylosaur Only)",
+        "entries": [
+          "灵魄对物件和建筑造成双倍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Tough",
+        "name": "打手",
+        "entries": [
+          "将该法术环阶的一半（向下取整）加到灵魄进行的任意力量或体质豁免检定中。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Bite (Tyrannosaur Only)",
+        "name": "Bite (Tyrannosaur Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 10 尺。{@h}{@damage 2d10 + 5} + {@summonSpellLevel}穿刺伤害。若目标为体型不超过大型的生物，其陷入{@condition 受擒|XPHB}状态（逃脱 DC 等于你的法术豁免 DC），且其陷入{@condition 束缚|XPHB}状态直至擒抱结束。"
+        ]
+      },
+      {
+        "ENG_name": "Gore (Triceratops Only)",
+        "name": "Gore (Triceratops Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺。{@h}{@damage 1d10 + 5} + {@summonSpellLevel}穿刺伤害。若目标为体型不超过巨型的生物，且灵魄在命中前曾向其直线移动至少 20 尺，则目标额外受到{@damage 1d10}穿刺伤害并陷入{@condition 倒地|XPHB}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 10 尺。{@h}{@damage 1d10 + 5} + {@summonSpellLevel}钝击伤害。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Dinosaur Spirit (Ankylosaur)",
+        "name": "Dinosaur Spirit (Ankylosaur)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Siege Monster (Ankylosaur Only)",
+                "with": "攻城怪物"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Bite (Tyrannosaur Only)",
+                "Gore (Triceratops Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + 法术环阶"
+          }
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "conditionInflict": null
+      },
+      {
+        "ENG_name": "Dinosaur Spirit (Triceratops)",
+        "name": "Dinosaur Spirit (Triceratops)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Siege Monster (Ankylosaur Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Bite (Tyrannosaur Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Gore (Triceratops Only)",
+                "with": "顶撞"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "traitTags": null,
+        "conditionInflict": [
+          "prone"
+        ]
+      },
+      {
+        "ENG_name": "Dinosaur Spirit (Tyrannosaur)",
+        "name": "Dinosaur Spirit (Tyrannosaur)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Siege Monster (Ankylosaur Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Gore (Triceratops Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Bite (Tyrannosaur Only)",
+                "with": "啃咬"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "traitTags": null,
+        "conditionInflict": [
+          "grappled",
+          "restrained"
+        ]
+      }
+    ],
+    "ENG_name": "Dinosaur Spirit"
+  },
+  "en": {
+    "name": "Dinosaur Spirit",
+    "summonedBySpell": "Summon Dinosaur|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level + 2 (Ankylosaur only)"
+      }
+    ],
+    "hp": {
+      "special": "60 + 10 for each spell level above 6"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "passive": 11,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Siege Monster (Ankylosaur Only)",
+        "entries": [
+          "The spirit deals double damage to objects and structures."
+        ]
+      },
+      {
+        "name": "Tough",
+        "entries": [
+          "Add half the spell's level (round down) to any Strength or Constitution saving throw the spirit makes."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Bite (Tyrannosaur Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 10 ft. {@h}{@damage 2d10 + 5} + {@summonSpellLevel} Piercing damage. If the target is a Large or smaller creature, it has the {@condition Grappled|XPHB} condition (escape DC equals your spell save DC), and it has the {@condition Restrained|XPHB} condition until the grapple ends."
+        ]
+      },
+      {
+        "name": "Gore (Triceratops Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d10 + 5} + {@summonSpellLevel} Piercing damage. If the target is a Huge or smaller creature and the spirit moved 20+ feet straight toward it immediately before the hit, the target takes an extra {@damage 1d10} Piercing damage and has the {@condition Prone|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 10 ft. {@h}{@damage 1d10 + 5} + {@summonSpellLevel} Bludgeoning damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Dinosaur Spirit (Ankylosaur)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Siege Monster (Ankylosaur Only)",
+                "with": "Siege Monster"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Bite (Tyrannosaur Only)",
+                "Gore (Triceratops Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + the spell's level"
+          }
+        ],
+        "damageTags": [
+          "B"
+        ],
+        "conditionInflict": null
+      },
+      {
+        "name": "Dinosaur Spirit (Triceratops)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Siege Monster (Ankylosaur Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Bite (Tyrannosaur Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Gore (Triceratops Only)",
+                "with": "Gore"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "traitTags": null,
+        "conditionInflict": [
+          "prone"
+        ]
+      },
+      {
+        "name": "Dinosaur Spirit (Tyrannosaur)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Siege Monster (Ankylosaur Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Gore (Triceratops Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Bite (Tyrannosaur Only)",
+                "with": "Bite"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "traitTags": null,
+        "conditionInflict": [
+          "grappled",
+          "restrained"
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

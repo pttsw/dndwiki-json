@@ -1,0 +1,268 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Astral Construct|QuetsPsionicVolI",
+  "id": "Astral Construct|QuetsPsionicVolI",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "construct",
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "size": "",
+    "source": "",
+    "alignment": [],
+    "ac": [
+      {
+        "special": "The construct has AC equal to your psionic save DC."
+      }
+    ],
+    "hp": {
+      "special": "See {@psionic Astral Construct|QuetsPsionicVolI}"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "(Harrier Only)"
+      }
+    },
+    "summonedByClass": "",
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "vulnerable": "",
+    "conditionImmune": "",
+    "senses": [
+      "mirrors your own"
+    ],
+    "passive": 0,
+    "languages": [
+      "mirrors your own"
+    ],
+    "pbNote": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "damageTags": "",
+    "miscTags": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Astral Construct",
+    "size": [
+      "M",
+      "S"
+    ],
+    "source": "QuetsPsionicVolI",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "The construct has AC equal to your psionic save DC."
+      }
+    ],
+    "hp": {
+      "special": "See {@psionic Astral Construct|QuetsPsionicVolI}"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "(Harrier Only)"
+      }
+    },
+    "summonedByClass": "Psion|QuetsPsionicVolI",
+    "str": 10,
+    "dex": 10,
+    "con": 10,
+    "int": 10,
+    "wis": 10,
+    "cha": 10,
+    "save": {
+      "int": "+ PB",
+      "wis": "+ PB"
+    },
+    "vulnerable": [
+      "force"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "frightened"
+    ],
+    "senses": [
+      "mirrors your own"
+    ],
+    "passive": 10,
+    "languages": [
+      "mirrors your own"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Breaker Only: Weaken",
+        "entries": [
+          "When the astral construct hits a creature with an attack, mark that creature until the beginning of your next turn. The next time a creature deals damage to the marked creature, the damaging creature deals an additional {@damage d4;d6;d8;d10;d12|[✧]} damage. Then remove the mark."
+        ]
+      },
+      {
+        "name": "Guard Only: Fortified Construction",
+        "entries": [
+          "When the astral construct is subjected to an effect that allows it to make a saving throw to take only half damage, it instead takes no damage if it succeeds on the saving throw."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Astral Weapon",
+        "entries": [
+          "{@atk m} PB + PM to hit, reach 5 ft., one target. one target.",
+          "{@note Breaker Only: Range 50/180 feet, one target}",
+          "{@note Harrier Only: Reach 10 feet, one target}",
+          "{@h}{@damage d4;d6;d8;d10;d12|[✧]} + PM Force damage."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Guard Only: Block",
+        "entries": [
+          "{@actTrigger} When a creature within 5 feet of the astral construct takes damage. {@actResponse} The construct reduce that damage by {@damage d4;d6;d8;d10;d12|[✧]} + PM."
+        ]
+      }
+    ],
+    "damageTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MW",
+      "RW"
+    ],
+    "_versions": [
+      {
+        "name": "Astral Construct; Harrier",
+        "source": "QuetsPsionicVolI",
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 30
+          }
+        },
+        "trait": [],
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Astral Weapon",
+            "items": [
+              {
+                "name": "Astral Weapon",
+                "entries": [
+                  "{@atk m} PB + PM to hit, reach 10 ft., one target. one target. {@h}{@damage d4;d6;d8;d10;d12|[✧]} + PM Force damage."
+                ]
+              }
+            ]
+          }
+        },
+        "reaction": []
+      },
+      {
+        "name": "Astral Construct; Breaker",
+        "source": "QuetsPsionicVolI",
+        "speed": {
+          "walk": 30
+        },
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "items": "Guard Only: Fortified Construction"
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Breaker Only: Weaken",
+                "with": "Weaken"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Astral Weapon",
+            "items": [
+              {
+                "name": "Astral Weapon",
+                "entries": [
+                  "{@atk m} PB + PM to hit, reach 50/180 ft., one target. one target. {@h}{@damage d4;d6;d8;d10;d12|[✧]} + PM Force damage."
+                ]
+              }
+            ]
+          }
+        },
+        "reaction": []
+      },
+      {
+        "name": "Astral Construct; Guard",
+        "source": "QuetsPsionicVolI",
+        "speed": {
+          "walk": 30
+        },
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "items": "Breaker Only: Weaken"
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Guard Only: Fortified Construction",
+                "with": "Fortified Construction"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Astral Weapon",
+            "items": [
+              {
+                "name": "Astral Weapon",
+                "entries": [
+                  "{@atk m} PB + PM to hit, reach 5 ft., one target. one target. {@h}{@damage d4;d6;d8;d10;d12|[✧]} + PM Force damage."
+                ]
+              }
+            ]
+          },
+          "reaction": {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "Guard Only: Block",
+              "with": "Block"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Astral Construct"
+  },
+  "mainSource": {
+    "source": "QuetsPsionicVolI",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "QuetsPsionicVolI",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

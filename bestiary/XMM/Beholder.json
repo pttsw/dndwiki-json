@@ -1,0 +1,566 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Beholder|XMM",
+  "id": "Beholder|XMM",
+  "Rules2024": true,
+  "group": [
+    "Beholders"
+  ],
+  "source": "XMM",
+  "page": 36,
+  "displayName": {
+    "zh": "眼魔",
+    "en": "Beholder"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 36
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 36
+    },
+    {
+      "source": "MM",
+      "page": 28
+    }
+  ],
+  "translator": "不全书",
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "initiative": {
+    "proficiency": 2,
+    "initiative": 2,
+    "average": 12
+  },
+  "str": 16,
+  "dex": 14,
+  "con": 18,
+  "int": 17,
+  "wis": 15,
+  "cha": 17,
+  "save": {
+    "con": "+9",
+    "wis": "+7"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": {
+    "cr": "13",
+    "xpLair": 11500
+  },
+  "legendaryActionsLair": 4,
+  "environment": [
+    "underdark"
+  ],
+  "treasure": [
+    "arcana"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/beholder.opus"
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "I",
+    "N",
+    "O",
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened",
+    "incapacitated",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "restrained",
+    "unconscious"
+  ],
+  "conditionInflictLegendary": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedLegendary": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Beholder|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Beholder|MM"
+  ],
+  "zh": {
+    "name": "眼魔",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      18
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d10 + 80"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 22,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "name": "传奇抗性（3/日，或巢穴内4/日）",
+        "entries": [
+          "若眼魔豁免失败，可以将其改为豁免成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "眼魔使用三次眼波射线。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atkr m} ： {@hit 8}，触及 5 尺。{@h} ：13（{@damage 3d6 + 3}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "眼魔向一名位于其 120 尺内的其可见的目标从下列魔法射线中随机射出一道（掷{@dice 1d10}，如果眼魔在本回合已经使用过该射线则重新掷骰）：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1: Charm Ray",
+                "name": "1: 魅惑射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis}  ：{@dc 16}。{@actSaveFail}  ：13 （{@damage 3d8}）心灵伤害，且目标陷入{@condition 魅惑|XPHB}状态，持续 1 小时或在其受到伤害时提前结束。{@actSaveSuccess}  ：仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "2: Paralyzing Ray",
+                "name": "2: 麻痹射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} ： {@dc 16}。{@actSaveFail}  ：目标陷入{@condition 麻痹|XPHB}状态，并在其回合结束时重复豁免，成功则终止其身上的该效应。 1 分钟后，其豁免自动成功。"
+                ]
+              },
+              {
+                "ENG_name": "3: Fear Ray",
+                "name": "3: 恐惧射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis}  ：{@dc 16}。{@actSaveFail}  ：14（{@damage 4d6}）心灵伤害，且目标陷入{@condition 恐慌|XPHB}状态直至其下个回合结束。{@actSaveSuccess}  ：仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "4: Slowing Ray",
+                "name": "4: 缓慢射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 16}。{@actSaveFail} 18（{@damage 4d8}）暗蚀伤害。直至目标的下个回合结束，目标{@variantrule 速度|XPHB}减半，无法执行反应，且目标在其回合中仅可以执行一个动作或一个{@variantrule 附赠动作|XPHB}，但不能同时执行二者。{@actSaveSuccess} 仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "5: Enervation Ray",
+                "name": "5：汲能射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} ： {@dc 16}。{@actSaveFail}  ：13（{@damage 3d8}）毒素伤害，且目标陷入{@condition 中毒|XPHB}状态直至其下个回合结束。{@condition 中毒|XPHB}期间，目标无法恢复{@variantrule 生命值|XPHB}生命值。{@actSaveSuccess}  ：仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "6: Telekinetic Ray",
+                "name": "6: 念力射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave str} ：{@dc 16}（超巨型目标自动成功）。{@actSaveFail}： 眼魔将目标向任意方向移动至多 30 尺。目标陷入{@condition 束缚|XPHB}状态直至眼魔的下个回合开始，或在眼魔陷入{@condition 失能|XPHB}状态时提前结束。眼魔还可以利用此射线对物件进行精细控制，例如操作工具、打开一扇门或打开容器。"
+                ]
+              },
+              {
+                "ENG_name": "7: Sleep Ray",
+                "name": "7：睡眠射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} ：{@dc 16}（此豁免构装或亡灵自动成功）。{@actSaveFail} ：目标陷入{@condition 昏迷|XPHB}状态，持续 1 分钟。若目标受到伤害或一名目标 5 尺内的生物以一个动作唤醒其，则状态结束。"
+                ]
+              },
+              {
+                "ENG_name": "8: Petrification Ray",
+                "name": "8: 石化射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} ：{@dc 16}。{@actSaveFail 1}： 目标陷入{@condition 束缚|XPHB}状态，在其下个回合结束时目标若仍处于{@condition 束缚|XPHB}则重复豁免，成功则终止其身上的该效应。{@actSaveFail 2} ：目标陷入{@condition 石化|XPHB}状态替代其{@condition 束缚|XPHB}状态。"
+                ]
+              },
+              {
+                "ENG_name": "9: Disintegration Ray",
+                "name": "9：解离射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 16}。{@actSaveFail} 36（{@damage 8d8}）力场伤害。若目标是一件非魔法物件或魔法力场造物，则其上一处 10 尺{@variantrule 立方 [效应区域]|XPHB|立方}区域内的部分被解离为尘埃。{@actSaveSuccess} 半伤。{@actSaveSuccessOrFail} 若目标为生物且因此伤害{@variantrule 生命值|XPHB}降至 0，则该生物被解离为尘埃。"
+                ]
+              },
+              {
+                "ENG_name": "10: Death Ray",
+                "name": "10：死亡射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 16}。{@actSaveFail} 55（{@damage 10d10}）暗蚀伤害。{@actSaveSuccess} 半伤。{@actSaveSuccessOrFail} 若射线将目标{@variantrule 生命值|XPHB}降至 0，则目标死亡。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Antimagic Cone",
+        "name": "反魔法锥域",
+        "entries": [
+          "眼魔的主眼向 150 尺{@variantrule 锥状 [效应区域]|XPHB|锥状}内发出一道反魔法能量波。直至眼魔的下个回合开始，此区域内如同{@spell 反魔法场|XPHB}法术，且此区域同样反制眼魔自己的眼波射线。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Chomp",
+        "name": "切齿",
+        "entries": [
+          "眼魔发动两次啃咬攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Glare",
+        "name": "怒视",
+        "entries": [
+          "眼魔使用眼波射线。"
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "ENG_name": "Beholder",
+      "name": "眼魔",
+      "source": "XMM",
+      "translator": "Balduo 等"
+    },
+    "ENG_name": "Beholder"
+  },
+  "en": {
+    "name": "Beholder",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      18
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d10 + 80"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "entries": [
+          "If the beholder fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The beholder uses Eye Rays three times."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 5 ft. {@h}13 ({@damage 3d6 + 3}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The beholder randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d10}; reroll if the beholder has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1: Charm Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 16}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2: Paralyzing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 16}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 16}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "4: Slowing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 16}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's {@variantrule Speed|XPHB} is halved; the target can't take Reactions; and it can take either an action or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "5: Enervation Ray",
+                "entries": [
+                  "{@actSave con} {@dc 16}. {@actSaveFail} 13 ({@damage 3d8}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the end of its next turn. While {@condition Poisoned|XPHB}, the target can't regain {@variantrule Hit Points|XPHB}. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "6: Telekinetic Ray",
+                "entries": [
+                  "{@actSave str} {@dc 16} (the target succeeds automatically if it is Gargantuan). {@actSaveFail} The beholder moves the target up to 30 feet in any direction. The target has the {@condition Restrained|XPHB} condition until the start of the beholder's next turn or until the beholder has the {@condition Incapacitated|XPHB} condition. The beholder can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "7: Sleep Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 16} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends if the target takes damage or a creature within 5 feet of it takes an action to wake it."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "8: Petrification Ray",
+                "entries": [
+                  "{@actSave con} {@dc 16}. {@actSaveFail 1} The target has the {@condition Restrained|XPHB} condition and repeats the save at the end of its next turn if it is still {@condition Restrained|XPHB}, ending the effect on itself on a success. {@actSaveFail 2} The target has the {@condition Petrified|XPHB} condition instead of the {@condition Restrained|XPHB} condition."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "9: Disintegration Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 16}. {@actSaveFail} 36 ({@damage 8d8}) Force damage. If the target is a nonmagical object or a creation of magical force, a 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} of it disintegrates into dust. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is a creature and this damage reduces it to 0 {@variantrule Hit Points|XPHB}, it disintegrates into dust."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "10: Death Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 16}. {@actSaveFail} 55 ({@damage 10d10}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Antimagic Cone",
+        "entries": [
+          "The beholder's central eye emits an antimagic wave in a 150-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. Until the start of the beholder's next turn, that area acts as an {@spell Antimagic Field|XPHB} spell, and that area works against the beholder's own Eye Rays."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Chomp",
+        "entries": [
+          "The beholder makes two Bite attacks."
+        ]
+      },
+      {
+        "name": "Glare",
+        "entries": [
+          "The beholder uses Eye Rays."
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "name": "Beholder",
+      "source": "XMM"
+    }
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Beholder",
+          "entries": [
+            "Beholders—also known as eye tyrants—number among the most notorious inhabitants of the Underdark. Few creatures in the multiverse are as loathed and feared as these maniacal horrors.",
+            "A beholder's distinctive, globular body is dominated by an oversize maw and a gigantic central eye. Ten stalks ending in smaller eyes crown its form. From each of these eleven eyes, a beholder can unleash a different magic power. The central eye can deactivate magic, while the smaller eyes emit rays that inflict various dooms—such as petrifying creatures, disintegrating them, slaying them outright, or other effects.",
+            "Beholders possess utterly alien minds. Most exhibit paranoid, narcissistic, and megalomaniacal tendencies, and they act on agendas beyond human reasoning. While some keep to themselves, others force weaker creatures into their service. Still others cultivate grand ambitions, creating networks of minions to manipulate groups, settlements, and whole nations in the Underdark and sometimes the surface world.",
+            "Few creatures loathe beholders more than other beholders. Every beholder views itself as the physical and intellectual pinnacle of its species. To them, all other beholders are aberrant rivals to be dominated or destroyed. Conflicts between beholders can last for decades and lay waste to vast subterranean realms.",
+            "Beholders are a particular threat to adventurers because both gravitate toward mysterious ruins and sites of great magic. Many beholders collect the magic items and {@condition petrified|XPHB} bodies of heroes they've defeated, displaying them as trophies.",
+            {
+              "type": "entries",
+              "name": "Beholder Lairs",
+              "entries": [
+                "Beholders lurk in cavern complexes they've carved using their eye rays deep in the Underdark or in lairs created for them by their servants."
+              ]
+            }
+          ],
+          "sum": "Infamous Many-Eyed Tyrant",
+          "habitat": "{@filter Underdark|bestiary|environment=underdark}",
+          "treasure": "{@table Random Magic Items - Arcana|XDMG|Arcana}"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Beholder.webp"
+          },
+          "width": 2550,
+          "height": 1594,
+          "credit": "Eric Belisle"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Beholder",
+          "name": "眼魔",
+          "type": "section",
+          "entries": [
+            "{@i 恶名昭彰的多眼暴君}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 幽暗地域|bestiary|environment=幽暗地域}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "{@table 随机魔法物品 - 奥秘|XDMG|奥秘}"
+                }
+              ]
+            },
+            "眼魔（亦称作巨眼暴君）是幽暗地域内最为声名狼藉的住民之一。在多元宇宙中鲜有生物能如这些狂暴恐怖的怪物般受人厌恶和畏惧。",
+            "一张巨口和一只位于中央的巨眼主宰着眼魔独特的球状躯体。十条末端长有小眼的触须环绕在其躯体顶部。这十一只眼睛中的任意一只都可以被眼魔用以施放不同的魔法能力。中央的主眼可以压制魔法，而其他的小眼则可以射出能够造成不同致命影响的射线——例如石化生物，解离生物，对生物造成即死效果，或是其他效应。",
+            "眼魔拥有完全异质的思维方式。大多数眼魔都拥有偏执、自恋和自大的倾向，而且其行为逻辑往往超越人类的理性范畴。它们中的一部分会选择离群索居，另一部分则会奴役弱小的生物为它们服务。更有甚者怀揣着巨大的野心，它们会利用自己的仆役建立网络来操纵各个集团，聚居地，以及幽暗地域中的一整个国家，有时甚至会触及地表世界。",
+            "最痛恨眼魔的生物往往也是眼魔。每个眼魔都自诩为同族中肉体和思想层面的顶尖者。对它们来说，其他所有眼魔都是必须征服或摧毁的异类对手。眼魔之间的争斗可以持续数十年之久，而这也会导致大面积的地下疆域化为废土。",
+            "眼魔对冒险者构成特殊威胁，因为两者都倾向于前往神秘的遗迹和伟大魔法的地点。许多眼魔会收集魔法物品和它们击败的英雄的{@condition 石化|XPHB}身体，将它们作为战利品展示。",
+            {
+              "ENG_name": "Beholder Lairs",
+              "name": "眼魔巢穴",
+              "type": "entries",
+              "entries": [
+                "眼魔潜伏于幽暗地域深处，利用自己眼睛的射线所挖掘出的洞穴系统之中，或是一些由它们的仆从为它们建造的巢穴中。"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Beholder.webp"
+          },
+          "width": 2550,
+          "height": 1594,
+          "credit": "Eric Belisle"
+        }
+      ]
+    }
+  }
+}

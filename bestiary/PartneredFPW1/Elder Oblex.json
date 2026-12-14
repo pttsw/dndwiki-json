@@ -1,0 +1,157 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Elder Oblex|PartneredFPW1",
+  "id": "Elder Oblex|PartneredFPW1",
+  "ispartnered": true,
+  "Rules2024": false,
+  "conditionInflictSpell": [
+    "charmed",
+    "incapacitated",
+    "restrained"
+  ],
+  "savingThrowForcedSpell": [
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "_copy": "",
+    "senses": [
+      "Blindsight 60 ft. (blind beyond this radius)"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Deep Speech",
+      "Draconic",
+      "Dwarvish",
+      "Goblin",
+      "Infernal"
+    ],
+    "action": "",
+    "token": "",
+    "languageTags": "",
+    "miscTags": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Elder Oblex",
+    "source": "PartneredFPW1",
+    "_copy": {
+      "name": "Elder Oblex",
+      "source": "MPMM",
+      "_mod": {
+        "alignmentPrefix": "remove",
+        "spellcasting": [
+          {
+            "mode": "replaceTxt",
+            "replace": "\\boblex\\b",
+            "with": "elder oblex"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+            "with": "@spell $1|XPHB",
+            "props": [
+              "will",
+              "daily"
+            ],
+            "tagInsensitive": true
+          }
+        ],
+        "trait": [
+          {
+            "mode": "replaceTxt",
+            "replace": "\\boblex\\b",
+            "with": "elder oblex"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "fire damage",
+            "with": "Fire damage"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "disadvantage",
+            "with": "{@variantrule Disadvantage|XPHB}"
+          }
+        ],
+        "bonus": {
+          "mode": "replaceTxt",
+          "replace": "\\boblex\\b",
+          "with": "elder oblex"
+        }
+      }
+    },
+    "senses": [
+      "Blindsight 60 ft. (blind beyond this radius)"
+    ],
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Deep Speech",
+      "Draconic",
+      "Dwarvish",
+      "Goblin",
+      "Infernal"
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The elder oblex makes two Pseudopod attacks, and it uses Eat Memories."
+        ]
+      },
+      {
+        "name": "Pseudopod",
+        "entries": [
+          "{@atkr m} {@hit 7} to hit, reach 10 ft., one target. {@h}17 ({@damage 4d6 + 3}) Bludgeoning damage plus 14 ({@damage 4d6}) Psychic damage."
+        ]
+      },
+      {
+        "name": "Eat Memories",
+        "entries": [
+          "{@actSave wis} {@dc 18}, one creature the elder oblex can see within 5 feet of it. {@actSaveFail} 44 ({@damage 8d10}) Psychic damage and the target becomes memory drained until it finishes a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB} or until it benefits from the {@spell Greater Restoration|XPHB} or {@spell Heal|XPHB} spell. Constructs, Oozes, Plants, and Undead succeed on the save automatically. While memory drained, the target must roll a {@dice d4} and subtract the number rolled from its ability checks and attack rolls. Each time the target is memory drained beyond the first, the die size increases by one: the {@dice d4} becomes a {@dice d6}, the {@dice d6} becomes a {@dice d8}, and so on until the die becomes a {@dice d20}, at which point the target becomes {@condition Unconscious|XPHB} for 1 hour. The effect then ends. The elder oblex learns all the languages a memory-drained target knows and gains all its skill proficiencies."
+        ]
+      }
+    ],
+    "token": {
+      "name": "Elder Oblex",
+      "source": "MPMM"
+    },
+    "languageTags": [
+      "AB",
+      "C",
+      "D",
+      "DR",
+      "DS",
+      "GO",
+      "I"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH"
+    ],
+    "hasFluff": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Elder Oblex"
+  },
+  "mainSource": {
+    "source": "PartneredFPW1",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredFPW1",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

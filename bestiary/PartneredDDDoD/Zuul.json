@@ -1,0 +1,292 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Zuul|PartneredDDDoD",
+  "id": "Zuul|PartneredDDDoD",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "PartneredDDDoD",
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "thyreophoran"
+    ]
+  },
+  "str": 18,
+  "dex": 4,
+  "con": 16,
+  "int": 2,
+  "wis": 14,
+  "cha": 8,
+  "save": {
+    "con": "+6",
+    "wis": "+4"
+  },
+  "resist": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "cr": "5",
+  "environment": [
+    "freshwater",
+    "forest",
+    "swamp"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredDDDoD/bestiary/tokens/Zuul.webp"
+  },
+  "damageTags": [
+    "B"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "祖鲁龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "大面积皮内成骨"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 72,
+      "formula": "10d10 + 22"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "skill": {
+      "acrobatics": "-10",
+      "athletics": "-8",
+      "intimidation": "+4",
+      "perception": "+3"
+    },
+    "passive": 11,
+    "trait": [
+      {
+        "ENG_name": "Ankylosaur Osteoderms",
+        "name": "甲龙类皮内成骨",
+        "entries": [
+          "祖鲁龙对钝击、穿刺和挥砍伤害具有{@variantrule 抗性|XPHB}，护甲等级为20，特技检定承受-10减值，{@skill 运动|XPHB}检定承受-8减值（以上均已计入）。"
+        ]
+      },
+      {
+        "ENG_name": "Hulking Mass",
+        "name": "庞然巨躯",
+        "entries": [
+          "祖鲁龙的所有敏捷豁免检定具有{@variantrule 劣势|XPHB}，但所有体质和力量豁免检定具有{@variantrule 优势|XPHB}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Clubbed Tail",
+        "name": "尾锤击",
+        "entries": [
+          "{@atkr m} {@hit 7}，触及5尺，单一目标。{@h}19（{@damage 2d12 + 6}）点钝击伤害，外加：{@actSave str} {@dc 14}。{@actSaveFail} 陷入{@condition 倒地|XPHB}状态，并承受\"粉碎打击\"（见下文）。{@actSaveSuccess} 被命中的生物不受影响，除非它此前已处于{@condition 倒地|XPHB}状态。若是，则它承受\"粉碎打击\"（见下文）。",
+          {
+            "ENG_name": "Condition: Shattering Blow",
+            "name": "状态：粉碎打击",
+            "type": "entries",
+            "entries": [
+              "{@actSave con} {@dc 14}。{@actSaveFail} 该生物获得1级粉碎打击（可叠加），其速度降低10尺（最低5尺）。每级粉碎打击可通过一道{@spell 次等复原术|XPHB}法术、等效效应，或完成一次{@variantrule 长休|XPHB}来移除。"
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Zuul (Magical Variant)",
+        "name": "祖鲁龙（魔法变种）",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "Ectoplasmic Reach",
+                "name": "灵质延伸",
+                "entries": [
+                  "一团食尸鬼般的胶状物质从祖鲁龙的尾巴延伸而出。将祖鲁龙尾锤击攻击的触及增至15尺，并将其伤害类型改为暗蚀。"
+                ]
+              }
+            ]
+          },
+          "action": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "The Gatekeeper (1/Day)",
+                "name": "守门者（1/日）",
+                "entries": [
+                  "祖鲁龙尝试在自己正前方开启一道喷涌恶意能量的跨维度传送门。掷一次{@dice D20}：掷出1时，祖鲁龙被恶意魔法能量引爆，对自身造成{@damage 8d8}点暗蚀伤害，并对25尺{@variantrule 光环 [效应区域]|XPHB|光环}内其他所有生物各造成{@damage 4d8}点暗蚀伤害。",
+                  "掷出2-10时，一道不稳定的传送门形成1分钟，并随恶意能量脉动，触发以下效应：{@actSave con} {@dc 12}，作用于传送门周围25尺{@variantrule 光环 [效应区域]|XPHB|光环}内每个非祖鲁龙生物。{@actSaveFail} {@damage 1d8}点暗蚀伤害。",
+                  "掷出11-19时，一道亚稳态传送门形成1分钟，并随恶意能量脉动，触发以下效应：{@actSave con} {@dc 12}，作用于传送门周围25尺{@variantrule 光环 [效应区域]|XPHB|光环}内每个非祖鲁龙生物。{@actSaveFail} 对暗蚀伤害{@variantrule 易伤|XPHB}1分钟，并受到{@damage 1d8}点暗蚀伤害。",
+                  "掷出20时，一道稳定的传送门形成1分钟，并辐射恶意能量。传送门周围25尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个非祖鲁龙生物对暗蚀伤害具有{@variantrule 易伤|XPHB}，并在其每个回合开始时受到{@damage 1d8}点暗蚀伤害。",
+                  "如果祖鲁龙被杀，它创造的传送门要么关闭，要么稳定成通往另一位面的通道（由DM决定），持续{@dice 1d20}分钟。"
+                ]
+              }
+            ]
+          },
+          "bonus": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "Pulse Portal",
+                "name": "脉动传送门",
+                "entries": [
+                  "祖鲁龙脉动一道不稳定或亚稳态的传送门，再次触发该传送门的效应。"
+                ]
+              }
+            ]
+          }
+        },
+        "cr": "7"
+      }
+    ],
+    "ENG_name": "Zuul"
+  },
+  "en": {
+    "name": "Zuul",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "extensive osteoderms"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 72,
+      "formula": "10d10 + 22"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "skill": {
+      "acrobatics": "-10",
+      "athletics": "-8",
+      "intimidation": "+4",
+      "perception": "+3"
+    },
+    "passive": 11,
+    "trait": [
+      {
+        "name": "Ankylosaur Osteoderms",
+        "entries": [
+          "Zuul has {@variantrule Resistance|XPHB} to Bludgeoning, Piercing, and Slashing damage, has an AC of 20, a -10 modifier to Arcobatics checks, and a -8 modifier to {@skill Athletics|XPHB} checks (all included above)."
+        ]
+      },
+      {
+        "name": "Hulking Mass",
+        "entries": [
+          "Zuul has {@variantrule Disadvantage|XPHB} on all Dexterity Saving Throws, but {@variantrule Advantage|XPHB} on all Constitution and Strength Saving Throws."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Clubbed Tail",
+        "entries": [
+          "{@atkr m} {@hit 7}, reach 5 ft., one target. {@h}19 ({@damage 2d12 + 6}) Bludgeoning damage, plus: {@actSave str} {@dc 14}. {@actSaveFail} The {@condition Prone|XPHB} condition and suffers a 'Shattering Blow' (see below). {@actSaveSuccess} The hit creature is unaffected, unless it already had the {@condition Prone|XPHB} condition. If so, it suffers a 'Shattering Blow' (see below).",
+          {
+            "type": "entries",
+            "name": "Condition: Shattering Blow",
+            "entries": [
+              "{@actSave con} {@dc 14}. {@actSaveFail} The creature gains 1 level of Shattering Blow (cumulative), reducing its speed by 10 ft. (to a minimum of 5 ft.). Each level of Shattering Blow can be removed by a {@spell Lesser Restoration|XPHB} spell, equivalent effect, or by completing a {@variantrule Long Rest|XPHB}."
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Zuul (Magical Variant)",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Ectoplasmic Reach",
+                "entries": [
+                  "A ghoulish jelly-like substance extends the from Zuul's tail. Increase the reach of Zuul's Clubbed Tail attack to 15 ft. and change its damage type to Necrotic."
+                ]
+              }
+            ]
+          },
+          "action": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "The Gatekeeper (1/Day)",
+                "entries": [
+                  "Zuul attempts to open an interdimensional portal directly in front of it that ejects malicious energies. Roll a {@dice D20}: On a 1, Zuul detonates with malicious magical energies, dealing {@damage 8d8} Necrotic damage to itself and {@damage 4d8} Necrotic damage to each other creature within a 25 ft. {@variantrule Emanation [Area of Effect]|XPHB|Emanation}.",
+                  "On a 2-10, an unstable portal forms for 1 minute and pulses with malicious energy, triggering the following effect: {@actSave con} {@dc 12}, each non-Zuul creature within a 25 ft. {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from the portal. {@actSaveFail} {@damage 1d8} Necrotic damage.",
+                  "On a 11-19, an metastable portal forms for 1 minute and pulses with malicious energy, triggering the following effect: {@actSave con} {@dc 12}, each non-Zuul creature within a 25 ft. {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from the portal. {@actSaveFail} {@variantrule Vulnerability|XPHB} to Necrotic damage for 1 minute and {@damage 1d8} Necrotic damage.",
+                  "On a 20, an stable portal forms for 1 minute and radiates malicious energy. Each non-Zuul creature within a 25 ft. {@variantrule Emanation [Area of Effect]|XPHB|Emanation} from the portal. has {@variantrule Vulnerability|XPHB} to Necrotic damage and takes {@damage 1d8} Necrotic damage at the start of each of their turns.",
+                  "If Zuul is slain, the portal it created either closes or stabilises to another plane of existence (DM's decision) for {@dice 1d20} minutes."
+                ]
+              }
+            ]
+          },
+          "bonus": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Pulse Portal",
+                "entries": [
+                  "Zuul pulses an unstable or metastable portal, triggering the portal's effect again."
+                ]
+              }
+            ]
+          }
+        },
+        "cr": "7"
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -3,
+    "average": 7
+  },
+  "displayName": {
+    "zh": "祖鲁龙",
+    "en": "Zuul"
+  },
+  "mainSource": {
+    "source": "PartneredDDDoD",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredDDDoD",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

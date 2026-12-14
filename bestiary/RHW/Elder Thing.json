@@ -1,0 +1,339 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Elder Thing|RHW",
+  "id": "Elder Thing|RHW",
+  "Rules2024": true,
+  "source": "RHW",
+  "page": 245,
+  "displayName": {
+    "zh": "古老者",
+    "en": "Elder Thing"
+  },
+  "mainSource": {
+    "source": "RHW",
+    "page": 245
+  },
+  "allSources": [
+    {
+      "source": "RHW",
+      "page": 245
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "str": 21,
+  "dex": 11,
+  "con": 18,
+  "int": 20,
+  "wis": 17,
+  "cha": 16,
+  "save": {
+    "con": "+9",
+    "int": "+10"
+  },
+  "resist": [
+    "bludgeoning",
+    "piercing",
+    "psychic",
+    "slashing"
+  ],
+  "immune": [
+    "lightning"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "14",
+  "environment": [
+    "mountain",
+    "underdark"
+  ],
+  "treasure": [
+    "arcana"
+  ],
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "senseTags": [
+    "U"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS",
+    "TP"
+  ],
+  "damageTags": [
+    "Y"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "exhaustion",
+    "stunned"
+  ],
+  "conditionInflictSpell": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "intelligence",
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "古老者",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 209,
+      "formula": "22d10 + 88"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": {
+        "number": 90,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "真实视觉 120 尺"
+    ],
+    "passive": 13,
+    "languages": [
+      "深潜语；心灵感应 120 尺"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Eldritch Magic (3/Day)",
+        "name": "诡秘魔法（3/天）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "古老者施展{@spell 命令术|XPHB}、{@spell 侦测思想|XPHB}、{@spell 造风术|XPHB}或{@spell 回避侦测|XPHB}，无需法术成分，并使用智力作为施法属性（法术豁免{@dc 18}）。"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell 命令术|XPHB}",
+              "{@spell 侦测思想|XPHB}",
+              "{@spell 造风术|XPHB}",
+              "{@spell 回避侦测|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "古老者在对抗法术和其他魔法效应时进行的豁免检定具有{@variantrule 优势|XPHB}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "古老者发动两次催眠触须攻击并使用心灵戳刺。"
+        ]
+      },
+      {
+        "ENG_name": "Soothing Tentacle",
+        "name": "催眠触须",
+        "entries": [
+          "{@atkr m} {@hit 10}，触及 10 尺。{@h}14（{@damage 2d8 + 5}）心灵伤害，并且目标获得{@condition 魅惑|XPHB}状态，直到古老者的下一回合开始。"
+        ]
+      },
+      {
+        "ENG_name": "Mind-Scouring Spores {@recharge}",
+        "name": "蚀心孢子 {@recharge}",
+        "entries": [
+          "{@actSave int} {@dc 18}，古老者周围 20 尺{@variantrule 光环 [效应区域]|XPHB|光环}范围内的每个生物。{@actSaveFail} 55 ({@damage 10d10})心灵伤害。持续 1 分钟，每当目标进行{@action 魔法|XPHB}动作时，受到 10 ({@damage 3d6})心灵伤害。{@actSaveSuccess} 仅受到一半伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Psychic Skewer",
+        "name": "心灵戳刺",
+        "entries": [
+          "{@actSave wis} {@dc 18}，60 尺内一个生物。{@actSaveFail} 22（{@damage 4d10}）心灵伤害。如果目标处于{@condition 魅惑|XPHB}状态，则其获得 1 级{@condition 力竭|XPHB}，并且在{@condition 魅惑|XPHB}期间处于{@condition 震慑|XPHB}状态。"
+        ]
+      }
+    ],
+    "ENG_name": "Elder Thing"
+  },
+  "en": {
+    "name": "Elder Thing",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 209,
+      "formula": "22d10 + 88"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": {
+        "number": 90,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "Truesight 120 ft."
+    ],
+    "passive": 13,
+    "languages": [
+      "Deep Speech; telepathy 120 ft."
+    ],
+    "spellcasting": [
+      {
+        "name": "Eldritch Magic (3/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The elder thing casts {@spell Command|XPHB}, {@spell Detect Thoughts|XPHB}, {@spell Gust of Wind|XPHB}, or {@spell Nondetection|XPHB}, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 18})."
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Command|XPHB}",
+              "{@spell Detect Thoughts|XPHB}",
+              "{@spell Gust of Wind|XPHB}",
+              "{@spell Nondetection|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The elder thing has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The elder thing makes two Soothing Tentacle attacks and uses Psychic Skewer."
+        ]
+      },
+      {
+        "name": "Soothing Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 10}, reach 10 ft. {@h}14 ({@damage 2d8 + 5}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition until the start of the elder thing's next turn."
+        ]
+      },
+      {
+        "name": "Mind-Scouring Spores {@recharge}",
+        "entries": [
+          "{@actSave int} {@dc 18}, each creature in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the elder thing. {@actSaveFail} 55 ({@damage 10d10}) Psychic damage. For 1 minute, whenever the target takes the {@action Magic|XPHB} action, it takes 10 ({@damage 3d6}) Psychic damage. {@actSaveSuccess} Half damage only."
+        ]
+      },
+      {
+        "name": "Psychic Skewer",
+        "entries": [
+          "{@actSave wis} {@dc 18}, one creature within 60 feet. {@actSaveFail} 22 ({@damage 4d10}) Psychic damage. If the target has the {@condition Charmed|XPHB} condition, it gains 1 {@condition Exhaustion|XPHB} level and has the {@condition Stunned|XPHB} condition while {@condition Charmed|XPHB}."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "{@i Inscrutable Entity from Another Realm}",
+            "The aliens known as elder things have colonized countless worlds over unfathomable eons. Within hidden cyclopean cities, they collect mind-shattering secrets of the multiverse. Their empires have declined over the ages, suffering challenges by yithians and their creations, the shoggoths. Those elder things that remain guard the remnants of their power and seek to subjugate those they consider lesser beings."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/RHW/Elder Thing.webp"
+          },
+          "width": 1700,
+          "height": 1076,
+          "credit": "Mathias Kollros"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "{@i 来自另一个世界的不可名状之实体}",
+            "这些被称为\"古老者\"的外星实体，在无可统计的漫长时光中殖民过无数世界。它们在隐秘的巨石之城中收集着多元宇宙中那些足以摧毁理智的秘密。随着时代变迁，它们的帝国走向衰落，遭受着来自伊斯人，还有古老者自己的造物——修格斯的威胁。如今，那些残存的古老者坚守着昔日伟力的残余，妄图奴役那些被他们视为低等生物的存在。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/RHW/Elder Thing.webp"
+          },
+          "width": 1700,
+          "height": 1076,
+          "credit": "Mathias Kollros"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,784 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gogmazios|MHMM",
+  "id": "Gogmazios|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Elder Dragons"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "巨戟龙",
+    "en": "Gogmazios"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "G"
+  ],
+  "type": {
+    "type": "dragon",
+    "tags": [
+      "elder"
+    ]
+  },
+  "str": 23,
+  "dex": 10,
+  "con": 22,
+  "int": 10,
+  "wis": 16,
+  "cha": 14,
+  "save": {
+    "dex": "+6",
+    "wis": "+9",
+    "cha": "+8"
+  },
+  "resist": [
+    "fire"
+  ],
+  "cr": "19",
+  "environment": [
+    "swamp",
+    "underdark",
+    "urban"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/OPwd7KM.png",
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Frightful Presence",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "F",
+    "S"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "prone",
+    "tarred|mhmm"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "巨戟龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 264,
+      "formula": "16d20 + 96"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 13,
+    "trait": [
+      {
+        "name": "传奇抗性（2/日）",
+        "ENG_name": "Legendary Resistance (2/Day)",
+        "entries": [
+          "巨戟龙豁免失败时，可以选择改为成功。"
+        ]
+      },
+      {
+        "name": "焦油",
+        "ENG_name": "Pitch",
+        "entries": [
+          "巨戟龙像出汗一样从身体分泌焦油。巨戟龙每移动 10 尺，就会在一处无主的 5 尺区域留下焦油。进入该区域或在该区域开始其回合的每个生物必须进行一次{@dc 19}力量豁免，否则陷入{@condition 焦油裹身|MHMM}状态。"
+        ]
+      },
+      {
+        "name": "易燃",
+        "ENG_name": "Combustible",
+        "entries": [
+          "如果处于{@condition 焦油裹身|MHMM}状态的生物因受到火焰伤害而结束该状态，该生物额外受到 11（{@damage 2d10}）点火焰伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "巨戟龙可以使用其骇人威仪。随后它进行三次攻击：一次尾击和两次爪击。它不能对使用过爪击的同一目标进行尾击攻击。"
+        ]
+      },
+      {
+        "name": "爪击",
+        "ENG_name": "Claw",
+        "entries": [
+          "{@atk mw} 命中{@hit 12}，触及 10 尺，单一目标。{@h}13（{@damage 2d6 + 6}）点挥砍伤害外加 5（{@damage 1d10}）点火焰伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 12}，触及 15 尺，单一目标。{@h}24（{@damage 4d8 + 6}）点钝击伤害，且目标陷入{@condition 焦油裹身|MHMM}状态（逃脱{@dc 20}）。"
+        ]
+      },
+      {
+        "name": "骇人威仪",
+        "ENG_name": "Frightful Presence",
+        "entries": [
+          "巨戟龙指定 120 尺内每个能察觉到它的生物，这些生物必须通过一次{@dc 19}感知豁免，否则陷入{@condition 恐慌}状态 1 分钟。该生物可以在其每个回合结束时重复该豁免，成功则结束此效应。如果某生物的豁免成功或效应对其结束，该生物在接下来的 24 小时内免疫巨戟龙的骇人威仪。"
+        ]
+      },
+      {
+        "name": "吐息武器{@recharge 5}",
+        "ENG_name": "Breath Weapons {@recharge 5}",
+        "entries": [
+          "巨戟龙使用以下一种吐息武器。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "火焰吐息",
+                "ENG_name": "Fire Breath",
+                "entries": [
+                  "巨戟龙呼出火焰，形成一条 5 尺宽、90 尺长的直线。该区域内的每个生物必须进行一次{@dc 20}敏捷豁免，失败者受到 55（{@damage 10d10}）点火焰伤害，成功则伤害减半。"
+                ]
+              },
+              {
+                "type": "item",
+                "name": "油吐息",
+                "ENG_name": "Oil Breath",
+                "entries": [
+                  "巨戟龙呼出焦油，形成 90 尺锥形。该区域变为{@condition Tarred|MHMM|焦油裹身}状态 1 小时。进入该区域或在该区域开始其回合的每个生物必须进行一次{@dc 20}力量豁免，否则陷入{@condition Tarred|MHMM|焦油裹身}状态。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "侦查",
+        "ENG_name": "Detect",
+        "entries": [
+          "巨戟龙进行一次感知（{@skill 察觉}）检定。"
+        ]
+      },
+      {
+        "name": "尾击攻击",
+        "ENG_name": "Tail Attack",
+        "entries": [
+          "巨戟龙进行一次尾击攻击。"
+        ]
+      },
+      {
+        "name": "飞翼攻击（消耗 2 个动作）",
+        "ENG_name": "Wing Attack (Costs 2 Actions)",
+        "entries": [
+          "巨戟龙振翅。巨戟龙 15 尺内的每个生物必须通过一次{@dc 21}敏捷豁免，否则受到 20（{@damage 4d6 + 6}）点钝击伤害并被击{@condition 倒地}。巨戟龙随后可以飞行至多其飞行速度的一半。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "巨戟龙是一种体型庞大的古龙种，其身体构造与{@creature Gore Magala|MHMM|黑蚀龙}和{@creature Shagaru Magala|MHMM|天廻龙}相似。成年巨戟龙体长约 4920.5 厘米，站立高度约 1708.5 厘米。它有一颗巨大沉重的头颅，红眼森然，利齿成排。当它使用油激光攻击时，下颌处会浮现出类似怒容的发光纹路，宛如第二张面孔。它的翼臂上的翼膜在不使用时几乎完全收拢，全身覆盖着靛蓝色的厚实鳞片、甲壳与尖刺。巨戟龙身体最显着的特征，或许是其周身始终覆盖着一层黏稠的焦油状物质，它以此来制服猎物。巨戟龙的确切栖息地尚不清楚，但学者们推测它来自沼泽以及一些山地环境。",
+            "尽管巨戟龙的栖息地成谜，但人们知道巨戟龙以硫磺为食，而火药和炸药中就能找到硫磺。这是在一只巨戟龙多年来袭击敦德罗玛武器仓库并被发现吞食炸药之后才为人所知的。由此可以推测巨戟龙可能也以矿石为食，但从未有人目击巨戟龙与其他怪物互动，因此这仅仅是学者们的假设。巨戟龙不是最具攻击性的古龙种，但绝非无害，受到威胁时便会发起攻击。人们知道巨戟龙在获得足够食物后会在地下休眠很长时间，短则数年，长则数十年，待需要进食时再苏醒觅食。",
+            "与大多数其他古龙种不同，巨戟龙多出一对肢体，使其行走更稳，也能直立行走。这些肢体内部的大量肌肉使巨戟龙能够轻松直立行走，并在近距离对抗一些威胁。这对额外的肢体甚至能辅助巨戟龙用强劲的双翼飞行。巨戟龙的双翼并不残破，而是身上的油硬化后将翅膀黏在了手臂上。当它被大大激怒时，热量会使翅膀上的油蒸发，巨戟龙便强行腾空飞行。巨戟龙不轻易飞行，极少起飞。巨戟龙的全身循环着油液，同时部分油会从体内渗出。从巨戟龙体内渗出的油是杂质，即其皮肤因饮食而排出的废物或汗液。油从它的胸部和背部渗出，滴落到下方的地面。这种油极其黏稠，粘住一切接触到的东西。有些油中裹着被巨戟龙无意间拾起的物品，包括武器、造物、箭矢和活物。有些油在巨戟龙身上硬化，增强了其鳞片与甲壳的强度，使其能更好地抵御潜在的威胁。此外，它的体内和那对额外肢体中还藏着特殊器官，能够产生炽热的火焰。巨戟龙将这种火焰用作点燃油液的工具，使其攻击比以往更加致命。当它被彻底激怒时，巨戟龙的体温会大幅上升，使其分泌的油液更快、更突然地被点燃和升温。",
+            {
+              "type": "inset",
+              "name": "巨戟龙",
+              "ENG_name": "Gogmazios",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "19",
+                      "剥取",
+                      "6"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "巨戟龙的壁垒",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-9",
+                      "巨戟龙的城砦",
+                      "(甲，武)"
+                    ],
+                    [
+                      "10-11",
+                      "巨戟龙的凶爪",
+                      "(甲，武)"
+                    ],
+                    [
+                      "12",
+                      "巨戟龙的纤翼",
+                      "(甲，武)"
+                    ],
+                    [
+                      "13",
+                      "重龙骨油",
+                      "(其)"
+                    ],
+                    [
+                      "14-15",
+                      "巨戟龙的荆尾",
+                      "(甲，武)"
+                    ],
+                    [
+                      "17-19",
+                      "巨戟龙的獠牙",
+                      "(武)"
+                    ],
+                    [
+                      "20",
+                      "战痕龙晶玉",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的壁垒",
+                      "ENG_name": "Gogmazios Battlement",
+                      "entries": [
+                        "{@i 匠+2。}在 24 小时内，你每日黎明获得两项自选工匠工具的熟练项。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的城砦",
+                      "ENG_name": "Gogmazios Fortress",
+                      "entries": [
+                        "{@i 赏金猎人。}每当你剥取一个 CR 5 或更高的生物时，你可以额外剥取两次。此属性不与你或他人装备的任何其他剥取效果叠加。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的凶爪",
+                      "ENG_name": "Gogmazios Offenders",
+                      "entries": [
+                        "{@i 回避。}穿戴此护甲期间，你的敏捷豁免检定具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的纤翼",
+                      "ENG_name": "Gogmazios Fiberwing",
+                      "entries": [
+                        "穿戴此护甲期间，你对寒冷伤害具有抗性。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的荆尾",
+                      "ENG_name": "Gogmazios Briartail",
+                      "entries": [
+                        "{@i 回避距离UP（大）。}穿戴此护甲期间，你的敏捷豁免检定获得+3 加值。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "战痕龙晶玉",
+                      "ENG_name": "Wartorn Dragonsphire",
+                      "entries": [
+                        "穿戴此护甲期间，你免疫寒冷伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的壁垒",
+                      "ENG_name": "Gogmazios Battlement",
+                      "entries": [
+                        "{@i （刃武器）砥石使用高速化。}你可以花 1 分钟打磨一把刃武器。打磨后首次命中一个生物时，该武器对目标造成其最大穿刺或挥砍伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的城砦",
+                      "ENG_name": "Gogmazios Fortress",
+                      "entries": [
+                        "{@i 龙封力。}被此武器命中的生物在你的下回合开始前不能使用具有充能的动作。该生物仍可以在其回合结束时掷骰为该能力充能。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的凶爪",
+                      "ENG_name": "Gogmazios Offenders",
+                      "entries": [
+                        "{@i 利刃。}你的智力（{@skill 奥秘}）检定具有优势，且你的武器造成的任何属性伤害骰提升一档。例如：d6 变为 d8。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的纤翼",
+                      "ENG_name": "Gogmazios Fiberwing",
+                      "entries": [
+                        "你的武器额外造成 1d8 点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的荆尾",
+                      "ENG_name": "Gogmazios Briartail",
+                      "entries": [
+                        "{@i 达人+。}你的武器攻击重击范围扩大 2。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "巨戟龙的獠牙",
+                      "ENG_name": "Gogmazios Gasher",
+                      "entries": [
+                        "此武器拥有 3 枚符文，每日黎明恢复。当你以此武器命中一个生物时，你可以消耗 1 枚符文，使其进行一次{@dc 17}敏捷豁免。失败者陷入{@condition tarred|MHMM|焦油裹身}状态，直到其逃脱（{@dc 17}）或受到火焰伤害为止。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "战痕龙晶玉",
+                      "ENG_name": "Wartorn Dragonsphire",
+                      "entries": [
+                        "{@i 此素材视同符文素材。}当你以此武器命中一个生物时，掷 5d8。如果该生物的剩余生命值低于掷出的数值，该生物陷入{@condition 昏迷}状态 1 分钟，直到其受到伤害，或直到有人用一个动作摇晃或拍醒该生物。该生物醒来后，在 24 小时内免疫此武器的效应。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "其他素材效果",
+                  "ENG_name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "重龙骨油",
+                      "ENG_name": "Heavy Drakesbone Oil",
+                      "entries": [
+                        "这种黑色黏稠的油易燃。它可以涂抹在一把挥砍或穿刺武器上，或最多 5 发挥砍或穿刺弹药上。涂抹油需要 1 分钟。在 1 小时内，被涂抹的物品视为魔法物品，且对任何被其命中的目标额外造成{@damage 2d6}点火焰伤害。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Gogmazios"
+  },
+  "en": {
+    "name": "Gogmazios",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 264,
+      "formula": "16d20 + 96"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 13,
+    "trait": [
+      {
+        "name": "Legendary Resistance (2/Day)",
+        "entries": [
+          "If the gogmazios fails a saving throw, it can choose to succeed instead."
+        ]
+      },
+      {
+        "name": "Pitch",
+        "entries": [
+          "The gogmazios secretes tar from its body like sweat. Every 10 feet the gogmazios moves, it leaves tar in a unoccupied 5-foot area. Each creature in that enters the area or starts its turn in that area must make a {@dc 19} Strength saving throw, or become {@condition Tarred|MHMM}."
+        ]
+      },
+      {
+        "name": "Combustible",
+        "entries": [
+          "A creature with the {@condition Tarred|MHMM} condition takes an additional 11 ({@damage 2d10}) fire damage if the {@condition Tarred|MHMM} condition ends from taking fire damage."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The gogmazios can use its Frightful Presence. It then makes three attacks. one with its tail and two with its claws. It can't make a tail attack against the same target it used its claw attacks on."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 10 ft., one target. {@h}13 ({@damage 2d6 + 6}) slashing damage plus 5 ({@damage 1d10}) fire damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 15 ft., one target. {@h}24 ({@damage 4d8 + 6}) bludgeoning damage. and the target is {@condition Tarred|MHMM} (escape {@dc 20})."
+        ]
+      },
+      {
+        "name": "Frightful Presence",
+        "entries": [
+          "Each creature of the gogmazios's choice that is within 120 feet of the gogmazios and aware of it must succeed on a {@dc 19} Wisdom saving throw or become {@condition frightened} for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to the gogmazios's Frightful Presence for the next 24 hours."
+        ]
+      },
+      {
+        "name": "Breath Weapons {@recharge 5}",
+        "entries": [
+          "The gogmazios uses one of the following breath weapons.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Fire Breath",
+                "entries": [
+                  "The gogmazios exhales fire in a 90-foot line that is 5-feet wide. Each creature in that area must make a {@dc 20} Dexterity saving throw, taking 55 ({@damage 10d10}) fire damage on a failed save, or half as much damage on a successful one."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Oil Breath",
+                "entries": [
+                  "The gogmazios exhales tar in a 90-foot cone. That area becomes {@condition Tarred|MHMM} for one hour. Each creature in that enters the area or starts its turn in that area must make a {@dc 20} Strength saving throw, or become {@condition Tarred}."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Detect",
+        "entries": [
+          "The gogmazios makes a Wisdom ({@skill Perception}) check."
+        ]
+      },
+      {
+        "name": "Tail Attack",
+        "entries": [
+          "The gogmazios makes a tail attack."
+        ]
+      },
+      {
+        "name": "Wing Attack (Costs 2 Actions)",
+        "entries": [
+          "The gogmazios beats its wings. Each creature within 15 feet of the gogmazios must succeed on a {@dc 21} Dexterity saving throw or take 20 ({@damage 4d6 + 6}) bludgeoning damage and be knocked {@condition prone}. The gogmazios can then fly up to half its flying speed."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Gogmazios is a massive Elder Dragon with a body structure similar in nature to that of {@creature Gore Magala|MHMM} and {@creature Shagaru Magala|MHMM}. An adult Gogmazios is approximately 4920.5cm long and standing at a height of about 1708.5cm. It has a large, heavy head with red eyes and rows of sharp teeth. When it uses its Oil laser attack, a glowing pattern, reminiscent of a scowl, is present beneath its chin, giving it the semblance of a second face. Its wingarms feature membranes that almost completely retract when not in use, and its body is covered in thick, powerful scales, carapaces, and spines of an indigo colouration. Perhaps the most notable features of Gogmazios's body are the ever-present covering of a sticky, tar-like substance which it uses to incapacitate prey. It is unknown where Gogmazios exactly lives but it is theorized by scholars that it comes from swamps along with some mountainous habitats.",
+            "Despite Gogmazios's habitat being unknown, Gogmazios are known to feed sulfur, which can be found in gunpowder and explosives. This was discovered after one raided Dundroma's Weapon Warehouse for many years and was seen feeding on the explosives. From this it can be assumed that Gogmazios may also feed on ore though Gogmazios hasn't been seen interacting with other monsters so this is just a hypothesis by scholars. Gogmazios aren't the most aggressive Elder Dragons, but certainly aren't harmless and will attack if threatened. Gogmazios are known to hibernate underground for a very long period of time, spanning to a few years or even several decades, when it has obtained enough food, but waking up to feed again when food is needed.",
+            "Unlike most other Elder Dragons, Gogmazios has an extra pair of limbs that allow it to walk better and allow it to walk upright. From the large amounts of muscles found inside these limbs, Gogmazios is able to walk upright with very much ease and to battle some threats at close range. These extra pair of limbs even allow Gogmazios to fly with its powerful wings. The wings of Gogmazios aren't tattered. The oil on its body has actually stuck the wings to its arms due to it hardening. When greatly angered, the heat will cause the oil to evaporate from its wings and Gogmazios forces itself in the air to fly. Gogmazios don't fly easily and rarely ever fly. Gogmazios has oil circulating throughout its body, while some of the oil pours out of its body. The oil coming out of a Gogmazios is impurities, such as waste or sweat, from its skin due to its diet. The oil pours out from its chest and back, dripping onto the ground below it. This oil is very sticky, attaching to anything that it touches. Inside some of the oil is objects that were picked up by Gogmazios accidentally. These objects can be weapons, artifacts, arrows, and living organisms. Some of the oil has hardened on Gogmazios's body, increasing the strength of its scales and shell, giving it better defense against potential threats. Also, found inside of its body and inside its extra limbs are special organs that allow it to produce heated fire. Gogmazios uses this fire as a tool to ignite the oil and to make its attacks deadlier then before. When greatly enraged, Gogmazios's body temperature will increase greatly, making the oil it produces ignite faster and heat up faster without much warning.",
+            {
+              "type": "inset",
+              "name": "Gogmazios",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "19",
+                      "Carves",
+                      "6"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "Gogmazios Battlement",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-9",
+                      "Gogmazios Fortress",
+                      "(A,W)"
+                    ],
+                    [
+                      "10-11",
+                      "Gogmazios Offenders",
+                      "(A,W)"
+                    ],
+                    [
+                      "12",
+                      "Gogmazios Fiberwing",
+                      "(A,W)"
+                    ],
+                    [
+                      "13",
+                      "Heavy Drakesbone Oil",
+                      "(O)"
+                    ],
+                    [
+                      "14-15",
+                      "Gogmazios Briartail",
+                      "(A,W)"
+                    ],
+                    [
+                      "17-19",
+                      "Gogmazios Gasher",
+                      "(W)"
+                    ],
+                    [
+                      "20",
+                      "Wartorn Dragonsphire",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Battlement",
+                      "entries": [
+                        "{@i Handicraft+2.} For 24 hours, you gain proficiency with two artisan tools of your choice each dawn."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Fortress",
+                      "entries": [
+                        "{@i Bounty Hunter.} Whenever you carve a creature of CR 5 or higher, you can carve it two extra times. This property does not stack with any other carve effect equipped by your or others."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Offenders",
+                      "entries": [
+                        "{@i Evasion.} You have advantage on Dexterity saving throws while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Fiberwing",
+                      "entries": [
+                        "You have resistance to cold damage while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Briartail",
+                      "entries": [
+                        "{@i Evade Extender (L).} You have a +3 bonus to Dexterity saving throws while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Wartorn Dragonsphire",
+                      "entries": [
+                        "You have immunity to cold damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Battlement",
+                      "entries": [
+                        "{@i (Bladed Weapon) Speed Sharpening.} You can spend 1 minute sharpening a bladed weapon. When you hit a creature for the first time after sharpening it, the weapon deals its maximum piercing or slashing damage to the target."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Fortress",
+                      "entries": [
+                        "{@i Elderseal.} A creature hit by this weapon cannot use an action that has a recharge until the start of your next turn. The creature can still roll to recharge its ability at the end of its turn."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Offenders",
+                      "entries": [
+                        "{@i Enlightened Blade.} You have advantage on Intelligence ({@skill Arcana}) checks and you increase any elemental damage die your weapon deals by one size. IE: a d6 becomes a d8."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Fiberwing",
+                      "entries": [
+                        "Your weapon deals an extra 1d8 fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Briartail",
+                      "entries": [
+                        "{@i Critical Eye+.} Your weapon attacks critical hit range is increased by 2."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gogmazios Gasher",
+                      "entries": [
+                        "This weapon has 3 runes that it regains daily at dawn. When you hit a creature with this weapon, you can expend a rune to have it make a {@dc 17} Dexterity saving throw. On a failed save, the target is {@condition tarred|MHMM} until they escape ({@dc 17}) or until they take fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Wartorn Dragonsphire",
+                      "entries": [
+                        "{@i This material acts as a Rune material.} When you hit a creature with this weapon, roll 5d8. If the creature's remaining hit points are below the number rolled, that creature falls {@condition unconscious} for 1 minute, until the creature takes damage, or until someone uses an action to shake or slap the creature awake. Once the creature wakes up, they are immune to this weapons effect for 24 hours."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Heavy Drakesbone Oil",
+                      "entries": [
+                        "This dark, thick, flammable oil. The oil can coat one slashing or piercing weapon or up to 5 pieces of slashing or piercing Ammunition. Applying the oil takes 1 minute. For 1 hour, the coated item is magical and it deals an extra {@damage 2d6} fire damage to any target it hits."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

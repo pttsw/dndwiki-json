@@ -1,0 +1,441 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Sea Hag|XMM",
+  "id": "Sea Hag|XMM",
+  "Rules2024": true,
+  "source": "XMM",
+  "page": 271,
+  "displayName": {
+    "zh": "海鬼婆",
+    "en": "Sea Hag"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 271
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 271
+    },
+    {
+      "source": "MM",
+      "page": 179
+    }
+  ],
+  "translator": "Balduo 等",
+  "srd52": true,
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": "fey",
+  "str": 16,
+  "dex": 13,
+  "con": 16,
+  "int": 12,
+  "wis": 12,
+  "cha": 13,
+  "cr": "2",
+  "environment": [
+    "coastal",
+    "underwater"
+  ],
+  "treasure": [
+    "arcana"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/sea-hag.opus"
+  },
+  "traitTags": [
+    "Amphibious"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "AQ",
+    "C",
+    "GI",
+    "P"
+  ],
+  "damageTags": [
+    "S",
+    "Y"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "frightened"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Sea Hag|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Sea Hag|MM"
+  ],
+  "zh": {
+    "name": "海鬼婆",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "通用语",
+      "巨人语",
+      "原初语（水族语）"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Coven Magic",
+        "name": "集会魔法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "在 30 尺内有至少两个鬼婆盟友的情况下，鬼婆可以施展以下一道法术，无需材料成分，使用法术的原本施法时间，并使用智力作为施法属性（法术豁免{@dc 11}）：{@spell 卜筮术|XPHB}、{@spell 寻获魔宠|XPHB}、{@spell 鉴定术|XPHB}、{@spell 物件定位术|XPHB}、{@spell 探知术|XPHB}或{@spell 隐形仆役|XPHB}。鬼婆必须完成一次{@variantrule 长休|XPHB}后才能再次用此特质施展其所选的法术。"
+        ],
+        "restLong": {
+          "1": [
+            "{@spell 卜筮术|XPHB}",
+            "{@spell 寻获魔宠|XPHB}",
+            "{@spell 鉴定术|XPHB}",
+            "{@spell 物件定位术|XPHB}",
+            "{@spell 探知术|XPHB}",
+            "{@spell 隐形仆役|XPHB}"
+          ]
+        },
+        "ability": "int",
+        "hidden": [
+          "restLong"
+        ]
+      },
+      {
+        "ENG_name": "Illusory Appearance",
+        "name": "幻形",
+        "type": "spellcasting",
+        "headerEntries": [
+          "鬼婆施展{@spell 易容术|XPHB}，并使用体质作为施法属性（法术豁免{@dc 13}）。该法术的持续时间为 24 小时。"
+        ],
+        "will": [
+          "{@spell 易容术|XPHB}"
+        ],
+        "ability": "con",
+        "displayAs": "action",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Amphibious",
+        "name": "水陆两栖",
+        "entries": [
+          "鬼婆可以在空气和水中呼吸。"
+        ]
+      },
+      {
+        "ENG_name": "Vile Appearance",
+        "name": "丑恶容貌",
+        "entries": [
+          "{@actSave wis} {@dc 11}，任何在鬼婆 30 尺内开始其回合，并且能够看到海鬼婆的真实形态的野兽和类人生物。{@actSaveFail} 目标陷入{@condition 恐慌|XPHB}状态，直至其下个回合开始。{@actSaveSuccess} 目标在 24 小时内免疫此鬼婆的丑恶容貌特质。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atkr m} {@hit 5}，触及 5 尺。{@h}10（{@damage 2d6 + 3}）挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Death Glare {@recharge 5}",
+        "name": "死亡凝视{@recharge 5}",
+        "entries": [
+          "{@actSave wis} {@dc 11}，30 尺内鬼婆可见的单一{@condition 恐慌|XPHB}生物。{@actSaveFail} 若目标的生命值为 20{@variantrule 生命值|XPHB}及以下，其生命值降至 0{@variantrule 生命值|XPHB}。否则，目标受到 13（{@damage 3d8}）心灵伤害。"
+        ]
+      }
+    ],
+    "ENG_name": "Sea Hag"
+  },
+  "en": {
+    "name": "Sea Hag",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 40
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "Common",
+      "Giant",
+      "Primordial (Aquan)"
+    ],
+    "spellcasting": [
+      {
+        "name": "Coven Magic",
+        "type": "spellcasting",
+        "headerEntries": [
+          "While within 30 feet of at least two hag allies, the hag can cast one of the following spells, requiring no Material components, using the spell's normal casting time, and using Intelligence as the spellcasting ability (spell save {@dc 11}): {@spell Augury|XPHB}, {@spell Find Familiar|XPHB}, {@spell Identify|XPHB}, {@spell Locate Object|XPHB}, {@spell Scrying|XPHB}, or {@spell Unseen Servant|XPHB}. The hag must finish a {@variantrule Long Rest|XPHB} before using this trait to cast that spell again."
+        ],
+        "restLong": {
+          "1": [
+            "{@spell Augury|XPHB}",
+            "{@spell Find Familiar|XPHB}",
+            "{@spell Identify|XPHB}",
+            "{@spell Locate Object|XPHB}",
+            "{@spell Scrying|XPHB}",
+            "{@spell Unseen Servant|XPHB}"
+          ]
+        },
+        "ability": "int",
+        "hidden": [
+          "restLong"
+        ]
+      },
+      {
+        "name": "Illusory Appearance",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The hag casts {@spell Disguise Self|XPHB}, using Constitution as the spellcasting ability (spell save {@dc 13}). The spell's duration is 24 hours."
+        ],
+        "will": [
+          "{@spell Disguise Self|XPHB}"
+        ],
+        "ability": "con",
+        "displayAs": "action",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Amphibious",
+        "entries": [
+          "The hag can breathe air and water."
+        ]
+      },
+      {
+        "name": "Vile Appearance",
+        "entries": [
+          "{@actSave wis} {@dc 11}, any Beast or Humanoid that starts its turn within 30 feet of the hag and can see the hag's true form. {@actSaveFail} The target has the {@condition Frightened|XPHB} condition until the start of its next turn. {@actSaveSuccess} The target is immune to this hag's Vile Appearance for 24 hours."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}10 ({@damage 2d6 + 3}) Slashing damage."
+        ]
+      },
+      {
+        "name": "Death Glare {@recharge 5}",
+        "entries": [
+          "{@actSave wis} {@dc 11}, one {@condition Frightened|XPHB} creature the hag can see within 30 feet. {@actSaveFail} If the target has 20 {@variantrule Hit Points|XPHB} or fewer, it drops to 0 {@variantrule Hit Points|XPHB}. Otherwise, the target takes 13 ({@damage 3d8}) Psychic damage."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Sea Hag",
+          "entries": [
+            "Sea hags loathe peace and beauty. Bitter, jealous creatures, they spread chaos and undermine joy however they can, undertaking elaborate deceptions to sow discord for its own sake. The hags' true forms are supernaturally vile, and their baleful gazes can strike down creatures {@condition frightened|XPHB} by their appearance.",
+            "Sea hags cloak themselves in illusions to work their schemes. Roll on or choose a result from the Sea Hag Disguises table to inspire a sea hag's illusion and how they might use it to wreak chaos and destruction.",
+            {
+              "type": "table",
+              "caption": "Sea Hag Disguises",
+              "colLabels": [
+                "1d6",
+                "The Sea Hag Takes the Form of A..."
+              ],
+              "colStyles": [
+                "col-2 text-center",
+                "col-10"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Captive and claims nearby villagers bound them and left them to drown."
+                ],
+                [
+                  "2",
+                  "Castaway and shares a cursed item's location with would-be rescuers."
+                ],
+                [
+                  "3",
+                  "Healer and passes off poisons as medicine."
+                ],
+                [
+                  "4",
+                  "Panic-spreading prophesier of doom."
+                ],
+                [
+                  "5",
+                  "Ship captain and delivers passengers to the hag's pet sea monster."
+                ],
+                [
+                  "6",
+                  "Wounded sailor and claims their ship was destroyed by merfolk or other peaceful people."
+                ]
+              ]
+            }
+          ],
+          "sum": "Hag of Despair and the Dismal Deep",
+          "habitat": "{@filter Coastal|bestiary|environment=coastal}, {@filter Underwater|bestiary|environment=underwater}",
+          "treasure": "{@table Random Magic Items - Arcana|XDMG|Arcana}"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Sea Hag.webp"
+          },
+          "width": 1320,
+          "height": 2310,
+          "credit": "Lorenzo Mastroianni"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Sea Hag",
+          "name": "海鬼婆",
+          "type": "section",
+          "entries": [
+            "{@i 绝望女巫与阴郁深渊}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 海岸|bestiary|environment=海岸}, {@filter 水下|bestiary|environment=水下}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "{@table 随机魔法物品 - 奥秘|XDMG|奥秘}"
+                }
+              ]
+            },
+            "海鬼婆憎恨和平与美丽。这些苦痛、嫉妒的生物，他们散布混乱并破坏欢乐，尽其所能地进行精心设计的欺骗以离间他人。鬼婆的真实形态超自然地令人厌恶，他们恶毒的目光可以击倒那些因他们的外貌而陷入{@condition 恐慌|XPHB}状态的生物。",
+            "海妖会利用幻象来掩盖自己并实施阴谋。掷骰或从海妖伪装表中选择一个结果，以激发海妖的幻象，并了解他们如何利用它来制造混乱和破坏。",
+            {
+              "type": "table",
+              "caption": "海妖婆的伪装",
+              "colLabels": [
+                "1d6",
+                "海妖以……的形式出现"
+              ],
+              "colStyles": [
+                "col-2 text-center",
+                "col-10"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "俘虏并声称附近的村民绑住了他们并留下他们自生自灭。"
+                ],
+                [
+                  "2",
+                  "漂流者并与潜在的救援者分享被诅咒物品的位置。"
+                ],
+                [
+                  "3",
+                  "治疗者，并将毒药伪装成药物。"
+                ],
+                [
+                  "4",
+                  "散播恐慌的末日预言者。"
+                ],
+                [
+                  "5",
+                  "船长将乘客送到女巫的宠物海怪那里。"
+                ],
+                [
+                  "6",
+                  "受伤的水手声称他们的船被人鱼或其他和平种族摧毁了。"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Sea Hag.webp"
+          },
+          "width": 1320,
+          "height": 2310,
+          "credit": "Lorenzo Mastroianni"
+        }
+      ]
+    }
+  }
+}

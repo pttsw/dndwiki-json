@@ -1,0 +1,440 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Battle Familiar|AU",
+  "id": "Battle Familiar|AU",
+  "Rules2024": true,
+  "source": "AU",
+  "page": 36,
+  "displayName": {
+    "zh": "战斗魔宠",
+    "en": "Battle Familiar"
+  },
+  "mainSource": {
+    "source": "AU",
+    "page": 36
+  },
+  "allSources": [
+    {
+      "source": "AU",
+      "page": 36
+    }
+  ],
+  "summonedBySpellLevel": 2,
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": {
+      "choose": [
+        "celestial",
+        "fey",
+        "fiend"
+      ]
+    }
+  },
+  "str": 16,
+  "dex": 16,
+  "con": 12,
+  "int": 8,
+  "wis": 13,
+  "cha": 10,
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "traitTags": [
+    "Flyby"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "战斗魔宠",
+    "summonedBySpell": "战斗魔宠|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶 + 2（仅蛮勇）"
+      }
+    ],
+    "hp": {
+      "special": "30（仅蛮勇）或 20（仅掠空与潜猎）+ 每比二环高一法术环阶 5"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 30,
+        "condition": "（悬浮；仅掠空）"
+      },
+      "swim": 30,
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Flyby (Flyer Only)",
+        "name": "Flyby (Flyer Only)",
+        "entries": [
+          "魔宠飞出敌人的触及范围时不会引发{@action 借机攻击|XPHB|借机攻击}。"
+        ]
+      },
+      {
+        "ENG_name": "Talented",
+        "name": "内在禀赋",
+        "entries": [
+          "将该法术环阶的一半（向下取整）加到魔宠进行的任意属性检定和豁免检定中。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "魔宠发动次数等于该法术环阶一半（向下取整）的撕裂攻击。若潜步可用，魔宠可以将其中一次攻击替换为潜步。"
+        ]
+      },
+      {
+        "ENG_name": "Rend",
+        "name": "撕裂",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺。{@h}{@damage 1d8 + 3} + {@summonSpellLevel}力场伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Prowl (Stalker Only)",
+        "name": "Prowl (Stalker Only)",
+        "entries": [
+          "魔宠移动至多等于其{@variantrule 速度|XPHB}一半的距离，且不会引发{@action 借机攻击|XPHB|借机攻击}。魔宠可以在此次移动结束时执行{@action 躲藏|XPHB}动作。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Battle Familiar (Brute)",
+        "name": "Battle Familiar (Brute)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Flyer Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Prowl (Stalker Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + 法术环阶"
+          }
+        ],
+        "hp": {
+          "special": "30 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 30
+        },
+        "traitTags": null
+      },
+      {
+        "ENG_name": "Battle Familiar (Flyer)",
+        "name": "Battle Familiar (Flyer)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Flyby (Flyer Only)",
+                "with": "飞掠"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Prowl (Stalker Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "hp": {
+          "special": "20 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 40,
+          "fly": {
+            "number": 30,
+            "condition": "(悬浮)"
+          },
+          "swim": 30,
+          "canHover": true
+        },
+        "traitTags": [
+          "Flyby"
+        ]
+      },
+      {
+        "ENG_name": "Battle Familiar (Stalker)",
+        "name": "Battle Familiar (Stalker)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Flyer Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Prowl (Stalker Only)",
+                "with": "潜步"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "hp": {
+          "special": "20 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 30
+        },
+        "traitTags": null
+      }
+    ],
+    "ENG_name": "Battle Familiar"
+  },
+  "en": {
+    "name": "Battle Familiar",
+    "summonedBySpell": "Battle Familiar|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level + 2 (Brute only)"
+      }
+    ],
+    "hp": {
+      "special": "30 (Brute only) or 20 (Flyer or Stalker only) + 5 for each spell level above 2"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 30,
+        "condition": "(hover; Flyer only)"
+      },
+      "swim": 30,
+      "canHover": true
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Flyby (Flyer Only)",
+        "entries": [
+          "The familiar doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks} when it flies out of an enemy's reach."
+        ]
+      },
+      {
+        "name": "Talented",
+        "entries": [
+          "Add half the spell's level (round down) to any ability check or saving throw the familiar makes."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The familiar makes a number of Rend attacks equal to half this spell's level (round down). The familiar can replace one of these attacks with Prowl if available."
+        ]
+      },
+      {
+        "name": "Rend",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@summonSpellLevel} Force damage."
+        ]
+      },
+      {
+        "name": "Prowl (Stalker Only)",
+        "entries": [
+          "The familiar moves up to half its {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}. At the end of this movement, the familiar can take the {@action Hide|XPHB} action."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Battle Familiar (Brute)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Flyer Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Prowl (Stalker Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + the spell's level"
+          }
+        ],
+        "hp": {
+          "special": "30 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 30
+        },
+        "traitTags": null
+      },
+      {
+        "name": "Battle Familiar (Flyer)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Flyby (Flyer Only)",
+                "with": "Flyby"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Prowl (Stalker Only)"
+              ]
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "hp": {
+          "special": "20 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 40,
+          "fly": {
+            "number": 30,
+            "condition": "(hover)"
+          },
+          "swim": 30,
+          "canHover": true
+        },
+        "traitTags": [
+          "Flyby"
+        ]
+      },
+      {
+        "name": "Battle Familiar (Stalker)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Flyer Only)"
+              ]
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Prowl (Stalker Only)",
+                "with": "Prowl"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "hp": {
+          "special": "20 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 30
+        },
+        "traitTags": null
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

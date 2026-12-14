@@ -1,0 +1,342 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Kobold Dragon Shaman|NerzugalsExtendedBestiary",
+  "id": "Kobold Dragon Shaman|NerzugalsExtendedBestiary",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "kobold"
+    ]
+  },
+  "traitTags": [
+    "Pack Tactics",
+    "Sunlight Sensitivity"
+  ],
+  "conditionInflictSpell": [
+    "poisoned"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      11
+    ],
+    "hp": {
+      "average": 17,
+      "formula": "5d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "attachedItems": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "fluff": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Kobold Dragon Shaman",
+    "source": "NerzugalsExtendedBestiary",
+    "page": 56,
+    "size": [
+      "S"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      11
+    ],
+    "hp": {
+      "average": 17,
+      "formula": "5d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 8,
+    "dex": 12,
+    "con": 10,
+    "int": 8,
+    "wis": 7,
+    "cha": 12,
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 8,
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "cr": "1",
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components. The type of dragon the kobold worships determines the spells it has available, as shown below.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "Black, 1/day each: {@spell acid splash}, {@spell fog cloud}",
+              "Blue, 1/day each: {@spell shocking grasp}, {@spell witch bolt}",
+              "Green, 1/day each: {@spell poison spray}, {@spell ray of sickness}",
+              "Red, 1/day each: {@spell fire bolt}, {@spell burning hands}",
+              "White, 1/day each: {@spell ray of frost} {@spell ice knife|XGE}"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Sunlight Sensitivity",
+        "entries": [
+          "While in sunlight, the kobold has disadvantage on attack rolls, as well as on Wisdom ({@skill Perception}) checks that rely on sight."
+        ]
+      },
+      {
+        "name": "Pack Tactics",
+        "entries": [
+          "The kobold has advantage on an attack roll against a creature if at least one of the kobold's allies is within 5 feet of the creature and the ally isn't {@condition incapacitated}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Dagger",
+        "entries": [
+          "{@atk mw} {@hit 3} to hit, reach 5ft., one target. {@h}3 ({@damage 1d4 + 1}) slashing damage."
+        ]
+      },
+      {
+        "name": "Sling",
+        "entries": [
+          "{@atk rw} {@hit 3} to hit, range 30/120 ft., one target. {@h}3 ({@damage 1d4 + 1}) bludgeoning damage."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "dagger|phb",
+      "sling|phb"
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "C",
+      "DR"
+    ],
+    "damageTags": [
+      "B",
+      "S"
+    ],
+    "damageTagsSpell": [
+      "A",
+      "C",
+      "F",
+      "I",
+      "L",
+      "P"
+    ],
+    "spellcastingTags": [
+      "I"
+    ],
+    "miscTags": [
+      "MLW",
+      "MW",
+      "RNG",
+      "RW"
+    ],
+    "fluff": {
+      "entries": [
+        "Dragon shamans have a few spells that they can throw out, also dependant upon the color of dragon they worship."
+      ]
+    },
+    "_versions": [
+      {
+        "name": "Kobold Black Dragon Shaman",
+        "source": "NerzugalsExtendedBestiary",
+        "_mod": {
+          "spellcasting": [
+            {
+              "mode": "replaceArr",
+              "replace": "Innate Spellcasting",
+              "items": {
+                "type": "spellcasting",
+                "name": "Innate Spellcasting",
+                "headerEntries": [
+                  "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components."
+                ],
+                "ability": "cha",
+                "daily": {
+                  "1e": [
+                    "{@spell acid splash}",
+                    "{@spell fog cloud}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kobold Blue Dragon Shaman",
+        "source": "NerzugalsExtendedBestiary",
+        "_mod": {
+          "spellcasting": [
+            {
+              "mode": "replaceArr",
+              "replace": "Innate Spellcasting",
+              "items": {
+                "type": "spellcasting",
+                "name": "Innate Spellcasting",
+                "headerEntries": [
+                  "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components."
+                ],
+                "ability": "cha",
+                "daily": {
+                  "1e": [
+                    "{@spell shocking grasp}",
+                    "{@spell witch bolt}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kobold Green Dragon Shaman",
+        "source": "NerzugalsExtendedBestiary",
+        "_mod": {
+          "spellcasting": [
+            {
+              "mode": "replaceArr",
+              "replace": "Innate Spellcasting",
+              "items": {
+                "type": "spellcasting",
+                "name": "Innate Spellcasting",
+                "headerEntries": [
+                  "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components."
+                ],
+                "ability": "cha",
+                "daily": {
+                  "1e": [
+                    "{@spell poison spray}",
+                    "{@spell ray of sickness}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kobold Red Dragon Shaman",
+        "source": "NerzugalsExtendedBestiary",
+        "_mod": {
+          "spellcasting": [
+            {
+              "mode": "replaceArr",
+              "replace": "Innate Spellcasting",
+              "items": {
+                "type": "spellcasting",
+                "name": "Innate Spellcasting",
+                "headerEntries": [
+                  "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components."
+                ],
+                "ability": "cha",
+                "daily": {
+                  "1e": [
+                    "{@spell fire bolt}",
+                    "{@spell burning hands}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Kobold White Dragon Shaman",
+        "source": "NerzugalsExtendedBestiary",
+        "_mod": {
+          "spellcasting": [
+            {
+              "mode": "replaceArr",
+              "replace": "Innate Spellcasting",
+              "items": {
+                "type": "spellcasting",
+                "name": "Innate Spellcasting",
+                "headerEntries": [
+                  "The kobold's innate spellcasting ability is Charisma (spell save {@dc 11}, {@hit 3} to hit with spell attacks). It can innately cast a number of spells, requiring no material components."
+                ],
+                "ability": "cha",
+                "daily": {
+                  "1e": [
+                    "{@spell ray of frost}",
+                    "{@spell ice knife|XGE}"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Kobold Dragon Shaman"
+  },
+  "mainSource": {
+    "source": "NerzugalsExtendedBestiary",
+    "page": 56
+  },
+  "allSources": [
+    {
+      "source": "NerzugalsExtendedBestiary",
+      "page": 56
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

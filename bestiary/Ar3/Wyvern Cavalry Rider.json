@@ -1,0 +1,183 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Wyvern Cavalry Rider|Ar3",
+  "id": "Wyvern Cavalry Rider|Ar3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "Ar3",
+  "page": 22,
+  "displayName": {
+    "zh": "飞龙骑兵",
+    "en": "Wyvern Cavalry Rider"
+  },
+  "mainSource": {
+    "source": "Ar3",
+    "page": 22
+  },
+  "allSources": [
+    {
+      "source": "Ar3",
+      "page": 22
+    }
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "飞龙骑兵",
+    "spellcasting": [
+      {
+        "ENG_name": "Wand Spellcasting",
+        "name": "魔杖施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "持着{@item 闪电束魔杖}时，这名骑兵可以施放以下法术之一（法术豁免{@dc 18}）。该魔杖剩余{@dice 1d6}发充能。"
+        ],
+        "charges": {
+          "1e": [
+            "{@spell 闪电束}"
+          ]
+        },
+        "chargesItem": "闪电束魔杖|DMG",
+        "displayAs": "action"
+      }
+    ],
+    "token": {
+      "ENG_name": "Vampire Spawn",
+      "name": "初生吸血鬼",
+      "source": "MM"
+    },
+    "attachedItems": [
+      "窃命剑|DMG",
+      "闪电束魔杖|DMG"
+    ],
+    "images": "",
+    "regionalEffects": "",
+    "action": "",
+    "trait": "",
+    "_isCopy": "",
+    "ENG_name": "Wyvern Cavalry Rider",
+    "_copy": {
+      "ENG_name": "Vampire Spawn",
+      "name": "初生吸血鬼",
+      "source": "MM",
+      "_mod": {
+        "*": {
+          "mode": "replaceTxt",
+          "replace": "吸血鬼",
+          "with": "骑兵",
+          "flags": "i"
+        },
+        "trait": [
+          {
+            "mode": "prependArr",
+            "items": [
+              {
+                "ENG_name": "Special Equipment",
+                "name": "特殊装备",
+                "entries": [
+                  "这名骑兵带着一把{@item 窃命剑}和一根{@item 闪电束魔杖}。该魔杖剩余{@dice 1d6}发充能。这名骑兵用此剑进行的攻击检定有{@hit 6}加值，命中时造成 7（{@damage 1d8 + 3}）挥砍伤害。此外，重击一只非构装体或亡灵的生物时，此剑额外造成 10 点暗蚀伤害，且这名骑兵获得 10 点临时生命值。",
+                  "这名骑兵由一头{@creature 飞龙}相伴"
+                ]
+              },
+              {
+                "ENG_name": "Sunlight Sensitivity",
+                "name": "阳光敏感",
+                "entries": [
+                  "这名骑兵易受阳光伤害：若其飞到云层之上——高度 10 及以上——阳光便会对它造成伤害。"
+                ]
+              }
+            ]
+          }
+        ],
+        "action": {
+          "mode": "appendArr",
+          "items": {
+            "ENG_name": "Longsword of Life Stealing",
+            "name": "窃命剑",
+            "entries": [
+              "{@atk mw} 命中{@hit +6}，触及 5 尺，单一目标。{@h}7（{@damage 1d8 + 3}）挥砍伤害。此外，重击一只非构装体或亡灵的生物时，此剑额外造成 10 点暗蚀伤害，且这名骑兵获得 10 点临时生命值。"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "en": {
+    "name": "Wyvern Cavalry Rider",
+    "spellcasting": [
+      {
+        "name": "Wand Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "While holding the {@item wand of lightning bolts}, the cavalry rider casts one of the following spells (spell save {@dc 18}). The wand has {@dice 1d6} charges remaining."
+        ],
+        "charges": {
+          "1e": [
+            "{@spell lightning bolt}"
+          ]
+        },
+        "chargesItem": "wand of lightning bolts|DMG",
+        "displayAs": "action"
+      }
+    ],
+    "token": {
+      "name": "cavalry rider Spawn",
+      "source": "MM"
+    },
+    "attachedItems": [
+      "longsword of life stealing|DMG",
+      "wand of lightning bolts|DMG"
+    ],
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "internal",
+          "path": "bestiary/MM/cavalry rider Spawn.webp"
+        },
+        "width": 458,
+        "height": 1000
+      }
+    ],
+    "regionalEffects": [
+      "The region surrounding a cavalry rider's lair is warped by the creature's unnatural presence, creating any of the following effects:",
+      {
+        "type": "list",
+        "items": [
+          "There's a noticeable increase in the populations of bats, rats, and wolves in the region.",
+          "Plants within 500 feet of the lair wither, and their stems and branches become twisted and thorny.",
+          "Shadows cast within 500 feet of the lair seem abnormally gaunt and sometimes move as though alive.",
+          "A creeping fog clings to the ground within 500 feet of the cavalry rider's lair. The fog occasionally takes eerie forms, such as grasping claws and writhing serpents."
+        ]
+      },
+      "If the cavalry rider is destroyed, these effects end after {@dice 2d6} days."
+    ],
+    "action": [
+      {
+        "name": "Longsword of Life Stealing",
+        "entries": [
+          "{@atk mw} {@hit +6} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3}) slashing damage. Additionally, on a critical hit against a creature that is not a construct or undead, the sword deals an extra 10 necrotic damage, and the cavalry rider gains 10 temporary hit points."
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Special Equipment",
+        "entries": [
+          "The cavalry rider carries a {@item longsword of life stealing} and a {@item wand of lightning bolts}. The wand has {@dice 1d6} charges remaining. The rider has a {@hit 6} bonus to attack rolls made with the sword, which deals 7 ({@damage 1d8 + 3}) slashing damage on a hit. Additionally, on a critical hit against a creature that is not a construct or undead, the sword deals an extra 10 necrotic damage, and the cavalry rider gains 10 temporary hit points.",
+          "The cavalry rider is accompanied by a {@creature Wyvern}"
+        ]
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "entries": [
+          "The cavalry rider is vulnerable to sunlight, which will damage them if they fly above the cloud cover, from Altitude 10 and up."
+        ]
+      }
+    ],
+    "_isCopy": true
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

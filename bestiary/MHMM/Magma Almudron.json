@@ -1,0 +1,845 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Magma Almudron|MHMM",
+  "id": "Magma Almudron|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Leviathans"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "熔翁龙",
+    "en": "Magma Almudron"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "G"
+  ],
+  "type": "leviathan",
+  "str": 20,
+  "dex": 12,
+  "con": 22,
+  "int": 8,
+  "wis": 16,
+  "cha": 13,
+  "save": {
+    "dex": "+7",
+    "con": "+12",
+    "wis": "+9"
+  },
+  "immune": [
+    "acid",
+    "fire",
+    "necrotic"
+  ],
+  "cr": "13",
+  "environment": [
+    "coastal",
+    "desert",
+    "hill",
+    "swamp",
+    "underwater"
+  ],
+  "senseTags": [
+    "B",
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "S"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "restrained",
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "熔翁龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 214,
+      "formula": "13d20 + 78"
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 60,
+      "swim": 60
+    },
+    "senses": [
+      "盲视 60 尺",
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 17,
+    "trait": [
+      {
+        "name": "立定跳远",
+        "ENG_name": "Standing Leap",
+        "entries": [
+          "熔翁龙的跳远距离至多为 40 尺，跳高距离至多为 20 尺，无需助跑。此外，熔翁龙在跳跃移动时不会引发借机攻击。"
+        ]
+      },
+      {
+        "name": "软化之躯",
+        "ENG_name": "Softened Body",
+        "entries": [
+          "当熔翁龙在火山地形中从地下钻出时，其 AC 降低 2，直至其下个回合结束。"
+        ]
+      },
+      {
+        "name": "熔岩巨石",
+        "ENG_name": "Magma Boulder",
+        "entries": [
+          "当熔翁龙从地面钻出时，掷一个 d6。掷出 4-6 时，三块熔岩巨石出现在熔翁龙 20 尺内的随机空间中。在先攻 20（后手于所有平局）时，这些岩石爆炸，每块岩石 10 尺半径内的每个生物必须通过一次{@dc 19}敏捷豁免，豁免失败者受到 10（{@damage 3d6}）点火焰伤害，成功则伤害减半。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "熔翁龙进行两次爪击攻击。"
+        ]
+      },
+      {
+        "name": "爪击",
+        "ENG_name": "Claws",
+        "entries": [
+          "{@atk mw} 命中{@hit 11}，触及 5 尺，单一目标。{@h}15（{@damage 2d6 + 5}）点挥砍伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 11}，触及 15 尺，单一目标。{@h}18（{@damage 3d8 + 5}）点钝击伤害，或在其持有熔岩球时改为 32（{@damage 6d8 + 5}）点钝击伤害外加 14（{@damage 4d6}）点火焰伤害。每回合一次，熔翁龙可以额外引发以下效应之一（选择其一或掷一个 d4）：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "name": "1-2：击倒",
+                "ENG_name": "1-2: Knockdown",
+                "type": "entries",
+                "entries": [
+                  "如果目标是一个生物，它必须通过一次{@dc 19}力量豁免，否则被推离 10 尺并被击{@condition 倒地}。"
+                ]
+              },
+              {
+                "name": "3-4：熔岩波",
+                "ENG_name": "3-4: Magmawave",
+                "type": "entries",
+                "entries": [
+                  "熔岩池在目标身后形成，并沿一个 30 尺锥状区域流淌。该区域内的每个生物必须进行一次{@dc 19}敏捷豁免，豁免失败者受到 14（{@damage 4d6}）点火焰伤害，成功则伤害减半。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "熔岩尾爆{@recharge 5}",
+        "ENG_name": "Magma Tail Explosion {@recharge 5}",
+        "entries": [
+          "熔翁龙在地下移动至多其掘穴速度，随后从地面钻出并猛砸尾巴，在其下方引发爆炸。熔翁龙 15 尺半径球状区域内的每个生物必须进行一次{@dc 19}敏捷豁免，豁免失败者受到 38（{@damage 7d10}）点火焰伤害，如果熔翁龙持有熔岩球则改为 55（{@damage 10d10}）点，成功则伤害减半。此外，如果熔翁龙原本持有熔岩球，该熔岩球被摧毁。"
+        ]
+      },
+      {
+        "name": "熔岩突进（短休或长休后充能）",
+        "ENG_name": "Magma Drive (Recharges after a Short or Long Rest)",
+        "entries": [
+          "熔翁龙沿地表移动至多两倍其掘穴速度的距离，每移动 10 尺就在相邻的一个空间留下一块熔岩巨石。在先攻 20（后手于所有平局）时，这些熔岩巨石如同熔岩巨石特质所述般爆炸。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "攻击",
+        "ENG_name": "Attack",
+        "entries": [
+          "熔翁龙进行一次爪击攻击。"
+        ]
+      },
+      {
+        "name": "跳跃",
+        "ENG_name": "Jump",
+        "entries": [
+          "熔翁龙跳跃至多 40 尺远。"
+        ]
+      },
+      {
+        "name": "尾锤（消耗 2 个动作）",
+        "ENG_name": "Tail Slam (Costs 2 Actions)",
+        "entries": [
+          "熔翁龙相邻的一条 10 尺长、15 尺宽的直线区域内的每个生物必须进行一次{@dc 18}力量豁免，豁免失败者受到 18（{@damage 3d8 + 5}）点钝击伤害并被击{@condition 倒地}，成功则伤害减半。"
+        ]
+      },
+      {
+        "name": "塑造熔岩球（消耗 3 个动作）",
+        "ENG_name": "Mold Magma Ball (Costs 3 Actions)",
+        "entries": [
+          "熔翁龙塑造一个用尾巴持住的大型熔岩球。该熔岩球可以被攻击并摧毁（AC 15；hp 40；寒冷伤害易伤；火焰、毒素与心灵伤害免疫）。持有熔岩球期间，熔翁龙的尾击攻击伤害骰加倍（已计入攻击中）。如果熔翁龙缺少形成熔岩球的岩浆，它可以用身体将地面加热至超高温，制造出所需的岩浆。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "熔翁龙的身体呈蓝灰色与绯红色，透过甲壳之间的缝隙可以看到红色的辉光。它明显比普通的{@creature 泥翁龙|MHMM}要小。",
+            "熔翁龙巧妙地运用尾巴将熔岩铺展到地面各处。它能分泌一种特殊的液体，将地面本身熔化。这使它得以掘入滚烫的火山地面，而这样做会导致它身体的一些部位受热变软。它可以制造熔岩柱并立于其上，最终让熔岩柱爆炸。它还能像普通熔翁龙持泥球那样，用尾巴持住一颗熔岩泥球。它可以把熔岩球当作棍棒砸击敌人，球一落地便立刻爆炸。",
+            {
+              "name": "泥翁龙",
+              "ENG_name": "Almudron",
+              "type": "inset",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "17",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-3",
+                      "熔翁龙的厚鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-9",
+                      "4-8",
+                      "熔翁龙的重壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "10-13",
+                      "-",
+                      "大熔翁龙鳍",
+                      "(甲，武)"
+                    ],
+                    [
+                      "14-15",
+                      "9-11",
+                      "熔翁龙的刚须",
+                      "(甲，武)"
+                    ],
+                    [
+                      "-",
+                      "12-16",
+                      "熔翁龙的尾巴",
+                      "(甲，武)"
+                    ],
+                    [
+                      "16-19",
+                      "17-18",
+                      "炎狱的熔泥",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "19-20",
+                      "熔翁龙的天鳞",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "熔翁龙的厚鳞",
+                      "ENG_name": "Magmadron Shard",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，流淌的熔岩脉络覆盖着你的护甲。当你脱下护甲时，熔岩硬化为黑曜石。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的重壳",
+                      "ENG_name": "Magmadron Cortex",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你忽略火山地形造成的困难地形，且在熔岩中你的游泳速度等于你的步行速度。"
+                      ]
+                    },
+                    {
+                      "name": "大熔翁龙鳍",
+                      "ENG_name": "Large Magmadron Fin",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你具有火焰伤害抗性。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的刚须",
+                      "ENG_name": "Magmadron Hardwhisker",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 收纳达人。}与此护甲同调期间，你的队伍在一次狩猎中可采集的资源数量加倍。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的尾巴",
+                      "ENG_name": "Magmadron Tail",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 不屈。}当你承受某种状况时，你的敏捷豁免检定具有优势。"
+                      ]
+                    },
+                    {
+                      "name": "炎狱的熔泥",
+                      "ENG_name": "Inferno Lava Mud",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 火场怪力。}当你的生命值低于最大生命值的 25%时，你的武器攻击额外造成 1d4 点伤害，且你具有除心灵伤害外所有伤害的抗性。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的天鳞",
+                      "ENG_name": "Magmadron Mantle",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 铁壁。}当你的敏捷或力量豁免检定失败时，你可以用你的反应以你的 AC 替代掷骰结果。你可以使用此属性的次数等于你的体质调整值，完成一次长休后恢复所有已耗用的次数。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "熔翁龙的厚鳞",
+                      "ENG_name": "Magmadron Shard",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 地质学+。}当你成功采集一处采矿资源时，你额外多采集 1d4 份。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的重壳",
+                      "ENG_name": "Magmadron Cortex",
+                      "type": "entries",
+                      "entries": [
+                        "与此武器同调期间，你可以随意施放{@spell 塑土术|XGE}戏法。"
+                      ]
+                    },
+                    {
+                      "name": "大熔翁龙鳍",
+                      "ENG_name": "Large Magmadron Fin",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 爆破瓶。}根据此素材所嵌入的武器，它提供以下武器属性之一：",
+                        {
+                          "type": "list",
+                          "items": [
+                            {
+                              "name": "（弓）",
+                              "ENG_name": "(Bow)",
+                              "type": "entries",
+                              "entries": [
+                                "你的爆破瓶额外造成{@damage 1d6}点火焰伤害。"
+                              ]
+                            },
+                            {
+                              "name": "（双刃枪）",
+                              "ENG_name": "(Dual Repeaters)",
+                              "type": "entries",
+                              "entries": [
+                                "当你以强化烈焰弹命中一个生物时，它会点燃从你延伸至目标的一条 5 尺长的地带。该地带持续燃烧直至你的下个回合开始。一个生物在其回合内首次移动进入火焰或在其中结束回合时，受到{@damage 1d6}点火焰伤害。"
+                              ]
+                            },
+                            {
+                              "name": "（重弩）",
+                              "ENG_name": "(Heavy Bowgun)",
+                              "type": "entries",
+                              "entries": [
+                                "你的扩散弹额外造成{@damage 2d6}点火焰伤害。"
+                              ]
+                            },
+                            {
+                              "name": "（轻弩）",
+                              "ENG_name": "(Light Bowgun)",
+                              "type": "entries",
+                              "entries": [
+                                "你的火焰弹无视生物的火焰伤害抗性。"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的刚须",
+                      "ENG_name": "Magmadron Hardwhisker",
+                      "type": "entries",
+                      "entries": [
+                        "你的武器额外造成{@damage 1d8}点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的尾巴",
+                      "ENG_name": "Magmadron Tail",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 背水。}当你承受异常状态（如{@condition 中毒}、燃烧、被{@spell 缓慢术}减速、{@condition 目盲}等）时，你所有的攻击和法术额外造成{@damage 1d10}点法术或武器伤害。"
+                      ]
+                    },
+                    {
+                      "name": "炎狱的熔泥",
+                      "ENG_name": "Inferno Lava Mud",
+                      "type": "entries",
+                      "entries": [
+                        "{@i （仅施法者）}每当你施放一个 1 环或更高的法术时，熔岩从你周围的地面喷发。你 5 尺内的任何生物受到 9（{@damage 2d8}）点火焰伤害。此外，当你施放一个造成火焰伤害的法术时，它额外造成相当于该法术环阶 2 倍的火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "熔翁龙的天鳞",
+                      "ENG_name": "Magmadron Mantle",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 怨恨。}直至你的回合结束，你对自你上个回合结束以来伤害过你的任何生物的攻击和伤害掷骰获得+1 加值。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Magma Almudron"
+  },
+  "en": {
+    "name": "Magma Almudron",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 214,
+      "formula": "13d20 + 78"
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 60,
+      "swim": 60
+    },
+    "senses": [
+      "blindsight 60 ft.",
+      "darkvision 60 ft."
+    ],
+    "passive": 17,
+    "trait": [
+      {
+        "name": "Standing Leap",
+        "entries": [
+          "The almudron's long jump is up to 40 feet and its high jump is up to 20 feet, without a running start. In addition, the almudron does not incur attacks of opportunity while moving with a jump."
+        ]
+      },
+      {
+        "name": "Softened Body",
+        "entries": [
+          "When the almudron emerges from underground, while in volcanic terrain, its AC is reduced by 2 until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Magma Boulder",
+        "entries": [
+          "When the almudron emerges from the ground roll a d6. On a 4-6, three magma boulders appear in random spaces within 20 feet of the almudron. On initiative count 20 (losing all ties) the rocks explode and each creature in a 10-foot radius around a rock must succeed on a {@dc 19} Dexterity saving throw or take 10 ({@damage 3d6}) fire damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The almudron two Claw attacks."
+        ]
+      },
+      {
+        "name": "Claws",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 5 ft., one target. {@h}15 ({@damage {@damage 2d6 + 5}}) slashing damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 15 ft., one target. {@h}18 ({@damage {@damage 3d8 + 5}}) bludgeoning damage or 32 ({@damage {@damage 6d8 + 5}}) bludgeoning damage plus 14 ({@damage 4d6}) fire damage while holding the magmaball. Once per turn, the almudron can cause one of the following additional effects (choose one or roll a d4):",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "entries",
+                "name": "1-2: Knockdown",
+                "entries": [
+                  "If the target is a creature it must succeed on a {@dc 19} Strength saving throw or be pushed 10 feet away and knocked {@condition prone}."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "3-4: Magmawave",
+                "entries": [
+                  "Magma pools form behind the target and flow across a 30-foot cone. Each creature in that area must make a {@dc 19} Dexterity saving throw, taking 14 ({@damage 4d6}) fire damage on a failed save, or half as much damage on a successful one."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magma Tail Explosion {@recharge 5}",
+        "entries": [
+          "While underground the almudron moves up to its burrow speed and emerges from the ground and slams its tail creating an explosion under it. Each creature in a 15-foot-radius sphere of the almudron must make a {@dc 19} Dexterity saving throw, taking 38 ({@damage 7d10}) fire damage or 55 ({@damage 10d10}) fire damage if the almudron is holding a magmaball on a failed save, or half as much damage on a successful one. Additionally, if the almudron was holding a magmaball, it is destroyed."
+        ]
+      },
+      {
+        "name": "Magma Drive (Recharges after a Short or Long Rest)",
+        "entries": [
+          "The almudron moves up to doubles its burrow speed along the surface, leaving a magma boulder in a space adjacent to it for every 10 feet it moves. On initiative 20 (losing all ties), the magma boulders explode as described in the Magma Boulder trait."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Attack",
+        "entries": [
+          "The almudron makes one Claw attack."
+        ]
+      },
+      {
+        "name": "Jump",
+        "entries": [
+          "The almudron jumps up to 40 feet away."
+        ]
+      },
+      {
+        "name": "Tail Slam (Costs 2 Actions)",
+        "entries": [
+          "Each creature in a 10-foot long line that is 15-feet wide adjacent to the almudron must make a {@dc 18} Strength saving throw, taking 18 ({@damage 3d8 + 5}) bludgeoning damage and be knocked prone on a failed save, or half as much on a successful one."
+        ]
+      },
+      {
+        "name": "Mold Magma Ball (Costs 3 Actions)",
+        "entries": [
+          "The almudron molds a large magmaball that it holds in its tail. The magmaball can be attacked and destroyed AC 15; hp 40; vulnerability to cold damage; immunity to fire, poison, and psychic damage). While holding the magmaball, the almudron doubles its damage dice on its Tail attack (included in the attack). If the almduron lacks the magma to form the ball, it is able to super heat thee ground with its body to create the magma needed."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Magma Almudron are bluish gray and crimson in color, with a red glow that can be seen through the seams between its shell. It is noticeably smaller than a normal {@creature Almudron|MHMM}.",
+            "Magma Almudron skillfully uses its tail to spread magma along the ground. Magma Almudron can secrete a special liquid which allows it to melt the the ground itself. This allow it to dig into the hot volcanic ground, and by doing so, causes some of its body parts to heat up and soften. It can creates pillars of magma to stand on before it eventually explodes. It can also hold a magma-mud ball with its tail like how the normal Almudron holds a mud ball. It can use the magma bad like a bludgeon to hit its foes before it explodes the moment it hits the ground.",
+            {
+              "type": "inset",
+              "name": "Almudron",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "17",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-3",
+                      "Magmadron Shard",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-9",
+                      "4-8",
+                      "Magmadron Cortex",
+                      "(A,W)"
+                    ],
+                    [
+                      "10-13",
+                      "-",
+                      "Large Magmadron Fin",
+                      "(A,W)"
+                    ],
+                    [
+                      "14-15",
+                      "9-11",
+                      "Magmadron Hardwhisker",
+                      "(A,W)"
+                    ],
+                    [
+                      "-",
+                      "12-16",
+                      "Magmadron Tail",
+                      "(A,W)"
+                    ],
+                    [
+                      "16-19",
+                      "17-18",
+                      "Inferno Lava Mud",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "19-20",
+                      "Magmadron Mantle",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Shard",
+                      "entries": [
+                        "While wearing this armor, veins of flowing lava cover your armor. When you take the armor off, the lava hardens into obsidian."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Cortex",
+                      "entries": [
+                        "While wearing this armor you ignore difficult terrain created volcanic terrain and you have a swim speed equal to your walking speed while in lava."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Large Magmadron Fin",
+                      "entries": [
+                        "You have resistance to fire damage while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Hardwhisker",
+                      "entries": [
+                        "{@i Pack Rat.} While you are attuned to this armor, your party can gather double the normal number of resources available on a hunt."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Tail",
+                      "entries": [
+                        "{@i Resuscitate.} You have advantage on Dexterity saving throws if you are suffering from a condition."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Inferno Lava Mud",
+                      "entries": [
+                        "{@i Heroics.} While below 25% of your maximum hit points your weapon attacks deal 1d4 extra damage and you have resistance to all damage except psychic damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Mantle",
+                      "entries": [
+                        "{@i Guard Up.} When you fail a Dexterity or Strength saving throw, you can use your reaction to use your AC in place of your roll. You can use this property a number of times equal to your Constitution modifier, regaining all expended uses when you finish a long rest."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Shard",
+                      "entries": [
+                        "{@i Geologist+.} When you successfully gather a mining resource, you instead gather 1d4."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Cortex",
+                      "entries": [
+                        "While attuned this weapon, you can cast the {@spell mold earth|TCE} cantrip at will."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Large Magmadron Fin",
+                      "entries": [
+                        "{@i Blast Coat.} This material provides one of the following weapon properties depending on which weapon it is placed in:",
+                        {
+                          "type": "list",
+                          "items": [
+                            {
+                              "type": "entries",
+                              "name": "(Bow)",
+                              "entries": [
+                                "Your blast coating deals an extra {@damage 1d6} fire damage."
+                              ]
+                            },
+                            {
+                              "type": "entries",
+                              "name": "(Dual Repeaters)",
+                              "entries": [
+                                "When you hit a create with your empowered blaze ammo, it now ignites the terrain in a 5-foot line extending from you to the target. The terrain remains on fire until the start of your next turn. A creature that moves into the fire for the first time on a turn or ends it turn in the flames takes {@damage 1d6} fire damage."
+                              ]
+                            },
+                            {
+                              "type": "entries",
+                              "name": "(Heavy Bowgun)",
+                              "entries": [
+                                "Your cluster ammo deals an extra {@damage 2d6} fire damage."
+                              ]
+                            },
+                            {
+                              "type": "entries",
+                              "name": "(Light Bowgun)",
+                              "entries": [
+                                "Your flaming ammo now bypasses a creatures resistance to fire damage."
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Hardwhisker",
+                      "entries": [
+                        "Your weapon deals an extra {@damage 1d8} fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Tail",
+                      "entries": [
+                        "{@i Crisis.} While suffering from an abnormal status effect, such as {@condition poisoned}, burning, {@spell slow}ed, {@condition blinded}, etc, all attacks and spells deal an extra {@damage 1d10} spell or weapon damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Inferno Lava Mud",
+                      "entries": [
+                        "{@i (Spellcaster Only)} Whenever you cast a spell of 1st-level or higher, lava erupts from the ground around you. any creature within 5 feet of you takes 9 ({@damage 2d8}) points of fire damage. Also when you cast a spell that deals fire damage, it deals extra damage equal to 2 times the spells level as fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Magmadron Mantle",
+                      "entries": [
+                        "{@i Resentment.} Until the end of your turn, you gain a +1 bonus to attack and damage rolls against any creature that has damaged you since the end of your last turn."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

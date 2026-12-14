@@ -1,0 +1,326 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Lorthuun|OotA",
+  "id": "Lorthuun|OotA",
+  "Rules2024": false,
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "OotA",
+  "page": 141,
+  "displayName": {
+    "zh": "洛瑟恩",
+    "en": "Lorthuun"
+  },
+  "mainSource": {
+    "source": "OotA",
+    "page": 141
+  },
+  "allSources": [
+    {
+      "source": "OotA",
+      "page": 141
+    }
+  ],
+  "translator": "不全书",
+  "cr": "9",
+  "damageTags": [
+    "N",
+    "P"
+  ],
+  "hasToken": true,
+  "group": [
+    "Beholders"
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "str": 10,
+  "dex": 14,
+  "con": 18,
+  "int": 17,
+  "wis": 15,
+  "cha": 17,
+  "save": {
+    "int": "+8",
+    "wis": "+7",
+    "cha": "+8"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "restrained",
+    "unconscious"
+  ],
+  "conditionInflictLegendary": [
+    "grappled"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedLegendary": [
+    "dexterity"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "_isCopy": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "洛瑟恩",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 22,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Antimagic Cone",
+        "name": "反魔法锥域",
+        "entries": [
+          "洛瑟恩的主眼创造出一个 150 尺锥状区域的反魔法场域，区域内效应如同法术{@spell 反魔法场}。眼魔在每个其自己回合开始时决定该锥状范围的方向以及该力场是否激活。该区域对该眼魔自己的眼波射线同样生效。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 5}，触及 5 尺，单一目标。{@h}14 ({@damage 4d6}) 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "洛瑟恩从下列选项中随机选择发射三束魔法眼波射线（重复则重骰），并指定身边 120 尺内它可以看到的一到三个目标：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Charm Ray",
+                "name": "1. 魅惑射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的感知豁免，豁免失败者将在 1 小时内受洛瑟恩{@condition 魅惑}，或是直至其受到来自眼魔的伤害。"
+              },
+              {
+                "ENG_name": "2. Paralyzing Ray",
+                "name": "2. 麻痹射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的体质豁免，豁免失败者将陷入 1 分钟的{@condition 麻痹}状态。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "3. Fear Ray",
+                "name": "3. 恐惧射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的感知豁免，豁免失败者将陷入 1 分钟的{@condition 恐慌}状态。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "4. Slowing Ray",
+                "name": "4. 缓慢射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的敏捷豁免，豁免失败者将在 1 分钟内速度减半。此外该生物无法执行反应，也无法在其回合里同时执行一个动作与一个附赠动作，而只能两者选其一。该生物可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "5. Enervation Ray",
+                "name": "5. 弱能射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的体质豁免，豁免失败者将受到 36（{@damage 8d8}）点暗蚀伤害，豁免成功则伤害减半。"
+              },
+              {
+                "ENG_name": "6. Telekinetic Ray",
+                "name": "6. 念力射线",
+                "type": "itemSub",
+                "entries": [
+                  "如果目标是一个生物，它必须进行一次{@dc 16}的力量豁免，豁免失败者将被洛瑟恩抓起并向任意方向移动至多 30 尺。目标被眼魔射线的念力抓住并陷入{@condition 束缚}，直至眼魔的下一回合开始时，或直至该眼魔陷入{@condition 失能}。",
+                  "如果目标是一个未被着装或携带，且不超过 300 磅重的物件，则洛瑟恩可以直接将它向任意方向移动至多 30 尺。该眼魔也可以使用该射线精确控制物件，比如操作简单的工具或是打开一扇门或一个容器。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "洛瑟恩拥有 3 传奇动作，用来选择执行下列动作项。它每次只可选择执行一个传奇动作项，且必须在另一生物回合结束时执行。眼魔在其回合开始时恢复所有消耗的传奇动作数。"
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Eye Ray",
+        "name": "眼波射线",
+        "entries": [
+          "洛瑟恩随机使用一种眼波射线。"
+        ]
+      }
+    ],
+    "ENG_name": "Lorthuun"
+  },
+  "en": {
+    "name": "Lorthuun",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Antimagic Cone",
+        "entries": [
+          "Lorthuun's central eye creates an area of antimagic, as in the {@spell antimagic field} spell, in a 150-foot cone. At the start of each of its turns, the beholder decides which way the cone faces and whether the cone is active. The area works against the beholder's own eye rays."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}14 ({@damage 4d6}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "Lorthuun shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Charm Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or be {@condition charmed} by Lorthuun for 1 hour, or until the beholder harms the creature."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Paralyzing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Constitution saving throw or be {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Fear Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Slowing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Dexterity saving throw. On a failed save, the target's speed is halved for 1 minute. In addition, the creature can't take reactions, and it can take either an action or a bonus action on its turn, not both. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "5. Enervation Ray",
+                "entry": "The targeted creature must make a {@dc 16} Constitution saving throw, taking 36 ({@damage 8d8}) necrotic damage on a failed save, or half as much damage on a successful one."
+              },
+              {
+                "type": "itemSub",
+                "name": "6. Telekinetic Ray",
+                "entries": [
+                  "If the target is a creature, it must succeed on a {@dc 16} Strength saving throw or Lorthuun moves it up to 30 feet in any direction. It is {@condition restrained} by the ray's telekinetic grip until the start of the beholder's next turn or until the beholder is {@condition incapacitated}.",
+                  "If the target is an object weighing 300 pounds or less that isn't being worn or carried, it is moved up to 30 feet in any direction. Lorthuun can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a door or a container."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "Lorthuun can take 3 legendary actions, using the Eye Ray option below. It can take only one legendary action at a time and only at the end of another creature's turn. The beholder regains spent legendary actions at the start of its turn."
+    ],
+    "legendary": [
+      {
+        "name": "Eye Ray",
+        "entries": [
+          "Lorthuun uses one random eye ray."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

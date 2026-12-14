@@ -1,0 +1,671 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Android|QftIS",
+  "id": "Android|QftIS",
+  "Rules2024": false,
+  "source": "QftIS",
+  "page": 194,
+  "displayName": {
+    "zh": "安卓",
+    "en": "Android"
+  },
+  "mainSource": {
+    "source": "QftIS",
+    "page": 194
+  },
+  "allSources": [
+    {
+      "source": "QftIS",
+      "page": 194
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "construct",
+  "str": 18,
+  "dex": 18,
+  "con": 15,
+  "int": 12,
+  "wis": 13,
+  "cha": 10,
+  "save": {
+    "con": "+5",
+    "wis": "+4"
+  },
+  "resist": [
+    "acid",
+    "fire"
+  ],
+  "immune": [
+    "cold",
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "cr": "5",
+  "senseTags": [
+    "B",
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Parry"
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "O"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW",
+    "RW"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "安卓",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 91,
+      "formula": "14d8 + 28"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "（悬浮；仅空中飞人）"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "（仅潜水员）"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "history": "+4",
+      "perception": "+7"
+    },
+    "senses": [
+      "盲视 60 尺（仅哨兵）",
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 17,
+    "languages": [
+      "通用语加上其创造者所说的语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting (Diplomat and Medic Only)",
+        "name": "施法（仅外交官和医疗兵）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "这个机器人施放以下法术之一，不需要材料成分，并使用智力作为施法能力："
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 疗伤术}（作为 3 环法术；仅医护兵）",
+              "{@spell 鉴定术}",
+              "{@spell 巧言术}（仅外交官）"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Design Specialization",
+        "name": "设计专业化",
+        "entries": [
+          "当这个机器人被创造时，它获得了六种可能的设计之一，这些设计适合其角色（选择或掷一个{@dice d6}）：1. 杂技演员；2. 外交官；3. 潜水员；4. 决斗者；5. 医生；6. 哨兵。这个设计决定了这个数据卡中的某些特征。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Overload",
+        "name": "闪电过载",
+        "entries": [
+          "当这个机器人受到闪电伤害时，它必须成功进行一次{@dc 10}体质豁免检定，否则直到其下个回合开始前都会处于{@condition 震慑}状态。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "这个机器人进行两次原力打击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Force Strike",
+        "name": "力场打击",
+        "entries": [
+          "{@atk mw,rw} 命中{@hit 7}，触及 5 尺或射程 40/120 尺，单一目标。{@h}15（{@damage 2d10 + 4}）点力场伤害。如果目标是中型或更小的生物，它必须通过一次{@dc 15}力量豁免检定，否则将陷入{@condition 倒地}状态。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Parry (Duelist Only)",
+        "name": "招架（仅剑客）",
+        "entries": [
+          "这个机器人在其护甲等级上加 3 来对抗一次命中它的近战攻击骰。这样做的话，机器人必须能看到攻击者。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Android Aerialist",
+        "name": "安卓空中飞人",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          }
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 30,
+            "condition": "(悬浮)"
+          },
+          "canHover": true
+        },
+        "senses": [
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": null,
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "ENG_name": "Android Diplomat",
+        "name": "安卓外交官",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": [
+          {
+            "ENG_name": "Spellcasting",
+            "name": "施法",
+            "type": "spellcasting",
+            "headerEntries": [
+              "这个机器人施放以下法术之一，不需要材料成分，并使用智力作为施法能力："
+            ],
+            "daily": {
+              "2e": [
+                "{@spell 鉴定术}",
+                "{@spell 巧言术}"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "ENG_name": "Android Diver",
+        "name": "安卓潜水员",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          }
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "senses": [
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": null,
+        "reaction": null
+      },
+      {
+        "ENG_name": "Android Duelist",
+        "name": "安卓决斗者",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          },
+          "reaction": {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "招架（仅剑客）",
+              "with": "格挡"
+            }
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": null,
+        "hasToken": true
+      },
+      {
+        "ENG_name": "Android Medic",
+        "name": "安卓医护",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": [
+          {
+            "ENG_name": "Spellcasting",
+            "name": "施法",
+            "type": "spellcasting",
+            "headerEntries": [
+              "这个机器人施放以下法术之一，不需要材料成分，并使用智力作为施法能力："
+            ],
+            "daily": {
+              "2e": [
+                "{@spell 疗伤术}（作为 3 环法术）",
+                "{@spell 鉴定术}"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "ENG_name": "Android Sentry",
+        "name": "安卓哨兵",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "设计专业化"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "盲视 60 尺",
+          "黑暗视觉 60 尺"
+        ],
+        "spellcasting": null,
+        "reaction": null,
+        "hasToken": true
+      }
+    ],
+    "ENG_name": "Android"
+  },
+  "en": {
+    "name": "Android",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "alignmentPrefix": "typically ",
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 91,
+      "formula": "14d8 + 28"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "(hover; aerialist only)"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "(diver only)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "history": "+4",
+      "perception": "+7"
+    },
+    "senses": [
+      "blindsight 60 ft. (sentry only)",
+      "darkvision 60 ft."
+    ],
+    "passive": 17,
+    "languages": [
+      "Common plus the languages spoken by its creator"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting (Diplomat and Medic Only)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The android casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability:"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Cure Wounds} (as a 3rd-level spell; medic only)",
+              "{@spell Identify}",
+              "{@spell Tongues} (diplomat only)"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Design Specialization",
+        "entries": [
+          "When the android is created, it gains one of six possible designs suited for its role (choose or roll a {@dice d6}): 1, aerialist; 2, diplomat; 3, diver; 4, duelist; 5, medic; 6, sentry. This design determines certain traits in this stat block."
+        ]
+      },
+      {
+        "name": "Lightning Overload",
+        "entries": [
+          "When the android takes lightning damage, it must succeed on a {@dc 10} Constitution saving throw or have the {@condition stunned} condition until the start of its next turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The android makes two Force Strike attacks."
+        ]
+      },
+      {
+        "name": "Force Strike",
+        "entries": [
+          "{@atk mw,rw} {@hit 7} to hit, reach 5 ft. or range 40/120 ft., one target. {@h}15 ({@damage 2d10 + 4}) force damage. If the target is a Medium or smaller creature, it must succeed on a {@dc 15} Strength saving throw or have the {@condition prone} condition."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Parry (Duelist Only)",
+        "entries": [
+          "The android adds 3 to its AC against one melee attack roll that would hit it. To do so, the android must see the attacker."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Android Aerialist",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          }
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 30,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "spellcasting": null,
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "name": "Android Diplomat",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The android casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability:"
+            ],
+            "daily": {
+              "2e": [
+                "{@spell Identify}",
+                "{@spell Tongues}"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "name": "Android Diver",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          }
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "spellcasting": null,
+        "reaction": null
+      },
+      {
+        "name": "Android Duelist",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          },
+          "reaction": {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "Parry (Duelist Only)",
+              "with": "Parry"
+            }
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "spellcasting": null,
+        "hasToken": true
+      },
+      {
+        "name": "Android Medic",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "darkvision 60 ft."
+        ],
+        "spellcasting": [
+          {
+            "name": "Spellcasting",
+            "type": "spellcasting",
+            "headerEntries": [
+              "The android casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability:"
+            ],
+            "daily": {
+              "2e": [
+                "{@spell Cure Wounds} (as a 3rd-level spell)",
+                "{@spell Identify}"
+              ]
+            },
+            "ability": "int",
+            "displayAs": "action"
+          }
+        ],
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "name": "Android Sentry",
+        "source": "QftIS",
+        "_mod": {
+          "trait": {
+            "mode": "removeArr",
+            "names": "Design Specialization"
+          }
+        },
+        "speed": {
+          "walk": 30
+        },
+        "senses": [
+          "blindsight 60 ft.",
+          "darkvision 60 ft."
+        ],
+        "spellcasting": null,
+        "reaction": null,
+        "hasToken": true
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Androids are synthetic humanoids built to assist their creators with highly specialized tasks. They are designed to be compliant and typically have friendly demeanors.",
+            "Every android has one or more upgrades to help it excel at its intended functions, but all androids are capable of defending themselves with concentrated bolts of force up close or from a distance.",
+            "Despite an android's sophisticated construction, electrical surges can temporarily disrupt its finely tuned components. Similarly, damage to its core processing functions or long stretches of isolation can wear down an android's critical faculties, causing it to behave erratically."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/QftIS/Android.webp"
+          },
+          "width": 334,
+          "height": 1000
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "安卓机器人是为协助其创造者完成高度专业化任务而建造的合成人形机器人。它们被设计成服从命令，通常具有友好的态度。",
+            "每个安卓机器人都有一项或多项升级，以帮助它在其预定功能上表现出色，但所有安卓机器人都能够使用集中的力量束近距离或远距离进行自卫。",
+            "尽管安卓机器人构造精密复杂，但电力浪涌仍然可以暂时干扰其精细调整的组件。同样，对其核心处理功能的损害或长时间的孤立可以削弱安卓的关键能力，导致其行为变得异常。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/QftIS/Android.webp"
+          },
+          "width": 334,
+          "height": 1000
+        }
+      ]
+    }
+  }
+}

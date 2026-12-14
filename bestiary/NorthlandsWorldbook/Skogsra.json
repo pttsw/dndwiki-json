@@ -1,0 +1,286 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Skogsra|NorthlandsWorldbook",
+  "id": "Skogsra|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "NorthlandsWorldbook",
+  "size": [
+    "M"
+  ],
+  "type": "fey",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 7,
+    "average": 17
+  },
+  "str": 18,
+  "dex": 18,
+  "con": 14,
+  "int": 14,
+  "wis": 16,
+  "cha": 18,
+  "save": {
+    "dex": "+7",
+    "wis": "+6",
+    "cha": "+7"
+  },
+  "cr": "8",
+  "environment": [
+    "forest"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Creatures/Tokens/Skogsra.webp"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "S"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "斯科格丝拉",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "20d8 + 40",
+      "average": 130
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "deception": "+7",
+      "insight": "+6",
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "通用语",
+      "木族语"
+    ],
+    "spellcasting": [
+      {
+        "name": "施法",
+        "ENG_name": "Spellcasting",
+        "headerEntries": [
+          "斯科格丝拉施展以下法术之一，使用魅力作为施法属性（法术豁免{@dc 15}）："
+        ],
+        "will": [
+          "{@spell 交友术|XPHB}",
+          "{@spell 鸣雷破|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 召雷术|XPHB}",
+              "{@spell 侦测思想|XPHB}",
+              "{@spell 易容术|XPHB}",
+              "{@spell 冰风暴|XPHB}",
+              "{@spell 风墙术|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "type": "spellcasting",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "斯科格丝拉发动三次爪击攻击。它可以用攫抓藤蔓或施法替换其中一次爪击攻击。"
+        ]
+      },
+      {
+        "name": "爪击",
+        "ENG_name": "Claw",
+        "entries": [
+          "{@atkr m} {@hit 7}，触及 10 尺，单一目标。{@h}8（{@damage 1d8 + 4}）挥砍伤害外加 7（{@damage 2d6}）毒素伤害。"
+        ]
+      },
+      {
+        "name": "攫抓藤蔓",
+        "ENG_name": "Grasping Vines",
+        "entries": [
+          "{@actSave str} {@dc 15}，15 尺内斯科格丝拉可见的一体型不超过中型的生物。{@actSaveFail} 目标被朝斯科格丝拉近拉至多 10 尺，并陷入{@condition 受擒|XPHB}状态（逃脱{@dc 15}）。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "空心陷阱",
+        "ENG_name": "Hollow Trap",
+        "entries": [
+          "斯科格丝拉将一名处于{@condition 受擒|XPHB}状态的生物拉入它空心的躯体。以此方式被持留期间，目标不再被{@condition 受擒|XPHB}，但陷入{@condition 目盲|XPHB}和{@condition 束缚|XPHB}状态，且在它的每个回合开始时受到 7（{@damage 2d6}）挥砍伤害和 7（{@damage 2d6}）毒素伤害。如果此伤害使一名类人生物降至 0 {@variantrule 生命值|XPHB}，该生物视为{@variantrule 伤势稳定|XPHB}，并陷入{@condition 麻痹|XPHB}状态。此状态持续 12 小时，或直到该{@condition 麻痹|XPHB}生物恢复{@variantrule 生命值|XPHB}。",
+          "被持留生物对斯科格丝拉体外的攻击和其他效应而言处于{@variantrule 掩护|XPHB|全身掩护}。体内持有一名生物期间，斯科格丝拉无法将另一名生物拉入其空腔。",
+          "若一回合内斯科格丝拉体内的一名生物对斯科格丝拉造成至少 15 伤害，它在该回合结束时必须成功通过一次{@dc 13}的体质豁免，否则将吐出那名生物，使其落在斯科格丝拉 5 尺内的空间，并陷入{@condition 倒地|XPHB}状态。",
+          "若斯科格丝拉死亡，被持留生物不再陷入{@condition 束缚|XPHB}或{@condition 麻痹|XPHB}状态，并可以使用 5 尺移动力逃离尸体，以{@condition 倒地|XPHB}状态脱离。"
+        ]
+      }
+    ],
+    "damageTags": [
+      "S",
+      "I"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "blinded",
+      "restrained",
+      "paralyzed",
+      "prone"
+    ],
+    "ENG_name": "Skogsra"
+  },
+  "en": {
+    "name": "Skogsra",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "20d8 + 40",
+      "average": 130
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "deception": "+7",
+      "insight": "+6",
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Common",
+      "Sylvan"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The skogsra casts one of the following spells, using Charisma as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell Friends|XPHB}",
+          "{@spell Thunderclap|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Call Lightning|XPHB}",
+              "{@spell Detect Thoughts|XPHB}",
+              "{@spell Disguise Self|XPHB}",
+              "{@spell Ice Storm|XPHB}",
+              "{@spell Wind Wall|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The skogsra makes three Claw attacks. In place of one Claw attack, it can use Grasping Vines or Spellcasting."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atkr m} {@hit 7} to hit, reach 10 ft., one target. {@h}8 ({@damage 1d8 + 4}) Slashing damage plus 7 ({@damage 2d6}) Poison damage."
+        ]
+      },
+      {
+        "name": "Grasping Vines",
+        "entries": [
+          "{@actSave str} {@dc 15} One Medium or smaller creature the skogsra can see within 15 feet. {@actSaveFail} The target is pulled up to 10 feet toward the skogsra and has the {@condition Grappled|XPHB} condition (escape {@dc 15})."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Hollow Trap",
+        "entries": [
+          "The skogsra pulls a creature with the {@condition Grappled|XPHB} condition into its hollow body. While held in this way, the target isn't {@condition Grappled|XPHB} but has the {@condition Blinded|XPHB} and {@condition Restrained|XPHB} conditions, and it takes 7 ({@damage 2d6}) Slashing damage and 7 ({@damage 2d6}) Poison damage at the start of each of its turns. If this damage reduces a Humanoid creature to 0 {@variantrule Hit Points|XPHB}, that creature is considered {@variantrule Stable|XPHB} and has the {@condition Paralyzed|XPHB} condition. This condition lasts for 12 hours or until the {@condition Paralyzed|XPHB} creature regains {@variantrule Hit Points|XPHB}.",
+          "The held creature has {@variantrule Cover|XPHB|Total Cover} against attacks and other effects outside the skogsra. While holding a creature within its body, the skogsra can't pull another creature into its hollow.",
+          "If the skogsra takes 15 damage or more on a single turn from a creature inside it, it must succeed on a {@dc 13} Constitution saving throw at the end of that turn or regurgitate that creature, which falls in a space within 5 feet of the skogsra and has the {@condition Prone|XPHB} condition.",
+          "If the skogsra dies, a held creature no longer has the {@condition Restrained|XPHB} or {@condition Paralyzed|XPHB} condition and can escape from the corpse using 5 feet of movement, exiting with the {@condition Prone|XPHB} condition."
+        ]
+      }
+    ],
+    "damageTags": [
+      "I",
+      "S"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "grappled",
+      "paralyzed",
+      "prone",
+      "restrained"
+    ]
+  },
+  "displayName": {
+    "zh": "斯科格丝拉",
+    "en": "Skogsra"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

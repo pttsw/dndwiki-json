@@ -1,0 +1,305 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Heavy Response Unit (HRU)|MH",
+  "id": "Heavy Response Unit (HRU)|MH",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "MH",
+  "page": 47,
+  "displayName": {
+    "zh": "重型反应部队（HRU）",
+    "en": "Heavy Response Unit (HRU)"
+  },
+  "mainSource": {
+    "source": "MH",
+    "page": 47
+  },
+  "allSources": [
+    {
+      "source": "MH",
+      "page": 47
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "any race"
+    ]
+  },
+  "str": 15,
+  "dex": 18,
+  "con": 16,
+  "int": 11,
+  "wis": 12,
+  "cha": 15,
+  "save": {
+    "str": "+7",
+    "dex": "+5",
+    "con": "+4"
+  },
+  "cr": "5",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/MH/HeavyResponseUnitToken.webp"
+  },
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "X"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "RW"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "deafened"
+  ],
+  "hasFluff": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "重型反应部队（HRU）",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "{@item 破门突入装备|MH}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "athletics": "+5",
+      "intimidation": "+10"
+    },
+    "passive": 11,
+    "resist": [
+      "slashing",
+      {
+        "resist": [
+          "piercing"
+        ],
+        "note": "来自枪械",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "任一种语言（通常为通用语）"
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "重型反应部队进行三次远程攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Tactical Shotgun",
+        "name": "战术霰弹枪",
+        "entries": [
+          "{@atk rw} {@hit 7}命中，射程 30/90 尺，单一目标。{@h}11（{@damage 2d8 + 4}）点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Flashbang",
+        "name": "闪光弹",
+        "entries": [
+          "{@atk rw} {@hit 5}命中，射程 30/60 尺，单一目标。闪光弹 20 尺内的每个生物必须进行一次敏捷豁免（{@dc 13}），否则{@condition 目盲}且{@condition 耳聋}直到你的下回合结束。"
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "ENG_name": "Special Response Units Weaponry",
+        "type": "variant",
+        "name": "特种反应部队武器",
+        "entries": [
+          {
+            "type": "entries",
+            "entries": [
+              "反应部队会根据部署局势更换其武器与装备。一般而言，你可以将轻型反应部队的武器换为{@item 战术霰弹枪|MH|战术霰弹枪}或{@item 突击步枪|MH|突击步枪}。对于重型反应部队，你可以把{@item 战术霰弹枪|MH|战术霰弹枪}换为{@item 突击步枪|MH|突击步枪}或{@item 轻机枪|MH}。",
+              "你还可以按需添加{@item 塑性炸药|MH|塑性炸药}、{@item 催泪弹|MH}手榴弹及武器配件（如{@item 消音器|MH|消音器}与{@item XREP霰弹(10)|MH|XREP霰弹}）。"
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Heavy Response Unit (HRU; Assault Rifle)",
+        "name": "重型反应部队（HRU；突击步枪）",
+        "source": "MH",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "战术霰弹枪",
+            "items": {
+              "ENG_name": "Assault Rifle",
+              "name": "突击步枪",
+              "entries": [
+                "{@atk rw} {@hit 7}命中，射程 100/300 尺，单一目标。{@h}11（{@damage 2d8 + 4}）点穿刺伤害。"
+              ]
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "ENG_name": "Light Response Unit (LRU; Light Machinegun)",
+        "name": "轻型反应部队（LRU；轻机枪）",
+        "source": "MH",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "战术霰弹枪",
+            "items": {
+              "ENG_name": "Light Machinegun",
+              "name": "轻机枪",
+              "entries": [
+                "{@atk rw} {@hit 7}命中，射程 150/450 尺，单一目标。{@h}11（{@damage 2d10 + 4}）点穿刺伤害。"
+              ]
+            }
+          }
+        },
+        "variant": null
+      }
+    ],
+    "ENG_name": "Heavy Response Unit (HRU)"
+  },
+  "en": {
+    "name": "Heavy Response Unit (HRU)",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "{@item forced entry unit|MH}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "athletics": "+5",
+      "intimidation": "+10"
+    },
+    "passive": 11,
+    "resist": [
+      "slashing",
+      {
+        "resist": [
+          "piercing"
+        ],
+        "note": "from firearms",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "any one language (usually Common)"
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The heavy response unit makes three ranged attacks."
+        ]
+      },
+      {
+        "name": "Tactical Shotgun",
+        "entries": [
+          "{@atk rw} {@hit 7} to hit, range 30/90 ft., one target. {@h}11 ({@damage 2d8 + 4}) piercing damage."
+        ]
+      },
+      {
+        "name": "Flashbang",
+        "entries": [
+          "{@atk rw} {@hit 5} to hit, range 30/60 ft., one target. Each creature within 20 feet of the flashbang must make a Dexterity saving throw ({@dc 13}) or be {@condition blinded} and {@condition deafened} until the end of your next turn."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Special Response Units Weaponry",
+        "entries": [
+          {
+            "type": "entries",
+            "entries": [
+              "The response units varies their weapons and equipment depending on the situation they are deployed. In general, you can replace the light response unit weapon to a {@item Shotgun, tactical|MH|tactical shotgun} or an {@item Rifle, assault|MH|assault rifle}. For the heavy response unit, you can replace the {@item Shotgun, tactical|MH|tactical shotgun} to an {@item Rifle, assault|MH|assault rifle} or a {@item light machinegun|MH}.",
+              "You can also add {@item plastic explosive|MH|plastic explosives}, {@item tear gas|MH} grenades and weapon accessories (such as {@item suppressor|MH|suppressors} and {@item XREP shotgun shells (10)|MH|XREP shotgun shells}) when needed."
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Heavy Response Unit (HRU; Assault Rifle)",
+        "source": "MH",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Tactical Shotgun",
+            "items": {
+              "name": "Assault Rifle",
+              "entries": [
+                "{@atk rw} {@hit 7} to hit, range 100/300 ft., one target. {@h}11 ({@damage 2d8 + 4}) piercing damage."
+              ]
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "name": "Light Response Unit (LRU; Light Machinegun)",
+        "source": "MH",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Tactical Shotgun",
+            "items": {
+              "name": "Light Machinegun",
+              "entries": [
+                "{@atk rw} {@hit 7} to hit, range 150/450 ft., one target. {@h}11 ({@damage 2d10 + 4}) piercing damage."
+              ]
+            }
+          }
+        },
+        "variant": null
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

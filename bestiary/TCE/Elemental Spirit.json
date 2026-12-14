@@ -1,0 +1,589 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Elemental Spirit|TCE",
+  "id": "Elemental Spirit|TCE",
+  "Rules2024": false,
+  "source": "TCE",
+  "page": 111,
+  "displayName": {
+    "zh": "元素灵魄",
+    "en": "Elemental Spirit"
+  },
+  "mainSource": {
+    "source": "TCE",
+    "page": 111
+  },
+  "allSources": [
+    {
+      "source": "TCE",
+      "page": 111
+    },
+    {
+      "source": "XPHB",
+      "page": 325
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 4,
+  "size": [
+    "M"
+  ],
+  "type": "elemental",
+  "str": 18,
+  "dex": 15,
+  "con": 17,
+  "int": 4,
+  "wis": 10,
+  "cha": 16,
+  "conditionImmune": [
+    "exhaustion",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "unconscious"
+  ],
+  "tokenCustom": true,
+  "traitTags": [
+    "Amorphous"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "P"
+  ],
+  "damageTags": [
+    "B",
+    "F"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Elemental Spirit|XPHB"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Elemental Spirit|XPHB"
+  ],
+  "zh": {
+    "name": "元素灵魄",
+    "reprintedAs": [
+      "元素灵魄|XPHB"
+    ],
+    "summonedBySpell": "元素召唤术|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶（天生护甲）"
+      }
+    ],
+    "hp": {
+      "special": "50+每比四环高的法术环阶 10 点"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 40,
+        "condition": "（悬浮）（仅限气）"
+      },
+      "burrow": {
+        "number": 40,
+        "condition": "（仅土）"
+      },
+      "swim": {
+        "number": 40,
+        "condition": "（仅水中）"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "resist": [
+      {
+        "resist": [
+          "lightning",
+          "thunder"
+        ],
+        "cond": true,
+        "note": "（仅气）"
+      },
+      {
+        "resist": [
+          "piercing",
+          "slashing"
+        ],
+        "cond": true,
+        "note": "（仅土）"
+      },
+      {
+        "resist": [
+          "acid"
+        ],
+        "cond": true,
+        "note": "（仅水）"
+      }
+    ],
+    "immune": [
+      "poison",
+      {
+        "immune": [
+          "fire"
+        ],
+        "cond": true,
+        "note": "（仅火）"
+      }
+    ],
+    "languages": [
+      "原初语",
+      "理解你所说的语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Amorphous Form (Air, Fire, and Water Only)",
+        "name": "不定形态（仅气、火、水）",
+        "entries": [
+          "该元素生物能够轻松穿过最窄 1 寸宽的狭窄空间而无需挤身通过。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该元素发动等同于法术环阶半数（向下取整）次数的攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4} + {@summonSpellLevel} 钝击伤害（仅限气、土和水）或火焰伤害（仅限火）。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Elemental Spirit (Air)",
+        "name": "元素灵魄（气）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "不定形态（仅气、火、水）",
+                "with": "不定形态"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "猛击",
+            "items": {
+              "ENG_name": "Slam",
+              "name": "猛击",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4} + {@summonSpellLevel} 钝击伤害。"
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "fly": {
+            "number": 40,
+            "condition": "(悬浮)"
+          },
+          "canHover": true
+        },
+        "resist": [
+          "lightning",
+          "thunder"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "ENG_name": "Elemental Spirit (Earth)",
+        "name": "元素灵魄（土）",
+        "source": "TCE",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "猛击",
+            "items": {
+              "ENG_name": "Slam",
+              "name": "猛击",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4} + {@summonSpellLevel} 钝击伤害。"
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "burrow": 40
+        },
+        "resist": [
+          "piercing",
+          "slashing"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "trait": null,
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "ENG_name": "Elemental Spirit (Fire)",
+        "name": "元素灵魄（火）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "不定形态（仅气、火、水）",
+                "with": "不定形态"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "猛击",
+            "items": {
+              "ENG_name": "Slam",
+              "name": "猛击",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4} + {@summonSpellLevel} 火焰伤害。"
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40
+        },
+        "immune": [
+          "poison",
+          "fire"
+        ],
+        "damageTags": [
+          "F"
+        ]
+      },
+      {
+        "ENG_name": "Elemental Spirit (Water)",
+        "name": "元素灵魄（水）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "不定形态（仅气、火、水）",
+                "with": "不定形态"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "猛击",
+            "items": {
+              "ENG_name": "Slam",
+              "name": "猛击",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4} + {@summonSpellLevel} 钝击伤害。"
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 40
+        },
+        "resist": [
+          "acid"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "damageTags": [
+          "B"
+        ]
+      }
+    ],
+    "ENG_name": "Elemental Spirit"
+  },
+  "en": {
+    "name": "Elemental Spirit",
+    "reprintedAs": [
+      "Elemental Spirit|XPHB"
+    ],
+    "summonedBySpell": "Summon Elemental|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "11 + the level of the spell (natural armor)"
+      }
+    ],
+    "hp": {
+      "special": "50 + 10 for each spell level above 4th"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 40,
+        "condition": "(air only; hover)"
+      },
+      "burrow": {
+        "number": 40,
+        "condition": "(earth only)"
+      },
+      "swim": {
+        "number": 40,
+        "condition": "(water only)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 10,
+    "resist": [
+      {
+        "resist": [
+          "lightning",
+          "thunder"
+        ],
+        "cond": true,
+        "note": "(Air only)"
+      },
+      {
+        "resist": [
+          "piercing",
+          "slashing"
+        ],
+        "cond": true,
+        "note": "(Earth only)"
+      },
+      {
+        "resist": [
+          "acid"
+        ],
+        "cond": true,
+        "note": "(Water only)"
+      }
+    ],
+    "immune": [
+      "poison",
+      {
+        "immune": [
+          "fire"
+        ],
+        "cond": true,
+        "note": "(Fire only)"
+      }
+    ],
+    "languages": [
+      "Primordial",
+      "understands the languages you speak"
+    ],
+    "trait": [
+      {
+        "name": "Amorphous Form (Air, Fire, and Water Only)",
+        "entries": [
+          "The elemental can move through a space as narrow as 1 inch wide without squeezing."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The elemental makes a number of attacks equal to half this spell's level (rounded down)."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d10 + 4} + {@summonSpellLevel} bludgeoning damage (Air, Earth, and Water only) or fire damage (Fire only)."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Elemental Spirit (Air)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Amorphous Form (Air, Fire, and Water Only)",
+                "with": "Amorphous Form"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Slam",
+            "items": {
+              "name": "Slam",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d10 + 4} + {@summonSpellLevel} bludgeoning damage."
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "fly": {
+            "number": 40,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "resist": [
+          "lightning",
+          "thunder"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "name": "Elemental Spirit (Earth)",
+        "source": "TCE",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Slam",
+            "items": {
+              "name": "Slam",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d10 + 4} + {@summonSpellLevel} bludgeoning damage."
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "burrow": 40
+        },
+        "resist": [
+          "piercing",
+          "slashing"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "trait": null,
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "name": "Elemental Spirit (Fire)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Amorphous Form (Air, Fire, and Water Only)",
+                "with": "Amorphous Form"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Slam",
+            "items": {
+              "name": "Slam",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d10 + 4} + {@summonSpellLevel} fire damage."
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40
+        },
+        "immune": [
+          "poison",
+          "fire"
+        ],
+        "damageTags": [
+          "F"
+        ]
+      },
+      {
+        "name": "Elemental Spirit (Water)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Amorphous Form (Air, Fire, and Water Only)",
+                "with": "Amorphous Form"
+              }
+            }
+          ],
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Slam",
+            "items": {
+              "name": "Slam",
+              "entries": [
+                "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d10 + 4} + {@summonSpellLevel} bludgeoning damage."
+              ]
+            }
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 40
+        },
+        "resist": [
+          "acid"
+        ],
+        "immune": [
+          "poison"
+        ],
+        "damageTags": [
+          "B"
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

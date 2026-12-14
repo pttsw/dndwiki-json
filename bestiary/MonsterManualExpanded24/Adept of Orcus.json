@@ -1,0 +1,261 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Adept of Orcus|MonsterManualExpanded24",
+  "id": "Adept of Orcus|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "undead",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Adept of Orcus|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Adept of Orcus|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 77,
+      "formula": "14d8 + 14"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Common"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Adept of Orcus",
+    "source": "MonsterManualExpanded24",
+    "page": 115,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 77,
+      "formula": "14d8 + 14"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 17,
+    "dex": 17,
+    "con": 12,
+    "int": 12,
+    "wis": 16,
+    "cha": 11,
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 13,
+    "resist": [
+      "necrotic"
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "poisoned"
+    ],
+    "languages": [
+      "Common"
+    ],
+    "cr": "3",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The adept of Orcus casts one of the following spells, and using Wisdom as the spellcasting ability (spell save {@dc 13}, {@hit 5} to hit with spell attacks):"
+        ],
+        "will": [
+          "{@spell Mending|XPHB}",
+          "{@spell Resistance|XPHB}",
+          "{@spell Thaumaturgy|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Bestow Curse|XPHB}",
+              "{@spell Vampiric Touch|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Boon of Orcus (2/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The adept of Orcus casts Blindness/ Deafness, {@spell Command|XPHB} (level 2 version), or {@spell Ray of Enfeeblement|XPHB}, requiring no Material components and using the same spellcasting ability as Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "2",
+            "spells": [
+              "{@spell Command|XPHB} (level 2 version)",
+              "{@spell Ray of Enfeeblement|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Stench",
+        "entries": [
+          "{@actSave con} {@dc 11}, any creature that starts its turn in a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the adept of Orcus. {@actSaveFail} The target has the {@condition Poisoned|XPHB} condition until the start of its next turn. {@actSaveSuccess} The target is immune to this adept of Orcus's Stench for 24 hours."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The adept of Orcus makes one Bite attack and one Claw or Cleaver attack."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}7 ({@damage 1d8 + 3}) Piercing damage plus 9 ({@damage 2d8}) Necrotic damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}10 ({@damage 2d6 + 3}) Slashing damage. If the target is a non-Undead creature, it is subjected to the following effect. {@actSave con} {@dc 11}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Cleaver",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}14 ({@damage 2d10 + 3}) Slashing damage."
+        ]
+      },
+      {
+        "name": "Necrotic Bolt",
+        "entries": [
+          "{@atkr r} {@hit 5}, range 120 ft. {@h}16 ({@damage 3d8 + 3}) Necrotic damage and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "C"
+    ],
+    "damageTags": [
+      "N",
+      "P",
+      "S"
+    ],
+    "damageTagsSpell": [
+      "N"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA",
+      "RA"
+    ],
+    "conditionInflict": [
+      "paralyzed",
+      "poisoned"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Adept of Orcus.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Adept of Orcus"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 115
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 115
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

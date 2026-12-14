@@ -1,0 +1,220 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Dreamer Vampire (Adult)|GrimHollowMG24",
+  "id": "Dreamer Vampire (Adult)|GrimHollowMG24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "traitTags": [
+    "Legendary Resistances",
+    "Regeneration",
+    "Spider Climb",
+    "Sunlight Sensitivity"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Dreamer Vampire (Adult)|GHMG"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Dreamer Vampire (Adult)|GHMG",
+    "Dreamer Vampire (Adult)|GHMG",
+    "Dreamer Vampire (Adult)|GHMG",
+    "Dreamer Vampire (Adult)|GHMG",
+    "Dreamer Vampire (Adult)|GHMG"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "_copy": "",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d8 + 100"
+    },
+    "dex": "",
+    "con": "",
+    "int": "",
+    "save": "",
+    "skill": {
+      "athletics": "+9",
+      "insight": "+7",
+      "perception": "+7",
+      "stealth": "+8"
+    },
+    "resist": "",
+    "tokenHref": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Dreamer Vampire (Adult)",
+    "source": "GrimHollowMG24",
+    "page": 391,
+    "_copy": {
+      "name": "Adult Vampire",
+      "source": "GrimHollowMG24",
+      "_mod": {
+        "trait": [
+          {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+              "with": "Legendary Resistance (3/Day)"
+            }
+          },
+          {
+            "mode": "insertArr",
+            "index": 1,
+            "items": [
+              {
+                "name": "Nightmare Walker",
+                "entries": [
+                  "To benefit from a {@variantrule Long Rest|XPHB}, the vampire must touch the dreams of at least one Humanoid within 1 mile. After finishing a {@variantrule Long Rest|XPHB}, the vampire gains one skill or tool proficiency until the end of its next {@variantrule Long Rest|XPHB}."
+                ]
+              }
+            ]
+          }
+        ],
+        "action": [
+          {
+            "mode": "replaceArr",
+            "replace": "Multiattack",
+            "items": {
+              "name": "Multiattack",
+              "entries": [
+                "The vampire makes two Claw attacks and uses Bite or Nightmare Killer."
+              ]
+            }
+          },
+          {
+            "mode": "replaceArr",
+            "replace": "Bite",
+            "items": {
+              "name": "Bite",
+              "entries": [
+                "{@actSave con} {@dc 17}, one creature within 5 feet that is willing or that has the {@condition Charmed|XPHB}, {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition. {@actSaveFail} 9 ({@damage 2d4 + 4}) Piercing damage plus 14 ({@damage 4d6}) Psychic damage. The target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains {@variantrule Hit Points|XPHB} equal to that amount. A Humanoid reduced to 0 {@variantrule Hit Points|XPHB} by this damage and then buried rises the following sunset as a vampire spawn under the vampire's control."
+              ]
+            }
+          },
+          {
+            "mode": "removeArr",
+            "names": "Bewitch"
+          },
+          {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Nightmare Killer {@recharge}",
+                "entries": [
+                  "{@actSave wis} {@dc 16}, one creature the vampire can see within 120 feet. {@actSaveFail} 22 ({@damage 4d10}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition. The target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by an amount equal to the Psychic damage taken, and the vampire regains {@variantrule Hit Points|XPHB} equal to that amount.",
+                  "While {@condition Frightened|XPHB}, the target is immersed in an illusory dreamscape in which the vampire is a manifestation of the target's fears. If it chooses, the vampire can prevent the target from sensing {@variantrule Friendly [Attitude]|XPHB|Friendly} creatures. The target rationalizes any inconsistencies between the real world and the dreamscape.",
+                  "On its turn, the vampire can forego its Bite and force the target to repeat the save, taking damage again on a failure or ending the effect on itself on a success. Otherwise, the effect lasts for 1 minute, ending early if the vampire dies or ends its turn more than 120 feet from the target."
+                ]
+              }
+            ]
+          }
+        ],
+        "reaction": [
+          {
+            "mode": "replaceArr",
+            "replace": "Misty Escape",
+            "items": [
+              {
+                "name": "Dreamer Escape",
+                "entries": [
+                  "{@actTrigger} The vampire drops to 0 {@variantrule Hit Points|XPHB} outside its resting place. {@actResponse} The vampire shape-shifts into a cloud of luminous ectoplasmic vapor ({@variantrule Speed|XPHB} 5 ft., {@variantrule Fly Speed|XPHB} 30 ft. [Hover]) that sheds Dim Light in a 10-foot radius. Anything it is wearing transforms with it. If the vampire can't shape-shift, it is destroyed.",
+                  "While in vapor form, the vampire can't take any actions, speak, or manipulate objects. It is weightless and can enter an enemy's space and stop there. If air can pass through a space, the mist can do so, but it can't pass through liquid. It has {@variantrule Resistance|XPHB} to all damage, except the damage it takes from sunlight. If the vampire ends its turn inside an object, the vampire dies and returns to its true form, its body merged with the object.",
+                  "While it has 0 {@variantrule Hit Points|XPHB} in vapor form, the vampire dies if it takes damage three times or Radiant damage once. It can't return to its vampire form, and it must reach its resting place within 2 hours or be destroyed. Once in its resting place, it returns to its vampire form and has the {@condition Paralyzed|XPHB} condition until it regains any {@variantrule Hit Points|XPHB}. It regains 1 {@variantrule Hit Points|XPHB|Hit Point} after spending an hour there."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "_preserve": {
+        "legendaryGroup": true
+      }
+    },
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d8 + 100"
+    },
+    "dex": 16,
+    "con": 20,
+    "int": 16,
+    "save": {
+      "dex": "+8",
+      "wis": "+7"
+    },
+    "skill": {
+      "athletics": "+9",
+      "insight": "+7",
+      "perception": "+7",
+      "stealth": "+8"
+    },
+    "resist": [
+      "psychic",
+      "poison"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowMG24/Tokens/DreamerVampire(Adult).webp"
+    },
+    "senseTags": [
+      "D"
+    ],
+    "damageTags": [
+      "P",
+      "R",
+      "S",
+      "Y"
+    ],
+    "miscTags": [
+      "AOE",
+      "HPR",
+      "MW"
+    ],
+    "conditionInflict": [
+      "frightened"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Dreamer Vampire (Adult)"
+  },
+  "mainSource": {
+    "source": "GrimHollowMG24",
+    "page": 391
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowMG24",
+      "page": 391
+    },
+    {
+      "source": "GHMG",
+      "page": 391
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

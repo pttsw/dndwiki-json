@@ -1,0 +1,458 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_The Gardener|QftIS",
+  "id": "The Gardener|QftIS",
+  "Rules2024": false,
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "QftIS",
+  "page": 200,
+  "displayName": {
+    "zh": "耕耘者",
+    "en": "The Gardener"
+  },
+  "mainSource": {
+    "source": "QftIS",
+    "page": 200
+  },
+  "allSources": [
+    {
+      "source": "QftIS",
+      "page": 200
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "fey",
+    "tags": [
+      "archfey",
+      "druid"
+    ]
+  },
+  "str": 21,
+  "dex": 16,
+  "con": 20,
+  "int": 17,
+  "wis": 20,
+  "cha": 18,
+  "save": {
+    "dex": "+7",
+    "con": "+9",
+    "wis": "+9",
+    "cha": "+8"
+  },
+  "resist": [
+    "cold",
+    "fire"
+  ],
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "cr": "12",
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "U"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DU",
+    "E",
+    "S"
+  ],
+  "damageTags": [
+    "B",
+    "Y"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedLegendary": [
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "耕耘者",
+    "alignment": [
+      "N",
+      "G"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 209,
+      "formula": "22d8 + 110"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "insight": "+9",
+      "nature": "+11",
+      "perception": "+9",
+      "survival": "+13"
+    },
+    "senses": [
+      "真实视觉 120 尺"
+    ],
+    "passive": 19,
+    "languages": [
+      "通用语",
+      "德鲁伊语",
+      "精灵语",
+      "木族语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "园丁施放以下法术之一，不需要材料成分，并使用感知作为施法能力（法术豁免{@dc 17}）："
+        ],
+        "will": [
+          "{@spell 德鲁伊伎俩}",
+          "{@spell 动物交谈}",
+          "{@spell 植物交谈}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 启蒙术}（作为动作）",
+              "{@spell 神莓术}",
+              "{@spell 植物滋长}（仅动作）"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 英雄宴}（作为一个动作）",
+              "{@spell 传送术}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Fey Rebirth",
+        "name": "精类重生",
+        "entries": [
+          "如果园丁在永恒花园中死亡，他们会在花园内的安全地点在{@dice 1d4}天后以全部生命值复活。"
+        ]
+      },
+      {
+        "ENG_name": "Legendary Resistance (3/Day)",
+        "name": "传奇抗性 (3/日)",
+        "entries": [
+          "如果园丁豁免失败，他们可以选择成功。"
+        ]
+      },
+      {
+        "ENG_name": "Unfettered Steps",
+        "name": "无拘束步伐",
+        "entries": [
+          "园丁不受困难地形影响。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "园丁进行两次藤蔓攻击，并在可用时可以使用宁静之息。"
+        ]
+      },
+      {
+        "ENG_name": "Vine",
+        "name": "藤蔓",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 10 尺，单一目标。{@h}11 ({@damage 1d12 + 5}) 钝击伤害加上 9 ({@damage 2d8}) 心灵伤害，如果目标是一个大型或更小的生物，藤蔓会缠绕住目标，目标进入{@condition 受擒}状态（逃脱{@dc 17}）。藤蔓在目标不再{@condition 受擒}时消失，或者当园丁愿意时（无需动作）。被藤蔓至 0 生命值的生物将进入{@condition 昏迷}状态，但会稳定而不是死亡。"
+        ]
+      },
+      {
+        "ENG_name": "Breath of Tranquility {@recharge 5}",
+        "name": "宁静之息 {@recharge 5}",
+        "entries": [
+          "园丁在 30 英尺锥形范围内呼出催眠蒸汽。该区域内的每个生物必须成功进行一次{@dc 17}体质豁免，否则将获得{@condition 中毒}状态。{@condition 中毒}的生物必须在其下一回合结束时重复进行豁免。如果豁免失败，它将获得{@condition 昏迷}状态；如果豁免成功，效果将结束。一个{@condition 昏迷}的生物不再处于{@condition 中毒}状态，并保持{@condition 昏迷}1 小时，直到它受到伤害，或有生物使用动作将其摇醒。"
+        ]
+      }
+    ],
+    "reactionHeader": [
+      "园丁每轮可以进行多达三次反应，但每回合只能进行一次。"
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Pacification",
+        "name": "安抚",
+        "entries": [
+          "当距离园丁 120 尺内的生物对园丁造成伤害时，那个生物会受到 10（{@damage 3d6}）点心灵伤害，并且园丁会连同他们穿戴或携带的任何物品一起传送到他们能看到的 15 尺内的未被占据的空间。如果生物因心灵伤害而将生命值降至 0 点，则会进入{@condition 昏迷}状态，而不是死亡。"
+        ]
+      },
+      {
+        "ENG_name": "Spell Refuge",
+        "name": "法术避难所",
+        "entries": [
+          "当园丁或距离园丁 30 尺内的生物受到来自法术的伤害时，园丁选择最多 5 个距离他们自己 30 尺内的生物。园丁和被选择的生物对触发法术的所有伤害具有抗性。"
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "ENG_name": "The Gardener",
+      "name": "耕耘者",
+      "source": "QftIS"
+    },
+    "ENG_name": "The Gardener"
+  },
+  "en": {
+    "name": "The Gardener",
+    "alignment": [
+      "N",
+      "G"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 209,
+      "formula": "22d8 + 110"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "insight": "+9",
+      "nature": "+11",
+      "perception": "+9",
+      "survival": "+13"
+    },
+    "senses": [
+      "truesight 120 ft."
+    ],
+    "passive": 19,
+    "languages": [
+      "Common",
+      "Druidic",
+      "Elvish",
+      "Sylvan"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The Gardener casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 17}):"
+        ],
+        "will": [
+          "{@spell Druidcraft}",
+          "{@spell Speak with Animals}",
+          "{@spell Speak with Plants}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Awaken} (as an action)",
+              "{@spell Goodberry}",
+              "{@spell Plant Growth} (as an action only)"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Heroes' Feast} (as an action)",
+              "{@spell Teleport}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Fey Rebirth",
+        "entries": [
+          "If the Gardener dies in the Eternal Garden, they revive with all their hit points {@dice 1d4} days later in a safe location within the garden."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If the Gardener fails a saving throw, they can choose to succeed instead."
+        ]
+      },
+      {
+        "name": "Unfettered Steps",
+        "entries": [
+          "The Gardener is unaffected by difficult terrain."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The Gardener makes two Vine attacks and can use Breath of Tranquility if available."
+        ]
+      },
+      {
+        "name": "Vine",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}11 ({@damage 1d12 + 5}) bludgeoning damage plus 9 ({@damage 2d8}) psychic damage, and if the target is a Large or smaller creature, the vine wraps around the target, and the target has the {@condition grappled} condition (escape {@dc 17}). The vine vanishes when the target is no longer {@condition grappled}, or when the Gardener wills it to (no action required). A creature reduced to 0 hit points by the vine has the {@condition unconscious} condition but is stable instead of dying."
+        ]
+      },
+      {
+        "name": "Breath of Tranquility {@recharge 5}",
+        "entries": [
+          "The Gardener exhales soporific vapor in a 30-foot cone. Each creature in that area must succeed on a {@dc 17} Constitution saving throw or have the {@condition poisoned} condition. A {@condition poisoned} creature must repeat the saving throw at the end of its next turn. On a failed save, it has the {@condition unconscious} condition, and on a successful save, the effect ends on it. An {@condition unconscious} creature is no longer {@condition poisoned} and remains {@condition unconscious} for 1 hour, until it takes damage, or until a creature uses an action to shake it awake."
+        ]
+      }
+    ],
+    "reactionHeader": [
+      "The Gardener can take up to three reactions per round but only one per turn."
+    ],
+    "reaction": [
+      {
+        "name": "Pacification",
+        "entries": [
+          "When a creature within 120 feet of the Gardener damages the Gardener, that creature takes 10 ({@damage 3d6}) psychic damage, and the Gardener teleports, along with anything they are wearing or carrying, to an unoccupied space they can see within 15 feet. A creature reduced to 0 hit points by the psychic damage has the {@condition unconscious} condition and is stable instead of dying."
+        ]
+      },
+      {
+        "name": "Spell Refuge",
+        "entries": [
+          "When the Gardener or a creature within 30 feet of the Gardener takes damage from a spell, the Gardener chooses up to 5 creatures within 30 feet of themself. The Gardener and the chosen creatures have resistance to all damage from the triggering spell."
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "name": "The Gardener",
+      "source": "QftIS"
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "The Gardener is an archfey who adores the splendor of nature, the joy of song, and the glow of shared merriment. This ancient being once wandered the Feywild and worlds of the Material Plane until two dear friends created a wondrous garden and asked the Gardener to tend to it. The Gardener agreed to the request, then pulled the garden from the Material Plane and transformed it into a Domain of Delight—a region of the Feywild that bows to an archfey's will. This place became known as the Eternal Garden.",
+            "The Gardener abhors bloodshed and avoids killing even those who threaten the garden, preferring to entangle them in vines and pacify them with tranquilizing breaths of flowery mist."
+          ]
+        },
+        {
+          "type": "section",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The Gardener's Lair",
+              "entries": [
+                "The Gardener's lair is the entirety of the Eternal Garden."
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/QftIS/The Gardener.webp"
+          },
+          "width": 773,
+          "height": 1000
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "园丁是一位热爱自然之美、歌声之乐和共享欢乐之光的精类之王。这位古老的存在曾经漫游于妖精荒野和物质界的世界，直到两位亲爱的朋友创造了一个奇妙的花园，并请求园丁来照料它。园丁同意了这个请求，然后将花园从物质界拉出，并将其转变成了一个欢乐领域——一个服从精类之王意志的妖精荒野的区域。这个地方成为了众所周知的永恒花园。",
+            "园丁厌恶流血冲突，甚至避免杀害那些威胁花园的人，更倾向于用藤蔓缠绕他们，并用带有花香的平静气息使他们平静下来。"
+          ]
+        },
+        {
+          "type": "section",
+          "entries": [
+            {
+              "ENG_name": "The Gardener's Lair",
+              "name": "园丁的巢穴",
+              "type": "entries",
+              "entries": [
+                "园丁的巢穴就是永恒花园的全部。"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/QftIS/The Gardener.webp"
+          },
+          "width": 773,
+          "height": 1000
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Storm Giant|XMM",
+  "id": "Storm Giant|XMM",
+  "Rules2024": true,
+  "source": "XMM",
+  "page": 302,
+  "displayName": {
+    "zh": "风暴巨人",
+    "en": "Storm Giant"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 302
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 302
+    },
+    {
+      "source": "MM",
+      "page": 156
+    }
+  ],
+  "translator": "Balduo 等",
+  "srd52": true,
+  "referenceSources": [],
+  "size": [
+    "H"
+  ],
+  "type": "giant",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 7,
+    "average": 17
+  },
+  "str": 29,
+  "dex": 14,
+  "con": 20,
+  "int": 16,
+  "wis": 20,
+  "cha": 18,
+  "save": {
+    "str": "+14",
+    "con": "+10",
+    "wis": "+10",
+    "cha": "+9"
+  },
+  "resist": [
+    "cold"
+  ],
+  "immune": [
+    "lightning",
+    "thunder"
+  ],
+  "cr": "13",
+  "environment": [
+    "coastal",
+    "underwater"
+  ],
+  "treasure": [
+    "armaments"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/storm-giant.opus"
+  },
+  "traitTags": [
+    "Amphibious"
+  ],
+  "senseTags": [
+    "SD",
+    "U"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "GI"
+  ],
+  "damageTags": [
+    "L",
+    "S"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "AOE",
+    "MA",
+    "RA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "deafened"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Storm Giant|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Storm Giant|MM"
+  ],
+  "zh": {
+    "name": "风暴巨人",
+    "alignment": [
+      "C",
+      "G"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 230,
+      "formula": "20d12 + 100"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": {
+        "number": 25,
+        "condition": "(悬浮)"
+      },
+      "swim": 50,
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "athletics": "+14",
+      "history": "+8",
+      "perception": "+10"
+    },
+    "senses": [
+      "黑暗视觉 120 尺",
+      "真实视觉 30 尺"
+    ],
+    "passive": 20,
+    "languages": [
+      "通用语",
+      "巨人语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "巨人施展以下一道法术，无需材料成分并使用感知作为施法属性（法术豁免{@dc 18}）："
+        ],
+        "will": [
+          "{@spell 侦测魔法|XPHB}",
+          "{@spell 光亮术|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 操控天气|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Amphibious",
+        "name": "水陆两栖",
+        "entries": [
+          "巨人可以在空气和水中呼吸。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "巨人发动两次攻击，可使用风暴之剑或雷霆轰击的任意组合。"
+        ]
+      },
+      {
+        "ENG_name": "Storm Sword",
+        "name": "闪电风暴",
+        "entries": [
+          "{@atkr m} {@hit 14}，触及 10 尺。{@h}23（{@damage 4d6 + 9}）挥砍伤害外加 13（{@damage 3d8}）闪电伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Thunderbolt",
+        "name": "雷霆轰击",
+        "entries": [
+          "{@atkr r} {@hit 14}，射程 500 尺。{@h}22（{@damage 2d12 + 9}）闪电伤害，且目标陷入{@condition 目盲|XPHB}和{@condition 耳聋|XPHB}状态直至风暴巨人的下个回合开始。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Storm {@recharge 5}",
+        "name": "闪电风暴 {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 18}，以 500 尺内风暴巨人可见一点为源点，半径 10 尺、高 40 尺的{@variantrule 柱状 [效应区域]|XPHB|柱状}区域内的每名生物。{@actSaveFail} 55（{@damage 10d10}）闪电伤害。{@actSaveSuccess} 半伤。"
+        ]
+      }
+    ],
+    "ENG_name": "Storm Giant"
+  },
+  "en": {
+    "name": "Storm Giant",
+    "alignment": [
+      "C",
+      "G"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 230,
+      "formula": "20d12 + 100"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": {
+        "number": 25,
+        "condition": "(hover)"
+      },
+      "swim": 50,
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "athletics": "+14",
+      "history": "+8",
+      "perception": "+10"
+    },
+    "senses": [
+      "Darkvision 120 ft.",
+      "Truesight 30 ft."
+    ],
+    "passive": 20,
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The giant casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save {@dc 18}):"
+        ],
+        "will": [
+          "{@spell Detect Magic|XPHB}",
+          "{@spell Light|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Control Weather|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Amphibious",
+        "entries": [
+          "The giant can breathe air and water."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The giant makes two attacks, using Storm Sword or Thunderbolt in any combination."
+        ]
+      },
+      {
+        "name": "Storm Sword",
+        "entries": [
+          "{@atkr m} {@hit 14}, reach 10 ft. {@h}23 ({@damage 4d6 + 9}) Slashing damage plus 13 ({@damage 3d8}) Lightning damage."
+        ]
+      },
+      {
+        "name": "Thunderbolt",
+        "entries": [
+          "{@atkr r} {@hit 14}, range 500 ft. {@h}22 ({@damage 2d12 + 9}) Lightning damage, and the target has the {@condition Blinded|XPHB} and {@condition Deafened|XPHB} conditions until the start of the giant's next turn."
+        ]
+      },
+      {
+        "name": "Lightning Storm {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 18}, each creature in a 10-foot-radius, 40-foot-high {@variantrule Cylinder [Area of Effect]|XPHB|Cylinder} originating from a point the giant can see within 500 feet. {@actSaveFail} 55 ({@damage 10d10}) Lightning damage. {@actSaveSuccess} Half damage."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Storm Giant",
+          "entries": [
+            "Among the tallest giants, storm giants live amid extreme forces of nature. In palaces at the bottom of the sea and castles floating amid the clouds, they revel in the power of mighty storms. When angered, they can shape the weather and call down devastating lightning. More often, though, these giants watch the rise and fall of nations and interpret supernatural omens, interfering in the world only when they're needed most."
+          ],
+          "sum": "Giant of Seas and Skies",
+          "habitat": "{@filter Coastal|bestiary|environment=coastal}, {@filter Underwater|bestiary|environment=underwater}",
+          "treasure": "{@table Random Magic Items - Armaments|XDMG|Armaments}"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Storm Giant.webp"
+          },
+          "width": 1020,
+          "height": 2560,
+          "credit": "Taras Susak"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Storm Giant",
+          "name": "风暴巨人",
+          "type": "section",
+          "entries": [
+            "{@i 海洋与天空的巨人}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 海岸|bestiary|environment=海岸}, {@filter 水下|bestiary|environment=水下}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "{@table 随机魔法物品 - 武备|XDMG|武备}"
+                }
+              ]
+            },
+            "在最高的巨人中，风暴巨人生活在极端的自然力量之间。他们居住于海底的宫殿和漂浮于云端的城堡中，陶醉于强大风暴的力量。当被激怒时，他们可以操控天气并召唤毁灭性的闪电。然而，更多时候，这些巨人观察着国家的兴衰并解读超自然的预兆，仅在最为必要时才会干预世界。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Storm Giant.webp"
+          },
+          "width": 1020,
+          "height": 2560,
+          "credit": "Taras Susak"
+        }
+      ]
+    }
+  }
+}

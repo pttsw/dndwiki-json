@@ -1,0 +1,254 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Bewailer|MModule",
+  "id": "Bewailer|MModule",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Banshees"
+  ],
+  "type": "undead",
+  "traitTags": [
+    "Incorporeal Movement"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Common",
+      "Elvish"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "tokenUrl": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Bewailer",
+    "source": "MModule",
+    "page": 17,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 1,
+    "dex": 16,
+    "con": 14,
+    "int": 13,
+    "wis": 12,
+    "cha": 19,
+    "save": {
+      "wis": "+4",
+      "cha": "+7"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 11,
+    "resist": [
+      "acid",
+      "fire",
+      "lightning",
+      "thunder",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "cold",
+      "necrotic",
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained"
+    ],
+    "languages": [
+      "Common",
+      "Elvish"
+    ],
+    "cr": "7",
+    "trait": [
+      {
+        "name": "Detect Life",
+        "entries": [
+          "The bewailer can magically sense the presence of living creatures up to 5 miles away that aren't undead or constructs. She knows the general direction they're in but not their exact locations."
+        ]
+      },
+      {
+        "name": "Ethereal Sight",
+        "entries": [
+          "The bewailer can see 60 feet into the Ethereal Plane when it is on the Material Plane, and vice versa."
+        ]
+      },
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The bewailer can move through other creatures and objects as if they were difficult terrain. She takes 5 ({@damage 1d10}) force damage if she ends her turn inside an object."
+        ]
+      },
+      {
+        "name": "Timed Etherealness",
+        "entries": [
+          "The bewailer is trapped in the ethereal plane during all times of the day except the time period within 1 hour of her death. During this time, if the bewailer is on the Ethereal Plane at the start of her turn, she is immedialy transported to the Material Plane. At the end of this 2-hour period, she forcibly returns to the Ethereal Plane"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Corrupting Touch",
+        "entries": [
+          "{@atk ms} {@hit 6} to hit, reach 5 ft., one target. {@h}31 ({@damage 8d6 + 3}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Horrifying Visage",
+        "entries": [
+          "The bewailer enters the Ethereal Plane from the Material Plane, and leaves behind an illusiory double where she was on the Material Plane. If this double is within 5 feet of a creature when it appears, it feigns a corrupting touch attack against that creature. The attack always appears to miss.",
+          "The illusiory double lasts until the start of the bewailer remains in the ethereal plane for as long as the double lasts. It has all the same statistics as the bewailer, except it has 1 hit point. If reduced to 0 hit points, the illusiory duplicate explodes in a burst of necrotic energy. Each creature within 5 feet of it must succeed on a {@dc 15} Dexterity saving throw or take 21 ({@damage 6d6}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Horrifying Visage",
+        "entries": [
+          "Each non-undead creature within 60 feet of the bewailer that can see her must succeed on a {@dc 15} Wisdom saving throw or be {@condition frightened} for 1 minute. A {@condition frightened} target can repeat the saving throw at the end of each of its turns, with disadvantage if the bewailer is within line of sight, ending the effect on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to the bewailer's Horrifying Visage for the next 24 hours."
+        ]
+      },
+      {
+        "name": "Wail {@recharge}",
+        "entries": [
+          "The bewailer releases a mournful wail. This wail has no effect on constructs and undead. All other creatures within 30 feet of her that can hear her must make a {@dc 14} Constitution saving throw. On a failure, a creature drops to 0 hit points. On a success, a creature takes 10 ({@damage 3d6}) psychic damage. Creatures that have already made this save within the last 24 hours have advantage on the roll."
+        ]
+      }
+    ],
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/MModule/token/Bewailer (token).png",
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "C",
+      "E"
+    ],
+    "damageTags": [
+      "N",
+      "O",
+      "Y"
+    ],
+    "miscTags": [
+      "AOE"
+    ],
+    "conditionInflict": [
+      "frightened"
+    ],
+    "hasFluff": true,
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/MModule/Bewailer.webp"
+          }
+        }
+      ],
+      "_monsterFluff": {
+        "name": "Bewailer",
+        "source": "MModule"
+      }
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Bewailer"
+  },
+  "mainSource": {
+    "source": "MModule",
+    "page": 17
+  },
+  "allSources": [
+    {
+      "source": "MModule",
+      "page": 17
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

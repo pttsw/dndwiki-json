@@ -1,0 +1,409 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Shepherd Drake|ToB3",
+  "id": "Shepherd Drake|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB3",
+  "page": 156,
+  "displayName": {
+    "zh": "牧人龙兽",
+    "en": "Shepherd Drake"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 156
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 156
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "dragon",
+  "str": 12,
+  "dex": 16,
+  "con": 18,
+  "int": 12,
+  "wis": 20,
+  "cha": 17,
+  "cr": "5",
+  "environment": [
+    "farmland",
+    "hill"
+  ],
+  "traitTags": [
+    "Charge"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "S",
+    "T"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "charisma",
+    "constitution",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "牧人龙兽",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "13d8 + 52",
+      "average": 110
+    },
+    "speed": {
+      "walk": 25,
+      "fly": 50
+    },
+    "skill": {
+      "animal handling": "+8",
+      "history": "+4",
+      "medicine": "+8",
+      "nature": "+4"
+    },
+    "passive": 15,
+    "trait": [
+      {
+        "ENG_name": "Charge",
+        "name": "冲锋",
+        "entries": [
+          "如果牧人龙兽朝目标直线移动至少 20 尺并在同一回合内以冲撞攻击命中，目标将额外受到 9（{@damage 2d8}）钝击伤害。若目标是生物，则必须成功通过{@dc 15}力量豁免检定否则陷入{@condition 倒地}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Speak with Beasts",
+        "name": "动物交谈",
+        "entries": [
+          "龙兽可以与野兽交流，仿佛他们共享一种语言。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "牧人龙兽发动一次冲撞攻击和两次爪击。"
+        ]
+      },
+      {
+        "ENG_name": "Ram",
+        "name": "攻城槌",
+        "entries": [
+          "{@atk mw} {@hit 6} 命中，触及范围 5 尺，单一目标。{@h}12（{@damage 2d8 + 3}）钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及 5 尺，单一目标。{@h}10（{@damage 2d6 + 3}）挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Charm Animals",
+        "name": "魅惑动物",
+        "entries": [
+          "该龙兽魅惑其 30 尺内能看见的智力为 3 或更低的任意数量野兽。每个目标必须成功通过{@dc 15}的感知豁免检定否则被魔法{@condition 魅惑}1 小时。{@condition 魅惑}的目标会服从该龙兽的口头命令。如果目标的豁免检定成功或效应对其结束，则该目标在接下来的 24 小时内对该龙兽的魅惑动物免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Breath Weapons {@recharge 5}",
+        "name": "吐息武器 {@recharge 5}",
+        "entries": [
+          "牧人龙兽使用以下吐息武器之一：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Calming Breath.",
+                "name": "镇静吐息。",
+                "type": "item",
+                "entry": "龙兽向周围喷吐出一团舒缓的云雾。30 尺内的每个生物必须成功通过{@dc 15}的魅力豁免检定，否则对 100 尺内敌对的生物变得冷漠，持续 1 小时。如果该生物被攻击、受到法术伤害或目睹任何盟友受到伤害，这种冷漠状态将结束。此外，30 尺内处于{@condition 恐慌}状态的生物不再{@condition 恐慌}。"
+              },
+              {
+                "ENG_name": "Protective Roar.",
+                "name": "安全感咆哮。",
+                "type": "item",
+                "entry": "龙兽在 30 英尺锥状区域内释放一声咆哮。区域内的每个敌对生物必须进行一次{@dc 15}体质豁免检定，豁免失败则受到 21（{@damage 6d6}）雷鸣伤害，豁免成功则受到一半伤害。区域内的每个友方野兽获得 5（{@damage 1d10}）临时生命值，如果它被龙兽{@condition 魅惑}则获得 11（{@damage 2d10}）临时生命值。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Shepherd's Safeguard",
+        "name": "牧人佑护",
+        "entries": [
+          "当一只野兽在龙兽 30 尺内即将被攻击命中时，龙兽可以鸣叫，使该野兽对此次攻击的 AC 增加 3 点。为此，龙兽必须看见攻击手和野兽。"
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Narrower zoom",
+        "name": "缩小变焦",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Shepherd Drake.webp",
+        "source": "ToB3"
+      },
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Shepherd Drake.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "一只长着攻城槌头的龙覆盖着柔软的灰白色鳞片，它卷曲的白毛簇赋予它一种平静、近乎温和的气质。"
+                  ]
+                },
+                "牧人龙兽非常独特；他们有一层短而卷曲的绒毛覆盖在柔软的鳞片上。龙兽的头部鼻子钝钝的，长有两根粗壮的后弯角，类似于攻城槌。他们是草食动物，只有大型钝齿。",
+                {
+                  "ENG_name": "Amiable Shepherds",
+                  "name": "友善牧者",
+                  "type": "entries",
+                  "entries": [
+                    "牧人龙兽得名于它们倾向于饲养和照顾其他草食性生物，例如{@creature 山羊||山羊}或{@creature 绵羊|SKT}。牧人龙兽是孤独的，并在洞穴或空心树木中筑巢，在那里它们可以观察并靠近它们的群居。由于非常喜欢半身人，牧人龙兽经常生活在半身人村庄附近，与他们交易货物和故事。"
+                  ]
+                },
+                {
+                  "ENG_name": "Knowledge as Currency",
+                  "name": "知识即货币",
+                  "type": "entries",
+                  "entries": [
+                    "牧人龙兽认为故事和轶事比钱币或宝石更有价值。牧人龙兽真正的宝藏是文字：故事、民间传说和实用知识的集合，如疗法和食谱。牧人龙兽的物质财产往往是实用的。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Shepherd Drake.webp"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Shepherd Drake",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Shepherd Drake.png"
+  },
+  "en": {
+    "name": "Shepherd Drake",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "13d8 + 52",
+      "average": 110
+    },
+    "speed": {
+      "walk": 25,
+      "fly": 50
+    },
+    "skill": {
+      "animal handling": "+8",
+      "history": "+4",
+      "medicine": "+8",
+      "nature": "+4"
+    },
+    "passive": 15,
+    "trait": [
+      {
+        "name": "Charge",
+        "entries": [
+          "If the shepherd drake moves at least 20 feet straight toward a target and then hits with a ram attack on the same turn, the target takes an extra 9 ({@damage 2d8}) bludgeoning damage. If the target is a creature, it must succeed on a {@dc 15} Strength saving throw or be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Speak with Beasts",
+        "entries": [
+          "The drake can communicate with Beasts as if they shared a language."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The shepherd drake makes one Ram attack and two Claw attacks."
+        ]
+      },
+      {
+        "name": "Ram",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}12 ({@damage 2d8 + 3}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) slashing damage."
+        ]
+      },
+      {
+        "name": "Charm Animals",
+        "entries": [
+          "The drake charms any number of Beasts with an Intelligence of 3 or less that it can see within 30 feet of it. Each target must succeed on a {@dc 15} Wisdom saving throw or be magically {@condition charmed} for 1 hour. {@condition Charmed} targets obey the drake's verbal commands. If a target's saving throw is successful or the effect ends for it, the target is immune to the drake's Charm Animals for the next 24 hours."
+        ]
+      },
+      {
+        "name": "Breath Weapons {@recharge 5}",
+        "entries": [
+          "The drake uses one of the following breath weapons:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Calming Breath.",
+                "entry": "The drake breathes a cloud of soothing gas around itself. Each creature within 30 feet of the drake must succeed on a {@dc 15} Charisma saving throw or become indifferent about creatures that it is hostile toward within 100 feet of the drake for 1 hour. This indifference ends if the creature is attacked, harmed by a spell, or witnesses any of its allies being harmed. In addition, {@condition frightened} creatures within 30 feet of the drake are no longer {@condition frightened}."
+              },
+              {
+                "type": "item",
+                "name": "Protective Roar.",
+                "entry": "The drake releases a roar in a 30-foot cone. Each hostile creature in the area must make a {@dc 15} Constitution saving throw, taking 21 ({@damage 6d6}) thunder damage on a failed save, or half as much damage on a successful one. Each friendly Beast in the area gains 5 ({@damage 1d10}) temporary hp, or 11 ({@damage 2d10}) temporary hp if it is {@condition charmed} by the drake."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Shepherd's Safeguard",
+        "entries": [
+          "When a Beast within 30 feet of the drake would be hit by an attack, the drake can chirp, and the beast adds 3 to its AC against the attack. To do so, the drake must see the attacker and the Beast."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Shepherd Drake.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt-2/Shepherd Drake.webp"
+        },
+        "source": "ToB3",
+        "name": "Narrower zoom"
+      },
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Shepherd Drake.webp"
+        },
+        "source": "ToB3",
+        "name": "Red border"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "A ram-headed dragon is covered with downy off-white scales, and its tufts of curly white fur give it a calming, almost gentle, demeanor."
+                  ]
+                },
+                "Shepherd drakes are quite distinctive; they have a short, woolly layer of curly fur over downy scales. The head of the drake is blunt-nosed with two thick, backward-curving horns, resembling that of a ram. They are herbivores and have only large blunt teeth.",
+                {
+                  "type": "entries",
+                  "name": "Amiable Shepherds",
+                  "entries": [
+                    "Shepherd drakes get their name from their tendency for raising and caring for other herbivores, such as {@creature goat||goats} or {@creature sheep|SKT}. Shepherd drakes are solitary and make their lairs within caves or hollowed-out trees, where they can observe and be near their flocks. Being quite fond of halflings, shepherd drakes often live near halfling villages to trade goods and stories with them."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Knowledge as Currency",
+                  "entries": [
+                    "Shepherd drakes consider stories and anecdotes a more valuable currency than coins or gems. The shepherd drake's true hoard is one of words: a collection of stories, folk tales, and useful practical knowledge, such as remedies and recipes. A shepherd drake's physical possessions tend to be utilitarian."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Shepherd Drake.webp"
+          }
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

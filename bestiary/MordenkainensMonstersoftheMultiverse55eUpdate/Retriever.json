@@ -1,0 +1,280 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Retriever|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "id": "Retriever|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "construct",
+  "environment": [
+    "desert",
+    "forest",
+    "underdark"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "alignmentPrefix": "",
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d10 + 100"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+5",
+      "stealth": "+8"
+    },
+    "senses": [
+      "blindsight 30 ft.",
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "understands Abyssal",
+      "Elvish",
+      "and Undercommon but can't speak"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "token": "",
+    "fluff": "",
+    "damageTags": "",
+    "damageTagsSpell": ""
+  },
+  "en": {
+    "name": "Retriever",
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 209,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d10 + 100"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40
+    },
+    "str": 22,
+    "dex": 16,
+    "con": 20,
+    "int": 3,
+    "wis": 11,
+    "cha": 4,
+    "save": {
+      "dex": "+8",
+      "con": "+10",
+      "wis": "+5"
+    },
+    "skill": {
+      "perception": "+5",
+      "stealth": "+8"
+    },
+    "senses": [
+      "blindsight 30 ft.",
+      "darkvision 60 ft."
+    ],
+    "passive": 15,
+    "immune": [
+      "necrotic",
+      "poison",
+      "psychic",
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks that aren't adamantine",
+        "cond": true
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "poisoned"
+    ],
+    "languages": [
+      "understands Abyssal",
+      "Elvish",
+      "and Undercommon but can't speak"
+    ],
+    "cr": "14",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The retriever casts one of the following spells, requiring no material components and using Wisdom as the spellcasting ability (spell save {@dc 13}):"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell plane shift} (only self and up to one incapacitated creature, which is considered willing for the spell)",
+              "{@spell web}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Faultless Tracker",
+        "entries": [
+          "The retriever is given a quarry by its master. The quarry can be a specific creature or object the master is personally acquainted with, or it can be a general type of creature or object the master has seen before. The retriever knows the direction and distance to its quarry as long as the two of them are on the same plane of existence. The retriever can have only one such quarry at a time. The retriever also always knows the location of its master."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The retriever makes two Foreleg attacks, and it uses Force Beam or Paralyzing Beam, if available."
+        ]
+      },
+      {
+        "name": "Foreleg",
+        "entries": [
+          "{@atkr m} {@hit 11} to hit, reach 10 ft. {@h}15 ({@damage 2d8 + 6}) Slashing damage."
+        ]
+      },
+      {
+        "name": "Force Beam",
+        "entries": [
+          "{@actSave dex} {@dc 16}, one creature the retirever can see within 60 feet. {@actSaveFail} 27 ({@damage 5d10}) Force damage. {@actSaveSuccess} half damage."
+        ]
+      },
+      {
+        "name": "Paralyzing Beam {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 18}, one creature the retriever can see within 60 feet. {@actSaveFail} the target has the {@condition paralyzed} condition. If the target is Medium or smaller, the retriever can pick up the {@condition Paralyzed|XPHB} target as part of the retriever's move and walk or climb with it at full {@variantrule Speed|xphb}. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+        ]
+      }
+    ],
+    "senseTags": [
+      "B",
+      "D"
+    ],
+    "languageTags": [
+      "AB",
+      "E",
+      "CS",
+      "U"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "paralyzed"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "token": {
+      "name": "Retriever",
+      "source": "MPMM"
+    },
+    "fluff": {
+      "name": "Retriever",
+      "source": "MPMM",
+      "entries": [
+        "The retriever is a potent, spider-like Construct conceived and built by Underdark followers of Lolth for one original purpose—to prowl the Abyss and capture demons for these cultists to enslave or use in their rituals. The automatons proved so effective and so fearsome that they now perform many different missions.",
+        "Though retrievers were created to operate only in the Abyss, they are sometimes dispatched when a powerful devotee of Lolth needs some creature or object captured and brought back alive and intact. Only under the rarest of circumstances is a retriever handed over or sold to others, since Lolth's cultists don't want to take the chance that their creations will be turned against them."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Retriever.webp"
+          },
+          "credit": "Scott Murphy",
+          "width": 888,
+          "height": 1000
+        }
+      ]
+    },
+    "damageTags": [
+      "O",
+      "S"
+    ],
+    "damageTagsSpell": [
+      "F"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Retriever"
+  },
+  "mainSource": {
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 209
+  },
+  "allSources": [
+    {
+      "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+      "page": 209
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

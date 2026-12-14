@@ -1,0 +1,356 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Fafnir|NorthlandsWorldbook",
+  "id": "Fafnir|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "NorthlandsWorldbook",
+  "size": [
+    "H"
+  ],
+  "type": "dragon",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 2,
+    "average": 12
+  },
+  "str": 22,
+  "dex": 14,
+  "con": 20,
+  "int": 10,
+  "wis": 12,
+  "cha": 8,
+  "save": {
+    "dex": "+6"
+  },
+  "cr": {
+    "cr": "12",
+    "lair": "13"
+  },
+  "legendaryActions": 3,
+  "legendaryActionsLair": 4,
+  "environment": [
+    "arctic",
+    "grassland"
+  ],
+  "treasure": [
+    "gold",
+    "arcana"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Creatures/Tokens/Fafnir.webp"
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "B",
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "法夫纳",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "formula": "14d12 + 60",
+      "average": 151
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40
+    },
+    "skill": {
+      "deception": "+3",
+      "perception": "+5",
+      "persuasion": "+3"
+    },
+    "senses": [
+      "盲视 60 尺",
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 15,
+    "languages": [
+      "通用语",
+      "龙语",
+      "矮人语",
+      "北地语"
+    ],
+    "spellcasting": [
+      {
+        "name": "煽动贪婪",
+        "ENG_name": "Inflame Greed",
+        "type": "spellcasting",
+        "headerEntries": [
+          "法夫纳施展{@spell 强令贪婪|NorthlandsWorldbook}，无需材料成分或{@status 专注|XPHB}，并使用感知作为施法属性（法术豁免{@dc 13}）。法夫纳在下个回合开始前无法再次使用此动作。"
+        ],
+        "will": [
+          "{@spell 强令贪婪|NorthlandsWorldbook}"
+        ],
+        "ability": "wis",
+        "displayAs": "legendary",
+        "hidden": [
+          "legendary"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "贪婪护甲（3/日）",
+        "ENG_name": "Armor of Greed (3/Day)",
+        "entries": [
+          "当法夫纳被一次攻击命中时，他可以选择让该攻击改为未命中。如果该攻击是{@variantrule 重击|XPHB}，他必须消耗此特质的两次使用次数才能使其未命中。法夫纳每次使用此能力后，在他下个回合结束前，生物对他发动的攻击掷骰均具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "name": "贪婪光环",
+        "ENG_name": "Aura of Avarice",
+        "entries": [
+          "法夫纳巢穴 1英里内的生物，为抵抗迫使他们拿取或偷窃物品的法术和效应而进行的豁免检定具有{@variantrule 劣势|XPHB}，且他们对自己的所有物深感护持，并觊觎他人的财物。"
+        ]
+      },
+      {
+        "name": "传奇抗性（3/日，巢穴中为 4/日）",
+        "ENG_name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "entries": [
+          "如果法夫纳的豁免检定失败，他可以选择改为成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "该龙发动三次攻击，可使用啃咬或绞缠的任意组合。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 10}，触及 10 尺，单一目标。{@h}15（{@damage 2d8 + 6}）穿刺伤害外加 11（{@damage 2d10}）毒素伤害。"
+        ]
+      },
+      {
+        "name": "绞缠",
+        "ENG_name": "Constrict",
+        "entries": [
+          "{@actSave str} {@dc 18}，法夫纳 10 尺内他可见的一体型不超过巨型的生物。{@actSaveFail} 14（{@damage 4d6}）钝击伤害，且目标陷入{@condition 受擒|XPHB}状态（逃脱{@dc 16}）并陷入{@condition 束缚|XPHB}状态，直到该擒抱结束。法夫纳以此能力一次只能擒抱一名生物。"
+        ]
+      },
+      {
+        "name": "厄运吐息 {@recharge 4}",
+        "ENG_name": "Misfortune Breath {@recharge 4}",
+        "entries": [
+          "{@actSave wis} {@dc 17}，60 尺{@variantrule 线状 [效应区域]|XPHB|线状}区域内的每名生物。{@actSaveFail} 31（{@damage 7d8}）毒素伤害，且该生物在法夫纳下个回合结束前进行的{@variantrule D20 检定|XPHB|D20 检定}具有{@variantrule 劣势|XPHB}。{@actSaveSuccess} 半伤。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "毒血喷溅",
+        "ENG_name": "Toxic Blood Spray",
+        "entries": [
+          "{@actSave con} {@dc 17}，法夫纳 20 尺内的每名生物。{@actSaveFail} 10（{@damage 4d4}）毒素伤害，且目标陷入{@condition 中毒|XPHB}状态，直到目标下个回合结束。{@actSaveSuccessOrFail} 法夫纳在下个回合开始前无法再次使用此动作。法夫纳仅可在其至少缺失 1 点{@variantrule 生命值|XPHB}时使用此能力。"
+        ]
+      },
+      {
+        "name": "缠困",
+        "ENG_name": "Entrap",
+        "entries": [
+          "法夫纳移动至多等于其{@variantrule 速度|XPHB}一半的距离，并发动一次绞缠攻击。"
+        ]
+      }
+    ],
+    "languageTags": [
+      "C",
+      "DR",
+      "D",
+      "X"
+    ],
+    "damageTags": [
+      "P",
+      "I",
+      "B"
+    ],
+    "miscTags": [
+      "MW",
+      "RCH",
+      "AOE"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "restrained",
+      "poisoned"
+    ],
+    "ENG_name": "Fafnir"
+  },
+  "en": {
+    "name": "Fafnir",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "formula": "14d12 + 60",
+      "average": 151
+    },
+    "speed": {
+      "walk": 40,
+      "climb": 40
+    },
+    "skill": {
+      "deception": "+3",
+      "perception": "+5",
+      "persuasion": "+3"
+    },
+    "senses": [
+      "blindsight 60 ft.",
+      "darkvision 60 ft."
+    ],
+    "passive": 15,
+    "languages": [
+      "Common",
+      "Draconic",
+      "Dwarven",
+      "the Northern Tongue"
+    ],
+    "spellcasting": [
+      {
+        "name": "Inflame Greed",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Fafnir casts {@spell Compel Avarice|NorthlandsWorldbook}, requiring no Material components or {@status Concentration|XPHB} and using Wisdom as the spellcasting ability (spell save {@dc 13}). Fafnir cannot take this action again until the start of his next turn."
+        ],
+        "will": [
+          "{@spell Compel Avarice|NorthlandsWorldbook}"
+        ],
+        "ability": "wis",
+        "displayAs": "legendary",
+        "hidden": [
+          "legendary"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Armor of Greed (3/Day)",
+        "entries": [
+          "When Fafnir is hit by attack, he can choose for the attack to miss instead. If the attack is a {@variantrule Critical Hit|XPHB}, he must spend two uses of this trait to cause it to miss. Each time Fafnir uses this ability, creatures have {@variantrule Advantage|XPHB} on attack rolls against him until the end of his next turn."
+        ]
+      },
+      {
+        "name": "Aura of Avarice",
+        "entries": [
+          "Creatures within 1 mile of Fafnir's lair have {@variantrule Disadvantage|XPHB} on saves against spells and effects that compel them to take or steal things, and they feel deeply protective of their own belongings and covetous of the belongings of others."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "entries": [
+          "If Fafnir fails a saving throw, he can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The dragon makes three attacks using Bite or Constrict in any combination."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 10} to hit, reach 10 ft., one target. {@h}15 ({@damage 2d8 + 6}) Piercing damage plus 11 ({@damage 2d10}) Poison damage."
+        ]
+      },
+      {
+        "name": "Constrict",
+        "entries": [
+          "{@actSave str} {@dc 18} One Huge or smaller creature Fafnir can see within 10 feet of him. {@actSaveFail} 14 ({@damage 4d6}) Bludgeoning damage, and the target has the {@condition Grappled|XPHB} condition (escape {@dc 16}) and the {@condition Restrained|XPHB} condition until the Grapple ends. Fafnir can only grapple one creature at a time with this ability."
+        ]
+      },
+      {
+        "name": "Misfortune Breath {@recharge 4}",
+        "entries": [
+          "{@actSave wis} {@dc 17} Each creature in a 60-foot {@variantrule Line [Area of Effect]|XPHB|Line}. {@actSaveFail} 31 ({@damage 7d8}) Poison damage, and the creature has {@variantrule Disadvantage|XPHB} on {@variantrule D20 Test|XPHB|D20 Tests} until the end of Fafnir's next turn. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Toxic Blood Spray",
+        "entries": [
+          "{@actSave con} {@dc 17} Each creature within 20 feet of Fafnir. {@actSaveFail} 10 ({@damage 4d4}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the end of the target's next turn. {@actSaveSuccessOrFail} Fafnir cannot take this action again until the start of his next turn. Fafnir can only use this ability if he's missing at least one of its {@variantrule Hit Points|XPHB}."
+        ]
+      },
+      {
+        "name": "Entrap",
+        "entries": [
+          "Fafnir moves up to half his {@variantrule Speed|XPHB} and makes one Constrict attack."
+        ]
+      }
+    ],
+    "languageTags": [
+      "C",
+      "D",
+      "DR",
+      "X"
+    ],
+    "damageTags": [
+      "B",
+      "I",
+      "P"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "poisoned",
+      "restrained"
+    ]
+  },
+  "displayName": {
+    "zh": "法夫纳",
+    "en": "Fafnir"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

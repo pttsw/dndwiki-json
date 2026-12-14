@@ -1,0 +1,334 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Cauldron Hydra|ObojimaTalesYatamon",
+  "id": "Cauldron Hydra|ObojimaTalesYatamon",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "ObojimaTalesYatamon",
+  "size": [
+    "S"
+  ],
+  "type": "ooze",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 2,
+    "average": 12
+  },
+  "str": 14,
+  "dex": 11,
+  "con": 17,
+  "int": 2,
+  "wis": 10,
+  "cha": 3,
+  "immune": [
+    "acid"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "prone",
+    "stunned",
+    "unconscious"
+  ],
+  "cr": "3",
+  "environment": [
+    "any"
+  ],
+  "treasure": [
+    "none"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Creatures/Tokens/Cauldron_Hydra.webp"
+  },
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "大锅九头蛇",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      10
+    ],
+    "hp": {
+      "formula": "12d6 + 36",
+      "average": 78
+    },
+    "speed": {
+      "walk": {
+        "number": 0,
+        "condition": "（实用性形态时30尺）"
+      }
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "盲视 60 尺"
+    ],
+    "passive": 14,
+    "trait": [
+      {
+        "ENG_name": "Reactive Heads",
+        "name": "机敏头颅",
+        "entries": [
+          "九头蛇拥有四个额外的{@variantrule 反应|XPHB|反应}，只能用于{@action 借机攻击|XPHB|借机攻击}。"
+        ]
+      },
+      {
+        "ENG_name": "Ooze Concoction",
+        "name": "软泥调剂",
+        "entries": [
+          "在九头蛇的每个回合开始时，以下一种由它选择的药水类型会涌上表层，决定它的形态：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Combat",
+                "type": "item",
+                "name": "战斗",
+                "entries": [
+                  "九头蛇在{@variantrule D20 检定|XPHB|D20 检定}上具有{@variantrule 优势|XPHB}，直到其下一回合开始。"
+                ]
+              },
+              {
+                "ENG_name": "Utility",
+                "type": "item",
+                "name": "实用性",
+                "entries": [
+                  "九头蛇从大锅中长出腿，获得30尺{@variantrule 速度|XPHB}。随后它在距自身30尺内的未被占据空间中制造四个自身的幻影副本（如同{@spell 次级幻象|XPHB}法术；豁免{@dc 13}），它们看上去像是自己走到那里的。这些效应在九头蛇的下一回合开始时结束。"
+                ]
+              },
+              {
+                "ENG_name": "Whimsy",
+                "type": "item",
+                "name": "古怪",
+                "entries": [
+                  "当九头蛇以伪足攻击命中一个生物时，掷一枚{@dice d4}决定目标受到的效应；目标在24小时内不能以此方式再次受到另一个效应：",
+                  {
+                    "type": "list",
+                    "style": "list-decimal",
+                    "items": [
+                      "在接下来1小时内，目标处于{@spell 羽落术|XPHB}法术的影响下，且重量不超过1磅。",
+                      "目标变为其孩童版本，持续4小时：它变小一级体型（最小为小型），且其力量和敏捷为10（除非原本更低）。",
+                      "目标穿戴或携带的一件随机物件被赋予一个标志性的声音，该物件被使用时随之响起。此效应持续到被如{@spell 移除诅咒|XPHB}法术般移除诅咒为止。",
+                      "在接下来1小时内，目标说话的声音听起来像某个它不熟悉的随机人物。"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "九头蛇进行五次伪足攻击。若它处于实用性形态，它可以在每次攻击后使用其换位。"
+        ]
+      },
+      {
+        "ENG_name": "Pseudopod",
+        "name": "伪足",
+        "entries": [
+          "{@atkr m} {@hit 4}（战斗形态时具有{@variantrule 优势|XPHB}），触及10尺。{@h}5（{@damage 1d6 + 2}）强酸伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Dragon's Breath (Combat Form Only)",
+        "name": "龙息（仅战斗形态）",
+        "entries": [
+          "{@actSave dex} {@dc 13}，15尺{@variantrule 锥状 [效应区域]|XPHB|锥状}内的每个生物。{@actSaveFail} 目标受到5（{@damage 1d10}）强酸伤害、5（{@damage 1d10}）寒冷伤害、5（{@damage 1d10}）火焰伤害、5（{@damage 1d10}）闪电伤害和5（{@damage 1d10}）毒素伤害。{@actSaveSuccess} 伤害减半。"
+        ]
+      },
+      {
+        "ENG_name": "Transposition (Utility Form Only)",
+        "name": "换位（仅实用性形态）",
+        "entries": [
+          "九头蛇进行传送，在难以察觉之间与一个自身的幻影副本互换位置，副本出现在它原先所在的空间。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Polymorph (Whimsy Form Only)",
+        "name": "变形（仅古怪形态）",
+        "entries": [
+          "{@actTrigger} 一个敌人触碰九头蛇或以近战攻击检定命中它。{@actResponse} {@actSave wis} {@dc 13}，触发生物。{@actSaveFail} 目标魔法般地变形（如同{@spell 变形术|XPHB}法术；无须{@status 专注|XPHB}）为一只{@creature 青蛙|XMM}，直到其下一回合结束。"
+        ]
+      }
+    ],
+    "damageTags": [
+      "A",
+      "C",
+      "F",
+      "L",
+      "I"
+    ],
+    "miscTags": [
+      "MW",
+      "RCH",
+      "AOE"
+    ],
+    "ENG_name": "Cauldron Hydra"
+  },
+  "en": {
+    "name": "Cauldron Hydra",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      10
+    ],
+    "hp": {
+      "formula": "12d6 + 36",
+      "average": 78
+    },
+    "speed": {
+      "walk": {
+        "number": 0,
+        "condition": "(30 ft. in Utility form)"
+      }
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "blindsight 60 ft."
+    ],
+    "passive": 14,
+    "trait": [
+      {
+        "name": "Reactive Heads",
+        "entries": [
+          "The hydra has four extra {@variantrule Reaction|XPHB|Reactions} that can be used only for {@action Opportunity Attack|XPHB|Opportunity Attacks}."
+        ]
+      },
+      {
+        "name": "Ooze Concoction",
+        "entries": [
+          "At the start of each of the hydra's turns, one of the following potion types of its choice bubbles to the top, determining its form:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Combat",
+                "entries": [
+                  "The hydra has {@variantrule Advantage|XPHB} on {@variantrule D20 Test|XPHB|D20 Tests} until the start of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Utility",
+                "entries": [
+                  "The hydra sprouts legs from its cauldron, gaining a {@variantrule Speed|XPHB} of 30 feet. It then creates four illusory copies of itself (as if from the {@spell Minor Illusion|XPHB} spell; save {@dc 13}) in unoccupied spaces within 30 feet of it, which appear to have walked there. The effects end at the start of the hydra's next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Whimsy",
+                "entries": [
+                  "When the hydra hits a creature with a Pseudopod attack, roll a {@dice d4} to determine the effect it's subjected to; the target can't be subjected to another effect in this way for 24 hours:",
+                  {
+                    "type": "list",
+                    "style": "list-decimal",
+                    "items": [
+                      "For the next hour, the target is under the effects of the {@spell Feather Fall|XPHB} spell and weighs no more than 1 pound.",
+                      "The target transforms into the child version of itself for 4 hours: it is one size smaller (to a minimum of Small), and its Strength and Dexterity scores are 10 unless those scores were already lower.",
+                      "One random object the target is wearing or carrying is assigned a signature sound that accompanies the object when it's used. This effect lasts until removed as if a curse by the {@spell Remove Curse|XPHB} spell",
+                      "For the next hour, the target's speech sounds like that of a random person it's not familiar with."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The hydra makes five Pseudopod attacks. If it's in Utility form, it can use its Transposition after each attack."
+        ]
+      },
+      {
+        "name": "Pseudopod",
+        "entries": [
+          "{@atkr m} {@hit 4} (with {@variantrule Advantage|XPHB} in Combat form) to hit, reach 10 ft., one target. {@h}5 ({@damage 1d6 + 2}) Acid damage."
+        ]
+      },
+      {
+        "name": "Dragon's Breath (Combat Form Only)",
+        "entries": [
+          "{@actSave dex} {@dc 13} Each creature in a 15-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} The target takes 5 ({@damage 1d10}) Acid damage, 5 ({@damage 1d10}) Cold damage, 5 ({@damage 1d10}) Fire damage, 5 ({@damage 1d10}) Lightning damage, and 5 ({@damage 1d10}) Poison damage. {@actSaveSuccess} Half damage."
+        ]
+      },
+      {
+        "name": "Transposition (Utility Form Only)",
+        "entries": [
+          "The hydra teleports, imperceptibly swapping places with one of its illusory copies, which appears in its previous space."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Polymorph (Whimsy Form Only)",
+        "entries": [
+          "{@actTrigger} An enemy touches the hydra or hits it with a melee attack roll. {@actResponse} {@actSave wis} {@dc 13} The triggering creature. {@actSaveFail} The target magically transforms (as if by the {@spell Polymorph|XPHB} spell; no {@status Concentration|XPHB} required) into a {@creature Frog|XMM} until the end of its next turn."
+        ]
+      }
+    ],
+    "damageTags": [
+      "A",
+      "C",
+      "F",
+      "I",
+      "L"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW",
+      "RCH"
+    ]
+  },
+  "displayName": {
+    "zh": "大锅九头蛇",
+    "en": "Cauldron Hydra"
+  },
+  "mainSource": {
+    "source": "ObojimaTalesYatamon",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ObojimaTalesYatamon",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

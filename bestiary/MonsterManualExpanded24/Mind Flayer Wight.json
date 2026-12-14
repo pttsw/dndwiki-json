@@ -1,0 +1,265 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mind Flayer Wight|MonsterManualExpanded24",
+  "id": "Mind Flayer Wight|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "undead",
+  "initiative": {
+    "proficiency": 1
+  },
+  "traitTags": [
+    "Magic Resistance",
+    "Sunlight Sensitivity"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "environment": [
+    "desert",
+    "swamp",
+    "underdark",
+    "urban"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Mind Flayer Wight|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Mind Flayer Wight|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "skill": {
+      "perception": "+7",
+      "stealth": "+6"
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Mind Flayer Wight",
+    "source": "MonsterManualExpanded24",
+    "page": 283,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 15,
+    "dex": 14,
+    "con": 16,
+    "int": 19,
+    "wis": 17,
+    "cha": 17,
+    "skill": {
+      "perception": "+7",
+      "stealth": "+6"
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 17,
+    "resist": [
+      "necrotic"
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "exhaustion",
+      "poisoned"
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "cr": "9",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The wight casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 16}):"
+        ],
+        "will": [
+          "{@spell Detect Thoughts|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Dominate Monster|XPHB}",
+              "{@spell Plane Shift|XPHB} (self only)"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The wight has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "entries": [
+          "While in sunlight, the wight has {@variantrule Disadvantage|XPHB} on ability checks and attack rolls."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The wight makes one Tentacle attack and one Life Drain attack."
+        ]
+      },
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 5 ft. {@h}22 ({@damage 4d8 + 4}) Psychic damage plus 9 ({@damage 2d8}) Necrotic damage. If the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 14}) from all the wight's tentacles, and the target has the {@condition Stunned|XPHB} condition until the grapple ends."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@actSave con} {@dc 16}, one creature that is {@condition Grappled|XPHB} by the wight's Tentacles. {@actSaveFail} 55 ({@damage 10d10}) Piercing damage plus 9 ({@damage 2d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, the wight kills it and devours its brain."
+        ]
+      },
+      {
+        "name": "Life Drain",
+        "entries": [
+          "{@actSave con} {@dc 15}, one creature within 5 feet. {@actSaveFail} 16 ({@damage 3d8 + 3}) Necrotic damage, and the target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by an amount equal to the damage taken. A Humanoid slain by this attack rises 24 hours later as a Zombie under the wight's control, unless the Humanoid is restored to life or its body is destroyed. The wight can have no more than twelve zombies under its control at a time."
+        ]
+      },
+      {
+        "name": "Mind Blast {@recharge 5}",
+        "entries": [
+          "{@actSave int} {@dc 16}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} 31 ({@damage 6d8 + 4}) Psychic damage, and the target has the {@condition Stunned|XPHB} condition until the end of the wight's next turn. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "DS",
+      "TP",
+      "U"
+    ],
+    "damageTags": [
+      "N",
+      "P",
+      "Y"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "HPR",
+      "MA"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "stunned"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Mind Flayer Wight.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Mind Flayer Wight"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 283
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 283
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

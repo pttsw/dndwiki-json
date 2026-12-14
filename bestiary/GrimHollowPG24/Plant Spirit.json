@@ -1,0 +1,447 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Plant Spirit|GrimHollowPG24",
+  "id": "Plant Spirit|GrimHollowPG24",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "GrimHollowPG24",
+  "page": 203,
+  "displayName": {
+    "zh": "植物精魄",
+    "en": "Plant Spirit"
+  },
+  "mainSource": {
+    "source": "GrimHollowPG24",
+    "page": 203
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowPG24",
+      "page": 203
+    }
+  ],
+  "summonedBySpellLevel": 2,
+  "size": [
+    "M",
+    "L"
+  ],
+  "type": "plant",
+  "str": 16,
+  "dex": 13,
+  "con": 19,
+  "int": 4,
+  "wis": 12,
+  "cha": 10,
+  "conditionImmune": [
+    "blinded",
+    "deafened",
+    "exhaustion",
+    "stunned"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/GrimHollowPG24/Creature/Plant%20Spirit.webp"
+  },
+  "senseTags": [
+    "T"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "P"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "植物精魄",
+    "summonedBySpell": "召唤植物|GrimHollowPG24",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "20（仅限绽放和荆棘兽）或30（仅限橡木）+ 每个高于2环的法术环阶10点"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "（绽放和荆棘兽限定）"
+      }
+    },
+    "senses": [
+      "震颤感知30尺（超过此半径目盲）"
+    ],
+    "passive": 11,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Sylvan Regeneration",
+        "name": "木族语再生",
+        "entries": [
+          "该精魄在其回合开始时若至少有1{@variantrule 生命值|XPHB|生命值}且处于直射阳光中，则恢复1{@variantrule 生命值|XPHB|生命值}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该植物发动的攻击次数等于此法术等级的一半（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Petal Burst (Blooming Only)",
+        "name": "花瓣爆发（仅在绽放时）",
+        "entries": [
+          "植物精魄使花瓣爆裂，充满10尺{@variantrule 光环 [效应区域]|XPHB|光环}范围内的空气。该区域在1分钟内处于{@variantrule 重度遮蔽|XPHB}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及范围5尺。{@h}{@damage 1d8 + 3} + {@summonSpellLevel}钝击或穿刺伤害（仅限荆棘兽）。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Oaken Shield (Oaken Only)",
+        "name": "橡木护盾（仅限橡木）",
+        "entries": [
+          "当5尺内的生物因攻击受到伤害时，由该植物承受该伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Prickly Protection (Thorny Only)",
+        "name": "棘刺守护（仅限荆棘兽）",
+        "entries": [
+          "当一个生物在植物5尺范围内攻击它时，植物对该生物进行一次带有{@variantrule 优势|XPHB}的猛击攻击。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Plant Spirit (Blooming)",
+        "name": "植物精魄（绽放）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "花瓣爆发（仅在绽放时）",
+                "with": "花瓣爆裂"
+              }
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "removeArr",
+              "names": "橡木护盾（仅限橡木）",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "棘刺守护（仅限荆棘兽）",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "special": "20 + 每个高于2环的法术环阶10点"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        }
+      },
+      {
+        "ENG_name": "Plant Spirit (Oaken)",
+        "name": "植物精魄（橡木）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": "花瓣爆发（仅在绽放时）",
+              "force": true
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "橡木护盾（仅限橡木）",
+                "with": "橡木护盾"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "棘刺守护（仅限荆棘兽）",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "L"
+        ],
+        "hp": {
+          "special": "30 + 每个高于2环的法术环阶10点"
+        },
+        "speed": {
+          "walk": 30
+        }
+      },
+      {
+        "ENG_name": "Plant Spirit (Thorny)",
+        "name": "植物精魄（荆棘兽）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": "花瓣爆发（仅在绽放时）",
+              "force": true
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "棘刺守护（仅限荆棘兽）",
+                "with": "棘刺守护"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "橡木护盾（仅限橡木）",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "special": "20 + 每个高于2环的法术环阶10点"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        }
+      }
+    ],
+    "ENG_name": "Plant Spirit"
+  },
+  "en": {
+    "name": "Plant Spirit",
+    "summonedBySpell": "Summon Plant|GrimHollowPG24",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "20 (Blooming and Thorny Only) or 30 (Oaken Only) + 10 for each spell level above 2"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "(Blooming and Thorny Only)"
+      }
+    },
+    "senses": [
+      "Tremorsense 30 ft. (Blind beyond this radius)"
+    ],
+    "passive": 11,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Sylvan Regeneration",
+        "entries": [
+          "The spirit regains 1 {@variantrule Hit Points|XPHB|Hit Point} at the start of its turn if it has at least 1 {@variantrule Hit Points|XPHB|Hit Point} and is in direct sunlight."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The plant makes a number of attacks equal to half this spell's level (rounded down)."
+        ]
+      },
+      {
+        "name": "Petal Burst (Blooming Only)",
+        "entries": [
+          "The plant causes a burst of petals to fill the air within a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. The area is {@variantrule Heavily Obscured|XPHB} for 1 minute."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@summonSpellLevel} Bludgeoning or Piercing damage (Thorny Only)."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Oaken Shield (Oaken Only)",
+        "entries": [
+          "When a creature within 5 feet of the plant takes damage from an attack, the plant takes the damage instead."
+        ]
+      },
+      {
+        "name": "Prickly Protection (Thorny Only)",
+        "entries": [
+          "When a creature within 5 feet of the plant attacks it, the plant makes a Slam attack with {@variantrule Advantage|XPHB} against the creature."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Plant Spirit (Blooming)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Petal Burst (Blooming Only)",
+                "with": "Petal Burst"
+              }
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "removeArr",
+              "names": "Oaken Shield (Oaken Only)",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "Prickly Protection (Thorny Only)",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "special": "20 + 10 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        }
+      },
+      {
+        "name": "Plant Spirit (Oaken)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": "Petal Burst (Blooming Only)",
+              "force": true
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Oaken Shield (Oaken Only)",
+                "with": "Oaken Shield"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Prickly Protection (Thorny Only)",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "L"
+        ],
+        "hp": {
+          "special": "30 + 10 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30
+        }
+      },
+      {
+        "name": "Plant Spirit (Thorny)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": "Petal Burst (Blooming Only)",
+              "force": true
+            }
+          ],
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Prickly Protection (Thorny Only)",
+                "with": "Prickly Protection"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Oaken Shield (Oaken Only)",
+              "force": true
+            }
+          ]
+        },
+        "size": [
+          "M"
+        ],
+        "hp": {
+          "special": "20 + 10 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

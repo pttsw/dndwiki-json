@@ -1,0 +1,346 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Hooded Lantern Trapper|MonstersOfDrakkenheim",
+  "id": "Hooded Lantern Trapper|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 361,
+  "displayName": {
+    "zh": "提灯猎手",
+    "en": "Hooded Lantern Trapper"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 361
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 361
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "humanoid",
+  "str": 15,
+  "dex": 15,
+  "con": 16,
+  "int": 10,
+  "wis": 11,
+  "cha": 8,
+  "save": {
+    "dex": "+4"
+  },
+  "cr": "2",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Hooded%20Lantern%20Trapper.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Hooded%20Lantern%20Trapper.webp"
+      },
+      "name": "Roll20",
+      "source": "MonstersOfDrakkenheim"
+    }
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "F",
+    "P"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "AOE",
+    "MA",
+    "MLW",
+    "RA",
+    "RNG"
+  ],
+  "conditionInflict": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "提灯猎手",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 30,
+      "formula": "4d8 + 12"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "stealth": "+6"
+    },
+    "passive": 10,
+    "languages": [
+      "通用语"
+    ],
+    "gear": [
+      "匕首|XPHB",
+      "重弩|XPHB",
+      "皮甲|XPHB"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Smoke Bomb (Recharges after a Short or Long Rest)",
+        "name": "烟炸弹（短休或长休后充能）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "诱陷者无需成分即可使用感知作为施法属性施放{@spell 云雾术|XPHB}。"
+        ],
+        "will": [
+          "{@spell 云雾术|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Powder Keg",
+        "name": "粉末桶",
+        "entries": [
+          "如果诱陷者受到重击伤害，它必须成功通过{@dc 12}的敏捷豁免检定，否则攻击会破裂其炼金补给品和火药。提灯猎手15尺内的每个生物（包括诱陷者）都会受到以下效应。{@actSave dex} {@dc 12}。{@actSaveFail} 28（{@damage 8d6}）火焰伤害。{@actSaveSuccess} 伤害减半。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Dagger",
+        "name": "匕首",
+        "entries": [
+          "{@atkr m} {@hit 4}，触及5尺。{@h}4（{@damage 1d4 + 2}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Trapper's Crossbow",
+        "name": "诱陷者之弩",
+        "entries": [
+          "{@atkr r} {@hit 4}，范围60/120尺。{@h}11（{@damage 2d8 + 2}）穿刺伤害，且目标受到提灯猎手选择的以下效应之一：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Bola Shot",
+                "name": "投石索射击",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 12}。{@actSaveFail} 目标获得{@condition 倒地|XPHB}状态。"
+                ]
+              },
+              {
+                "ENG_name": "Tranquilizer Shot",
+                "name": "镇静射击",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 12}。{@actSaveFail} 目标获得{@condition 恍惚|MonstersOfDrakkenheim}状态直到其下一个回合结束。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Net Shot (1/Day)",
+        "name": "捕网射击（1/天）",
+        "entries": [
+          "{@actSave str} {@dc 12}。{@actSaveFail} 目标获得{@condition 禁锢|MonstersOfDrakkenheim}状态（豁免终止）。"
+        ]
+      },
+      {
+        "ENG_name": "Set Trap (5/Day)",
+        "name": "设置陷阱（5/天）",
+        "entries": [
+          "诱陷者在它5尺内的空间设置一个陷阱。一个生物移动到陷阱5尺内时会立即触发它，影响以陷阱为中心5尺半径内的每个生物。陷阱可以是诱陷者之弩下列出的选项之一，或是以下额外选项之一：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Fire Trap",
+                "name": "火焰陷阱",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 12}。{@actSaveFail} 目标获得{@condition 燃烧|MonstersOfDrakkenheim}状态（{@dice 1d8}）。"
+                ]
+              },
+              {
+                "ENG_name": "Shock Trap",
+                "name": "电击陷阱",
+                "type": "item",
+                "entries": [
+                  "{@actSave str} {@dc 12}。{@actSaveFail} 目标获得{@condition 休克|MonstersOfDrakkenheim}状态直到其下个回合结束。"
+                ]
+              },
+              {
+                "ENG_name": "Frost Trap",
+                "name": "寒霜陷阱",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 12}。{@actSaveFail} 目标获得{@condition 冻结|MonstersOfDrakkenheim}状态（{@dc 10}）。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Hooded Lantern Trapper"
+  },
+  "en": {
+    "name": "Hooded Lantern Trapper",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 30,
+      "formula": "4d8 + 12"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "stealth": "+6"
+    },
+    "passive": 10,
+    "languages": [
+      "Common"
+    ],
+    "gear": [
+      "dagger|xphb",
+      "heavy crossbow|xphb",
+      "leather armor|xphb"
+    ],
+    "spellcasting": [
+      {
+        "name": "Smoke Bomb (Recharges after a Short or Long Rest)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The trapper casts {@spell Fog Cloud|XPHB} without the need for components, using Wisdom as the spellcasting ability."
+        ],
+        "will": [
+          "{@spell Fog Cloud|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Powder Keg",
+        "entries": [
+          "If the trapper takes damage from a critical hit, it must succeed on a {@dc 12} Dexterity saving throw or the attack ruptures their alchemical supplies and gunpowder. Each creature within 15 feet of the trapper (including the trapper) is subjected to the following effect. {@actSave dex} {@dc 12}. {@actSaveFail} 28 ({@damage 8d6}) Fire damage. {@actSaveSuccess} Half damage."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Dagger",
+        "entries": [
+          "{@atkr m} {@hit 4}, reach 5 ft. {@h}4 ({@damage 1d4 + 2}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Trapper's Crossbow",
+        "entries": [
+          "{@atkr r} {@hit 4}, range 60/120 ft. {@h}11 ({@damage 2d8 + 2}) Piercing damage, and the target is subjected to one of the following effects of the trapper's choice:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Bola Shot",
+                "entries": [
+                  "{@actSave dex} {@dc 12}. {@actSaveFail} The target has the {@condition Prone|XPHB} condition."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Tranquilizer Shot",
+                "entries": [
+                  "{@actSave con} {@dc 12}. {@actSaveFail} The target has the {@condition Dazed|MonstersOfDrakkenheim} condition until the end of its next turn."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Net Shot (1/Day)",
+        "entries": [
+          "{@actSave str} {@dc 12}. {@actSaveFail} The target has the {@condition Immobilized|MonstersOfDrakkenheim} condition (save ends)."
+        ]
+      },
+      {
+        "name": "Set Trap (5/Day)",
+        "entries": [
+          "The trapper sets a trap in a space within 5 feet of it. A creature that moves within 5 feet of the trap immediately sets it off, affecting each creature in a 5-foot radius centered on the trap. The trap can be one of the options listed for the Trapper's Crossbow or one of the following additional options:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Fire Trap",
+                "entries": [
+                  "{@actSave dex} {@dc 12}. {@actSaveFail} The target has the {@condition Burning|MonstersOfDrakkenheim} condition ({@dice 1d8})."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Shock Trap",
+                "entries": [
+                  "{@actSave str} {@dc 12}. {@actSaveFail} The target has the {@condition Shocked|MonstersOfDrakkenheim} condition until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Frost Trap",
+                "entries": [
+                  "{@actSave con} {@dc 12}. {@actSaveFail} The target has the {@condition Frozen|MonstersOfDrakkenheim} condition ({@dc 10})."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

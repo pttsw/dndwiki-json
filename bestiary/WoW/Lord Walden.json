@@ -1,0 +1,367 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Lord Walden|WoW",
+  "id": "Lord Walden|WoW",
+  "Rules2024": true,
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "WoW",
+  "page": 212,
+  "displayName": {
+    "zh": "瓦尔登领主",
+    "en": "Lord Walden"
+  },
+  "mainSource": {
+    "source": "WoW",
+    "page": 212
+  },
+  "allSources": [
+    {
+      "source": "WoW",
+      "page": 212
+    }
+  ],
+  "translator": "Kiwee",
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 6,
+    "average": 16
+  },
+  "str": 16,
+  "dex": 17,
+  "con": 14,
+  "int": 18,
+  "wis": 14,
+  "cha": 8,
+  "save": {
+    "con": "+5",
+    "wis": "+5"
+  },
+  "resist": [
+    "cold"
+  ],
+  "immune": [
+    "necrotic",
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "poisoned"
+  ],
+  "cr": "6",
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "C",
+    "F",
+    "I"
+  ],
+  "miscTags": [
+    "AOE",
+    "MA",
+    "RA"
+  ],
+  "conditionInflict": [
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "瓦尔登领主",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "15d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 15,
+    "languages": [
+      "通用语",
+      "被遗忘者语",
+      "兽人语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Legendary Resistance (1/Day)",
+        "name": "传奇抗性（1/日）",
+        "entries": [
+          "如果瓦尔登豁免失败，他可以选择改为成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "瓦尔登进行两次寒冰碎片攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Ice Shard",
+        "name": "寒冰碎片",
+        "entries": [
+          "{@atkr m,r} 命中{@hit 7}，触及 5 尺或射程 120 尺。{@h}11 ({@damage 2d10}) 点寒冷伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Alchemical Vials",
+        "name": "炼金药瓶",
+        "entries": [
+          "瓦尔登随机（掷{@dice 1d6}）唤出以下炼金混合物之一：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1-2: Poisonous Mixture",
+                "name": "1-2：剧毒混合物",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 15}，瓦尔登 30 尺内可见一点为中心、半径 10 尺的{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 7 ({@damage 2d6}) 点毒素伤害。目标处于{@condition 中毒|XPHB}状态，并在其每个回合结束时重复豁免，成功则该效应对其结束。1 分钟后，它自动成功。目标处于{@condition 中毒|XPHB}状态期间，在其每个回合开始时受 3 ({@damage 1d6}) 点毒素伤害。{@actSaveSuccess} 仅受一半伤害。"
+                ]
+              },
+              {
+                "ENG_name": "3-4: Frost Mixture",
+                "name": "3-4：冰霜混合物",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 15}，瓦尔登 30 尺内可见一点为中心、半径 10 尺的{@variantrule 球状 [效应区域]|XPHB|球状}内的每个生物。{@actSaveFail} 14 ({@damage 4d6}) 点寒冷伤害，且目标的{@variantrule 速度|XPHB}降低 10 尺直到其下个回合结束。{@actSaveSuccess} 仅受一半伤害。"
+                ]
+              },
+              {
+                "ENG_name": "5: Toxic Coagulant",
+                "name": "5：毒性凝结剂",
+                "type": "item",
+                "entries": [
+                  "毒性凝结剂充满以瓦尔登 30 尺内可见一点为中心、半径 10 尺的{@variantrule 球状 [效应区域]|XPHB|球状}，持续 1 分钟或直到他死亡。该{@variantrule 球状 [效应区域]|XPHB|球状}是{@variantrule 困难地形|XPHB}。进入该{@variantrule 球状 [效应区域]|XPHB|球状}或在其中开始回合的生物受以下效应影响：{@actSave dex} {@dc 15}（一个生物每回合只进行一次此豁免）。{@actSaveFail} 13 ({@damage 3d8}) 点毒素伤害，且目标处于{@condition 中毒|XPHB}状态。生物因此效应处于{@condition 中毒|XPHB}状态期间，其{@variantrule 速度|XPHB}降低 10 尺。该生物在其每个回合结束时重复豁免，成功则该效应对其结束。每次豁免失败，该生物的{@variantrule 速度|XPHB}再降低 10 尺。{@actSaveSuccess} 仅受一半伤害。"
+                ]
+              },
+              {
+                "ENG_name": "6: Toxic Catalyst",
+                "name": "6：毒性催化剂",
+                "type": "item",
+                "entries": [
+                  "毒性催化剂充满以瓦尔登 30 尺内可见一点为中心、半径 10 尺的{@variantrule 球状 [效应区域]|XPHB|球状}，持续 1 分钟或直到他死亡。该{@variantrule 球状 [效应区域]|XPHB|球状}是{@variantrule 困难地形|XPHB}。进入该{@variantrule 球状 [效应区域]|XPHB|球状}或在其中开始回合的生物进行{@dc 15}敏捷豁免，失败者受 16 ({@damage 3d10}) 点火焰伤害，成功者仅受一半伤害。一个生物每回合只进行一次此豁免。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Freezing Strike",
+        "name": "冰冻打击",
+        "entries": [
+          "瓦尔登进行一次寒冰碎片攻击。"
+        ]
+      }
+    ],
+    "ENG_name": "Lord Walden"
+  },
+  "en": {
+    "name": "Lord Walden",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "15d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+5"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 15,
+    "languages": [
+      "Common (WoW)",
+      "Forsaken",
+      "Orcish"
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (1/Day)",
+        "entries": [
+          "If Walden fails a saving throw, he can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Walden makes two Ice Shard attacks."
+        ]
+      },
+      {
+        "name": "Ice Shard",
+        "entries": [
+          "{@atkr m,r} {@hit 7}, reach 5 ft. or range 120 ft. {@h}11 ({@damage 2d10}) Cold damage."
+        ]
+      },
+      {
+        "name": "Alchemical Vials",
+        "entries": [
+          "Walden conjures one of the following alchemical mixtures at random (roll {@dice 1d6}):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1-2: Poisonous Mixture",
+                "entries": [
+                  "{@actSave con} {@dc 15}, each creature in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point Walden can see within 30 feet. {@actSaveFail} 7 ({@damage 2d6}) Poison damage. The target has the {@condition Poisoned|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While {@condition Poisoned|XPHB}, the target takes 3 ({@damage 1d6}) Poison damage at the start of each of its turns. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3-4: Frost Mixture",
+                "entries": [
+                  "{@actSave con} {@dc 15}, each creature in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point Walden can see within 30 feet. {@actSaveFail} 14 ({@damage 4d6}) Cold damage, and the target's {@variantrule Speed|XPHB} decreases by 10 feet until the end of its next turn. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "5: Toxic Coagulant",
+                "entries": [
+                  "Toxic coagulant fills a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point Walden can see within 30 feet for 1 minute or until he dies. The {@variantrule Sphere [Area of Effect]|XPHB|Sphere} is {@variantrule Difficult Terrain|XPHB}. A creature that enters the {@variantrule Sphere [Area of Effect]|XPHB|Sphere} or starts its turn there is subject to the following effect: {@actSave dex} {@dc 15} (a creature makes this save only once per turn). {@actSaveFail} 13 ({@damage 3d8}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition. While a creature is {@condition Poisoned|XPHB} by this effect, its {@variantrule Speed|XPHB} decreases by 10 feet. The creature repeats the save at the end of each of its turns, ending the effect on itself on a success. Each failed save reduces the creature's {@variantrule Speed|XPHB} by an additional 10 feet. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "6: Toxic Catalyst",
+                "entries": [
+                  "Toxic catalyst fills a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point Walden can see within 30 feet for 1 minute or until he dies. The {@variantrule Sphere [Area of Effect]|XPHB|Sphere} is {@variantrule Difficult Terrain|XPHB}. A creature that enters or starts its turn in the {@variantrule Sphere [Area of Effect]|XPHB|Sphere} makes a {@dc 15} Dexterity saving throw, taking 16 ({@damage 3d10}) Fire damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Freezing Strike",
+        "entries": [
+          "Walden makes one Ice Shard attack."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Lord Walden",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "Missing pages, broken equipment, tainted samples! How does someone work in these conditions?"
+              ]
+            },
+            "The arrogant Lord Walden, {@creature Lord Godfrey|WoW|Godfrey's} right-hand man, vowed to pay any price, including death, to serve his compatriot and keep his power. He has adopted the vile alchemy of the Forsaken with aplomb."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/WoW/Lord Walden.webp"
+          },
+          "width": 1000,
+          "height": 1000,
+          "title": "Lord Walden",
+          "credit": "Michael Ivan"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Lord Walden",
+          "name": "瓦尔登领主",
+          "type": "section",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "书页缺失、设备破损、样本污染！这种条件叫人怎么工作？"
+              ]
+            },
+            "傲慢的瓦尔登领主是{@creature 高弗雷勋爵|WoW}的左膀右臂，他立誓不惜任何代价——包括死亡——也要辅佐同僚，保住权柄。被遗忘者那套邪恶的炼金术，他已玩得得心应手。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/WoW/Lord Walden.webp"
+          },
+          "width": 1000,
+          "height": 1000,
+          "title": "瓦尔登领主",
+          "credit": "Michael Ivan"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Spectator|MM",
+  "id": "Spectator|MM",
+  "Rules2024": false,
+  "group": [
+    "Beholders"
+  ],
+  "source": "MM",
+  "page": 30,
+  "displayName": {
+    "zh": "观察者眼魔",
+    "en": "Spectator"
+  },
+  "mainSource": {
+    "source": "MM",
+    "page": 30
+  },
+  "allSources": [
+    {
+      "source": "MM",
+      "page": 30
+    },
+    {
+      "source": "XMM",
+      "page": 289
+    }
+  ],
+  "translator": "不全书",
+  "basicRules": true,
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": "aberration",
+  "str": 8,
+  "dex": 14,
+  "con": 14,
+  "int": 13,
+  "wis": 14,
+  "cha": 11,
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": "3",
+  "environment": [
+    "underdark"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/spectator.opus"
+  },
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "DS",
+    "TP",
+    "U"
+  ],
+  "damageTags": [
+    "N",
+    "P"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "paralyzed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Spectator|XMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Spectator|XMM"
+  ],
+  "zh": {
+    "name": "观察者眼魔",
+    "reprintedAs": [
+      "观察者眼魔|XMM"
+    ],
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 39,
+      "formula": "6d8 + 12"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "深潜语",
+      "地底通用语",
+      "心灵感应 120 尺"
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 1}，触及 5 尺，单一目标。{@h}2 ({@damage 1d6 - 1}) 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "观察者眼魔从下列选项中选择发射两束魔法眼波射线，并指定身边 90 尺内它可以看到的一到两个目标。每种射线观察者在一回合中只能使用一次：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Confusion Ray",
+                "name": "1. 困惑射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 13}的感知豁免，豁免失败者直至其下回合结束前都无法执行任何反应。该生物在其自己回合中将无法移动，并使用其动作对可及范围内随机的某个生物发动一次近战或远程攻击。如果受术目标无法攻击，则其在自己回合中什么都不做。"
+              },
+              {
+                "ENG_name": "2. Paralyzing Ray",
+                "name": "2. 麻痹射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 13}的体质豁免，豁免失败者将陷入 1 分钟的{@condition 麻痹}。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "3. Fear Ray",
+                "name": "3. 恐惧射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 13}的感知豁免，豁免失败者将陷入 1 分钟的{@condition 恐慌}状态。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "4. Wounding Ray",
+                "name": "4. 致伤射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 13}的体质豁免，豁免失败者将受到 16（{@damage 3d10}）点暗蚀伤害，豁免成功则伤害减半。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Create Food and Water",
+        "name": "造粮术",
+        "entries": [
+          "观察者眼魔以魔法制造足够维持自己 24 小时供给的食物和饮用水。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Spell Reflection",
+        "name": "法术反射",
+        "entries": [
+          "如果观察者眼魔通过了对法术的豁免检定，或者对其发动的法术攻击未命中时，它可指定身边 30 尺范围内一个它能看见的其他生物（包括施法者），使那个生物代替观察者眼魔作为该法术的目标。如果该法术迫使目标进行豁免检定，则被指定的生物必须自行进行豁免。若该法术发动一次攻击，则该法术必须对被指定生物重掷攻击检定。"
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "ENG_name": "Forge of Spells Spectator",
+        "name": "法术熔炉观察者眼魔",
+        "source": "PaBTSO"
+      },
+      {
+        "ENG_name": "Spectator",
+        "name": "观察者眼魔",
+        "source": "RMBRE",
+        "translator": "Kiwee"
+      }
+    ],
+    "ENG_name": "Spectator"
+  },
+  "en": {
+    "name": "Spectator",
+    "reprintedAs": [
+      "Spectator|XMM"
+    ],
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 39,
+      "formula": "6d8 + 12"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 120 ft."
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 1} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d6 - 1}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The spectator shoots up to two of the following magical eye rays at one or two creatures it can see within 90 feet of it. It can use each ray only once on a turn.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Confusion Ray",
+                "entry": "The target must succeed on a {@dc 13} Wisdom saving throw, or it can't take reactions until the end of its next turn. On its turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on its turn."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Paralyzing Ray",
+                "entry": "The target must succeed on a {@dc 13} Constitution saving throw or be {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Fear Ray",
+                "entry": "The target must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, with disadvantage if the spectator is visible to the target, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Wounding Ray",
+                "entry": "The target must make a {@dc 13} Constitution saving throw, taking 16 ({@damage 3d10}) necrotic damage on a failed save, or half as much damage on a successful one."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Create Food and Water",
+        "entries": [
+          "The spectator magically creates enough food and water to sustain itself for 24 hours."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Spell Reflection",
+        "entries": [
+          "If the spectator makes a successful saving throw against a spell, or a spell attack misses it, the spectator can choose another creature (including the spellcaster) it can see within 30 feet of it. The spell targets the chosen creature instead of the spectator. If the spell forced a saving throw, the chosen creature makes its own save. If the spell was an attack, the attack roll is rerolled against the chosen creature."
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "name": "Forge of Spells Spectator",
+        "source": "PaBTSO"
+      },
+      {
+        "name": "Spectator",
+        "source": "RMBRE"
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "A spectator is a lesser beholder that is summoned from another plane of existence by a magical ritual, the components of which include four beholder eyestalks that are consumed by the ritual's magic. Appropriately, a spectator has four eyestalks, two on each side of the wide eye at the center of its four-foot diameter body.",
+                {
+                  "type": "entries",
+                  "name": "Magical Guardians",
+                  "entries": [
+                    "A summoned spectator guards a location or a treasure of its summoner's choice for 101 years, allowing no creature but its summoner to enter the area or access the item, unless the summoner instructed otherwise. If the item is stolen or destroyed before the years have all passed, a summoned spectator vanishes. It otherwise never abandons its post."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Glimmers of Madness",
+                  "entries": [
+                    "Though it can speak, a spectator communicates primarily by way of telepathy. It is civil while on guard, openly discussing its orders and its summoner. However, even a brief conversation with a spectator is enough to reveal quirks in its personality brought on by its years of isolation. It might invent imaginary enemies, refer to itself in the third person, or try to adopt the voice of its summoner.",
+                    "Like any beholder, a spectator views itself as the epitome of its kind, and it has an intense hatred of other spectators. If two spectators encounter one another, they almost always fight to the death."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Freed from Service",
+                  "entries": [
+                    "When a spectator has fulfilled its service, it is free to do as it pleases. Many take up residence in the places they previously guarded, especially if their summoners have died. With the spectator's loss of purpose, the flickers of madness it displayed during its servitude flourish."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Spectator.webp"
+          },
+          "width": 995,
+          "height": 1000,
+          "credit": "Kieran Yanner"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "观察者眼魔是一种较小的巨眼怪，通过魔法仪式从另一个存在的平面召唤而来，仪式的组成部分包括四个巨眼怪的眼梗，这些眼梗被仪式的魔法消耗掉。相应地，观察者眼魔有四只眼梗，每侧两只，位于它四尺直径身体的中心宽阔眼睛的两侧。",
+                {
+                  "ENG_name": "Magical Guardians",
+                  "name": "魔法守护者",
+                  "type": "entries",
+                  "entries": [
+                    "一个被召唤的观察者眼魔为其召唤者选择的地点或宝藏守护 101 年，不允许除了召唤者之外的任何生物进入该区域或接触该物品，除非召唤者另有指示。如果物品在所有年份过去之前被偷或被毁，被召唤的观察者眼魔就会消失。否则，它永远不会放弃它的岗位。"
+                  ]
+                },
+                {
+                  "ENG_name": "Glimmers of Madness",
+                  "name": "轻微疯症",
+                  "type": "entries",
+                  "entries": [
+                    "尽管它能说话，但观察者眼魔主要通过心灵感应进行交流。它在警戒时表现得很文明，公开讨论它的命令和它的召唤者。然而，即使是与观察者眼魔进行简短的对话，也足以揭示由于多年孤立而产生的人格怪癖。它可能会发明假想敌，用第三人称称呼自己，或者试图模仿它召唤者的声音。",
+                    "像任何巨眼怪一样，观察者眼魔认为自己是其种类的典范，并对其他观察者眼魔怀有强烈的仇恨。如果两个观察者眼魔相遇，它们几乎总是会战斗至死。"
+                  ]
+                },
+                {
+                  "ENG_name": "Freed from Service",
+                  "name": "从使命中解脱",
+                  "type": "entries",
+                  "entries": [
+                    "当一个观察者眼魔完成了它的服务，它就可以随心所欲地做任何事。许多观察者眼魔会定居在它们之前守护的地方，特别是如果它们的召唤者已经去世。随着观察者眼魔失去了目标，它在服役期间表现出的疯狂迹象变得更加明显。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Spectator.webp"
+          },
+          "width": 995,
+          "height": 1000,
+          "credit": "Kieran Yanner"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mindwitness|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "id": "Mindwitness|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "environment": [
+    "underdark"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "savingThrowForced": [
+    "charisma",
+    "constitution",
+    "dexterity",
+    "intelligence",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "alignmentPrefix": "",
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "conditionImmune": "",
+    "languages": [
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 600 ft."
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "token": "",
+    "fluff": "",
+    "damageTags": ""
+  },
+  "en": {
+    "name": "Mindwitness",
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 181,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 10,
+    "dex": 14,
+    "con": 14,
+    "int": 15,
+    "wis": 15,
+    "cha": 10,
+    "save": {
+      "int": "+5",
+      "wis": "+5"
+    },
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 18,
+    "conditionImmune": [
+      "prone"
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 600 ft."
+    ],
+    "cr": "5",
+    "trait": [
+      {
+        "name": "Telepathic Hub",
+        "entries": [
+          "When the mindwitness receives a telepathic message, it can telepathically share that message with up to seven other creatures within 600 feet of it that it can see."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The mindwitness makes one Bite attack and one Tentacles attack, or it uses Eye Ray three times."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 5} to hit, reach 5 ft. {@h}16 ({@damage 4d6 + 2}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atkr m} {@hit 5} to hit, reach 10 ft. {@h}20 ({@damage 4d8 + 2}) Psychic damage. If the target is Large or smaller, it has the {@condition grappled} condition (escape {@dc 13}), and it is subjected to the following effect. {@actSave int} {@dc 13}. {@actSaveFail} the target has the {@condition restrained} condition until this grapple ends."
+        ]
+      },
+      {
+        "name": "Eye Ray",
+        "entries": [
+          "The mindwitness shoots one magical eye ray at random (roll a {@dice d6}, and reroll if the ray has already been used this turn), choosing one target it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "1: Aversion Ray",
+                "entries": [
+                  "{@actSave cha} {@dc 13}. {@actSaveFail} the target has {@variantrule Disadvantage|xphb} on attack rolls. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "2: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 13}. {@actSaveFail} the target has the {@condition frightened} condition. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "3: Psychic Ray",
+                "entries": [
+                  "{@actSave int} {@dc 13}. {@actSaveFail} 27 ({@damage 6d8}) Psychic damage."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "4: Slowing Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 13}. {@actSaveFail} the target's {@variantrule Speed|xphb} is halved, it can't take {@variantrule reaction|xphb|Reactions}, and it can take either an {@variantrule action|xphb} or a {@variantrule Bonus Action|xphb} on its turn but not both. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "5: Stunning Ray",
+                "entries": [
+                  "{@actSave con} {@dc 13}. {@actSaveFail} the target has the {@condition Stunned|XPHB} condition. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "6: Telekinetic Ray",
+                "entries": [
+                  "{@actSave str} {@dc 13}. {@actSaveFail} the mindwitness moves the target to 30 feet in any direction, and the target has the {@condition restrained} condition until the start of the mindwitness's next turn or until the mindwitness has the {@condition incapacitated} condition.",
+                  "If the target is an object weighing 300 pounds or less that isn't being worn or carried, it is telekinetically moved up to 30 feet in any direction. The mindwitness can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a door or a container."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "DS",
+      "U",
+      "TP"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "grappled",
+      "incapacitated",
+      "restrained",
+      "stunned"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "token": {
+      "name": "Mindwitness",
+      "source": "MPMM"
+    },
+    "fluff": {
+      "name": "Mindwitness",
+      "source": "MPMM",
+      "entries": [
+        "If a beholder is {@condition stunned} and brought to the brine pool of an elder brain, the beholder can be converted into a mindwitness. This alters some of its eye rays and transforms four of its eyestalks into tentacles similar to a mind flayer's. The mindwitness is psychically imprinted with devotion to the elder brain and submission to illithid commands.",
+        "A mindwitness's primary function is to improve telepathic communication in a mind flayer colony. A creature in telepathic communication with a mindwitness can converse through it to as many as seven other creatures the mindwitness can see, rapidly disseminating commands and other information.",
+        "If separated from its illithid masters, a mindwitness seeks out other telepathic creatures to tell it what to do. Mindwitnesses have been known to ally with {@creature flumph||flumphs} and planar beings such as demons, shifting their worldview and alignment to match those of their new masters."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Mindwitness.webp"
+          },
+          "credit": "Dave Dorman",
+          "width": 350,
+          "height": 711
+        }
+      ]
+    },
+    "damageTags": [
+      "P",
+      "Y"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Mindwitness"
+  },
+  "mainSource": {
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 181
+  },
+  "allSources": [
+    {
+      "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+      "page": 181
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

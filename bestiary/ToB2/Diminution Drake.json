@@ -1,0 +1,363 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Diminution Drake|ToB2",
+  "id": "Diminution Drake|ToB2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB2",
+  "page": 121,
+  "displayName": {
+    "zh": "缩小龙兽",
+    "en": "Diminution Drake"
+  },
+  "mainSource": {
+    "source": "ToB2",
+    "page": 121
+  },
+  "allSources": [
+    {
+      "source": "ToB2",
+      "page": 121
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "dragon",
+  "str": 14,
+  "dex": 18,
+  "con": 12,
+  "int": 6,
+  "wis": 13,
+  "cha": 10,
+  "save": {
+    "dex": "+7",
+    "con": "+4",
+    "wis": "+4"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "deafened",
+    "poisoned"
+  ],
+  "cr": "5",
+  "environment": [
+    "forest",
+    "hill"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/token/Diminution%20Drake%20%28Token%29.png"
+  },
+  "traitTags": [
+    "Keen Senses"
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack",
+    "Swallow"
+  ],
+  "languageTags": [
+    "C",
+    "CS",
+    "DR"
+  ],
+  "damageTags": [
+    "I",
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "缩小龙兽",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "from": [
+          "天生护甲"
+        ],
+        "ac": 15
+      }
+    ],
+    "hp": {
+      "average": 71,
+      "formula": "13d8 + 13"
+    },
+    "speed": {
+      "fly": 60,
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+4",
+      "survival": "+4"
+    },
+    "senses": [
+      "盲视 30 尺"
+    ],
+    "passive": 17,
+    "languages": [
+      "能理解通用语和龙语，但不能说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Change Scale",
+        "name": "改变体型",
+        "entries": [
+          "作为附赠动作，龙兽可以将其体型变化为微型或小型，持续 1 分钟。当其体型缩小时，它无法使用一口啃咬，并且对体型大于它的生物进行的毒刺攻击具有优势。它可以以一个附赠动作提前结束此效应。"
+        ]
+      },
+      {
+        "ENG_name": "Keen Smell",
+        "name": "敏锐嗅觉",
+        "entries": [
+          "缩小龙兽在依赖气味的感知（{@skill 察觉}）检定上具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该龙兽进行两次爪抓攻击和一次毒刺攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} {@hit +7} 命中，触及范围 5 尺，单一目标。{@h}10（{@damage 2d6 + 3}）挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "In One Bite",
+        "name": "一口啃咬",
+        "entries": [
+          "{@atk mw} {@hit +7} 命中，触及范围 10 尺，一个微型目标。{@h}目标必须成功通过{@dc 15}敏捷豁免检定否则被龙兽吞咽。被吞咽时，目标的生命值降至 0，且伤势稳定。如果一个生物被吞咽持续 1 分钟，它将死亡。",
+          "当缩小龙兽吞咽了一个生物时，它无法将自己的体型缩小到中等以下。如果缩小龙兽死亡，被吞咽的生物的生命值将恢复到被吞咽前的数量，并且该生物会在龙兽 5 尺内的一个未占据空间内{@condition 倒地}。"
+        ]
+      },
+      {
+        "ENG_name": "Stinger",
+        "name": "刺针",
+        "entries": [
+          "{@atk mw} {@hit +7} 命中，触及范围 5 尺，单一目标。{@h}6（{@damage 1d4 + 4}）穿刺伤害，且目标必须成功通过{@dc 15}体质豁免检定，否则其体型缩小一个类别，直到完成短休或长休。此攻击可将生物的体型缩小至不小于微型。"
+        ]
+      },
+      {
+        "ENG_name": "Shringing Breath {@recharge 5}",
+        "name": "缩小吐息 {@recharge 5}",
+        "entries": [
+          "这只龙兽呼出一股 15 尺长、5 尺宽的线状毒素。该线状范围内的每个生物必须进行一次{@dc 15}敏捷豁免检定。若失败，该生物受到 17（{@damage 5d6}）毒素伤害，并且体型缩小一个等级，直到完成一次短休或长休。若成功，则受到一半伤害且体型不会缩小。此吐息最多只能将生物的体型缩小至微型。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "缩小龙兽从猎物身上移除它的毒刺，看着它们缩小到一英尺高。然后它用面条般的舌卷缠绕住这个袖珍受害者，并以一个迅捷的动作将其吞没。"
+                  ]
+                },
+                "这个龙族血脉的猎人可以在猫大小的龙兽和人形大小的龙兽之间缩小或成长。缩小龙兽类似于龙，有着长而管状的吻部。它们的眼睛有着红色的瞳孔，会不断地从宽大的球状收缩成微小的点，然后再恢复。它们的视力和听力较差，但嗅觉异常灵敏。",
+                {
+                  "ENG_name": "Shrinking Hunter",
+                  "name": "缩猎者",
+                  "type": "entries",
+                  "entries": [
+                    "缩小龙兽利用其有毒吐息武器和毒刺的缩小特性来缩小猎物的体型。一旦生物被缩小，龙兽就会用它面条般的舌卷吞咽猎物。"
+                  ]
+                },
+                {
+                  "ENG_name": "Hunters of Sport",
+                  "name": "狩猎游戏者",
+                  "type": "entries",
+                  "entries": [
+                    "缩小龙兽可以靠啮齿类和小型动物为生，但他们从狩猎、缩小和吞噬更大的猎物中获得极大的满足。龙兽的肠道可以消化任何东西，消化一个缩小的、穿盔甲的冒险者不在话下。龙兽是狡黠的猎人，经常伪装成微型生物来设置伏击。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Diminution%20Drake.webp"
+          },
+          "width": 895,
+          "height": 776
+        }
+      ]
+    },
+    "ENG_name": "Diminution Drake"
+  },
+  "en": {
+    "name": "Diminution Drake",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "from": [
+          "natural armor"
+        ],
+        "ac": 15
+      }
+    ],
+    "hp": {
+      "average": 71,
+      "formula": "13d8 + 13"
+    },
+    "speed": {
+      "fly": 60,
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+4",
+      "survival": "+4"
+    },
+    "senses": [
+      "blindsight 30 ft."
+    ],
+    "passive": 17,
+    "languages": [
+      "understands Common and Draconic but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Change Scale",
+        "entries": [
+          "As a bonus action, the drake can change its size to Tiny or Small for 1 minute. While its size is reduced, it can't use In One Bite, and it has advantage on stinger attacks made against creatures larger than it. It can end this effect early as a bonus action."
+        ]
+      },
+      {
+        "name": "Keen Smell",
+        "entries": [
+          "The diminution drake has advantage on Wisdom ({@skill Perception}) checks that rely on smell."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The drake makes two claw attacks and one stinger attack."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit +7} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) slashing damage."
+        ]
+      },
+      {
+        "name": "In One Bite",
+        "entries": [
+          "{@atk mw} {@hit +7} to hit, reach 10 ft., one Tiny target. {@h}The target must succeed on a {@dc 15} Dexterity saving throw or be swallowed by the drake. While swallowed, the target's hit points are reduced to 0, and it is stable. If a creature remains swallowed for 1 minute, it dies.",
+          "While it has a creature swallowed, the diminution drake can't reduce its size below Medium. If the diminution drake dies, a swallowed creature's hit points return to the amount it had before it was swallowed, and the creature falls {@condition prone} in an unoccupied space within 5 feet of the drake."
+        ]
+      },
+      {
+        "name": "Stinger",
+        "entries": [
+          "{@atk mw} {@hit +7} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d4 + 4}) piercing damage, and the target must succeed on a {@dc 15} Constitution saving throw or have its size reduced by one category until it completes a short or long rest. This attack can reduce a creature's size to no smaller than Tiny."
+        ]
+      },
+      {
+        "name": "Shringing Breath {@recharge 5}",
+        "entries": [
+          "The drake exhales poison in a 15-foot-line that is 5 feet wide. Each creature in that line must make a {@dc 15} Dexterity saving throw. On a failure, a creature takes 17 ({@damage 5d6}) poison damage and its size is reduced by one category until it completes a short or long rest. On a success, it takes half the damage and isn't reduced in size. This breath can reduce a creature's size to no smaller than Tiny."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "The diminution drake removes its stinger from its prey, watching them shrink to one-foot-tall. It then flings its spaghetti-like tongue around the pint-sized victim and engulfs it in one swift motion."
+                  ]
+                },
+                "This draconic hunter can shrink or grow from a cat-sized to a person-sized drake. Diminution drakes resemble dragons with a long, tubular snouts. Their eyes have red pupils that continually contract from wide spheres to tiny dots and back again. They have subpar vision and hearing but an extraordinary sense of smell.",
+                {
+                  "type": "entries",
+                  "name": "Shrinking Hunter",
+                  "entries": [
+                    "The diminution drake uses the shrinking properties of its toxic breath weapon and stinger to reduce the size of its prey. Once a creature has been reduced in size, the drake uses its spaghetti-like tongue to swallow its prey."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Hunters of Sport",
+                  "entries": [
+                    "Diminution drakes can live off of rodents and small animals, but they find great satisfaction in hunting, diminishing, and devouring larger prey. The gut of the drake can digest anything, and digesting a shrunken, armored adventurer is of no consequence. The drake is a cunning hunter, often hiding as a tiny creature to set up ambushes."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Diminution%20Drake.webp"
+          },
+          "width": 895,
+          "height": 776
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

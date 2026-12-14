@@ -1,0 +1,722 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Bazelgeuse|MHMM",
+  "id": "Bazelgeuse|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "爆鳞龙",
+    "en": "Bazelgeuse"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 23,
+  "dex": 10,
+  "con": 21,
+  "int": 10,
+  "wis": 13,
+  "cha": 12,
+  "save": {
+    "dex": "+6",
+    "con": "+11",
+    "wis": "+7",
+    "cha": "+7"
+  },
+  "immune": [
+    "fire"
+  ],
+  "cr": "17",
+  "environment": [
+    "desert",
+    "forest",
+    "mountain",
+    "underdark"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "F"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "爆鳞龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 276,
+      "formula": "14d12 + 120"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "passive": 11,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "爆炸鳞",
+        "ENG_name": "Explosive Scales",
+        "entries": [
+          "爆鳞龙脱落的鳞片犹如定时炸弹。在先攻值 20 时（所有先攻同值判定皆后手），所有鳞片爆炸，对其 5 尺半径内的所有生物造成 10（{@damage 3d6}）点火焰伤害。"
+        ]
+      },
+      {
+        "name": "脱鳞",
+        "ENG_name": "Shed",
+        "entries": [
+          "每当爆鳞龙进行一次近战武器攻击时，它都会脱落一枚爆炸鳞，落在其位置 5 尺内的某个未被占据的空间中。"
+        ]
+      },
+      {
+        "name": "地毯式轰炸",
+        "ENG_name": "Carpet Bomb",
+        "entries": [
+          "爆鳞龙每飞行 20 尺，就会脱落一枚爆炸鳞，落在其正下方的某个未被占据的空间中。"
+        ]
+      },
+      {
+        "name": "负伤狂怒",
+        "ENG_name": "Wounded Fury",
+        "entries": [
+          "当爆鳞龙的生命值不高于 56 点时，它进入\"过热\"状态，其攻击检定具有优势。此外，爆炸鳞会在爆鳞龙的回合结束时引爆。"
+        ]
+      },
+      {
+        "name": "俯冲攻击",
+        "ENG_name": "Dive Attack",
+        "entries": [
+          "若爆鳞龙处于飞行状态，向一个目标直线俯冲至少 30 尺并以头锤攻击命中它，该攻击对目标造成额外 4（{@dice 1d8}）点伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "爆鳞龙进行三次攻击：一次头锤攻击、一次尾击攻击和一次飞翼攻击。"
+        ]
+      },
+      {
+        "name": "头锤",
+        "ENG_name": "Headbutt",
+        "entries": [
+          "{@atk mw} 命中{@hit 12}，触及 5 尺，单一目标。{@h}19（{@damage 3d8 + 6}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "飞翼",
+        "ENG_name": "Wing",
+        "entries": [
+          "{@atk mw} 命中{@hit 12}，触及 5 尺，单一目标。{@h}22（{@damage 3d10 + 6}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 12}，触及 10 尺，单一目标。{@h}16（{@damage 3d6 + 6}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "火焰吐息{@recharge 5}",
+        "ENG_name": "Fire Breath {@recharge 5}",
+        "entries": [
+          "爆鳞龙在 45 尺锥形范围内喷出火焰。该区域内的每个生物必须进行{@dc 21}敏捷豁免，豁免失败者受到 46（{@damage 7d12}）点火焰伤害，成功则伤害减半。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "爆鳞龙是一种大型飞龙种，覆盖着厚重且带有青铜色泽的鳞片。它上身粗壮，翼展宽阔。其腹部排列着易于脱落的突起鳞片。这只怪物偶尔会进入\"过热\"状态，使鳞片之间的缝隙发出赤热光芒。",
+            "爆鳞龙最显著的特征是散布爆炸鳞的能力。这些特殊鳞片由其体液凝固而成。一旦脱落，这些鳞片会在一段时间后爆炸，就像某种定时地雷。而当这只怪物进入\"过热\"状态时，鳞片几乎会立即引爆。它会以庞大的躯体压制其他怪物，再借助鳞片的力量削弱它们。爆鳞龙会将爆炸鳞散布到广袤区域，形成某种地毯式轰炸，从而捕食被卷入爆炸的猎物。",
+            "它们是游牧性的掠食者，遍布整片大陆。无论经过何种环境，爆鳞龙都能轻易确立自身顶点怪物的地位，扰乱当地的食物链，并随时准备与其他大型怪物开战。它们甚至会插手与自己毫无干系的战斗，可谓嗜战成性。它们会不分地位高低地攻击怪物，但似乎更倾向于针对其他顶点怪物。",
+            {
+              "type": "inset",
+              "name": "爆鳞龙",
+              "ENG_name": "Bazelgeuse",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "17",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-4",
+                      "爆鳞龙的鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-9",
+                      "5-9",
+                      "爆鳞龙的坚壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "10-13",
+                      "10-12",
+                      "爆鳞龙的爆腺",
+                      "(甲，武)"
+                    ],
+                    [
+                      "14-16",
+                      "13-16",
+                      "爆鳞龙的尖爪",
+                      "(甲，武)"
+                    ],
+                    [
+                      "17-19",
+                      "17-18",
+                      "爆鳞龙的翼",
+                      "(甲，武)"
+                    ],
+                    [
+                      "-",
+                      "19-20",
+                      "爆鳞龙的尾巴",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "-",
+                      "爆鳞龙的宝玉",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的鳞",
+                      "ENG_name": "Bazelgeuse Scale",
+                      "entries": [
+                        "此护甲拥有 10 枚爆炸鳞，于每日黎明重新长出。当一个生物以近战攻击命中你时，你可以用你的反应引爆其中一枚鳞片，对攻击者造成{@damage 2d4}点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的坚壳",
+                      "ENG_name": "Bazelgeuse Carapace",
+                      "entries": [
+                        "你的护甲上有一枚燃烧火盆的纹章。你可以用一个动作说出火盆的命令词，召唤一只{@creature 火元素}，如同你施放了{@spell 咒唤元素}法术。此属性使用一次后，直到你完成一次长休前都不能再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的爆腺",
+                      "ENG_name": "Bazelgeuse Fuse",
+                      "entries": [
+                        "{@i 耳栓。}与此护甲同调时，你可以用附赠动作变出一对任意形状的耳塞。佩戴耳塞期间，你视为{@condition 耳聋}，且对雷鸣伤害的豁免检定具有优势。你可以用附赠动作取消耳塞，终止耳聋效应。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的尖爪",
+                      "ENG_name": "Bazelgeuse Talon",
+                      "entries": [
+                        "{@i （仅大剑）}与此护甲同调时，你的格挡 AC 加值持续到你下回合开始，且你无法被击倒{@condition 倒地}。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的翼",
+                      "ENG_name": "Bazelgeuse Wing",
+                      "entries": [
+                        "穿戴此护甲时，你拥有 30 尺飞行速度。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的尾巴",
+                      "ENG_name": "Bazelgeuse Tail",
+                      "entries": [
+                        "{@i 根性+。}当你被降至 0 生命值但未立即死亡时，你可以改为只剩 1 生命值。此属性使用一次后，直到你完成一次长休前都不能再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的宝玉",
+                      "ENG_name": "Bazelgeuse Gem",
+                      "entries": [
+                        "穿戴此护甲时，你免疫火焰伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的鳞",
+                      "ENG_name": "Bazelgeuse Scale",
+                      "entries": [
+                        "{@i （仅近战武器）}当你以此武器命中一个生物时，它必须通过{@dc 17}体质豁免。豁免失败的生物陷入灼烧状态 1 分钟。灼烧的生物在其回合开始时受到{@damage 1d4}点火焰伤害。该生物可以用其动作提前扑灭火焰。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的坚壳",
+                      "ENG_name": "Bazelgeuse Carapace",
+                      "entries": [
+                        "与此武器同调时，你可以用附赠动作说出其命令词，向 30 尺内的一个目标喷吐火焰。该目标必须进行{@dc 17}敏捷豁免，豁免失败者受到{@damage 5d6}点火焰伤害，成功则伤害减半。",
+                        "此属性使用一次后，直到你完成一次长休前都不能再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的爆腺",
+                      "ENG_name": "Bazelgeuse Fuse",
+                      "entries": [
+                        "{@i （仅术士与法师）炸弹客。}此武器拥有 10 枚符文。你可以用一个动作消耗其中 1 枚或多枚，以你的法术豁免 DC 从其中施放以下法术之一：{@spell 灼热射线}（2 枚）、{@spell 马友夫微流星|XGE}（3 枚）或{@spell 火墙术}（4 枚）。此武器于每日黎明恢复 1d6 + 4 枚已消耗的符文。若你消耗了最后一枚符文，它将有一周时间无法恢复任何符文。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的尖爪",
+                      "ENG_name": "Bazelgeuse Talon",
+                      "entries": [
+                        "此武器造成额外 1d8 点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的翼",
+                      "ENG_name": "Bazelgeuse Wing",
+                      "entries": [
+                        "{@i 拔刀术【技】+。}在战斗的第一轮中，你的近战武器攻击在掷出 15 或更高时即造成重击。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的尾巴",
+                      "ENG_name": "Bazelgeuse Tail",
+                      "entries": [
+                        "与此武器同调时，你的法术攻击检定与法术豁免 DC 获得+2 加值。当你施放的法术造成火焰伤害时，该加值提高为+3。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "爆鳞龙的宝玉",
+                      "ENG_name": "Bazelgeuse Gem",
+                      "entries": [
+                        "与此武器同调时，你的力量值变为 25。若你的力量已等于或高于 25，此素材对你无效。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Bazelgeuse"
+  },
+  "en": {
+    "name": "Bazelgeuse",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 276,
+      "formula": "14d12 + 120"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "passive": 11,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Explosive Scales",
+        "entries": [
+          "The bazelgeuse scales, when dislodged from its body, act as a time bomb. On initiative count 20 (losing all initiative ties) all scales explode dealing 10 ({@damage 3d6}) fire damage to all creature in a 5-foot radius of them."
+        ]
+      },
+      {
+        "name": "Shed",
+        "entries": [
+          "Whenever the bazelguese makes a melee weapon attack it dislodges an explosive scale which lands in an unoccupied space with 5 feet of its location."
+        ]
+      },
+      {
+        "name": "Carpet Bomb",
+        "entries": [
+          "For every 20 feet the bazelgeuse flies, it dislodges an explosive scale which lands in an unoccupied space directly below it."
+        ]
+      },
+      {
+        "name": "Wounded Fury",
+        "entries": [
+          "While it has 56 hit points or fewer, the bazelgeuse enters a \"super-heated\" state gaining advantage on attack rolls. In addition, Explosive Scales detonate at the end of the bazelgeuse's turn."
+        ]
+      },
+      {
+        "name": "Dive Attack",
+        "entries": [
+          "If the bazelgeuse is flying and dives at least 30 feet straight toward a target and then hits it with a headbutt attack, the attack deals an extra 4 ({@dice 1d8}) damage to the target."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The bazelgeuse makes three attacks. one headbutt attack, one tail attack, and wing attack."
+        ]
+      },
+      {
+        "name": "Headbutt",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 5 ft., one target. {@h}19 ({@damage 3d8 + 6}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Wing",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 5 ft., one target. {@h}22 ({@damage 3d10 + 6}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 10 ft., one target. {@h}16 ({@damage 3d6 + 6}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Fire Breath {@recharge 5}",
+        "entries": [
+          "The bazelgeuse exhales fire in a 45-foot cone. Each creature in that area must make a {@dc 21} Dexterity saving throw, taking 46 ({@damage 7d12}) fire damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Bazelgeuse is a large Flying Wyvern covered in thick, heavy scales with a bronzy sheen. It has a bulky upper body and a large wingspan. Its underside is lined with protruding scales which are easily shed. The monster occasionally enters a \"superheated\" state, causing the gaps between its scales to glow red hot.",
+            "The Bazelgeuse's most distinctive trait is its ability to shed explosive scales. These special scales are created by solidifying its body fluids. Once dislodged, these scales explode after a time, acting as a sort of timed mine. However, when the monster enters its \"super-heated\" state, the scales detonate almost immediately. It uses its enormous body to overwhelm other monsters and the power of its scales to soften them up. Bazelgeuse will shed their explosive scales over a wide area in a sort of carpet bombing so they can prey on whatever gets caught in the blast.",
+            "They are nomadic predators and can be found all across the continent. Bazelgeuse easily assert themselves as apex monsters in whatever environment they pass through, disrupting the local food chain, it will readily fight other large monsters. They will even dive into fights that doesn't even involve them and can be seen as having a lust for combat. They will attack monsters regardless of their standing but seem to gravitate more towards other apex monsters.",
+            {
+              "type": "inset",
+              "name": "Bazelgeuse",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "17",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-4",
+                      "Bazelgeuse Scale",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-9",
+                      "5-9",
+                      "Bazelgeuse Carapace",
+                      "(A,W)"
+                    ],
+                    [
+                      "10-13",
+                      "10-12",
+                      "Bazelgeuse Fuse",
+                      "(A,W)"
+                    ],
+                    [
+                      "14-16",
+                      "13-16",
+                      "Bazelgeuse Talon",
+                      "(A,W)"
+                    ],
+                    [
+                      "17-19",
+                      "17-18",
+                      "Bazelgeuse Wing",
+                      "(A,W)"
+                    ],
+                    [
+                      "-",
+                      "19-20",
+                      "Bazelgeuse Tail",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "-",
+                      "Bazelgeuse Gem",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Scale",
+                      "entries": [
+                        "Your armor has 10 explosive scales that regrow at dawn. When a creature hits you with a melee attack, you can use a reaction to cause one of these scales to explode dealing {@damage 2d4} fire damage to the attacker."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Carapace",
+                      "entries": [
+                        "You have an emblem of a burning brazier on your armor. You can use an action to speak the brazier's command word and summon a {@creature fire elemental}, as if you had cast the {@spell conjure elemental} spell. Once you use this property, you can't use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Fuse",
+                      "entries": [
+                        "{@i Earplugs.} While you are attuned to this armor, you can use a bonus action to conjure two earplugs in the shape of your choice. While using these earplugs, you are considered {@condition deafened} and you have advantage on saving throws against thunder damage. You can dispel the ear plugs as a bonus action ending the deafened effect."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Talon",
+                      "entries": [
+                        "{@i (Greatsword only)} While attuned to this armor, your Guard AC bonus now lasts until the start of your next turn and you cannot be knocked {@condition prone}."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Wing",
+                      "entries": [
+                        "You have a flying speed of 30 feet while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Tail",
+                      "entries": [
+                        "{@i Guts+.} When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead. Once you use this property, you can't use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Gem",
+                      "entries": [
+                        "You have immunity to fire damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Scale",
+                      "entries": [
+                        "{@i (Melee Weapon only)} When you hit a creature with this weapon, they must succeed on a {@dc 17} Constitution saving throw. On a failed save, the creature becomes burned for 1 minute. A burned creature takes {@damage 1d4} fire damage at the start of their turn. A creature may use its action to put out the flames early."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Carapace",
+                      "entries": [
+                        "While you are attuned to this weapon, you can use a bonus action to speak its command word and exhale fire at a target within 30 feet of you. The target must make a {@dc 17} Dexterity saving throw, taking {@damage 5d6} fire damage on a failed save, or half as much damage on a successful one.",
+                        "Once used, this property cannot be used again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Fuse",
+                      "entries": [
+                        "{@i (Sorcerer & Wizard only) Bombardier.} The weapon has 10 runes, you can use an action to expend 1 or more of its runes to cast one of the following spells from it, using your spell save DC: {@spell scorching ray} (2 runes), {@spell melf's minute meteors|XGE} (3 runes), or {@spell wall of fire} (4 runes). The weapon regains 1d6 + 4 expended runes daily at dawn. If you expend the last rune it cannot regain any runes for one week."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Talon",
+                      "entries": [
+                        "Your weapon deals an extra 1d8 fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Wing",
+                      "entries": [
+                        "{@i Critical Draw+.} During the first round of combat your melee weapon attacks score a critical hit on a roll of 15 or higher."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Tail",
+                      "entries": [
+                        "You gain a +2 bonus to your spell attack rolls and spell save DC while attuned to this weapon. This bonus increases to +3 when the spell you are casting deals fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Bazelgeuse Gem",
+                      "entries": [
+                        "While attuned to this weapon, your Strength score changes to 25. If your Strength is already equal to or greater than 25, the material has no effect on you."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

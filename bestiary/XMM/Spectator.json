@@ -1,0 +1,381 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Spectator|XMM",
+  "id": "Spectator|XMM",
+  "Rules2024": true,
+  "group": [
+    "Beholders"
+  ],
+  "source": "XMM",
+  "page": 289,
+  "displayName": {
+    "zh": "观察者眼魔",
+    "en": "Spectator"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 289
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 289
+    },
+    {
+      "source": "MM",
+      "page": 30
+    }
+  ],
+  "translator": "Balduo 等",
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "aberration",
+    "tags": [
+      "beholder"
+    ]
+  },
+  "str": 8,
+  "dex": 14,
+  "con": 14,
+  "int": 13,
+  "wis": 14,
+  "cha": 11,
+  "conditionImmune": [
+    "exhaustion",
+    "prone"
+  ],
+  "cr": "3",
+  "environment": [
+    "underdark"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/spectator.opus"
+  },
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS",
+    "TP",
+    "U"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "paralyzed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Spectator|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Spectator|MM"
+  ],
+  "zh": {
+    "name": "观察者眼魔",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 45,
+      "formula": "7d8 + 14"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "深潜语",
+      "地底通用语；心灵感应 120 尺"
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "观察者眼魔发动两次眼波射线。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atkr m} {@hit 4}，触及 5 尺。{@h}5（{@damage 1d6 + 2}）点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "观察者眼魔向一名位于其 90 尺内的其可见的目标从下列魔法射线中随机射出一道（掷{@dice 1d4}，如果观察者眼魔在本回合已经使用过该射线则重新掷骰）：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1: Confusion Ray",
+                "name": "1: 困惑射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 12}。{@actSaveFail} 5（{@damage 2d4}）心灵伤害，且目标无法执行反应直至其下个回合结束。目标在其下个回合内无法移动，并使用动作对一名射程内的随机生物发动一次近战或远程攻击。若目标无法攻击，则其在该回合什么也不做。"
+                ]
+              },
+              {
+                "ENG_name": "2: Paralyzing Ray",
+                "name": "2: 麻痹射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 12}。{@actSaveFail} 目标陷入{@condition 麻痹|XPHB}状态，并在其回合结束时重复豁免，成功则终止其身上的该效应。1 分钟后，豁免自动成功。"
+                ]
+              },
+              {
+                "ENG_name": "3: Fear Ray",
+                "name": "3: 恐惧射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 12}。{@actSaveFail} 5（{@damage 2d4}）心灵伤害，且目标陷入{@condition 恐慌|XPHB}状态直至其下个回合结束。"
+                ]
+              },
+              {
+                "ENG_name": "4: Wounding Ray",
+                "name": "4: 致伤射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 12}。{@actSaveFail} 16（{@damage 3d10}）暗蚀伤害。{@actSaveSuccess} 半伤。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Spell Reflection",
+        "name": "法术反射",
+        "entries": [
+          "{@actTrigger} 观察者眼魔对抗法术时进行的豁免检定成功或法术的攻击检定对观察者眼魔失手。{@actResponse d}{@actSave dex} {@dc 12}，单一 120 尺内观察者眼魔可见的生物。{@actSaveFail} 10（{@damage 3d6}）力场伤害。"
+        ]
+      }
+    ],
+    "ENG_name": "Spectator"
+  },
+  "en": {
+    "name": "Spectator",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 45,
+      "formula": "7d8 + 14"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spectator uses Eye Rays twice."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 4}, reach 5 ft. {@h}5 ({@damage 1d6 + 2}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The spectator randomly shoots one of the following magical rays at a target it can see within 90 feet of itself (roll {@dice 1d4}; reroll if the spectator has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1: Confusion Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 12}. {@actSaveFail} 5 ({@damage 2d4}) Psychic damage, and the target can't take Reactions until the end of its next turn. On its next turn, the target can't move, and it uses its action to make a melee or ranged attack against a randomly determined creature within range. If the target can't attack, it does nothing on that turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2: Paralyzing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 12}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 12}. {@actSaveFail} 5 ({@damage 2d4}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "4: Wounding Ray",
+                "entries": [
+                  "{@actSave con} {@dc 12}. {@actSaveFail} 16 ({@damage 3d10}) Necrotic damage. {@actSaveSuccess} Half damage."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Spell Reflection",
+        "entries": [
+          "{@actTrigger} The spectator succeeds on a saving throw against a spell, or a spell's attack roll misses it. {@actResponse d}{@actSave dex} {@dc 12}, one creature the spectator can see within 120 feet. {@actSaveFail} 10 ({@damage 3d6}) Force damage."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Spectator",
+          "entries": [
+            "Invoking mysterious rites involving four beholder eyestalks, a spellcaster can mold aberrant dreams into a beholder-like guardian. Called a spectator, the being summoned by such a ritual resembles a beholder with five magical eyes—a central eye and four on stalks arrayed around the crown of the creature's spherical body.",
+            "A spectator serves its conjurer for 101 years by guarding something of the spellcaster's choice—typically a treasure or location. The spectator is a reliable guardian and allows only its summoner access to what it protects. A spectator might converse with other creatures, openly discussing its orders and the magic-user who conjured it, but it has no ambitions of its own and won't abandon its post. Should an intruder ignore its warnings, a spectator attempts to drive away the intruder with its magical eye rays.",
+            "At the end of its service, a spectator might discorporate back into nothingness or wander away, seeking to learn more of the multiverse."
+          ],
+          "sum": "Magic-Bound Beholder-Kin",
+          "habitat": "{@filter Underdark|bestiary|environment=underdark}",
+          "treasure": "Any"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Spectator.webp"
+          },
+          "width": 1875,
+          "height": 1875,
+          "credit": "Jesper Ejsing"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Spectator",
+          "name": "观察者眼魔",
+          "type": "section",
+          "entries": [
+            "{@i 魔法束缚眼魔眷族}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 幽暗地域|bestiary|environment=幽暗地域}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "任意"
+                }
+              ]
+            },
+            "通过涉及四个眼魔眼柄的神秘仪式，施法者可以将异常梦境塑造成一个类似眼魔的守护者。这种被称为观者的生物通过此类仪式召唤而来，外观类似眼魔，拥有五只魔法眼睛——一只中央眼和四只位于其球形身体顶部的眼柄上。",
+            "观察者为它的召唤者服务 101 年，期间会守护施法者选择的某个东西——通常是一件宝物或一个地点。观察者是一位可靠的守卫，只允许其召唤者接触它所保护的东西。观察者可能会与其他生物交谈，公开讨论它的命令和召唤它的魔法使用者，但观察者没有自己的野心，也不会放弃它的岗位。如果有入侵者无视它的警告，观察者会尝试用它的魔法眼射线驱赶入侵者。",
+            "在完成服务后，一个观察者可能会消散回虚无或漫游离去，寻求了解更多多元宇宙的知识。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Spectator.webp"
+          },
+          "width": 1875,
+          "height": 1875,
+          "credit": "Jesper Ejsing"
+        }
+      ]
+    }
+  }
+}

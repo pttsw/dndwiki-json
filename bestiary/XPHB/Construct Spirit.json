@@ -1,0 +1,381 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Construct Spirit|XPHB",
+  "id": "Construct Spirit|XPHB",
+  "Rules2024": true,
+  "source": "XPHB",
+  "page": 324,
+  "displayName": {
+    "zh": "构装灵魄",
+    "en": "Construct Spirit"
+  },
+  "mainSource": {
+    "source": "XPHB",
+    "page": 324
+  },
+  "allSources": [
+    {
+      "source": "XPHB",
+      "page": 324
+    },
+    {
+      "source": "TCE",
+      "page": 111
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 4,
+  "size": [
+    "M"
+  ],
+  "type": "construct",
+  "str": 18,
+  "dex": 10,
+  "con": 18,
+  "int": 14,
+  "wis": 11,
+  "cha": 5,
+  "resist": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "F"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.3,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Construct Spirit|TCE"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Construct Spirit|TCE"
+  ],
+  "zh": {
+    "name": "构装灵魄",
+    "summonedBySpell": "构装召唤术|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "13 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "40 +15×每比 4 环高的法术环阶"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "languages": [
+      "理解你的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Heated Body (Metal Only)",
+        "name": "灼热之躯（仅金属）",
+        "entries": [
+          "当一名生物对灵魄发动近战攻击并命中，或是在擒抱灵魄或被灵魄擒抱期间开始其回合时，该生物受到{@damage 1d10}火焰伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Stony Lethargy (Stone Only)",
+        "name": "石迷昏眠（仅岩石）",
+        "entries": [
+          "当一个生物在灵魄 10 尺内开始其回合时，如果灵魄能看见它，灵魄可以用魔法能量瞄准该生物。{@actSave wis} DC 等于你的法术豁免 DC，目标。{@actSaveFail} 直到其下个回合开始前，目标不能进行{@action 借机攻击|XPHB|借机攻击}，并且其{@variantrule 速度|XPHB}减半。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "魄发动等于法术环阶一半次数的猛击攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}， 触及 5 尺。{@h}{@damage 1d8 + 4} + {@summonSpellLevel}钝击伤害。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Berserk Lashing (Clay Only)",
+        "name": "狂怒乱击（仅粘土）",
+        "entries": [
+          "{@actTrigger} 灵魄受到来自一个生物的伤害。{@actResponse} 如果可能，灵魄对该生物进行一次猛击攻击，否则灵魄向该生物移动至多一半的{@variantrule 速度|XPHB}，且不会引发{@action 借机攻击|XPHB|借机攻击}。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Construct Spirit (Clay)",
+        "name": "构装灵魄（粘土）",
+        "source": "XPHB",
+        "_mod": {
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "狂怒乱击（仅粘土）",
+                "with": "狂怒乱击"
+              }
+            }
+          ]
+        },
+        "trait": null,
+        "damageTags": [
+          "B"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Construct Spirit (Metal)",
+        "name": "构装灵魄（金属）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "灼热之躯（仅金属）",
+                "with": "灼热之躯"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "石迷昏眠（仅岩石）"
+            }
+          ]
+        },
+        "reaction": null,
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Construct Spirit (Stone)",
+        "name": "构装灵魄（岩石）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "石迷昏眠（仅岩石）",
+                "with": "石迷昏眠"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "灼热之躯（仅金属）"
+            }
+          ]
+        },
+        "reaction": null,
+        "damageTags": [
+          "B"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3,
+        "translator": "威世智慧汉化组"
+      }
+    ],
+    "ENG_name": "Construct Spirit"
+  },
+  "en": {
+    "name": "Construct Spirit",
+    "summonedBySpell": "Summon Construct|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "13 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "40 + 15 for each spell level above 4"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 10,
+    "languages": [
+      "Understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Heated Body (Metal Only)",
+        "entries": [
+          "A creature that hits the spirit with a melee attack or that starts its turn in a grapple with the spirit takes {@damage 1d10} Fire damage."
+        ]
+      },
+      {
+        "name": "Stony Lethargy (Stone Only)",
+        "entries": [
+          "When a creature starts its turn within 10 feet of the spirit, the spirit can target it with magical energy if the spirit can see it. {@actSave wis} DC equals your spell save DC, the target. {@actSaveFail} Until the start of its next turn, the target can't make {@action Opportunity Attack|XPHB|Opportunity Attacks}, and its {@variantrule Speed|XPHB} is halved."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of Slam attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 4} + {@summonSpellLevel} Bludgeoning damage."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Berserk Lashing (Clay Only)",
+        "entries": [
+          "{@actTrigger} The spirit takes damage from a creature. {@actResponse} The spirit makes a Slam attack against that creature if possible, or the spirit moves up to half its {@variantrule Speed|XPHB} toward that creature without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Construct Spirit (Clay)",
+        "source": "XPHB",
+        "_mod": {
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Berserk Lashing (Clay Only)",
+                "with": "Berserk Lashing"
+              }
+            }
+          ]
+        },
+        "trait": null,
+        "damageTags": [
+          "B"
+        ],
+        "hasToken": true
+      },
+      {
+        "name": "Construct Spirit (Metal)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Heated Body (Metal Only)",
+                "with": "Heated Body"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Stony Lethargy (Stone Only)"
+            }
+          ]
+        },
+        "reaction": null,
+        "hasToken": true
+      },
+      {
+        "name": "Construct Spirit (Stone)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Stony Lethargy (Stone Only)",
+                "with": "Stony Lethargy"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Heated Body (Metal Only)"
+            }
+          ]
+        },
+        "reaction": null,
+        "damageTags": [
+          "B"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Construct Spirit.webp"
+          },
+          "width": 850,
+          "height": 1241,
+          "credit": "Hector Ortiz"
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Construct Spirit.webp"
+          },
+          "width": 850,
+          "height": 1241,
+          "credit": "Hector Ortiz"
+        }
+      ]
+    }
+  }
+}

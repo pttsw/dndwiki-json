@@ -1,0 +1,359 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Draconic Spirit|XPHB",
+  "id": "Draconic Spirit|XPHB",
+  "Rules2024": true,
+  "source": "XPHB",
+  "page": 325,
+  "displayName": {
+    "zh": "龙类灵魄",
+    "en": "Draconic Spirit"
+  },
+  "mainSource": {
+    "source": "XPHB",
+    "page": 325
+  },
+  "allSources": [
+    {
+      "source": "XPHB",
+      "page": 325
+    },
+    {
+      "source": "FTD",
+      "page": 21
+    }
+  ],
+  "translator": "威世智慧汉化组",
+  "srd52": true,
+  "summonedBySpellLevel": 5,
+  "size": [
+    "L"
+  ],
+  "type": "dragon",
+  "str": 19,
+  "dex": 14,
+  "con": 17,
+  "int": 10,
+  "wis": 14,
+  "cha": 14,
+  "resist": [
+    "acid",
+    "cold",
+    "fire",
+    "lightning",
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 2,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Draconic Spirit|FTD"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Draconic Spirit|FTD"
+  ],
+  "zh": {
+    "name": "龙类灵魄",
+    "summonedBySpell": "龙类召唤术|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "14 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "50 + 每比五环高一法术环阶 10"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30
+    },
+    "senses": [
+      "盲视 30 尺",
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "languages": [
+      "龙语",
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Shared Resistances",
+        "name": "分享抗性",
+        "entries": [
+          "当你召唤此灵魄时，选择一项其具有的伤害{@variantrule 抗性|XPHB}。直至法术结束前，你也会获得所选伤害的抗性。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的撕裂攻击（向下取整），并使用其吐息武器。"
+        ]
+      },
+      {
+        "ENG_name": "Rend",
+        "name": "撕裂",
+        "entries": [
+          "{@atk m} {@hitYourSpellAttack 加值等于你的法术攻击加值}， 触及 10 尺。{@h}{@damage 1d6 + 4} + {@summonSpellLevel}穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Breath Weapon",
+        "name": "吐息武器",
+        "entries": [
+          "{@actSave dex} DC 等于你的法术豁免 DC，30 尺{@variantrule 锥状 [效应区域]|XPHB|锥状}内的每个生物. {@actSaveFail} {@damage 2d6}点伤害（伤害类型由你在施法时从灵魄的伤害{@variantrule 抗性|XPHB}中选择）。{@actSaveSuccess}半伤。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "ENG_name": "Draconic Spirit ({{resist}})",
+          "name": "龙类灵魄（{{resist}}）",
+          "source": "XPHB",
+          "_mod": {
+            "trait": [
+              {
+                "mode": "replaceArr",
+                "replace": "分享抗性",
+                "items": {
+                  "ENG_name": "Shared Resistances",
+                  "name": "分享抗性",
+                  "entries": [
+                    "你对{{resist}}伤害具有{@variantrule 抗性|XPHB}直到法术结束。"
+                  ]
+                }
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "吐息武器",
+                "items": {
+                  "ENG_name": "Breath Weapon",
+                  "name": "吐息武器",
+                  "entries": [
+                    "{@actSave dex} DC 等于你的法术豁免 DC，30 英尺{@variantrule 锥状 [效应区域]|XPHB|锥状}范围内的每个生物。{@actSaveFail} {@damage 2d6} {{resist}}伤害。{@actSaveSuccess} 伤害减半。"
+                  ]
+                }
+              }
+            ]
+          },
+          "translator": "威世智慧汉化组"
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "resist": "强酸"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "寒冷"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "火焰"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "闪电"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "毒素"
+            }
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Draconic Spirit"
+  },
+  "en": {
+    "name": "Draconic Spirit",
+    "summonedBySpell": "Summon Dragon|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "14 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "50 + 10 for each spell level above 5"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 30
+    },
+    "senses": [
+      "Blindsight 30 ft.",
+      "Darkvision 60 ft."
+    ],
+    "passive": 12,
+    "languages": [
+      "Draconic",
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Shared Resistances",
+        "entries": [
+          "When you summon the spirit, choose one of its Resistances. You have {@variantrule Resistance|XPHB} to the chosen damage type until the spell ends."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of Rend attacks equal to half the spell's level (round down), and it uses Breath Weapon."
+        ]
+      },
+      {
+        "name": "Rend",
+        "entries": [
+          "{@atk m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 10 feet. {@h}{@damage 1d6 + 4} + {@summonSpellLevel} Piercing damage."
+        ]
+      },
+      {
+        "name": "Breath Weapon",
+        "entries": [
+          "{@actSave dex} DC equals your spell save DC, each creature in a 30-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} {@damage 2d6} damage of a type this spirit has {@variantrule Resistance|XPHB} to (your choice when you cast the spell). {@actSaveSuccess} Half damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "name": "Draconic Spirit ({{resist}})",
+          "source": "XPHB",
+          "_mod": {
+            "trait": [
+              {
+                "mode": "replaceArr",
+                "replace": "Shared Resistances",
+                "items": {
+                  "name": "Shared Resistances",
+                  "entries": [
+                    "You have {@variantrule Resistance|XPHB} to {{resist}} damage until the spell ends."
+                  ]
+                }
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "Breath Weapon",
+                "items": {
+                  "name": "Breath Weapon",
+                  "entries": [
+                    "{@actSave dex} DC equals your spell save DC, each creature in a 30-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} {@damage 2d6} {{resist}} damage. {@actSaveSuccess} Half damage."
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "resist": "Acid"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "Cold"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "Fire"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "Lightning"
+            }
+          },
+          {
+            "_variables": {
+              "resist": "Poison"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Draconic Spirit.webp"
+          },
+          "width": 1152,
+          "height": 1440,
+          "credit": "Polar Engine"
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Draconic Spirit.webp"
+          },
+          "width": 1152,
+          "height": 1440,
+          "credit": "Polar Engine"
+        }
+      ]
+    }
+  }
+}

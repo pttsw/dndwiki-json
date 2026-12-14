@@ -1,0 +1,292 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Auto-Sentinel|Ar20",
+  "id": "Auto-Sentinel|Ar20",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "Ar20",
+  "page": 10,
+  "displayName": {
+    "zh": "自动哨兵",
+    "en": "Auto-Sentinel"
+  },
+  "mainSource": {
+    "source": "Ar20",
+    "page": 10
+  },
+  "allSources": [
+    {
+      "source": "Ar20",
+      "page": 10
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "str": 20,
+  "dex": 9,
+  "con": 18,
+  "int": 15,
+  "wis": 10,
+  "cha": 5,
+  "save": {
+    "str": "+9",
+    "con": "+8"
+  },
+  "immune": [
+    "poison"
+  ],
+  "vulnerable": [
+    "lightning"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "cr": "9",
+  "traitTags": [
+    "Charge"
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "CS"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength"
+  ],
+  "hasFluff": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "自动哨兵",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "senses": [
+      "盲视 30 尺"
+    ],
+    "passive": 10,
+    "resist": [
+      "cold",
+      "fire",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "非精金武器且非魔法攻击的",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "理解其创造者的语言但无法说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Charge",
+        "name": "受护者",
+        "entries": [
+          "哨兵可以指定另一个生物作为其受护者。当一个位于哨兵 5 尺内的生物以攻击命中哨兵的受护者，且哨兵未处于{@condition 失能}状态时，哨兵可以立即对该生物进行一次近战攻击（无需动作）。",
+          "哨兵同一时间只能拥有一名受护者。"
+        ]
+      },
+      {
+        "ENG_name": "Siege Engine",
+        "name": "攻城引擎",
+        "entries": [
+          "哨兵对物件和建筑结构造成双倍伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "哨兵发动三次气动拳攻击。它可以用一次擒拿手攻击或一次收线替换其中一次攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Pneumatic Fist",
+        "name": "气动拳",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 5 尺，单一目标。{@h}16（{@damage 2d10 + 5}）点钝击伤害，且目标必须成功通过一次{@dc 17}的力量豁免检定，否则将{@condition 倒地}。"
+        ]
+      },
+      {
+        "ENG_name": "Grapple-Hand",
+        "name": "擒拿手",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 50 尺，单一目标。{@h}16（{@damage 2d10 + 5}）点钝击伤害，且目标陷入{@condition 受擒}状态（挣脱{@dc 17}）。在此擒抱结束前，目标处于{@condition 束缚}状态，其力量属性检定与豁免检定具有劣势，且哨兵无法以同一只手攻击或{@action 擒抱}另一个目标。哨兵有两只手。"
+        ]
+      },
+      {
+        "ENG_name": "Reel",
+        "name": "收线",
+        "entries": [
+          "哨兵将其擒抱的每个生物向自己直线拉拽 25 尺。"
+        ]
+      },
+      {
+        "ENG_name": "Beeline",
+        "name": "直线突进",
+        "entries": [
+          "哨兵向其受护者直线移动至多其速度的距离。此移动期间，哨兵无视困难地形，可以无视体型穿越敌对生物的空间，并撞碎沿途的次要非魔法障碍物，如门、窗或厚度不足 1 尺的墙壁。哨兵移动所经空间中的每个{@condition 倒地}生物受到 44（{@damage 8d10}）点钝击伤害。哨兵移动所经空间中每个未{@condition 倒地}的生物必须进行一次{@dc 17}的敏捷豁免检定。豁免失败的生物受到 16（{@damage 2d10 + 5}）点钝击伤害，并被推离 5 尺，进入其选择的一处未被占据的空间；若射程内没有未被占据的空间，则在其当前空间中{@condition 倒地}。豁免成功的生物伤害减半，且不会被推离或{@condition 倒地}。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Life and Limb",
+        "name": "舍身相护",
+        "entries": [
+          "当哨兵位于其受护者 5 尺内，且一个哨兵可见的生物攻击受护者时，哨兵可以与受护者互换位置，转而成为该攻击的目标。"
+        ]
+      }
+    ],
+    "ENG_name": "Auto-Sentinel"
+  },
+  "en": {
+    "name": "Auto-Sentinel",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "senses": [
+      "blindsight 30 ft."
+    ],
+    "passive": 10,
+    "resist": [
+      "cold",
+      "fire",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks that aren't adamantine",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "understands the languages of their creator but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Charge",
+        "entries": [
+          "The sentinel can designate another creature to be their charge. When a creature within 5 feet of the sentinel hits the sentinel's charge with an attack and the sentinel isn't {@condition incapacitated}, the sentinel can immediately make a melee attack against the creature (no action required).",
+          "The sentinel can only have one charge at a time."
+        ]
+      },
+      {
+        "name": "Siege Engine",
+        "entries": [
+          "The sentinel deals double damage to objects and structures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The sentinel makes three Pneumatic Fist attacks. They can replace one attack with a Grapple-Hand attack or a use of Reel."
+        ]
+      },
+      {
+        "name": "Pneumatic Fist",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}16 ({@damage 2d10 + 5}) bludgeoning damage, and the target must succeed on a {@dc 17} Strength saving throw or be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Grapple-Hand",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 50 ft., one target. {@h}16 ({@damage 2d10 + 5}) bludgeoning damage, and the target is {@condition grappled} (escape {@dc 17}). Until the grapple ends, the target is {@condition restrained} and has disadvantage on Strength ability checks and saving throws, and the sentinel can't use the same hand to attack or {@action grapple} another target. The sentinel has two hands."
+        ]
+      },
+      {
+        "name": "Reel",
+        "entries": [
+          "The sentinel pulls each creature they are grappling 25 feet straight toward themself."
+        ]
+      },
+      {
+        "name": "Beeline",
+        "entries": [
+          "The sentinel moves up to their speed in a straight line toward their charge. During this move, the sentinel ignores difficult terrain, can move through hostile creatures' spaces regardless of their size, and smashes through minor nonmagical obstacles in their path such as doors, windows, or walls less than 1 foot thick. Each {@condition prone} creature whose space the sentinel moves through takes 44 ({@damage 8d10}) bludgeoning damage. Each creature who isn't {@condition prone} whose space the sentinel moves through must make a {@dc 17} Dexterity saving throw. On a failed save, the creature takes 16 ({@damage 2d10 + 5}) bludgeoning damage and is pushed 5 feet away into an unoccupied space of the creature's choice, or knocked {@condition prone} in their current space if there is no unoccupied space within range. On a successful save, the creature takes half as much damage and isn't pushed or knocked {@condition prone}."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Life and Limb",
+        "entries": [
+          "When the sentinel is within 5 feet of their charge and a creature the sentinel can see attacks the charge, the sentinel can swap positions with the charge and become the target of the attack instead."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

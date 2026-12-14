@@ -1,0 +1,596 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Death Tyrant|XMM",
+  "id": "Death Tyrant|XMM",
+  "Rules2024": true,
+  "group": [
+    "Beholders"
+  ],
+  "source": "XMM",
+  "page": 95,
+  "displayName": {
+    "zh": "亡眼暴君",
+    "en": "Death Tyrant"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 95
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 95
+    },
+    {
+      "source": "MM",
+      "page": 29
+    }
+  ],
+  "translator": "不全书",
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "undead",
+    "tags": [
+      "beholder"
+    ]
+  },
+  "initiative": {
+    "proficiency": 2,
+    "initiative": 2,
+    "average": 12
+  },
+  "str": 18,
+  "dex": 14,
+  "con": 14,
+  "int": 19,
+  "wis": 15,
+  "cha": 19,
+  "save": {
+    "con": "+7",
+    "wis": "+7"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone"
+  ],
+  "cr": {
+    "cr": "14",
+    "xpLair": 13000
+  },
+  "legendaryActionsLair": 4,
+  "environment": [
+    "underdark"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/death-tyrant.opus"
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "I",
+    "N",
+    "O",
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened",
+    "incapacitated",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "restrained",
+    "unconscious"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedLegendary": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Death Tyrant|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Death Tyrant|MM"
+  ],
+  "zh": {
+    "name": "亡眼暴君",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 195,
+      "formula": "26d10 + 52"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 22,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "name": "传奇抗性（3/日，或巢穴内4/日）",
+        "entries": [
+          "若亡眼暴君豁免失败，可以将其改为豁免成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "亡眼暴君使用三次眼波射线。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atkr m} {@hit 9}，触及 5 尺。{@h}13（ {@damage 2d8 + 4} ）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "亡眼暴君随机向一名位于其 120 尺内的其可见的目标从下列魔法射线中射出一道（掷 {@dice 1d10}；如果亡眼暴君在本回合已经使用过该射线则重新掷骰）：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1: Charm Ray",
+                "name": "1: 魅惑射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 17}。{@actSaveFail} 13（ {@damage 3d8} ）心灵伤害，目标陷入{@condition 魅惑|XPHB}状态，持续 1 小时或在其受到伤害时提前结束。{@actSaveSuccess} 仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "2: Paralyzing Ray",
+                "name": "2: 麻痹射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 17}。{@actSaveFail} 目标陷入{@condition 麻痹|XPHB}状态，并在其回合结束时重复豁免，成功则终止其身上的该效应。1 分钟后，其豁免自动成功。"
+                ]
+              },
+              {
+                "ENG_name": "3: Fear Ray",
+                "name": "3: 恐惧射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 17}。{@actSaveFail} 10（ {@damage 3d6} ）心灵伤害，且目标陷入{@condition 恐慌|XPHB}状态直至其下个回合结束。{@actSaveSuccess} 仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "4: Slowing Ray",
+                "name": "4: 缓慢射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 17}。{@actSaveFail} 18（{@damage 4d8}）暗蚀伤害。直至目标的下个回合结束，目标{@variantrule 速度|XPHB}减半，无法执行反应，且目标在其回合中仅可以执行一个动作或一个{@variantrule 附赠动作|XPHB}，但不能同时执行二者。{@actSaveSuccess} 仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "5: Enervation Ray",
+                "name": "5：汲能射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 17}。{@actSaveFail} 16（ {@damage 3d10} ）毒素伤害，且目标陷入{@condition 中毒|XPHB}状态直至其下个回合结束。{@condition 中毒|XPHB}期间，目标无法恢复{@variantrule 生命值|XPHB}。{@actSaveSuccess} 仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "6: Telekinetic Ray",
+                "name": "6: 念力射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave str} {@dc 17}（超巨型目标自动成功）。{@actSaveFail} 亡眼暴君将目标向任意方向移动至多 30 尺。目标陷入{@condition 束缚|XPHB}状态直至亡眼暴君的下个回合开始，或在亡眼暴君陷入{@condition 失能|XPHB}状态时提前结束。亡眼暴君还可以利用此射线对物件进行精细控制，例如操作工具、打开一扇门或打开容器。"
+                ]
+              },
+              {
+                "ENG_name": "7: Sleep Ray",
+                "name": "7：睡眠射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 17}（此豁免构装或亡灵自动成功）。{@actSaveFail} 目标陷入{@condition 昏迷|XPHB}昏迷状态，持续 1 分钟。若目标受到伤害或一名目标 5 尺内的生物以一个动作唤醒其，则状态结束。"
+                ]
+              },
+              {
+                "ENG_name": "8: Petrification Ray",
+                "name": "8: 石化射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 17}。{@actSaveFail 1} 目标陷入{@condition 束缚|XPHB}状态，在其下个回合结束时目标若仍处于{@condition 束缚|XPHB}则重复豁免，成功则终止其身上的该效应。{@actSaveFail 2} 目标陷入{@condition 石化|XPHB}状态替代其{@condition 束缚|XPHB}状态。"
+                ]
+              },
+              {
+                "ENG_name": "9: Disintegration Ray",
+                "name": "9：解离射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 17}。{@actSaveFail} 36（{@damage 8d8}）力场伤害。若目标是一件非魔法物件或魔法力场造物，则其上一处 10 尺{@variantrule 立方 [效应区域]|XPHB|立方}区域内的部分被解离为尘埃。{@actSaveSuccess} 半伤。{@actSaveSuccessOrFail} 若目标为生物且因此伤害{@variantrule 生命值|XPHB}降至 0，则该生物被解离为尘埃。"
+                ]
+              },
+              {
+                "ENG_name": "10: Death Ray",
+                "name": "10：死亡射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 17}。{@actSaveFail} 55（{@damage 10d10}）暗蚀伤害。{@actSaveSuccess} 半伤。{@actSaveSuccessOrFail} 若射线将目标{@variantrule 生命值|XPHB}降至 0，则目标死亡。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Negative Energy Cone",
+        "name": "负能量锥域",
+        "entries": [
+          "亡眼暴君的主眼向 150 尺的{@variantrule 锥状 [效应区域]|XPHB|锥状}区域内发出一道无法察觉的暗能量魔法波。直至亡眼暴君的下个回合开始，该区域内的生物无法恢复{@variantrule 生命值|XPHB}。一具完整的类人生物尸体会立刻站起化为一具{@creature 丧尸|XMM}丧尸，该丧尸受亡眼暴君控制，使用与亡眼暴君一样的先攻并在其回合结束后立即执行回合。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Chomp",
+        "name": "切齿",
+        "entries": [
+          "亡眼暴君发动两次切齿攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Glare",
+        "name": "怒视",
+        "entries": [
+          "亡眼暴君使用眼波射线。"
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "ENG_name": "Death Tyrant",
+      "name": "亡眼暴君",
+      "source": "XMM",
+      "translator": "Balduo 等"
+    },
+    "ENG_name": "Death Tyrant"
+  },
+  "en": {
+    "name": "Death Tyrant",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 195,
+      "formula": "26d10 + 52"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (3/Day, or 4/Day in Lair)",
+        "entries": [
+          "If the death tyrant fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The death tyrant uses Eye Rays three times."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 9}, reach 5 feet. {@h}13 ({@damage 2d8 + 4}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The death tyrant randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d10}; reroll if the death tyrant has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1: Charm Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 17}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2: Paralyzing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 17}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 17}. {@actSaveFail} 10 ({@damage 3d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "4: Slowing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 17}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target can't take Reactions; its {@variantrule Speed|XPHB} is halved; and it can take either an action or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "5: Enervation Ray",
+                "entries": [
+                  "{@actSave con} {@dc 17}. {@actSaveFail} 16 ({@damage 3d10}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the end of its next turn. While {@condition Poisoned|XPHB}, the target can't regain {@variantrule Hit Points|XPHB}. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "6: Telekinetic Ray",
+                "entries": [
+                  "{@actSave str} {@dc 17} (the target succeeds automatically if it is Gargantuan). {@actSaveFail} The death tyrant moves the target up to 30 feet in any direction. The target has the {@condition Restrained|XPHB} condition until the start of the death tyrant's next turn or until the death tyrant has the {@condition Incapacitated|XPHB} condition. The death tyrant can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "7: Sleep Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 17} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends if the target takes damage or a creature within 5 feet of it takes an action to wake it."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "8: Petrification Ray",
+                "entries": [
+                  "{@actSave con} {@dc 17}. {@actSaveFail 1} The target has the {@condition Restrained|XPHB} condition and repeats the save at the end of its next turn if it is still {@condition Restrained|XPHB}, ending the effect on itself on a success. {@actSaveFail 2} The target has the {@condition Petrified|XPHB} condition instead of the {@condition Restrained|XPHB} condition."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "9: Disintegration Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 17}. {@actSaveFail} 36 ({@damage 8d8}) Force damage. If the target is a nonmagical object or a creation of magical force, a 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} of it disintegrates into dust. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is a creature and this damage reduces it to 0 {@variantrule Hit Points|XPHB}, it disintegrates into dust."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "10: Death Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 17}. {@actSaveFail} 55 ({@damage 10d10}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Negative Energy Cone",
+        "entries": [
+          "The death tyrant's central eye emits an imperceptible, magical wave of negative energy in a 150-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. Creatures in that area can't regain {@variantrule Hit Points|XPHB} until the start of the death tyrant's next turn. An intact Humanoid corpse there instantly rises as a {@creature Zombie|XMM} under the death tyrant's control and takes its turn immediately after the death tyrant on the same initiative count."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Chomp",
+        "entries": [
+          "The death tyrant makes two Bite attacks."
+        ]
+      },
+      {
+        "name": "Glare",
+        "entries": [
+          "The death tyrant uses Eye Rays."
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "name": "Death Tyrant",
+      "source": "XMM"
+    }
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Death Tyrant",
+          "entries": [
+            "A death tyrant is a beholder that pursues aberrant goals beyond its death. Ten magical singularities—all that remains of its magical eyes—orbit its floating, cyclopean skull, while the hateful gaze of its central eye socket stifles life and raises the dead.",
+            "Beholders typically transform into death tyrants over years when their dreams fixate on death, morbid apotheoses, or journeys to realms inhospitable to life. Some death tyrants rise from the corpses of slain beholders or result from exposure to strange magic or Underdark radiation. Sometimes beholders purposefully pursue this undead state, just as depraved magic-users pursue lichdom, although it is rare, as most beholders already believe themselves to be perfect beings.",
+            "No matter how death tyrants come into being, bizarre impulses drive their deathless existences. Their motivations tend to be extreme or beyond the reason of living creatures.",
+            {
+              "type": "entries",
+              "name": "Death Tyrant Lairs",
+              "entries": [
+                "Death tyrants often lurk deep in the Underdark, in the tunnel-mazes they occupied in life or in the lairs of enemy beholders they conquered. These lairs are devoid of life, as death tyrants change their servants into Undead horrors."
+              ]
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "A cluster of tiny lights descended from a dark crevice in the ceiling. These motes cast an eerie glow on the great, alien skull that hung beneath them."
+                  ],
+                  "by": "Journal of Jastus Hollowquill, explorer of Undermountain"
+                }
+              ]
+            }
+          ],
+          "sum": "Beholder beyond Death",
+          "habitat": "{@filter Underdark|bestiary|environment=underdark}",
+          "treasure": "Any"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Death Tyrant.webp"
+          },
+          "width": 2550,
+          "height": 1704,
+          "credit": "Simon Dominic"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Death Tyrant",
+          "name": "亡眼暴君",
+          "type": "section",
+          "entries": [
+            "{@i 死亡之外的眼魔}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 幽暗地域|bestiary|environment=幽暗地域}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "任意"
+                }
+              ]
+            },
+            "死亡暴君是一种超越死亡追求异常目标的眼魔。十个魔法奇点——它魔法眼睛仅存的遗迹——环绕着它漂浮的独眼巨颅旋转，而它中央眼窝中的憎恨视线能够抑制生命并唤起死者。",
+            "眼魔通常会在数年间转变为死亡暴君，当它们的梦境固着于死亡、病态的升华或前往不适宜生命的位面之旅。一些死亡暴君从被杀眼魔的尸体中崛起，或是暴露于奇异魔法或幽暗地域辐射的结果。有时眼魔会故意追求这种不死状态，就像堕落的法师追求巫妖之身一样，尽管这种情况很罕见，因为大多数眼魔已经认为自己就是完美的存在。",
+            "无论死亡暴君如何诞生，奇异的冲动驱使着它们不朽的存在。它们的动机往往极端或超出生物的理解范围。",
+            {
+              "ENG_name": "Death Tyrant Lairs",
+              "name": "亡眼暴君巢穴",
+              "type": "entries",
+              "entries": [
+                "死亡暴君常常潜伏在幽暗地域的深处，生活在他们生前占据的隧道迷宫中，或是被他们征服的敌对眼魔的巢穴里。这些巢穴中毫无生机，因为死亡暴君会将他们的仆从转变为不死的恐怖存在。"
+              ]
+            },
+            {
+              "type": "insetReadaloud",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "一束细小的光点从天花板的黑暗裂缝中降落下来。这些光点在它们下方悬挂的巨大、异形的头骨上投下了一种诡异的光芒。"
+                  ],
+                  "by": "贾斯特斯·霍洛奎尔的日记，幽暗地域的探索者"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Death Tyrant.webp"
+          },
+          "width": 2550,
+          "height": 1704,
+          "credit": "Simon Dominic"
+        }
+      ]
+    }
+  }
+}

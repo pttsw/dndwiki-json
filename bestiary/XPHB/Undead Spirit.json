@@ -1,0 +1,561 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Undead Spirit|XPHB",
+  "id": "Undead Spirit|XPHB",
+  "Rules2024": true,
+  "source": "XPHB",
+  "page": 328,
+  "displayName": {
+    "zh": "亡灵灵魄",
+    "en": "Undead Spirit"
+  },
+  "mainSource": {
+    "source": "XPHB",
+    "page": 328
+  },
+  "allSources": [
+    {
+      "source": "XPHB",
+      "page": 328
+    },
+    {
+      "source": "TCE",
+      "page": 114
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 3,
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "str": 12,
+  "dex": 16,
+  "con": 15,
+  "int": 4,
+  "wis": 10,
+  "cha": 9,
+  "immune": [
+    "necrotic",
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "traitTags": [
+    "Incorporeal Movement"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "S"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.3,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Undead Spirit|TCE"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Undead Spirit|TCE"
+  ],
+  "zh": {
+    "name": "亡灵灵魄",
+    "summonedBySpell": "亡灵召唤术|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "30（仅幽体和腐尸）或 20（仅骸骨）+ 每比三环高一法术环阶 10"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 40,
+        "condition": "（悬浮；仅幽体）"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Festering Aura (Putrid Only)",
+        "name": "腐灭灵光（仅腐尸）",
+        "entries": [
+          "{@actSave con}：DC 等于你的法术豁免 DC，源自灵魄的 5 尺{@variantrule 光环 [效应区域]|XPHB|光环}区域内开始其回合的每名生物（除你以外）。{@actSaveFail}：该生物陷入{@condition 中毒|XPHB}状态，直至其下个回合开始。"
+        ]
+      },
+      {
+        "ENG_name": "Incorporeal Passage (Ghostly Only)",
+        "name": "虚体通行（仅幽体）",
+        "entries": [
+          "灵魄可以移动穿过其他生物或物件，如同穿过{@variantrule 困难地形|XPHB}一般。如果它结束其回合时还处于物件内，其将被移入最近的未占据空间中并受到每被移 5 尺{@damage 1d10}力场伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Deathly Touch (Ghostly Only)",
+        "name": "致死之触（仅幽体）",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺。{@h}{@damage 1d8 + 3} + {@summonSpellLevel}点暗蚀伤害，且目标陷入{@condition 恐慌|XPHB}状态直至其下个回合结束。"
+        ]
+      },
+      {
+        "ENG_name": "Grave Bolt (Skeletal Only)",
+        "name": "暗澹箭（仅骷髅）",
+        "entries": [
+          "{@atkr r} {@hitYourSpellAttack 加值等于你的法术攻击加值}, 射程 150 尺。{@h}{@damage 2d4 + 3} + {@summonSpellLevel} 暗蚀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Rotting Claw (Putrid Only)",
+        "name": "腐灭爪击（仅腐尸）",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺。{@h}{@damage 1d6 + 3} + {@summonSpellLevel}点挥砍伤害。若目标已陷入{@condition 中毒|XPHB}状态，则其还会陷入{@condition 麻痹|XPHB}状态，直至其下个回合结束。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Undead Spirit (Ghostly)",
+        "name": "亡灵灵魄（幽体）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "虚体通行（仅幽体）",
+                "with": "虚体通行"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "腐灭灵光（仅腐尸）"
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "致死之触（仅幽体）",
+                "with": "致死之触"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "暗澹箭（仅骷髅）",
+                "腐灭爪击（仅腐尸）"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 每比三环高一法术环阶 10"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 40,
+            "condition": "(悬浮)"
+          },
+          "canHover": true
+        },
+        "damageTags": [
+          "N"
+        ],
+        "conditionInflict": [
+          "frightened"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Undead Spirit (Putrid)",
+        "name": "亡灵灵魄（腐尸）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "腐灭灵光（仅腐尸）",
+                "with": "腐灭灵光"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "虚体通行（仅幽体）"
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "腐灭爪击（仅腐尸）",
+                "with": "腐灭爪击"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "致死之触（仅幽体）",
+                "暗澹箭（仅骷髅）"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 每比三环高一法术环阶 10"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": null,
+        "damageTags": [
+          "O",
+          "S"
+        ],
+        "conditionInflict": [
+          "paralyzed",
+          "poisoned"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Undead Spirit (Skeletal)",
+        "name": "亡灵灵魄（骷髅）",
+        "source": "XPHB",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "暗澹箭（仅骷髅）",
+                "with": "暗澹箭"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "致死之触（仅幽体）",
+                "腐灭爪击（仅腐尸）"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 +10×每比 3 环高的法术环阶"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "N"
+        ],
+        "conditionInflict": null,
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      }
+    ],
+    "ENG_name": "Undead Spirit"
+  },
+  "en": {
+    "name": "Undead Spirit",
+    "summonedBySpell": "Summon Undead|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "30 (Ghostly and Putrid only) or 20 (Skeletal only) + 10 for each spell level above 3"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 40,
+        "condition": "(hover; Ghostly only)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 10,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Festering Aura (Putrid Only)",
+        "entries": [
+          "{@actSave con} DC equals your spell save DC, any creature (other than you) that starts its turn within a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the spirit. {@actSaveFail} The creature has the {@condition Poisoned|XPHB} condition until the start of its next turn."
+        ]
+      },
+      {
+        "name": "Incorporeal Passage (Ghostly Only)",
+        "entries": [
+          "The spirit can move through other creatures and objects as if they were {@variantrule Difficult Terrain|XPHB}. If it ends its turn inside an object, it is shunted to the nearest unoccupied space and takes {@damage 1d10} Force damage for every 5 feet traveled."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Deathly Touch (Ghostly Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@summonSpellLevel} Necrotic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Grave Bolt (Skeletal Only)",
+        "entries": [
+          "{@atkr r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, range 150 ft. {@h}{@damage 2d4 + 3} + {@summonSpellLevel} Necrotic damage."
+        ]
+      },
+      {
+        "name": "Rotting Claw (Putrid Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d6 + 3} + {@summonSpellLevel} Slashing damage. If the target has the {@condition Poisoned|XPHB} condition, it has the {@condition Paralyzed|XPHB} condition until the end of its next turn."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Undead Spirit (Ghostly)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Incorporeal Passage (Ghostly Only)",
+                "with": "Incorporeal Passage"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Festering Aura (Putrid Only)"
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Deathly Touch (Ghostly Only)",
+                "with": "Deathly Touch"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "Grave Bolt (Skeletal Only)",
+                "Rotting Claw (Putrid Only)"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 10 for each spell level above 3"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 40,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "damageTags": [
+          "N"
+        ],
+        "conditionInflict": [
+          "frightened"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3
+      },
+      {
+        "name": "Undead Spirit (Putrid)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Festering Aura (Putrid Only)",
+                "with": "Festering Aura"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Incorporeal Passage (Ghostly Only)"
+            }
+          ],
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Rotting Claw (Putrid Only)",
+                "with": "Rotting Claw"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "Deathly Touch (Ghostly Only)",
+                "Grave Bolt (Skeletal Only)"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 10 for each spell level above 3"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": null,
+        "damageTags": [
+          "O",
+          "S"
+        ],
+        "conditionInflict": [
+          "paralyzed",
+          "poisoned"
+        ],
+        "hasToken": true
+      },
+      {
+        "name": "Undead Spirit (Skeletal)",
+        "source": "XPHB",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Grave Bolt (Skeletal Only)",
+                "with": "Grave Bolt"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": [
+                "Deathly Touch (Ghostly Only)",
+                "Rotting Claw (Putrid Only)"
+              ]
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 + 10 for each spell level above 3"
+        },
+        "speed": {
+          "walk": 30
+        },
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "N"
+        ],
+        "conditionInflict": null,
+        "hasToken": true
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Undead Spirit.webp"
+          },
+          "width": 1108,
+          "height": 1440,
+          "credit": "Ustin Sweet"
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Undead Spirit.webp"
+          },
+          "width": 1108,
+          "height": 1440,
+          "credit": "Ustin Sweet"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Beholder Zombie|XMM",
+  "id": "Beholder Zombie|XMM",
+  "Rules2024": true,
+  "group": [
+    "Beholders"
+  ],
+  "source": "XMM",
+  "page": 347,
+  "displayName": {
+    "zh": "眼魔丧尸",
+    "en": "Beholder Zombie"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 347
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 347
+    },
+    {
+      "source": "MM",
+      "page": 316
+    }
+  ],
+  "translator": "不全书",
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "undead",
+  "str": 14,
+  "dex": 8,
+  "con": 16,
+  "int": 3,
+  "wis": 8,
+  "cha": 5,
+  "save": {
+    "wis": "+2"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "poisoned",
+    "prone"
+  ],
+  "cr": "5",
+  "environment": [
+    "planar, shadowfell",
+    "underdark",
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/beholder-zombie.opus"
+  },
+  "traitTags": [
+    "Undead Fortitude"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "CS",
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Beholder Zombie|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Beholder Zombie|MM"
+  ],
+  "zh": {
+    "name": "眼魔丧尸",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 93,
+      "formula": "11d10 + 33"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 9,
+    "languages": [
+      "能理解深渊语和地底通用语，但无法说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Undead Fortitude",
+        "name": "不死坚韧",
+        "entries": [
+          "若伤害使丧尸的生命值降至 0 {@variantrule 生命值|XPHB}，除非该伤害为光耀伤害或来自{@variantrule 重击|XPHB}，否则丧尸进行一次体质豁免（{@dc 5}加上所受伤害）。豁免成功则改为将生命值降至 1 {@variantrule 生命值|XPHB|生命值}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "丧尸发动两次眼波射线攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atkr m} ：{@hit 5}，触及 5 尺。{@h}： 16（{@damage 4d6 + 2}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "丧尸向一名位于其 120 尺内其可见的目标从下列魔法射线中随机射出一道（掷{@dice 1d4}，如果丧尸在本回合已经使用过该射线则重新掷骰）：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1: Paralyzing Ray",
+                "name": "1: 麻痹射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con}： {@dc 14}。{@actSaveFail} ：目标陷入{@condition 麻痹|XPHB}状态，并在其回合结束时重复豁免，成功则终止其身上的该效应。1 分钟后，其豁免自动成功。"
+                ]
+              },
+              {
+                "ENG_name": "2: Fear Ray",
+                "name": "2: 恐惧射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} ：{@dc 14}。{@actSaveFail}： 13（{@damage 3d8}）心灵伤害，且目标陷入{@condition 恐慌|XPHB}状态直至其下个回合结束。"
+                ]
+              },
+              {
+                "ENG_name": "3: Enervation Ray",
+                "name": "3: 汲能射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave con}： {@dc 14}。{@actSaveFail} ：10（{@damage 3d6}）暗蚀伤害，且目标陷入{@condition 中毒|XPHB}状态直至其下个回合结束。{@condition 中毒|XPHB}期间，目标无法恢复{@variantrule 生命值|XPHB}。{@actSaveSuccess} ：仅半伤。"
+                ]
+              },
+              {
+                "ENG_name": "4: Disintegration Ray",
+                "name": "4: 解离射线",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex}： {@dc 14}。{@actSaveFail}： 27（{@damage 5d10}）力场伤害。若目标是一件非魔法物件或魔法力场造物，则其上一处 10 尺{@variantrule 立方 [效应区域]|XPHB|立方}区域内的部分被解离为尘埃。{@actSaveSuccess}： 半伤。{@actSaveSuccessOrFail}： 若目标为生物且因此伤害生命值降至 0  {@variantrule 生命值|XPHB}，则该生物被解离为尘埃。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Beholder Zombie"
+  },
+  "en": {
+    "name": "Beholder Zombie",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 93,
+      "formula": "11d10 + 33"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 9,
+    "languages": [
+      "understands Deep Speech and Undercommon but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Undead Fortitude",
+        "entries": [
+          "If damage reduces the zombie to 0 {@variantrule Hit Points|XPHB}, it makes a Constitution saving throw ({@dc 5} plus the damage taken) unless the damage is Radiant or from a {@variantrule Critical Hit|XPHB}. On a successful save, the zombie drops to 1 {@variantrule Hit Points|XPHB|Hit Point} instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The zombie uses Eye Rays twice."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}16 ({@damage 4d6 + 2}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The zombie randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d4}; reroll if the zombie has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1: Paralyzing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3: Enervation Ray",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} 10 ({@damage 3d6}) Necrotic damage, and the target has the {@condition Poisoned|XPHB} condition until the end of its next turn. While {@condition Poisoned|XPHB}, the target can't regain {@variantrule Hit Points|XPHB}. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "4: Disintegration Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 14}. {@actSaveFail} 27 ({@damage 5d10}) Force damage. If the target is a nonmagical object or a creation of magical force, a 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} of it disintegrates into dust. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is a creature and this damage reduces it to 0 {@variantrule Hit Points|XPHB}, it disintegrates into dust."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Zombies|XMM",
+    "origin": "Zombies|XMM"
+  },
+  "full": {
+    "zh": {
+      "entries": [
+        {
+          "type": "section",
+          "entries": [
+            "用眼魔尸体活化的丧尸保留了这些怪物的魔法眼柄。这些尸体仍能悬浮，并依靠其魔法摧毁各种障碍物或麻痹敌人，又或者张开腐烂的大口将敌人简单吞噬。",
+            "能够施展魔法的眼魔就很喜欢把落败对手的尸体复生成此种孽物。"
+          ]
+        }
+      ]
+    }
+  }
+}

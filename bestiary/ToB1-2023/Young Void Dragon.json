@@ -1,0 +1,326 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Young Void Dragon|ToB1-2023",
+  "id": "Young Void Dragon|ToB1-2023",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB1-2023",
+  "page": 130,
+  "displayName": {
+    "zh": "青年虚空龙",
+    "en": "Young Void Dragon"
+  },
+  "mainSource": {
+    "source": "ToB1-2023",
+    "page": 130
+  },
+  "allSources": [
+    {
+      "source": "ToB1-2023",
+      "page": 130
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "dragon",
+  "str": 20,
+  "dex": 10,
+  "con": 21,
+  "int": 14,
+  "wis": 11,
+  "cha": 19,
+  "save": {
+    "dex": "+4",
+    "con": "+9",
+    "wis": "+4",
+    "cha": "+8"
+  },
+  "immune": [
+    "cold"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "9",
+  "environment": [
+    "planar"
+  ],
+  "dragonAge": "young",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB1-2023/bestiary/tokens/Young Void Dragon.webp"
+  },
+  "senseTags": [
+    "B",
+    "SD"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DR"
+  ],
+  "damageTags": [
+    "C",
+    "F",
+    "P",
+    "R",
+    "S"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "青年虚空龙",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 157,
+      "formula": "15d10 + 75"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 80,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+10",
+      "history": "+10",
+      "perception": "+8",
+      "stealth": "+4"
+    },
+    "senses": [
+      "盲视 30 尺",
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 18,
+    "languages": [
+      "通用语",
+      "龙语",
+      "虚空语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Chill of the Void",
+        "name": "虚空的寒意",
+        "entries": [
+          "对寒冷伤害有抗性的生物对虚空龙造成的寒冷伤害没有抗性。对寒冷伤害免疫的生物仍然对龙的寒冷伤害免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Expert Void Traveler",
+        "name": "虚空旅行专家",
+        "entries": [
+          "虚空龙不需要空气、食物、饮水、睡眠或周围压力。在虚空中旅行时，龙通过魔法在太阳风上滑翔，短时间内覆盖巨大距离。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该龙进行一次啃咬和两次爪击。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及10尺，单一目标。{@h}16点穿刺伤害（{@damage 2d10 + 5}）加上7点寒冷伤害（{@damage 2d6}）。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及5尺，单一目标。{@h}12（{@damage 2d6 + 5}）点挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Breath Weapons {@recharge 5}",
+        "name": "吐息武器 {@recharge 5}",
+        "entries": [
+          "龙可以使用下列吐息武器之一：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Gravitic Breath",
+                "name": "重力呼吸",
+                "type": "item",
+                "entries": [
+                  "龙从自身发出一个30尺立方体范围内的局部重力场。当生物在该立方体范围内结束下落时，每下降10尺，它就会受到{@damage 1d10}点钝击伤害，最大伤害为{@dice 20d10}。首次进入该立方体的生物或在其内开始回合的生物必须进行一次{@dc 17}敏捷豁免检定。失败时，生物将被{@condition 束缚}（受限）。成功时，只要生物保持在立方体内，其移动速度减半。生物可以在每个回合结束时重复进行豁免检定，成功则结束该效果。立方体持续存在，直到龙的吐息武器重新充能。"
+                ]
+              },
+              {
+                "ENG_name": "Stellar Breath",
+                "name": "星辰之息",
+                "type": "item",
+                "entries": [
+                  "巨龙在其30英尺锥形范围内喷吐星火。该区域内的每个生物必须进行一次{@dc 17}敏捷豁免，豁免失败将受到21（{@damage 6d6}）火焰伤害和21（{@damage 6d6}）光耀伤害，成功则只受到一半伤害。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Void Twist",
+        "name": "虚空扭曲",
+        "entries": [
+          "龙在面对一次命中攻击时，可以将其AC值增加4点，因为它扭曲现实，在空间中打开一个小裂缝来保护自己。为此，龙必须能够看到攻击者。"
+        ]
+      }
+    ],
+    "ENG_name": "Young Void Dragon"
+  },
+  "en": {
+    "name": "Young Void Dragon",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 157,
+      "formula": "15d10 + 75"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 80,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+10",
+      "history": "+10",
+      "perception": "+8",
+      "stealth": "+4"
+    },
+    "senses": [
+      "blindsight 30 ft.",
+      "darkvision 120 ft."
+    ],
+    "passive": 18,
+    "languages": [
+      "Common",
+      "Draconic",
+      "Void Speech"
+    ],
+    "trait": [
+      {
+        "name": "Chill of the Void",
+        "entries": [
+          "Creatures with resistance to cold damage don't have resistance to the cold damage dealt by the Void dragon. A creature with immunity to cold damage is still immune to the dragon's cold damage."
+        ]
+      },
+      {
+        "name": "Expert Void Traveler",
+        "entries": [
+          "The Void dragon doesn't require air, food, drink, sleep, or ambient pressure. While traveling in the Void, the dragon magically glides on solar winds, covering immense distances in short times."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The dragon makes one Bite attack and two Claw attacks."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}16 ({@damage 2d10 + 5}) piercing damage plus 7 ({@damage 2d6}) cold damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}12 ({@damage 2d6 + 5}) slashing damage."
+        ]
+      },
+      {
+        "name": "Breath Weapons {@recharge 5}",
+        "entries": [
+          "The dragon uses one of the following breath weapons.",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Gravitic Breath",
+                "entries": [
+                  "The dragon exhales localized gravity in a 30-foot cube, originating from the dragon. When a creature ends a fall in the cube, it takes {@damage 1d10} bludgeoning damage for every 10 feet it fell, to a maximum of {@dice 20d10}. A creature that enters the cube for the first time on a turn or starts its turn there must make a {@dc 17} Dexterity saving throw. On a failure, the creature is {@condition restrained}. On a success, the creature's speed is halved as long as it remains in the cube. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. The cube lasts until the dragon's breath weapon recharges."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Stellar Breath",
+                "entries": [
+                  "The dragon exhales star fire in a 30-foot cone. Each creature in that area must make a {@dc 17} Dexterity saving throw, taking 21 ({@damage 6d6}) fire damage and 21 ({@damage 6d6}) radiant damage on a failed save, or half as much damage on a successful one."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Void Twist",
+        "entries": [
+          "The dragon adds 4 to its AC against one attack that would hit it, as it twists reality to open a small rift in space to protect itself. To do so, the dragon must be able to see the attacker."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

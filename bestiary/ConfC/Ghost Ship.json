@@ -1,0 +1,247 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ghost Ship|ConfC",
+  "id": "Ghost Ship|ConfC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "undead/vehicle",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "250 (Damage Threshold 15)"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": {
+        "number": 50,
+        "condition": "(hover)"
+      },
+      "swim": 50,
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": ""
+  },
+  "en": {
+    "name": "Ghost Ship",
+    "source": "ConfC",
+    "page": 0,
+    "size": [
+      "G"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "250 (Damage Threshold 15)"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": {
+        "number": 50,
+        "condition": "(hover)"
+      },
+      "swim": 50,
+      "canHover": true
+    },
+    "str": 24,
+    "dex": 12,
+    "con": 23,
+    "int": 7,
+    "wis": 13,
+    "cha": 1,
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 11,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "poison",
+      "necrotic"
+    ],
+    "conditionImmune": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "incapacitated",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "stunned",
+      "turned",
+      "unconscious"
+    ],
+    "cr": "16",
+    "trait": [
+      {
+        "name": "Omenfog Harbinger",
+        "entries": [
+          "Air within 1,000 is filled with a freezing and malevolent fog, Heavily Obscuring all vision beyond a range of 30 feet.",
+          "Creatures in the fog subtract {@dice 1d4} from saving throws they make against being {@condition frightened} or against effects that deal cold damage."
+        ]
+      },
+      {
+        "name": "Ghostfire Wreath",
+        "entries": [
+          "The ship is cloaked in dim, blue flames, and is visible as a faint glow from up to 120 feet away, even when Heavily Obscured by fog or water."
+        ]
+      },
+      {
+        "name": "Liquid Grave",
+        "entries": [
+          "{@condition frightened} creatures within 120 feet of the ship must Concentrate to hold their breath."
+        ]
+      },
+      {
+        "name": "Sunlit Decay",
+        "entries": [
+          "While illuminated by sunlight, the ghost ship loses its damage resistances and damage threshold, and can't take reactions."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ship makes two attacks, one of which can be with its Dread Ram."
+        ]
+      },
+      {
+        "name": "Dread Ram",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 5 ft., one Large or larger target. {@h}The target must succeed on a {@dc 20} Strength saving throw or take 88 ({@damage 16d10}) bludgeoning damage, or half as much on a success.",
+          "If this does not reduce the target to 0 hit points, the ship takes half the attack's damage."
+        ]
+      },
+      {
+        "name": "Hangman's Rigging",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 20 ft., one target. {@h}The target is {@condition grappled} and suspended 10 feet above the ship's deck (escape {@dc 20}) until the rope is cut (AC 10, 5 hit point).",
+          "A creature {@condition grappled} in this way is {@condition choking|confc|choking} and takes 17 ({@damage 5d6}) bludgeoning damage at the beginning of each of its turns."
+        ]
+      },
+      {
+        "name": "Encrusted Cannonade (Above Water Only)",
+        "entries": [
+          "{@atk rw} {@hit 6} to hit, range 120 ft., one target. {@h}44 ({@damage 8d10}) bludgeoning damage.",
+          "Whenever the ship misses with this attack, it gains a cumulative {@hit 1} to hit with this attack for the next minute, to a total maximum bonus of +12."
+        ]
+      },
+      {
+        "name": "Bleakrime Gust {@recharge 4}",
+        "entries": [
+          "The ship and each creature on it turn briefly to mist, then the ship moves up to its speed without provoking {@action opportunity attack||opportunity attacks}.",
+          "Each living creature it moves through in this way must succeed on a {@dc 19} Wisdom saving throw or take 18 ({@dice 4d8}) cold plus 16 ({@damage 3d10}) psychic damage and be {@condition frightened} until the end of its next turn, or take half as much damage on a success.",
+          "A creature can't be reduced below 1 hit point by this damage."
+        ]
+      },
+      {
+        "name": "9 Fathoms Tread (1/Day)",
+        "entries": [
+          "The ship binds itself to a vehicle directly above it within 60 feet, Cursing it until the vehicle moves more than 60 feet away from it.",
+          "At the beginning of each of its turns, the {@condition cursed|confc|cursed} vehicle must succeed on a {@dc 19} Strength saving throw or have the ship control its movement until the beginning of its next turn."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Leaden Plunge",
+        "entries": [
+          "When the ship is targeted with an attack, it can dive 30 feet directly downward, adding +5 to its AC against the triggering attack.",
+          "If it does, the ship can't take actions on its following turn."
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "damageTags": [
+      "B",
+      "Y"
+    ],
+    "miscTags": [
+      "MW",
+      "RCH",
+      "RW"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "grappled"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Ghost Ship"
+  },
+  "mainSource": {
+    "source": "ConfC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ConfC",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

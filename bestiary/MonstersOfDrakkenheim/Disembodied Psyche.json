@@ -1,0 +1,288 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Disembodied Psyche|MonstersOfDrakkenheim",
+  "id": "Disembodied Psyche|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 199,
+  "displayName": {
+    "zh": "游离灵体",
+    "en": "Disembodied Psyche"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 199
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 199
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 7,
+    "average": 17
+  },
+  "str": 7,
+  "dex": 17,
+  "con": 14,
+  "int": 18,
+  "wis": 16,
+  "cha": 18,
+  "save": {
+    "int": "+8",
+    "wis": "+7",
+    "cha": "+8"
+  },
+  "immune": [
+    "psychic"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "prone"
+  ],
+  "cr": "10",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim-Pop/Disembodied%20Psyche.webp"
+  },
+  "traitTags": [
+    "Incorporeal Movement"
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Teleport"
+  ],
+  "languageTags": [
+    "C",
+    "TP"
+  ],
+  "damageTags": [
+    "L",
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "conditionInflict": [
+    "incapacitated"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "intelligence",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "游离灵体",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "deception": "+8",
+      "insight": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "盲视 60 尺"
+    ],
+    "passive": 17,
+    "languages": [
+      "通用语；心灵感应30尺"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Incorporeal Movement",
+        "name": "虚体移动",
+        "entries": [
+          "游离灵体可以如同穿过{@variantrule 困难地形|XPHB}一般穿过其他生物和物件。如果它在物件内结束回合，将受到5（{@damage 1d10}）点力场伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "游离灵体进行两次电击攻击。如果可用，它也可以使用催眠。"
+        ]
+      },
+      {
+        "ENG_name": "Electroshock",
+        "name": "电击",
+        "entries": [
+          "{@atkr m,r} {@hit 8}, 触及5尺或范围60尺 {@h}35（{@damage 10d6}）闪电伤害。 {@actSave con} {@dc 16}。 {@actSaveFail} 目标获得{@condition 恍惚|MonstersOfDrakkenheim}状态直到游离灵体的下个回合结束。"
+        ]
+      },
+      {
+        "ENG_name": "Hypnotize {@recharge 5}",
+        "name": "催眠 {@recharge 5}",
+        "entries": [
+          "{@actSave wis} {@dc 16}，游离灵体选择的30尺{@variantrule 光环 [效应区域]|XPHB|光环}范围内的每个生物。{@actSaveFail} 目标获得{@condition 失能|XPHB}状态（豁免终止）。当处于{@condition 失能|XPHB}状态时，目标获得{@condition 禁锢|MonstersOfDrakkenheim}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Mental Possession",
+        "name": "精神附身",
+        "entries": [
+          "{@actSave int} {@dc 16}，游离灵体5尺内可见的一个生物。{@actSaveSuccess} 目标对该游离灵体的精神{@variantrule 附身|XPHB}免疫24小时。{@actSaveFail} 目标被游离灵体附身；游离灵体消失，目标获得{@condition 失能|XPHB}状态并失去对身体的控制。游离灵体现在控制身体，但目标保持警觉。游离灵体不能被任何攻击、法术或其他效应作为目标，除非是专门针对亡灵的效应。游离灵体的游戏数据相同，除了它使用被附身目标的{@variantrule 速度|XPHB}，以及目标的力量、敏捷和体质调整值。",
+          "附身持续到身体的生命值降至0{@variantrule 生命值|XPHB}或游离灵体以附赠动作{@variantrule 附赠动作|XPHB}离开。每当目标受到伤害时，它会重复豁免检定，成功则结束附身。当附身结束时，游离灵体会出现在目标5尺内一个未占据的空间，且目标在24小时内对该游离灵体的精神附身{@variantrule 附身|XPHB}免疫。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Teleport",
+        "name": "传送术",
+        "entries": [
+          "游离灵体传送至60尺内一个未占据空间。"
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "ENG_name": "Alternate Drakkenheim",
+        "name": "德拉肯海姆",
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Disembodied%20Psyche.webp"
+        },
+        "source": "MonstersOfDrakkenheim"
+      },
+      {
+        "ENG_name": "Roll20",
+        "name": "Roll20",
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Disembodied%20Psyche.webp"
+        },
+        "source": "MonstersOfDrakkenheim"
+      }
+    ],
+    "ENG_name": "Disembodied Psyche"
+  },
+  "en": {
+    "name": "Disembodied Psyche",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 40,
+        "condition": "(Hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "deception": "+8",
+      "insight": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "Blindsight 60 ft."
+    ],
+    "passive": 17,
+    "languages": [
+      "Common; telepathy 30 ft."
+    ],
+    "trait": [
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The psyche can move through other creatures and objects as if they were {@variantrule Difficult Terrain|XPHB}. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The psyche makes two Electroshock attacks. It can also use Hypnotize, if available."
+        ]
+      },
+      {
+        "name": "Electroshock",
+        "entries": [
+          "{@atkr m,r} {@hit 8}, reach 5 ft. or range 60 ft. {@h}35 ({@damage 10d6}) Lightning damage. {@actSave con} {@dc 16}. {@actSaveFail} The target has the {@condition Dazed|MonstersOfDrakkenheim} condition until the end of the psyche's next turn."
+        ]
+      },
+      {
+        "name": "Hypnotize {@recharge 5}",
+        "entries": [
+          "{@actSave wis} {@dc 16}, each creature of the psyche's choice in a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the psyche. {@actSaveFail} The target has the {@condition Incapacitated|XPHB} condition (save ends). While {@condition Incapacitated|XPHB}, the target has the {@condition Immobilized|MonstersOfDrakkenheim} condition."
+        ]
+      },
+      {
+        "name": "Mental Possession",
+        "entries": [
+          "{@actSave int} {@dc 16}, one creature the psyche can see within 5 feet. {@actSaveSuccess} The target is immune to this psyche's Mental {@variantrule Possession|XPHB} for 24 hours. {@actSaveFail} The target is possessed by the psyche; the psyche disappears, and the target has the {@condition Incapacitated|XPHB} condition and loses control of its body. The psyche now controls the body, but the target retains awareness. The psyche can't be targeted by any attack, spell, or other effect, except ones that specifically target Undead. The psyche's game statistics are the same, except it uses the possessed target's {@variantrule Speed|XPHB}, as well as the target's Strength, Dexterity, and Constitution modifiers.",
+          "The possession lasts until the body drops to 0 {@variantrule Hit Points|XPHB} or the psyche leaves as a {@variantrule Bonus Action|XPHB}. Whenever the target takes damage, it repeats the save, ending the possession on a success. When the possession ends, the psyche appears in an unoccupied space within 5 feet of the target, and the target is immune to this psyche's Mental {@variantrule Possession|XPHB} for 24 hours."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Teleport",
+        "entries": [
+          "The psyche teleports to an unoccupied space within 60 feet."
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Disembodied%20Psyche.webp"
+        },
+        "name": "Alternate Drakkenheim",
+        "source": "MonstersOfDrakkenheim"
+      },
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Disembodied%20Psyche.webp"
+        },
+        "name": "Roll20",
+        "source": "MonstersOfDrakkenheim"
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

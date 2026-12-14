@@ -1,0 +1,235 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Pesta|GrimHollowMG24",
+  "id": "Pesta|GrimHollowMG24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "undead",
+  "traitTags": [
+    "Incorporeal Movement"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Pesta|GHMG"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Pesta|GHMG",
+    "Pesta|GHMG",
+    "Pesta|GHMG",
+    "Pesta|GHMG",
+    "Pesta|GHMG"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 90,
+      "formula": "12d8 + 36"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "the languages it knew in life"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "variant": "",
+    "tokenHref": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Pesta",
+    "source": "GrimHollowMG24",
+    "page": 257,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 90,
+      "formula": "12d8 + 36"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 7,
+    "dex": 14,
+    "con": 17,
+    "int": 10,
+    "wis": 15,
+    "cha": 9,
+    "save": {
+      "dex": "+5"
+    },
+    "skill": {
+      "stealth": "+5"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "resist": [
+      "cold"
+    ],
+    "immune": [
+      "necrotic",
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained"
+    ],
+    "languages": [
+      "the languages it knew in life"
+    ],
+    "cr": "6",
+    "trait": [
+      {
+        "name": "Hazy Stealth",
+        "entries": [
+          "The pesta has {@variantrule Advantage|XPHB} on Dexterity ({@skill Stealth}) checks near heat shimmers or in dusty or misty air. In these conditions, the pesta can take the {@action Hide|XPHB} action as a {@variantrule Bonus Action|XPHB}."
+        ]
+      },
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The pesta can move through other creatures and objects as if they were {@variantrule Difficult Terrain|XPHB}. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
+        ]
+      },
+      {
+        "name": "Plague Stench",
+        "entries": [
+          "A creature that starts its turn within 5 feet of the pesta is subjected to the following effect. {@actSave con} {@dc 14}. {@actSaveFail} 5 ({@damage 2d4}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the start of its next turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Touch",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}18 ({@damage 4d8}) Necrotic damage plus 9 ({@damage 2d8}) Poison damage."
+        ]
+      },
+      {
+        "name": "Plague Cloud (Recharge after a Short or Long Rest)",
+        "entries": [
+          "The pesta creates a 20-foot radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} of yellowish mist centered on a point within 60 feet. The mist spreads around corners and renders its area {@variantrule Lightly Obscured|XPHB}. The mist remains for 1 minute, until the pesta loses {@status Concentration|XPHB}, or until it is dispersed by a strong wind.",
+          "A creature that enters the mist for the first time on a turn or starts its turn there is subjected to the following effect. {@actSave con} {@dc 14}. {@actSaveFail} 22 ({@damage 4d10}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition and is infected with the pesta's disease (usually {@disease Sewer Plague|XDMG}). At the end of each of its turns, the target repeats the save, ending the {@condition Poisoned|XPHB} condition (but not the disease) on a successful save. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Weeping Pesta",
+        "entries": [
+          "Some pestas are the undead victims of the {@disease Weeping Pox|GrimHollowCG24}, carrying that disease. Those diseased by such a pesta's Plague Cloud or {@condition Poisoned|XPHB} by its aura are infected with the {@disease Weeping Pox|GrimHollowCG24}. A humanoid infected with this disease must repeat a {@dc 15} Constitution saving throw every 24 hours, increasing its {@condition Exhaustion|XPHB} level by one on a failure. This {@condition Exhaustion|XPHB} can't be reduced until the disease is cured by magic.",
+          "Until the first level of {@condition Exhaustion|XPHB} sets in, however, the victim has sharpened senses. When making an ability check or saving throw against anything other than the disease, they can add a {@dice d4} to ability checks or saving throws. A slight fever and overexcitement are the only signs this condition comes from the {@disease Weeping Pox|GrimHollowCG24}."
+        ],
+        "_version": {
+          "addAs": "trait"
+        }
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/Pesta.webp"
+    },
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "LF"
+    ],
+    "damageTags": [
+      "I",
+      "N",
+      "O"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "poisoned"
+    ],
+    "hasFluff": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Pesta"
+  },
+  "mainSource": {
+    "source": "GrimHollowMG24",
+    "page": 257
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowMG24",
+      "page": 257
+    },
+    {
+      "source": "GHMG",
+      "page": 257
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

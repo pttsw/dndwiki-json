@@ -1,0 +1,405 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mage|MM",
+  "id": "Mage|MM",
+  "Rules2024": false,
+  "source": "MM",
+  "page": 347,
+  "displayName": {
+    "zh": "魔法师",
+    "en": "Mage"
+  },
+  "mainSource": {
+    "source": "MM",
+    "page": 347
+  },
+  "allSources": [
+    {
+      "source": "MM",
+      "page": 347
+    },
+    {
+      "source": "XMM",
+      "page": 199
+    }
+  ],
+  "translator": "不全书",
+  "srd": true,
+  "basicRules": true,
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "any race"
+    ]
+  },
+  "str": 9,
+  "dex": 14,
+  "con": 11,
+  "int": 17,
+  "wis": 12,
+  "cha": 11,
+  "save": {
+    "int": "+6",
+    "wis": "+4"
+  },
+  "cr": "6",
+  "environment": [
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/mage.opus"
+  },
+  "languageTags": [
+    "X"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "damageTagsSpell": [
+    "B",
+    "C",
+    "F",
+    "O"
+  ],
+  "spellcastingTags": [
+    "CW"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW",
+    "RW",
+    "THW"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "relatedVersions": [
+    "Mage|XMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Mage|XMM"
+  ],
+  "zh": {
+    "name": "魔法师",
+    "reprintedAs": [
+      "魔法师|XMM"
+    ],
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 40,
+      "formula": "9d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+6",
+      "history": "+6"
+    },
+    "passive": 11,
+    "languages": [
+      "任意四门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "魔法师作为 9 级施法者，其施法属性为智力（法术豁免{@dc 14}，法术攻击命中{@hit 6}）。魔法师学习了以下法师法术："
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell 火焰箭}",
+              "{@spell 光亮术}",
+              "{@spell 法师之手}",
+              "{@spell 魔法伎俩}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell 侦测魔法}",
+              "{@spell 法师护甲}",
+              "{@spell 魔法飞弹}",
+              "{@spell 护盾术}"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 迷踪步}",
+              "{@spell 暗示术}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 法术反制}",
+              "{@spell 火球术}",
+              "{@spell 飞行术}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 高等隐形术}",
+              "{@spell 冰风暴}"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell 寒冰锥}"
+            ],
+            "level": 5
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Dagger",
+        "name": "匕首",
+        "entries": [
+          "{@atk mw,rw} 命中{@hit 5}，触及 5 尺或射程 20/60 尺，单一目标。{@h}4（{@damage 1d4 + 2}）点穿刺伤害。"
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "ENG_name": "Familiars",
+        "name": "魔宠",
+        "type": "variant",
+        "entries": [
+          "任何施法者（比如大法师或魔法师）施展法术{@spell 寻获魔宠}后都能以此得到一只魔宠。魔宠可以是该法术描述里其中一种生物（见《玩家手册》），也可以是某微型体型怪物，比如{@creature 蠕行之爪}、{@creature 小魔鬼}、{@creature 伪龙}或{@creature 小恶魔}。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "匕首|phb"
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Mage (Familiar)",
+        "name": "魔法师（魔宠）",
+        "source": "MM",
+        "_mod": {
+          "_": {
+            "mode": "addSpells",
+            "spells": {
+              "1": {
+                "spells": [
+                  "{@spell 寻获魔宠}（魔宠可以是该法术描述里其中一种生物，也可以是某微型体型怪物，比如{@creature 蠕行之爪}、{@creature 小魔鬼}、{@creature 伪龙}或{@creature 小恶魔}。）"
+                ]
+              }
+            }
+          }
+        },
+        "variant": null,
+        "translator": "不全书"
+      }
+    ],
+    "ENG_name": "Mage"
+  },
+  "en": {
+    "name": "Mage",
+    "reprintedAs": [
+      "Mage|XMM"
+    ],
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 40,
+      "formula": "9d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+6",
+      "history": "+6"
+    },
+    "passive": 11,
+    "languages": [
+      "any four languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). The mage has the following wizard spells prepared:"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell fire bolt}",
+              "{@spell light}",
+              "{@spell mage hand}",
+              "{@spell prestidigitation}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell detect magic}",
+              "{@spell mage armor}",
+              "{@spell magic missile}",
+              "{@spell shield}"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell misty step}",
+              "{@spell suggestion}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell counterspell}",
+              "{@spell fireball}",
+              "{@spell fly}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell greater invisibility}",
+              "{@spell ice storm}"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell cone of cold}"
+            ],
+            "level": 5
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "action": [
+      {
+        "name": "Dagger",
+        "entries": [
+          "{@atk mw,rw} {@hit 5} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Familiars",
+        "entries": [
+          "Any spellcaster that can cast the {@spell find familiar} spell (such as an archmage or mage) is likely to have a familiar. The familiar can be one of the creatures described in the spell (see the Player's Handbook) or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit}."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "dagger|phb"
+    ],
+    "_versions": [
+      {
+        "name": "Mage (Familiar)",
+        "source": "MM",
+        "_mod": {
+          "_": {
+            "mode": "addSpells",
+            "spells": {
+              "1": {
+                "spells": [
+                  "{@spell find familiar} (one of the creatures described in the spell or some other Tiny monster, such as a {@creature crawling claw}, {@creature imp}, {@creature pseudodragon}, or {@creature quasit})"
+                ]
+              }
+            }
+          }
+        },
+        "variant": null
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Mages spend their lives in the study and practice of magic. Good-aligned mages offer counsel to nobles and others in power, while evil mages dwell in isolated sites to perform unspeakable experiments without interference."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "法师们将一生都投入到魔法的学习和实践中。善良阵营的法师为贵族和其他掌权者提供建议，而邪恶阵营的法师则居住在孤立的地方进行不受干扰的不可告人实验。"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

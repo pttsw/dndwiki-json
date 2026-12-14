@@ -1,0 +1,265 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Urophion|MonsterManualExpanded24",
+  "id": "Urophion|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "initiative": {
+    "proficiency": 2
+  },
+  "traitTags": [
+    "Magic Resistance",
+    "Spider Climb"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "environment": [
+    "underdark"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Urophion|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Urophion|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 170,
+      "formula": "20d10 + 60"
+    },
+    "speed": {
+      "walk": 10,
+      "climb": 20
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "insight": "+8",
+      "perception": "+8",
+      "stealth": "+7"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 0,
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Urophion",
+    "source": "MonsterManualExpanded24",
+    "page": 233,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 170,
+      "formula": "20d10 + 60"
+    },
+    "speed": {
+      "walk": 10,
+      "climb": 20
+    },
+    "str": 18,
+    "dex": 8,
+    "con": 17,
+    "int": 16,
+    "wis": 18,
+    "cha": 8,
+    "save": {
+      "int": "+7",
+      "wis": "+7",
+      "cha": "+3"
+    },
+    "skill": {
+      "insight": "+8",
+      "perception": "+8",
+      "stealth": "+7"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 18,
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "cr": "10",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The urophion casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell Detect Thoughts|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Dominate Monster|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The urophion has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Spider Climb",
+        "entries": [
+          "The urophion can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The urophion makes two Tentacle attacks, uses Reel, and makes two Bite attacks. It can replace two Bite attacks with a use of Extract Brain, Spellcasting, or Mind Blast, if available."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 5 ft. {@h}17 ({@damage 3d8 + 4}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 60 ft. {@h}The target has the {@condition Grappled|XPHB} condition (escape {@dc 14}) from one of six tentacles, and the target has the {@condition Poisoned|XPHB} condition until the grapple ends.",
+          "The tentacle can be damaged, freeing a creature it has {@condition Grappled|XPHB} when destroyed (AC 21, HP 10, {@variantrule Immunity|XPHB} to Poison and Psychic damage). Damaging the tentacle deals no damage to the urophion, and a destroyed tentacle regrows at the start of the urophion's next turn."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@actSave con} {@dc 16}, one creature that is {@condition Grappled|XPHB} by the urophion's Tentacles. {@actSaveFail} 55 ({@damage 10d10}) Piercing damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, the urophion kills it and devours its brain."
+        ]
+      },
+      {
+        "name": "Reel",
+        "entries": [
+          "The urophion pulls each creature {@condition Grappled|XPHB} by it up to 30 feet straight toward it."
+        ]
+      },
+      {
+        "name": "Mind Blast {@recharge 5}",
+        "entries": [
+          "{@actSave int} {@dc 15}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} 30 ({@damage 6d8 + 3}) Psychic damage, and the target has the {@condition Stunned|XPHB} condition until the end of the urophion's next turn. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "DS",
+      "TP",
+      "U"
+    ],
+    "damageTags": [
+      "P",
+      "Y"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "poisoned",
+      "stunned"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Urophion.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Urophion"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 233
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 233
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

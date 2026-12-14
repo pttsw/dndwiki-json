@@ -1,0 +1,329 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Metamorph Expert|TalPsi",
+  "id": "Metamorph Expert|TalPsi",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "TalPsi",
+  "page": 79,
+  "displayName": {
+    "zh": "蜕变者专家",
+    "en": "Metamorph Expert"
+  },
+  "mainSource": {
+    "source": "TalPsi",
+    "page": 79
+  },
+  "allSources": [
+    {
+      "source": "TalPsi",
+      "page": 79
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "talent"
+    ]
+  },
+  "str": 10,
+  "dex": 14,
+  "con": 16,
+  "int": 18,
+  "wis": 10,
+  "cha": 10,
+  "save": {
+    "int": "+7",
+    "wis": "+3"
+  },
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "8",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "X"
+  ],
+  "damageTags": [
+    "O",
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "AOE",
+    "MLW",
+    "MW",
+    "RW",
+    "THW"
+  ],
+  "conditionInflict": [
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "intelligence"
+  ],
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "蜕变者专家",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "{@item 镶钉皮甲|PHB|镶钉皮甲}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+6"
+    },
+    "passive": 16,
+    "languages": [
+      "任意四门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Powers",
+        "name": "威能",
+        "type": "spellcasting",
+        "headerEntries": [
+          "除本数据卡中的其他威能外，该蜕变者还能显现以下威能，使用智力作为其显现属性（威能豁免{@dc 15}）："
+        ],
+        "will": [
+          "{@psionic 次级加速|TalPsi}",
+          "{@psionic 敏锐感官|TalPsi}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@psionic 治愈疾病|TalPsi}",
+              "{@psionic 穿透视觉|TalPsi}",
+              "{@psionic 灵能韧性|TalPsi}",
+              "{@psionic 第六感|TalPsi}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@psionic 远方之声|TalPsi}",
+              "{@psionic 拥抱深渊|TalPsi}",
+              "{@psionic 真实|TalPsi}"
+            ]
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该蜕变者进行两次转能灵矢攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Dagger",
+        "name": "匕首",
+        "entries": [
+          "{@atk mw,rw} +5 命中，触及 5 尺或射程 20/60 尺，单一目标。{@h}4（{@damage 1d4 + 2}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Psionic Bolt (1st-Order Power)",
+        "name": "转能灵矢（第 1 阶威能）",
+        "entries": [
+          "{@atk rp} +7 命中，射程 120 尺，单一目标。{@h}10（{@damage 3d6}）力场伤害，且若目标为大型或更小，它会被推离该蜕变者 5 尺。"
+        ]
+      },
+      {
+        "ENG_name": "Beam Gaze (3/Day; 4th-Order Power)",
+        "name": "射线凝视（3/日；第 4 阶威能）",
+        "entries": [
+          "该蜕变者向其 120 尺内一个它可见的生物释放出一道令人作呕的力场射线。该目标必须进行一次{@dc 15}体质豁免检定，失败则受到 27（{@damage 5d10}）力场伤害，成功则伤害减半。豁免失败的目标还会承受该蜕变者从以下效应中择一造成的效应，持续 1 分钟（每回合结束时重复豁免）：",
+          {
+            "type": "list",
+            "items": [
+              "该目标陷入{@condition 中毒}状态。",
+              "该目标的速度减半，且无法采取反应。",
+              "对该目标的攻击检定具有优势。"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Flay (3/Day; 4th-Order Power)",
+        "name": "剥皮（3/日；第 4 阶威能）",
+        "entries": [
+          "该蜕变者射出一道 15 尺锥状的纯粹灵能。该区域内的每个生物必须进行一次{@dc 15}智力豁免检定，失败则受到 21（{@damage 6d6}）心灵伤害，成功则伤害减半。"
+        ]
+      },
+      {
+        "ENG_name": "Mind Surgeon (3/Day)",
+        "name": "心灵手术师（3/日）",
+        "entries": [
+          "该蜕变者触碰一个生物（可以是其自身），使其恢复 16（{@dice 3d10}）生命值、痊愈所有疾病，或解除其身上所有的毒素（由该蜕变者选择）。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Amplify (4th-Order Power)",
+        "name": "增幅（第 4 阶威能）",
+        "entries": [
+          "该蜕变者选择其 30 尺内一个它可见的生物。在接下来 1 分钟内，该目标下一次以武器攻击命中一个生物时，该攻击额外造成{@damage 3d8}心灵伤害。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "匕首|phb"
+    ],
+    "ENG_name": "Metamorph Expert"
+  },
+  "en": {
+    "name": "Metamorph Expert",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "{@item studded leather armor|PHB|studded leather}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+6"
+    },
+    "passive": 16,
+    "languages": [
+      "any four languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Powers",
+        "type": "spellcasting",
+        "headerEntries": [
+          "In addition to the other powers in this stat block, the metamorph can manifest the following powers, using Intelligence as their manifestation ability (power save {@dc 15}):"
+        ],
+        "will": [
+          "{@psionic minor acceleration|TalPsi}",
+          "{@psionic sharpened senses|TalPsi}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@psionic cure ailment|TalPsi}",
+              "{@psionic penetrating sight|TalPsi}",
+              "{@psionic psionic resilience|TalPsi}",
+              "{@psionic sixth sense|TalPsi}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@psionic distant voice|TalPsi}",
+              "{@psionic embrace the deep|TalPsi}",
+              "{@psionic the real|TalPsi}"
+            ]
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The metamorph makes two Psionic Bolt attacks."
+        ]
+      },
+      {
+        "name": "Dagger",
+        "entries": [
+          "{@atk mw,rw} +5 to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+        ]
+      },
+      {
+        "name": "Psionic Bolt (1st-Order Power)",
+        "entries": [
+          "{@atk rp} +7 to hit, range 120 ft., one target. {@h}10 ({@damage 3d6}) force damage, and if the target is Large or smaller, they are pushed 5 feet away from the metamorph."
+        ]
+      },
+      {
+        "name": "Beam Gaze (3/Day; 4th-Order Power)",
+        "entries": [
+          "The metamorph unleashes a sickening beam of force at a creature they can see within 120 feet of them. The target must make a {@dc 15} Constitution saving throw, taking 27 ({@damage 5d10}) force damage on a failed save, or half as much damage on a successful one. On a failed save, a target also suffers the metamorph's choice of one of the following effects for 1 minute (save ends at end of turn):",
+          {
+            "type": "list",
+            "items": [
+              "The target is {@condition poisoned}.",
+              "The target's speed is halved, and they can't take reactions.",
+              "Attack rolls against the target are made with advantage."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Flay (3/Day; 4th-Order Power)",
+        "entries": [
+          "The metamorph shoots forth a 15-foot cone of pure psionic energy. Each creature in the area must make a {@dc 15} Intelligence saving throw, taking 21 ({@damage 6d6}) psychic damage on a failed save, or half as much damage on a successful one."
+        ]
+      },
+      {
+        "name": "Mind Surgeon (3/Day)",
+        "entries": [
+          "The metamorph touches one creature (which can be themself), causing that creature to regain 16 ({@dice 3d10}) hit points, to be cured of all diseases, or to be neutralized of all poisons affecting them (the metamorph's choice)."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Amplify (4th-Order Power)",
+        "entries": [
+          "The metamorph chooses one creature they can see within 30 feet of them. The next time the target hits a creature with a weapon attack within the next minute, the attack deals an extra {@damage 3d8} psychic damage."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "dagger|phb"
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

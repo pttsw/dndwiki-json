@@ -1,0 +1,328 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gennifer Weathermay-Foxgrove|RHW",
+  "id": "Gennifer Weathermay-Foxgrove|RHW",
+  "Rules2024": true,
+  "isNamedCreature": true,
+  "source": "RHW",
+  "page": 278,
+  "displayName": {
+    "zh": "珍妮弗·威瑟梅-狐林",
+    "en": "Gennifer Weathermay-Foxgrove"
+  },
+  "mainSource": {
+    "source": "RHW",
+    "page": 278
+  },
+  "allSources": [
+    {
+      "source": "RHW",
+      "page": 278
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "human",
+      "lycanthrope"
+    ]
+  },
+  "str": 10,
+  "dex": 14,
+  "con": 13,
+  "int": 15,
+  "wis": 17,
+  "cha": 10,
+  "cr": "3",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DR",
+    "I"
+  ],
+  "damageTags": [
+    "P",
+    "R"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "MLW",
+    "RA",
+    "THW"
+  ],
+  "conditionInflict": [
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "珍妮弗·威瑟梅-狐林",
+    "alignment": [
+      "L",
+      "G"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 44,
+      "formula": "8d8 + 8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "investigation": "+4",
+      "medicine": "+5",
+      "stealth": "+4"
+    },
+    "passive": 13,
+    "languages": [
+      "通用语",
+      "龙语",
+      "炼狱语"
+    ],
+    "gear": [
+      "材料包|xphb",
+      "匕首|xphb"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "珍妮弗施展下列法术之一，使用感知作为施法属性（法术豁免{@dc 13}）："
+        ],
+        "will": [
+          "{@spell 光亮术|XPHB}",
+          "{@spell 修复术|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 动植物定位术|XPHB}",
+              "{@spell 防护法阵|XPHB}",
+              "{@spell 防护毒素|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "ENG_name": "Occult Aid (2/Day)",
+        "name": "秘术援助（2/天）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "珍妮弗施放{@spell 治愈真言|XPHB}，使用与施法相同的施法属性。"
+        ],
+        "daily": [
+          {
+            "times": "2",
+            "spells": [
+              "{@spell 治愈真言|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Suppressed Lycanthropy",
+        "name": "受控兽化症",
+        "entries": [
+          "如果{@variantrule 生命值|XPHB}降至 0 点，珍妮弗会兽化症发作。她的数据卡替换为狼人，但其阵营、个性、智力、感知和魅力和掌握的语言保持不变。她会立即以混合形态复活，并具有全部{@variantrule 生命值|XPHB}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "珍妮弗使用受祝匕首或闪耀幽火发动两次攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Blessed Dagger",
+        "name": "受祝匕首",
+        "entries": [
+          "{@atkr m,r} {@hit 4}，触及 5 尺或射程 20/60 尺。{@h}4（{@damage 1d4 + 2}）穿刺伤害外加 9（{@damage 2d8}）光耀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Radiant Wisp",
+        "name": "闪耀幽火",
+        "entries": [
+          "{@atkr r} {@hit 5}，射程 60 尺。{@h}14（{@damage 2d10 + 3}）点光耀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Esoteric Ward {@recharge}",
+        "name": "秘法结界{@recharge}",
+        "entries": [
+          "{@actSave con} {@dc 13}，以珍妮弗为源点 15 尺{@variantrule 光环 [效应区域]|XPHB|光环}范围内的每个生物。{@actSaveFail} 18 ({@damage 4d8}) 光耀伤害。如果目标是亡灵生物，则其获得{@condition 震慑|XPHB}状态直到其下一回合结束。"
+        ]
+      }
+    ],
+    "ENG_name": "Gennifer Weathermay-Foxgrove"
+  },
+  "en": {
+    "name": "Gennifer Weathermay-Foxgrove",
+    "alignment": [
+      "L",
+      "G"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 44,
+      "formula": "8d8 + 8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "investigation": "+4",
+      "medicine": "+5",
+      "stealth": "+4"
+    },
+    "passive": 13,
+    "languages": [
+      "Common",
+      "Draconic",
+      "Infernal"
+    ],
+    "gear": [
+      "component pouch|xphb",
+      "dagger|xphb"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Gennifer casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 13}):"
+        ],
+        "will": [
+          "{@spell Light|XPHB}",
+          "{@spell Mending|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Locate Animals or Plants|XPHB}",
+              "{@spell Magic Circle|XPHB}",
+              "{@spell Protection from Poison|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Occult Aid (2/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Gennifer casts {@spell Healing Word|XPHB}, using the same spellcasting ability as Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "2",
+            "spells": [
+              "{@spell Healing Word|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Suppressed Lycanthropy",
+        "entries": [
+          "If reduced to 0 {@variantrule Hit Points|XPHB}, Gennifer succumbs to lycanthropy. Her statistics are replaced by those of the Werewolf stat block, but she retains her alignment; personality; Intelligence, Wisdom, and Charisma scores; proficiencies; and languages known. She then immediately revives in her hybrid form with all her {@variantrule Hit Points|XPHB}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Gennifer makes two attacks, using Blessed Dagger or Radiant Wisp in any combination."
+        ]
+      },
+      {
+        "name": "Blessed Dagger",
+        "entries": [
+          "{@atkr m,r} {@hit 4}, reach 5 ft. or range 20/60 ft. {@h}4 ({@damage 1d4 + 2}) Piercing damage plus 9 ({@damage 2d8}) Radiant damage."
+        ]
+      },
+      {
+        "name": "Radiant Wisp",
+        "entries": [
+          "{@atkr r} {@hit 5}, range 60 ft. {@h}14 ({@damage 2d10 + 3}) Radiant damage."
+        ]
+      },
+      {
+        "name": "Esoteric Ward {@recharge}",
+        "entries": [
+          "{@actSave con} {@dc 13}, each creature in a 15-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from Gennifer. {@actSaveFail} 18 ({@damage 4d8}) Radiant damage. If the target is an Undead creature, it has the {@condition Stunned|XPHB} condition until the end of its next turn."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Weathermay-Foxgrove Twins|RHW",
+    "origin": "Weathermay-Foxgrove Twins|RHW"
+  },
+  "full": {
+    "zh": {
+      "entries": [
+        {
+          "type": "section",
+          "entries": [
+            "珍妮弗从鲁道夫·范·里希滕那里学到了许多医药和灵性的手段，传统和秘传的兼有。她对兽化症有深入的研究，以便于姐妹俩追捕仍然逍遥法外的娜塔莉亚·沃里什科娃。珍妮弗暗中害怕自己在和娜塔莉亚的遭遇之后已经感染了兽化症，尽管没有任何迹象显示出她已经受到诅咒，她依然服用自己调制的药物来防治。珍妮弗暗中钻研着兽化症，寻找着治疗的方法。"
+          ]
+        }
+      ]
+    }
+  }
+}

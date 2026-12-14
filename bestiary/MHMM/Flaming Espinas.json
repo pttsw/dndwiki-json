@@ -1,0 +1,772 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Flaming Espinas|MHMM",
+  "id": "Flaming Espinas|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "棘茶龙",
+    "en": "Flaming Espinas"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 21,
+  "dex": 12,
+  "con": 21,
+  "int": 10,
+  "wis": 13,
+  "cha": 19,
+  "save": {
+    "dex": "+6",
+    "con": "+10"
+  },
+  "resist": [
+    "cold"
+  ],
+  "immune": [
+    "fire",
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "cr": "15",
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "damageTags": [
+    "A",
+    "F",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "paralyzed",
+    "poisoned",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "棘茶龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 21,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 184,
+      "formula": "16d12 + 80)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "passive": 16,
+    "trait": [
+      {
+        "name": "倒钩外皮",
+        "ENG_name": "Barbed Hide",
+        "entries": [
+          "在棘茶龙的每个回合开始时，任何擒抱它的生物受到 11（{@damage 2d10}）点酸蚀伤害。"
+        ]
+      },
+      {
+        "name": "沉睡+",
+        "ENG_name": "Heavy Sleeper+",
+        "entries": [
+          "棘茶龙处于{@condition 昏迷}状态时，其 AC 获得+5 加值。此外，如果棘茶龙受到一个允许其进行力量或敏捷豁免以将伤害减半的效应影响，只要棘茶龙处于无意识状态或刚醒来后的第一轮，它改为进行体质豁免：豁免成功则不受伤害，失败则只受一半伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "棘茶龙进行一次尾击攻击和一次啃咬攻击。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 5 尺，单一目标。{@h}15（{@damage 3d6 + 5}）点穿刺伤害。"
+        ]
+      },
+      {
+        "name": "角击",
+        "ENG_name": "Horn",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 5 尺，单一目标。{@h}15（{@damage 3d6 + 5}）点穿刺伤害。如果棘茶龙在命中前立即向目标直线移动了至少 20 尺，目标额外受到 28（{@damage 8d6}）点穿刺伤害。如果目标为生物，它必须通过一次{@dc 18}力量豁免，否则被击退至多 10 尺并被击{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 10 尺，单一目标。{@h}20（{@damage 3d10 + 5}）点穿刺伤害。如果目标为生物，它必须通过一次{@dc 18}力量豁免，否则被击{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "异常吐息{@recharge 5}",
+        "ENG_name": "Blight Breath {@recharge 5}",
+        "entries": [
+          "棘茶龙使用以下吐息攻击之一：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "name": "巨大火球",
+                "ENG_name": "Giant Fireball",
+                "type": "entries",
+                "entries": [
+                  "棘茶龙向其 150 尺内的一点喷出一颗巨大的异常火球。以该点为中心 20 尺半径球体范围内的每个生物必须进行一次{@dc 18}敏捷或体质豁免，失败时受到 16（{@damage 3d10}）点火焰伤害外加 10（{@damage 3d6}）点酸蚀伤害、{@condition 中毒}1 分钟并着火，成功时伤害减半、不着火且不中毒。",
+                  "如果豁免结果低于 DC 5 点或更多，目标在中毒期间处于{@condition 麻痹}状态。在一个生物采取动作扑灭火焰之前，目标在其每个回合开始时受到 5（{@damage 1d10}）点火焰伤害。中毒的生物可以在其每个回合结束时重复该豁免，成功则为自己结束该效应。"
+                ]
+              },
+              {
+                "name": "三连火球",
+                "ENG_name": "Triple Fireball",
+                "type": "entries",
+                "entries": [
+                  "棘茶龙喷出三颗异常火球，落在一片 60 尺宽、20 尺高的区域，其中心为一条 20 尺长的直线。该区域内的每个生物必须进行一次{@dc 18}敏捷或体质豁免，失败时受到 11（{@damage 2d10}）点火焰伤害外加 7（{@damage 2d6}）点酸蚀伤害、{@condition 中毒}1 分钟并着火，成功时伤害减半、不着火且不中毒。处于多于一颗火球半径内的生物，其豁免具有劣势，但不会受到任何额外伤害。",
+                  "如果豁免结果低于 DC 5 点或更多，目标在中毒期间处于{@condition 麻痹}状态。在一个生物采取动作扑灭火焰之前，目标在其每个回合开始时受到 5（{@damage 1d10}）点火焰伤害。中毒的生物可以在其每个回合结束时重复该豁免，成功则为自己结束该效应。"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "炽烈终章{@recharge 6}",
+        "ENG_name": "Fiery Finale {@recharge 6}",
+        "entries": [
+          "如果棘茶龙自其上回合结束以来使用过摇摆蓄力，它便可以使用此动作在其周围引发一场巨大爆炸。棘茶龙 20 尺内的每个生物必须进行一次{@dc 18}敏捷豁免，失败时受到 44（{@damage 8d10}）点火焰伤害外加 17（{@damage 5d6}）点酸蚀伤害、{@condition 中毒}1 分钟并着火，成功时伤害减半、不着火且不中毒。",
+          "如果豁免结果低于 DC 5 点或更多，生物对目标的攻击掷骰在中毒期间具有优势。在一个生物采取动作扑灭火焰之前，目标在其每个回合开始时受到 5（{@damage 1d10}）点火焰伤害。中毒的生物可以在其每个回合结束时重复该豁免，成功则为自己结束该效应。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "身体猛击",
+        "ENG_name": "Body Slam",
+        "entries": [
+          "棘茶龙跃起并将身体砸向地面。其周围 5 尺半径内的每个生物必须通过一次{@dc 18}力量豁免，否则被击退 5 尺并被击{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "回旋猛咬",
+        "ENG_name": "Swerving Chomp",
+        "entries": [
+          "棘茶龙沿直线移动至多 10 尺。随后它可以进行一次啃咬攻击。"
+        ]
+      },
+      {
+        "name": "摇摆蓄力（消耗 3 个动作）",
+        "ENG_name": "Waddle (Costs 3 Actions)",
+        "entries": [
+          "棘茶龙为其炽烈吐息蓄力的同时，移动至多其移动速度的一半。它只能在自己行动顺序之后那个生物的回合结束时立即使用此传奇动作。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "棘茶龙拥有其绿色同类的一切适应能力，不过也存在几个关键差异。它因其颜色而得名\"茶棘飞龙\"。与同类的毒素不同，棘茶龙产生的毒素因其酸性而致命得多，这要归功于混入毒液的体内硫磺。据说棘茶龙分泌的酸一触即能腐蚀铠甲。它身上的毒棘所触之处，植物尽数枯萎。被这些毒棘刺中两下，猎物便永远醒不来了！这种毒据说能在几分钟内毒死上千只蓝速龙！——反正我是这么听说的。棘茶龙最大的差异在于其为攻击蓄力的能力。通过蓄力，它能够以一记强力打击杀死猎物。",
+            "与普通的{@creature espinas|MHMM|棘龙}类似，它是一种温顺被动的飞龙，只在被激怒时才会攻击。它一天中大部分时间都在睡觉，通常在这种状态下被遭遇。众所周知，棘茶龙栖息于塔与凄怆竞技场，独居于塔顶。此外，它也可在峡谷、古代遗迹和森林中找到。",
+            {
+              "name": "棘茶龙",
+              "ENG_name": "Flaming Espinas",
+              "type": "inset",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "15",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-3",
+                      "1-4",
+                      "棘茶龙的厚鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "4-7",
+                      "5-7",
+                      "棘茶龙的重壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "-",
+                      "8-13",
+                      "棘茶龙的刚角",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-9",
+                      "14-15",
+                      "棘茶龙的硫磺",
+                      "(甲，武)"
+                    ],
+                    [
+                      "10-14",
+                      "16-19",
+                      "棘茶龙的韧尾",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-18",
+                      "-",
+                      "棘茶龙的大棘",
+                      "(甲，武)"
+                    ],
+                    [
+                      "19-20",
+                      "20",
+                      "棘茶龙的天鳞",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "棘茶龙的厚鳞",
+                      "ENG_name": "Flaming Espinas Shard",
+                      "type": "entries",
+                      "entries": [
+                        "与此护甲同调时，它会长出无数钝头尖刺，在激动或遇险时会竖起并蠕动。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的重壳",
+                      "ENG_name": "Flaming Espinas Cortex",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 熟睡。}与此护甲同调时，你穿着护甲睡觉不会受到任何不良影响。此外，当你受到一个允许你进行力量或敏捷豁免以将伤害减半的效应影响时，只要你处于{@condition 昏迷}状态，你可以选择改为进行体质豁免：豁免成功则不受伤害，失败则只受一半伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的刚角",
+                      "ENG_name": "Flaming Espinas Hardhorn",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你具有寒冷伤害抗性。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的硫磺",
+                      "ENG_name": "Flaming Espinas Sulfur",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 马拉松跑者+。}穿戴此护甲期间，你的步行速度提高 10 尺，且你忽略非魔法效应造成的困难地形。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的韧尾",
+                      "ENG_name": "Flaming Espinas Lash",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你免疫火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的大棘",
+                      "ENG_name": "Flaming Espinas Surspike",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，任何以近战攻击命中你的生物受到{@damage 1d6}点酸蚀伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的天鳞",
+                      "ENG_name": "Flaming Espinas Mantle",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 无畏之心。}当你对一个生物造成重击时，你对接下来命中你的攻击具有抗性，且攻击者若在你 5 尺内，会受到{@damage 1d10}点火焰伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "棘茶龙的厚鳞",
+                      "ENG_name": "Flaming Espinas Shard",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 防御研磨。}此武器做工极为精良，永不需要保养，不会生锈或失去光泽，并造成额外{@damage 1d6}点武器伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的重壳",
+                      "ENG_name": "Flaming Espinas Cortex",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 快速蓄力+。}当你为先攻掷骰时，你的大剑、太刀、充能斧或穿龙棍获得 2 点蓄力、气力或瓶充能。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的刚角",
+                      "ENG_name": "Flaming Espinas Hardhorn",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 破坏王+1。}你以此武器重击时，额外造成{@damage 1d6}点伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的硫磺",
+                      "ENG_name": "Flaming Espinas Sulfur",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 弹药节约+。}当你进行远程武器攻击且攻击骰掷出 15 或更高时，弹药在命中目标后完好无损地回到你手中。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的韧尾",
+                      "ENG_name": "Flaming Espinas Lash",
+                      "type": "entries",
+                      "entries": [
+                        "此武器拥有 6 枚符文，每天黎明恢复 1d6 枚。你可以用附赠动作从武器中向 60 尺内的一个生物射出一枚火花。目标生物必须通过一次{@dc 13}体质豁免，否则灼烧 1 分钟。灼烧的生物在其回合开始时受到{@damage 1d6}点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的大棘",
+                      "ENG_name": "Flaming Espinas Surspike",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 锋利度+。}每回合一次，当你以此武器命中一个生物时，直至其下个回合结束前，它每次回复生命值都改为回复一半。如果此攻击为重击，目标直至其下个回合结束前无法回复生命值。此外，如果该生物受到创伤效应（如惨爪龙的流血伤口），该伤口 1 分钟内只能以魔法治疗闭合。"
+                      ]
+                    },
+                    {
+                      "name": "棘茶龙的天鳞",
+                      "ENG_name": "Flaming Espinas Mantle",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 连击会心。}对同一生物的每次连续命中使你的重击范围扩大 1，直到你造成一次重击、攻击失手或命中另一个生物为止。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Flaming Espinas"
+  },
+  "en": {
+    "name": "Flaming Espinas",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 21,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 184,
+      "formula": "16d12 + 80)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "passive": 16,
+    "trait": [
+      {
+        "name": "Barbed Hide",
+        "entries": [
+          "At the start of each of its turns, the espinas deals 11 ({@damage 2d10}) acid damage to any creature grappling it."
+        ]
+      },
+      {
+        "name": "Heavy Sleeper+",
+        "entries": [
+          "The espinas gains a +5 bonus to its AC, while it is {@condition unconscious}. Additionally, if the espinas is subjected to an effect that allows it to make a Strength or Dexterity saving throw to take only half damage, the espinas instead makes a Constitution saving throw and takes no damage if it succeeds on the saving throw and only half damage if it fails, provided the espinas is unconscious or it is the round immediately after it woke up."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The espinas makes one Tail attack and one Bite attack."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 5 ft., one target. {@h}15 ({@damage 3d6 + 5}) piercing damage."
+        ]
+      },
+      {
+        "name": "Horn",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 5 ft., one target. {@h}15 ({@damage 3d6 + 5}) piercing damage. If the espinas moved at least 20 feet straight toward the target immediately before the hit, the target takes an extra 28 ({@damage 8d6}) piercing damage. If the target is a creature, it must succeed on a {@dc 18} Strength saving throw or be pushed up to 10 feet away and knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}20 ({@damage 3d10 + 5}) piercing damage. If the target is a creature, it must succeed on a {@dc 18} Strength saving throw or be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Blight Breath {@recharge 5}",
+        "entries": [
+          "The expinas use one of the following breaths attacks:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "entries",
+                "name": "Giant Fireball",
+                "entries": [
+                  "The espinas spews a large blighted fireball at a point within 150 feet of it. Each creature in a 20-foot-radius sphere centered on that point must make a {@dc 18} Dexterity or Constitution saving throw, taking 16 ({@damage 3d10}) fire damage plus 10 ({@damage 3d6}) acid damage, be {@condition poisoned} for 1 minute, and ignites on a failed save, or half as much damage, doesn't burst into flames and isn't {@condition poisoned} on a successful one.",
+                  "If the saving throw fails by 5 or more, creatures have advantage on attack rolls against the target while {@condition poisoned} in this way. Until a creature takes an action to douse the fire, the target takes 5 ({@damage 1d10}) fire damage at the start of each of its turns. A {@condition poisoned} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+                ]
+              },
+              {
+                "type": "entries",
+                "name": "Triple Fireball",
+                "entries": [
+                  "The expinas spews out three blighted fireballs in a 20-foot line that is 60-feet wide and 20-feet tall. Each creature in that area must make a {@dc 17} Dexterity or Constitution saving throw, taking 11 ({@damage 2d10}) fire damage plus 7 ({@damage 2d6}) acid damage, be {@condition poisoned} for 1 minute, and ignites on a failed save, or half as much damage, doesn't burst into flames and isn't {@condition poisoned} on a successful one. A creature in the radius of more than one fireball, makes its saving throw at disadvantage, but does not take any additional damage.",
+                  "If the saving throw fails by 5 or more, creatures have advantage on attack rolls against the target while {@condition poisoned} in this way. Until a creature takes an action to douse the fire, the target takes 5 ({@damage 1d10}) fire damage at the start of each of its turns. A {@condition poisoned} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fiery Finale {@recharge 6}",
+        "entries": [
+          "If the espinas used Waddle since the end of its last turn, it can use this action to create a massive explosion around it. Each creature within 20-feet of the espinas must make a {@dc 18} Dexterity saving throw, taking taking 44 ({@damage 8d10}) fire damage plus 17 ({@damage 5d6}) acid damage, be {@condition poisoned} for 1 minute, and ignites on a failed save, or half as much damage, doesn't burst into flames and isn't poisoned on a successful one.",
+          "If the saving throw fails by 5 or more, creatures have advantage on attack rolls against the target while poisoned in this way. Until a creature takes an action to douse the fire, the target takes 5 ({@damage 1d10}) fire damage at the start of each of its turns. A poisoned creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Body Slam",
+        "entries": [
+          "The espinas leaps up and slams its body onto the ground. Each creature in a 5-foot radius around it must succeed on a {@dc 18} Strength saving throw or saving throw or be pushed 5 feet away and knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Swerving Chomp",
+        "entries": [
+          "The espinas moves up to 10 feet in a straight line. It can then makes one Bite attack."
+        ]
+      },
+      {
+        "name": "Waddle (Costs 3 Actions)",
+        "entries": [
+          "The Espinas moves up to half its movement speed while charging up its fiery breath. It can only use this legendary action immediately after the creature's turn that goes after it in the initiative order."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "The flaming espinas has all the adaptations of its green counterpart, though a few key differences. It gets the title, Brown Thorn Wyvern, from its color. Unlike its cousin's poisons, the poison produced by flaming espinas is much deadlier from its acidic nature, thanks to the sulfur found in its body mixed into the poison. The acid that flaming espinas produces is said to corrode armor in a single touch. The thorns on it, wither all plants it touches. Two sticks from these thorns and prey will never wake up again! This poison can kill up to a thousand velociprey in near minutes! Or so I have heard. The biggest difference that flaming espinas has is its ability to charge up its attacks. By charging up its attacks, it is able to kill prey with a single powerful blow.",
+            "Similarly to the common {@creature espinas|MHMM}, it is a docile and passive wyvern which will only attack when provoked. It sleeps for much of the day, and is usually encountered in this state. The flaming espinas is known to inhabit the Tower and Forlorn Arena, where it resides in solitude at the very top. In addition, it can be found in gorges, ancient ruins, and in great forests.",
+            {
+              "type": "inset",
+              "name": "Flaming Espinas",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "15",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-3",
+                      "1-4",
+                      "Flaming Espinas Shard",
+                      "(A,W)"
+                    ],
+                    [
+                      "4-7",
+                      "5-7",
+                      "Flaming Espinas Cortex",
+                      "(A,W)"
+                    ],
+                    [
+                      "-",
+                      "8-13",
+                      "Flaming Espinas Hardhorn",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-9",
+                      "14-15",
+                      "Flaming Espinas Sulfur",
+                      "(A,W)"
+                    ],
+                    [
+                      "10-14",
+                      "16-19",
+                      "Flaming Espinas Lash",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-18",
+                      "-",
+                      "Flaming Espinas Surspike",
+                      "(A,W)"
+                    ],
+                    [
+                      "19-20",
+                      "20",
+                      "Flaming Espinas Mantle",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Shard",
+                      "entries": [
+                        "While attuned to this armor, it grows numerous dull tip spines which rise and move when agitated or in danger."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Cortex",
+                      "entries": [
+                        "{@i Heavy Sleeper.} While attuned to this armor, you don't suffer any ill effects from sleeping in your armor. Additionally, when you are subjected to an effect that allows you to make a Strength or Dexterity saving throw to take only half damage, you can choose to make a Constitution saving throw and takes no damage if you succeed on the saving throw and only half damage if you fail, provided you are {@condition unconscious}."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Hardhorn",
+                      "entries": [
+                        "While wearing this armor you have resistance to cold damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Sulfur",
+                      "entries": [
+                        "{@i Marathon Runner+.} While wearing this armor, your walking speed increases by 10 feet and you ignore difficult terrain if it was not created by a magical effect."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Lash",
+                      "entries": [
+                        "You are immune to fire damage while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Surspike",
+                      "entries": [
+                        "While you wear this armor, any creature that hits you with a melee attack takes {@damage 1d6} acid damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Mantle",
+                      "entries": [
+                        "{@i Intrepid Heart.} When you score a critical hit against a creature, you have resistance against the next attack that hits you, and the attacker takes {@damage 1d10} fire damage if it is within 5 feet of you."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Shard",
+                      "entries": [
+                        "{@i Protective Polish.} This weapon is so finely constructed it never needs maintenance, cannot rust or tarnish, and deals an extra {@damage 1d6} weapon damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Cortex",
+                      "entries": [
+                        "{@i FastCharge+.} When you roll for initiative, your greatsword, longsword, charge blade, or tonfas gains 2 charges, spirit, or phial charges."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Hardhorn",
+                      "entries": [
+                        "{@i Partbreaker+1.} You deal an extra {@damage 1d6} damage when you critically hit with this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Sulfur",
+                      "entries": [
+                        "{@i Ammo Saver+.} When you make a ranged weapon attack and roll a 15 or higher on the attack die, the ammunition returns to you unbroken after hitting the target(s)."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Lash",
+                      "entries": [
+                        "This weapon has 6 runes and regains 1d6 runes daily at dawn. You can use a bonus action to shoot a spark out of the weapon at a creature, up to 60 feet away. The targeted creature must make a {@dc 13} Constitution saving throw, or become burned for 1 minute. A burned creature takes {@damage 1d6} fire damage at the start of their turn."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Surspike",
+                      "entries": [
+                        "{@i Razor Sharp+.} Once per turn, when you hit a creature with this weapon, anytime it would regain hit points before the end of its next turn, it regains half as many. If this attack is a critical hit, the target can't regain hit points until the end of its next turn. Additionally, if the creature is afflicted with a wound, such as the odogaron's bloody wound, it can only be closed by magical healing for 1 minute."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Flaming Espinas Mantle",
+                      "entries": [
+                        "{@i Chain Crit.} Every consecutive hit on a creature increases your crit range by 1 until you score a critical hit, miss an attack, or hit a different creature."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Human Storm Wizard|FleeMortals",
+  "id": "Human Storm Wizard|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 164,
+  "displayName": {
+    "zh": "人类暴风法师",
+    "en": "Human Storm Wizard"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 164
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 164
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "human",
+      "Controller"
+    ]
+  },
+  "str": 10,
+  "dex": 14,
+  "con": 16,
+  "int": 18,
+  "wis": 14,
+  "cha": 10,
+  "save": {
+    "int": "+7",
+    "wis": "+5"
+  },
+  "cr": "6",
+  "languageTags": [
+    "C",
+    "X"
+  ],
+  "damageTags": [
+    "L",
+    "T"
+  ],
+  "spellcastingTags": [
+    "CW"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Human%20Storm%20Wizard.webp"
+        },
+        "width": 612,
+        "height": 1015
+      }
+    ]
+  },
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "人类暴风法师",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "history": "+7"
+    },
+    "passive": 12,
+    "languages": [
+      "通用语加上任意两种语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting (Utility)",
+        "name": "施法（实用性）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "除了此数据卡中的其他法术外，法师可以施放以下法术，使用智力作为施法属性（法术豁免{@dc 15}）："
+        ],
+        "will": [
+          "{@spell 法师之手}{@sup {@cite 施法时间|FleeMortals|A}}",
+          "{@spell 魔法伎俩}{@sup {@cite 施法时间|FleeMortals|A}}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 鹰眼术}{@sup {@cite 施法时间|FleeMortals|+}}",
+              "{@spell 法师护甲}{@sup {@cite 施法时间|FleeMortals|A}}",
+              "{@spell 识破隐形}{@sup {@cite 施法时间|FleeMortals|A}}",
+              "{@spell 短讯术}{@sup {@cite 施法时间|FleeMortals|A}}"
+            ]
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Exploit Opening (3/Day)",
+        "name": "见缝插针（3次/天）",
+        "entries": [
+          "当法师进行攻击时，他们在攻击检定上具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Arcane Staff",
+        "name": "奥术法杖",
+        "entries": [
+          "{@atk ms,rs} {@hit 7} 命中，触及5尺或范围30尺，单一目标。{@h}21（{@damage 6d6}）闪电伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Gust of Wind (1/Day; 2nd-Level Spell; Concentration)",
+        "name": "造风术（1次/天；2环法术；专注）",
+        "entries": [
+          "一道10尺宽、60尺长的线状强风从法师处吹出，持续1分钟。每个在该区域内开始其回合的生物必须成功通过{@dc 15}的力量豁免检定，否则被推离法师15尺。该区域内的每个生物每向法师移动1尺，必须消耗2尺的移动力。",
+          "舞风术会驱散气体或蒸汽，且会熄灭蜡烛、火把和类似的未被保护的火焰。它有50%的几率熄灭被保护的火焰，如提灯。法师可以使用一个附赠动作来改变风势从它们吹来的方向。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Bolt (3/Day; 3rd-Level Spell)",
+        "name": "闪电束（3/天；3环法术）",
+        "entries": [
+          "法师发射出一道5尺宽、100尺长的线状魔法闪电。线状区域内的每个生物必须进行一次{@dc 15}的敏捷豁免检定，豁免失败则受到28（{@damage 8d6}）点闪电伤害，豁免成功则只受到一半伤害。闪电会点燃区域内未被穿戴或携带的易燃物件。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Arcane Shield (3/Day)",
+        "name": "奥术护盾术（3/天）",
+        "entries": [
+          "当法师被一次攻击命中时，他们魔法般地获得对该攻击+5的AC加值，可能导致攻击未命中。如果攻击手在法师10尺范围内，攻击手必须成功通过一次{@dc 15}体质豁免检定，否则受到18（{@damage 4d8}）雷鸣伤害且被推离法师10尺远。"
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Human Storm Wizard.png"
+    },
+    "ENG_name": "Human Storm Wizard"
+  },
+  "en": {
+    "name": "Human Storm Wizard",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "history": "+7"
+    },
+    "passive": 12,
+    "languages": [
+      "Common plus any two languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting (Utility)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "In addition to any other spells in this stat block, the wizard can cast the following spells, using Intelligence as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell mage hand}{@sup {@cite Casting Times|FleeMortals|A}}",
+          "{@spell prestidigitation}{@sup {@cite Casting Times|FleeMortals|A}}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell clairvoyance}{@sup {@cite Casting Times|FleeMortals|+}}",
+              "{@spell mage armor}{@sup {@cite Casting Times|FleeMortals|A}}",
+              "{@spell see invisibility}{@sup {@cite Casting Times|FleeMortals|A}}",
+              "{@spell sending}{@sup {@cite Casting Times|FleeMortals|A}}"
+            ]
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Exploit Opening (3/Day)",
+        "entries": [
+          "When the wizard makes an attack, they have advantage on the attack roll."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Arcane Staff",
+        "entries": [
+          "{@atk ms,rs} {@hit 7} to hit, reach 5 ft. or range 30 ft., one target. {@h}21 ({@damage 6d6}) lightning damage."
+        ]
+      },
+      {
+        "name": "Gust of Wind (1/Day; 2nd-Level Spell; Concentration)",
+        "entries": [
+          "A 10-foot-wide, 60-foot-long line of strong wind gusts from the wizard for 1 minute. Each creature who starts their turn in that area must succeed on a {@dc 15} Strength saving throw or be pushed 15 feet away from the wizard. Each creature in that area must spend 2 feet of movement for every 1 foot they move toward the wizard.",
+          "The gust disperses gas or vapor, and it extinguishes candles, torches, and similar unprotected flames. It has a 50 percent chance to extinguish protected flames like lanterns. The wizard can use a bonus action to change the direction in which the wind blasts from them."
+        ]
+      },
+      {
+        "name": "Lightning Bolt (3/Day; 3rd-Level Spell)",
+        "entries": [
+          "The wizard fires magical lightning in a 5-foot-wide, 100-foot-long line. Each creature in the line must make a {@dc 15} Dexterity saving throw, taking 28 ({@damage 8d6}) lightning damage on a failed save, or half as much damage on a successful one. The lightning ignites flammable objects in the area that aren't being worn or carried."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Arcane Shield (3/Day)",
+        "entries": [
+          "When the wizard is hit by an attack, they magically gain a +5 bonus to AC against that attack, potentially causing it to miss. If the attacker is within 10 feet of the wizard, the attacker must succeed on a {@dc 15} Constitution saving throw or take 18 ({@damage 4d8}) thunder damage and be pushed 10 feet away from the wizard."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Human Storm Wizard.webp"
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ice Archon|TPK",
+  "id": "Ice Archon|TPK",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Elemental Archons"
+  ],
+  "source": "TPK",
+  "page": 93,
+  "displayName": {
+    "zh": "寒冰统领",
+    "en": "Ice Archon"
+  },
+  "mainSource": {
+    "source": "TPK",
+    "page": 93
+  },
+  "allSources": [
+    {
+      "source": "TPK",
+      "page": 93
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "elemental",
+  "str": 22,
+  "dex": 16,
+  "con": 20,
+  "int": 16,
+  "wis": 22,
+  "cha": 22,
+  "save": {
+    "str": "+12",
+    "con": "+11",
+    "wis": "+12",
+    "cha": "+12"
+  },
+  "resist": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "immune": [
+    "cold",
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "stunned",
+    "unconscious"
+  ],
+  "cr": "17",
+  "traitTags": [
+    "Charge"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "AQ",
+    "P"
+  ],
+  "damageTags": [
+    "C",
+    "P"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW",
+    "RCH"
+  ],
+  "savingThrowForced": [
+    "strength",
+    "wisdom"
+  ],
+  "hasFluff": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "寒冰统领",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      },
+      {
+        "ac": 22,
+        "from": [
+          "冰盾"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "24d8 + 120",
+      "average": 228
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "insight": "+18",
+      "intimidation": "+18",
+      "perception": "+12",
+      "persuasion": "+12"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 22,
+    "languages": [
+      "水族语",
+      "原初语",
+      "以及至多三种其他语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Charge",
+        "name": "冲锋",
+        "entries": [
+          "若统领向一个目标直线移动至少 15 尺，随后在同一回合中以矛攻击命中它，目标受到额外的 38（{@damage 7d10}）点穿刺伤害。若目标是生物，它遭受一处致残重伤。带有致残重伤的生物在其每个回合可以采取一个动作或一个附赠动作，但不能两者兼得。该重伤持续到目标魔法性地恢复生命值，或直到一个生物用一个动作通过一次{@dc 20}的感知（{@skill 医药}）检定处理伤口为止。"
+        ]
+      },
+      {
+        "ENG_name": "Ice Shield",
+        "name": "冰盾",
+        "entries": [
+          "统领被一层厚冰包裹，其 AC 获得+4 加值，并抵抗钝击、穿刺和挥砍伤害（已计入上述数据）。如果统领在单轮内受到 40 点或更多火焰伤害，冰层融化，这些收益即告失去。统领在完成一次短休或长休后恢复这些收益。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "统领使用命令，随后进行一次矛攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Dictate",
+        "name": "命令",
+        "entries": [
+          "统领选择 120 尺内一个它能看见且能听到它的生物，并向其发布一道命令。目标必须通过一次{@dc 20}的感知豁免，否则在其下个回合遵从该命令。命令可以是下列选项之一。如果目标无法遵从命令，此效应结束。",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Take a Knee",
+                "type": "itemSub",
+                "name": "屈膝",
+                "entry": "目标{@condition 倒地}，且直到其下个回合开始不能站起。"
+              },
+              {
+                "ENG_name": "Flee",
+                "type": "itemSub",
+                "name": "逃亡",
+                "entry": "目标采取{@action 疾走}动作，并以最直接的方式远离统领。"
+              },
+              {
+                "ENG_name": "Betray",
+                "type": "itemSub",
+                "name": "背叛",
+                "entry": "目标必须消耗其移动速度朝它最近的盟友移动，且必须对该盟友进行一次攻击。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Spear",
+        "name": "矛",
+        "entries": [
+          "{@atk mw} {@hit 12} 命中，触及 10 尺，单一目标。{@h}17（{@damage 2d10 + 6}）点穿刺伤害外加 33（{@damage 6d10}）点寒冷伤害。目标必须通过一次{@dc 20}的力量豁免，否则被推离统领至多 20 尺。"
+        ]
+      },
+      {
+        "ENG_name": "Yield Before Me (1/Short Rest)",
+        "name": "在我面前臣服（1/短休）",
+        "entries": [
+          "统领向其 120 尺内的所有生物宣告它在一切事务上的绝对权威。所有能听到并理解统领的生物必须通过一次{@dc 20}的感知豁免，否则被迫臣服于统领的权威 1 分钟。受影响的生物不能自愿进行攻击，也不能以敌对效应影响其他生物。受影响的生物可以在其每个回合结束时尝试一次{@dc 20}的感知豁免，成功则结束此效应。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "矛|phb"
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "ENG_name": "Ice Archon",
+        "name": "寒冰统领",
+        "source": "TPK"
+      }
+    },
+    "ENG_name": "Ice Archon"
+  },
+  "en": {
+    "name": "Ice Archon",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      },
+      {
+        "ac": 22,
+        "from": [
+          "ice shield"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "24d8 + 120",
+      "average": 228
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "insight": "+18",
+      "intimidation": "+18",
+      "perception": "+12",
+      "persuasion": "+12"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Aquan",
+      "Primordial",
+      "and up to three other languages"
+    ],
+    "trait": [
+      {
+        "name": "Charge",
+        "entries": [
+          "If the archon moves at least 15 feet in a straight line toward a target and hits it with a Spear attack on the same turn, the target takes an extra 38 ({@damage 7d10}) piercing damage. If the target is a creature, it suffers a crippling injury. A creature with a crippling injury can take an action or a bonus action on each of its turns, but not both. The injury lasts until the target magically regains hit points, or until a creature treats the wound by taking an action to succeed on a {@dc 20} Wisdom ({@skill Medicine}) check."
+        ]
+      },
+      {
+        "name": "Ice Shield",
+        "entries": [
+          "The archon is shrouded in a layer of thick ice, granting it a +4 bonus to its AC and resistance to bludgeoning, piercing, and slashing damage (included in the statistics above). If the archon takes 40 or more fire damage in a single round, the layer of ice melts and these benefits are lost. The archon regains these benefits when it finishes a short or long rest."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The archon uses Dictate and then makes a Spear attack."
+        ]
+      },
+      {
+        "name": "Dictate",
+        "entries": [
+          "The archon chooses one creature it can see within 120 feet that can hear it and issues a command. The target must succeed on a {@dc 20} Wisdom saving throw or follow the command on its next turn. The command can be one of the following options. If the target can't follow the command, the effect ends.",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "Take a Knee",
+                "entry": "The target falls {@condition prone} and cannot stand up until the start of its next turn."
+              },
+              {
+                "type": "itemSub",
+                "name": "Flee",
+                "entry": "The target takes the {@action Dash} action and moves away from the archon by the most direct means possible."
+              },
+              {
+                "type": "itemSub",
+                "name": "Betray",
+                "entry": "The target must spend its movement to move toward its nearest ally and must make a single attack against that ally."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spear",
+        "entries": [
+          "{@atk mw} {@hit 12} to hit, reach 10 ft., one target. {@h}17 ({@damage 2d10 + 6}) piercing damage plus 33 ({@damage 6d10}) cold damage. The target must succeed on a {@dc 20} Strength saving throw or be pushed up to 20 feet away from the archon."
+        ]
+      },
+      {
+        "name": "Yield Before Me (1/Short Rest)",
+        "entries": [
+          "The archon declares its absolute authority in all matters to all creatures within 120 feet of it. All creatures that can hear and understand the archon must succeed on a {@dc 20} Wisdom saving throw or be compelled to submit to the archon's authority for 1 minute. An affected creature cannot willingly make attacks or affect other creatures with hostile effects. At the end of each of its turns, an affected creature can attempt a {@dc 20} Wisdom saving throw, ending the effect on a success."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "spear|phb"
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Ice Archon",
+        "source": "TPK"
+      }
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

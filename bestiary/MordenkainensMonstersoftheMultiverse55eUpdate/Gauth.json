@@ -1,0 +1,279 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gauth|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "id": "Gauth|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "aberration",
+    "tags": [
+      "beholder"
+    ]
+  },
+  "environment": [
+    "underdark"
+  ],
+  "traitTags": [
+    "Death Burst"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "alignmentPrefix": "",
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "conditionImmune": "",
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "token": "",
+    "fluff": "",
+    "damageTags": ""
+  },
+  "en": {
+    "name": "Gauth",
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 133,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      15
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 10,
+    "dex": 14,
+    "con": 16,
+    "int": 15,
+    "wis": 15,
+    "cha": 13,
+    "save": {
+      "int": "+5",
+      "wis": "+5",
+      "cha": "+4"
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 15,
+    "conditionImmune": [
+      "prone"
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "cr": "6",
+    "trait": [
+      {
+        "name": "Stunning Gaze",
+        "entries": [
+          "{@actSave wis} {@dc 14}, a creature the gauth can see starting its turn within 30 feet (if the gauth has the {@condition Incapacitated|XPHB} condition, the target succeeds automatically). {@actSaveFail} the target has the {@condition stunned} condition until the start of its next turn. ",
+          "Unless {@status surprised}, a creature can avert its eyes at the start of its turn to avoid the saving throw. If it does, it has {@variantrule Disadvantage|xphb} on attack rolls against the gauth until the start of its next turn. If the creature looks at the gauth in the meantime, that creature must immediately make the saving throw."
+        ]
+      },
+      {
+        "name": "Death Throes",
+        "entries": [
+          "When the gauth dies, the magical energy within it explodes. {@actSave dex} {@dc 14}, each creature in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} centered on the gauth. {@actSaveFail} 13 ({@damage 3d8}) Force damage. {@actSaveSuccess} half damage."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 3} to hit, reach 5 ft. {@h}9 ({@damage 2d8}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The gauth shoots three of the following magical eye rays at random (roll three {@dice d6}s, and reroll duplicates), targeting one to three creatures it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "1: Devour Magic Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 14}. {@actSaveFail} one of the target's magic items loses all magical properties until the start of the gauth's next turn. If the object is a charged item, it also loses 2 ({@dice 1d4}) charges. Determine the affected item randomly, ignoring single-use items such as potions and scrolls."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "2: Enervation Ray",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. {@actSaveSuccess} half damage."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "3: Fire Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 14}. {@actSaveFail} 22 ({@damage 4d10}) Fire damage."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "4: Paralyzing Ray",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} the target has the {@condition paralyzed} condition. The target repeats the save at the end of each of its turns, ending the effect on a success. After 1 minute, it succeeds automatically."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "5: Pushing Ray",
+                "entries": [
+                  "{@actSave str} {@dc 14}. {@actSaveFail} the target is pushed up to 15 feet away from the gauth and its Speed is halved until the start of the gauth's next turn."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "6: Sleep Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 14} (Constructs and Undead succeed automatically). {@actSaveFail} the target falls asleep and has the {@condition unconscious} condition for 1 minute. The condition ends if the target takes damage or another creature takes an action to wake it."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "DS",
+      "U"
+    ],
+    "miscTags": [
+      "MA"
+    ],
+    "conditionInflict": [
+      "incapacitated",
+      "paralyzed",
+      "stunned",
+      "unconscious"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "token": {
+      "name": "Gauth",
+      "source": "MPMM"
+    },
+    "fluff": {
+      "name": "Gauth",
+      "source": "MPMM",
+      "entries": [
+        "A gauth is a hungry, tyrannical creature similar to a beholder that eats magic and tries to exact tribute from anything weaker than itself. Its body is about 4 feet in diameter, with six eyestalks, a central eye (sometimes surrounded by multiple smaller eyes), and four small grasping tentacles near its mouth. It has color and texture variations similar to a true beholder.",
+        "A gauth can survive on meat but prefers to sustain itself with power drained from magic objects. If starved of magic for several weeks, it is forced back to its home plane, so it constantly seeks new items to drain. A gauth might employ creatures to bring it items that can provide it with sustenance.",
+        "When the ritual to summon a spectator goes wrong, a gauth might push itself through the flawed connection, arriving immediately or several minutes later. It might present itself as a beholder to ignorant creatures in an attempt to intimidate them, or as a spectator to its summoner in order to drain magic items it is expected to guard.",
+        "A {@creature beholder} usually drives away or kills any gauths that enter its territory, but it might choose to force them to serve it as lieutenants. Gauths are less xenophobic than beholders, so they might form small clusters and work together, though they're just as likely to ignore each other entirely."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Gauth.webp"
+          },
+          "credit": "Scott Murphy",
+          "width": 833,
+          "height": 1000
+        }
+      ]
+    },
+    "damageTags": [
+      "F",
+      "N",
+      "O",
+      "P"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Gauth"
+  },
+  "mainSource": {
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 133
+  },
+  "allSources": [
+    {
+      "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+      "page": 133
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

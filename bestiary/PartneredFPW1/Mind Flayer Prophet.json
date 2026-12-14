@@ -1,0 +1,132 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mind Flayer Prophet|PartneredFPW1",
+  "id": "Mind Flayer Prophet|PartneredFPW1",
+  "ispartnered": true,
+  "Rules2024": false,
+  "savingThrowForcedSpell": [
+    "constitution",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "_copy": "",
+    "ac": [
+      17
+    ],
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "action": "",
+    "token": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Mind Flayer Prophet",
+    "source": "PartneredFPW1",
+    "_copy": {
+      "name": "Mind Flayer Prophet",
+      "source": "PaBTSO",
+      "_mod": {
+        "initiative": "remove",
+        "spellcasting": {
+          "mode": "replaceTxt",
+          "replace": "@spell ([^|\\x7d]+)(?=\\x7d)",
+          "with": "@spell $1|XPHB",
+          "props": [
+            "will",
+            "daily"
+          ],
+          "tagInsensitive": true
+        },
+        "trait": [
+          {
+            "mode": "replaceTxt",
+            "replace": "advantage",
+            "with": "{@variantrule Advantage|XPHB}"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "initiative",
+            "with": "{@variantrule Initiative|XPHB}"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "@condition incapacitated(?=\\x7d)",
+            "with": "@condition Incapacitated|XPHB",
+            "tagInsensitive": true
+          }
+        ]
+      }
+    },
+    "ac": [
+      17
+    ],
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon; telepathy 120 ft."
+    ],
+    "action": [
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atkr m} {@hit 8} to hit, reach 5 ft., one creature. {@h}16 ({@damage 2d10 + 5}) Psychic damage. If the target is Medium or smaller, it has the {@condition Grappled|XPHB} condition (escape {@dc 16}) and must succeed on a {@dc 16} Intelligence saving throw or have the {@condition Stunned|XPHB} condition until the Grapple ends."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@atkr m} {@hit 8} to hit, reach 5 ft., one Humanoid {@condition Grappled|XPHB} by the mind flayer. {@h}55 ({@damage 10d10}) Piercing damage. If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, the mind flayer kills it by extracting and devouring its brain."
+        ]
+      },
+      {
+        "name": "Mind Whip {@recharge 5}",
+        "entries": [
+          "{@actSave int} {@dc 16}, up to two creatures it can see within 60 feet of itself. {@actSaveFail} 23 ({@damage 4d8 + 5}) Psychic damage and have the {@condition Stunned|XPHB} condition for 1 minute. A {@condition Stunned|XPHB} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "token": {
+      "name": "Mind Flayer Prophet",
+      "source": "PaBTSO"
+    },
+    "miscTags": [
+      "MA",
+      "MLW"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "stunned"
+    ],
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Mind Flayer Prophet"
+  },
+  "mainSource": {
+    "source": "PartneredFPW1",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredFPW1",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

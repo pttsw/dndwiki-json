@@ -1,0 +1,316 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Crimson Clergy|CrookedMoon24",
+  "id": "Crimson Clergy|CrookedMoon24",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "CrookedMoon24",
+  "page": 494,
+  "displayName": {
+    "zh": "猩红教士",
+    "en": "Crimson Clergy"
+  },
+  "mainSource": {
+    "source": "CrookedMoon24",
+    "page": 494
+  },
+  "allSources": [
+    {
+      "source": "CrookedMoon24",
+      "page": 494
+    }
+  ],
+  "size": [
+    "S",
+    "M"
+  ],
+  "type": {
+    "type": "undead",
+    "tags": [
+      "Cleric",
+      "Vampire"
+    ]
+  },
+  "str": 16,
+  "dex": 15,
+  "con": 15,
+  "int": 10,
+  "wis": 16,
+  "cha": 14,
+  "save": {
+    "wis": "+5"
+  },
+  "cr": "3",
+  "environment": [
+    "any"
+  ],
+  "treasure": [
+    "relics"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/CrookedMoon24/Creatures/Tokens/Flat/Crimson%20Clergy.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/CrookedMoon24/Creatures/Tokens/Top-Down/Crimson%20Clergy.webp"
+      },
+      "tokenTags": [
+        "topDown"
+      ]
+    }
+  ],
+  "traitTags": [
+    "Spider Climb"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "C",
+    "X"
+  ],
+  "damageTags": [
+    "N",
+    "R"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "猩红教士",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "8d8 + 16"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "skill": {
+      "deception": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 13,
+    "languages": [
+      "通用语，外加另外一门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "教团施放下列法术之一，无需材料成分并使用感知作为施法属性（法术豁免{@dc 13}）："
+        ],
+        "will": [
+          "{@spell 易容术|XPHB}",
+          "{@spell 奇术|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "ENG_name": "Crimson Blessing (1/Day)",
+        "name": "猩红祝福（1/日）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "该教团使用与施法相同的施法属性施放{@spell 祝福术|XPHB}。"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 祝福术|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Spider Climb",
+        "name": "蛛行术",
+        "entries": [
+          "该教团可以攀爬困难表面，包括沿着天花板，而无需进行属性检定。"
+        ]
+      },
+      {
+        "ENG_name": "Vampire Weakness",
+        "name": "吸血鬼弱点",
+        "entries": [
+          "该教团具有以下弱点：",
+          {
+            "type": "list",
+            "style": "list-hang-subtrait",
+            "items": [
+              {
+                "ENG_name": "Self-Loathing",
+                "name": "自我厌恶",
+                "type": "itemSub",
+                "entries": [
+                  "该教团若能看到其倒影，则在{@variantrule D20 检定|XPHB|D20 检定}上具有{@variantrule 劣势|XPHB}。"
+                ]
+              },
+              {
+                "ENG_name": "Sunlight Hypersensitivity",
+                "name": "日照超敏",
+                "type": "itemSub",
+                "entries": [
+                  "教团若在阳光中开始其回合，则受到20光耀伤害。在阳光中时，它在攻击检定和属性检定上具有{@variantrule 劣势|XPHB}。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Consume",
+        "name": "消耗",
+        "entries": [
+          "{@atkr m,r} {@hit 5}，触及5尺或射程60尺。{@h}10（{@damage 2d6 + 3}）暗蚀伤害。目标的{@variantrule 生命值|XPHB|生命值}上限减少等同于所受伤害的数值，且教团恢复等同于该数值的{@variantrule 生命值|XPHB}。"
+        ]
+      }
+    ],
+    "ENG_name": "Crimson Clergy"
+  },
+  "en": {
+    "name": "Crimson Clergy",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "8d8 + 16"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30
+    },
+    "skill": {
+      "deception": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 13,
+    "languages": [
+      "Common plus one other language"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The clergy casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save {@dc 13}):"
+        ],
+        "will": [
+          "{@spell Disguise Self|XPHB}",
+          "{@spell Thaumaturgy|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Crimson Blessing (1/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The clergy casts {@spell Bless|XPHB} using the same spellcasting ability as Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Bless|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Spider Climb",
+        "entries": [
+          "The clergy can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+        ]
+      },
+      {
+        "name": "Vampire Weakness",
+        "entries": [
+          "The clergy has the following weaknesses:",
+          {
+            "type": "list",
+            "style": "list-hang-subtrait",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "Self-Loathing",
+                "entries": [
+                  "The clergy has {@variantrule Disadvantage|XPHB} on {@variantrule D20 Test|XPHB|D20 Tests} if it can see its reflection."
+                ]
+              },
+              {
+                "type": "itemSub",
+                "name": "Sunlight Hypersensitivity",
+                "entries": [
+                  "The clergy takes 20 Radiant damage if it starts its turn in sunlight. While in sunlight, it has {@variantrule Disadvantage|XPHB} on attack rolls and ability checks."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Consume",
+        "entries": [
+          "{@atkr m,r} {@hit 5}, reach 5 ft. or range 60 ft. {@h}10 ({@damage 2d6 + 3}) Necrotic damage. The target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by an amount equal to the damage taken, and the clergy regains {@variantrule Hit Points|XPHB} equal to that amount."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

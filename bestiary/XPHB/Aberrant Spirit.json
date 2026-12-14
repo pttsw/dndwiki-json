@@ -1,0 +1,549 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Aberrant Spirit|XPHB",
+  "id": "Aberrant Spirit|XPHB",
+  "Rules2024": true,
+  "source": "XPHB",
+  "page": 322,
+  "displayName": {
+    "zh": "异怪灵魄",
+    "en": "Aberrant Spirit"
+  },
+  "mainSource": {
+    "source": "XPHB",
+    "page": 322
+  },
+  "allSources": [
+    {
+      "source": "XPHB",
+      "page": 322
+    },
+    {
+      "source": "TCE",
+      "page": 109
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 4,
+  "size": [
+    "M"
+  ],
+  "type": "aberration",
+  "str": 16,
+  "dex": 10,
+  "con": 15,
+  "int": 16,
+  "wis": 10,
+  "cha": 6,
+  "immune": [
+    "psychic"
+  ],
+  "traitTags": [
+    "Regeneration"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS"
+  ],
+  "damageTags": [
+    "S",
+    "Y"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.1,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Aberrant Spirit|TCE"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Aberrant Spirit|TCE"
+  ],
+  "zh": {
+    "name": "异怪灵魄",
+    "summonedBySpell": "异怪召唤术|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "40 + 每比四环高一法术环阶 10"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "（悬浮；仅类眼魔）"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "languages": [
+      "深潜语",
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Regeneration (Slaad Only)",
+        "name": "再生（仅史拉蟾）",
+        "entries": [
+          "若该灵魄拥有至少 1 {@variantrule 生命值|XPHB|生命值}，则其在自己回合开始时回复 5 {@variantrule 生命值|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Whispering Aura (Mind Flayer Only)",
+        "name": "低语灵光（仅夺心魔）",
+        "entries": [
+          "只要灵魄未陷入{@condition 失能|XPHB}状态，其就会在自己的回合开始时释放灵能能量。{@actSave wis}：DC 等于你的法术豁免 DC，灵魄 5 尺内的每名生物（除你以外）。{@actSaveFail}：{@damage 2d6}心灵伤害"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Claw (Slaad Only)",
+        "name": "爪击（仅史拉蟾）",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack}，触及 5 尺。{@h}{@damage 1d10 + 3} + {@summonSpellLevel}挥砍伤害，且目标在灵魄的下个回合开始前无法恢复{@variantrule 生命值|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Ray (Beholderkin Only)",
+        "name": "眼波射线（仅类眼魔）",
+        "entries": [
+          "{@atkr r} {@hitYourSpellAttack 加值等于你的法术攻击加值}, 射程 150 尺。{@h}{@damage 1d8 + 3} + {@summonSpellLevel}心灵伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Psychic Slam (Mind Flayer Only)",
+        "name": "灵能猛击（仅夺心魔）",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}, 触及 5 尺. {@h}{@damage 1d8 + 3} + {@summonSpellLevel}心灵伤害."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Aberrant Spirit (Beholderkin)",
+        "name": "异怪灵魄（类眼魔）",
+        "source": "XPHB",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "爪击（仅史拉蟾）",
+                "灵能猛击（仅夺心魔）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "眼波射线（仅类眼魔）",
+                "with": "眼波射线"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 30,
+            "condition": "(悬浮)"
+          },
+          "canHover": true
+        },
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "Y"
+        ],
+        "miscTags": [
+          "RA"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.1,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Aberrant Spirit (Mind Flayer)",
+        "name": "异怪灵魄（夺心魔）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "再生（仅史拉蟾）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "低语灵光（仅夺心魔）",
+                "with": "低语灵光"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "眼波射线（仅类眼魔）",
+                "爪击（仅史拉蟾）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "灵能猛击（仅夺心魔）",
+                "with": "灵能猛击"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": null,
+        "damageTags": [
+          "Y"
+        ],
+        "miscTags": [
+          "RA"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Aberrant Spirit (Slaad)",
+        "name": "异怪灵魄（史拉蟾）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "低语灵光（仅夺心魔）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "再生（仅史拉蟾）",
+                "with": "再生"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "眼波射线（仅类眼魔）",
+                "灵能猛击（仅夺心魔）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "爪击（仅史拉蟾）",
+                "with": "爪击"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": [
+          "Regeneration"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      }
+    ],
+    "ENG_name": "Aberrant Spirit"
+  },
+  "en": {
+    "name": "Aberrant Spirit",
+    "summonedBySpell": "Summon Aberration|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "40 + 10 for each spell level above 4"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 30,
+        "condition": "(hover; Beholderkin only)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 10,
+    "languages": [
+      "Deep Speech",
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Regeneration (Slaad Only)",
+        "entries": [
+          "The spirit regains 5 {@variantrule Hit Points|XPHB} at the start of its turn if it has at least 1 {@variantrule Hit Points|XPHB|Hit Point}."
+        ]
+      },
+      {
+        "name": "Whispering Aura (Mind Flayer Only)",
+        "entries": [
+          "At the start of each of the spirit's turns, the spirit emits psionic energy if it doesn't have the {@condition Incapacitated|XPHB} condition. {@actSave wis} DC equals your spell save DC, each creature (other than you) within 5 feet of the spirit. {@actSaveFail} {@damage 2d6} Psychic damage."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Claw (Slaad Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d10 + 3} + {@summonSpellLevel} Slashing damage, and the target can't regain {@variantrule Hit Points|XPHB} until the start of the spirit's next turn."
+        ]
+      },
+      {
+        "name": "Eye Ray (Beholderkin Only)",
+        "entries": [
+          "{@atkr r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, range 150 ft. {@h}{@damage 1d8 + 3} + {@summonSpellLevel} Psychic damage."
+        ]
+      },
+      {
+        "name": "Psychic Slam (Mind Flayer Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@summonSpellLevel} Psychic damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Aberrant Spirit (Beholderkin)",
+        "source": "XPHB",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Claw (Slaad Only)",
+                "Psychic Slam (Mind Flayer Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Eye Ray (Beholderkin Only)",
+                "with": "Eye Ray"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30,
+          "fly": {
+            "number": 30,
+            "condition": "(hover)"
+          },
+          "canHover": true
+        },
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "Y"
+        ],
+        "miscTags": [
+          "RA"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.1
+      },
+      {
+        "name": "Aberrant Spirit (Mind Flayer)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Regeneration (Slaad Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Whispering Aura (Mind Flayer Only)",
+                "with": "Whispering Aura"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Eye Ray (Beholderkin Only)",
+                "Claw (Slaad Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Psychic Slam (Mind Flayer Only)",
+                "with": "Psychic Slam"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": null,
+        "damageTags": [
+          "Y"
+        ],
+        "miscTags": [
+          "RA"
+        ],
+        "hasToken": true
+      },
+      {
+        "name": "Aberrant Spirit (Slaad)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Whispering Aura (Mind Flayer Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Regeneration (Slaad Only)",
+                "with": "Regeneration"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Eye Ray (Beholderkin Only)",
+                "Psychic Slam (Mind Flayer Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Claw (Slaad Only)",
+                "with": "Claw"
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30
+        },
+        "traitTags": [
+          "Regeneration"
+        ],
+        "damageTags": [
+          "S"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "hasToken": true
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Aberrant Spirit.webp"
+          },
+          "width": 1189,
+          "height": 890,
+          "credit": "Justine Cruz"
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Aberrant Spirit.webp"
+          },
+          "width": 1189,
+          "height": 890,
+          "credit": "Justine Cruz"
+        }
+      ]
+    }
+  }
+}

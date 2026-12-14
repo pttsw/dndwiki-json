@@ -1,0 +1,382 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ghost|XMM",
+  "id": "Ghost|XMM",
+  "Rules2024": true,
+  "source": "XMM",
+  "page": 131,
+  "displayName": {
+    "zh": "幽魂",
+    "en": "Ghost"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 131
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 131
+    },
+    {
+      "source": "MM",
+      "page": 147
+    }
+  ],
+  "translator": "Balduo 等",
+  "srd52": true,
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "str": 7,
+  "dex": 13,
+  "con": 10,
+  "int": 10,
+  "wis": 12,
+  "cha": 17,
+  "resist": [
+    "acid",
+    "bludgeoning",
+    "cold",
+    "fire",
+    "lightning",
+    "piercing",
+    "slashing",
+    "thunder"
+  ],
+  "immune": [
+    "necrotic",
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained"
+  ],
+  "cr": "4",
+  "environment": [
+    "underdark",
+    "urban"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/ghost.opus"
+  },
+  "traitTags": [
+    "Ethereal Sight",
+    "Incorporeal Movement"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "X"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "Y"
+  ],
+  "damageTagsSpell": [
+    "O"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "incapacitated"
+  ],
+  "savingThrowForced": [
+    "charisma",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Ghost|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Ghost|MM"
+  ],
+  "zh": {
+    "name": "幽魂",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      11
+    ],
+    "hp": {
+      "average": 45,
+      "formula": "10d8"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "通用语，外加另外一门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Etherealness",
+        "name": "以太化",
+        "type": "spellcasting",
+        "headerEntries": [
+          "幽魂施展法术{@spell 以太化|XPHB}以太化，无需法术成分，并使用魅力作为施法属性。当幽魂处于边界以太时，仍可以在物质位面被观测到，反之亦然。但另一位面的任何事物不能对其施加影响或被其影响。"
+        ],
+        "will": [
+          "{@spell 以太化|XPHB}"
+        ],
+        "ability": "cha",
+        "displayAs": "action",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Ethereal Sight",
+        "name": "以太视界",
+        "entries": [
+          "若幽魂身处物质位面，其能够看见 60 尺内的以太位面。"
+        ]
+      },
+      {
+        "ENG_name": "Incorporeal Movement",
+        "name": "虚体移动",
+        "entries": [
+          "幽魂可以移动穿过其他生物或物件，如同穿过{@variantrule 困难地形|XPHB}一般。在其回合结束时，若幽魂还处于物件内，其受到 5（{@damage 1d10}）力场伤害"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "幽魂发动两次凋零之触攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Withering Touch",
+        "name": "枯萎触击",
+        "entries": [
+          "{@atkr m} {@hit 5}，触及 5 尺。{@h}19（{@damage 3d10 + 3}）暗蚀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Horrific Visage",
+        "name": "恐怖面容",
+        "entries": [
+          "{@actSave wis} {@dc 13}，60 尺{@variantrule 锥状 [效应区域]|XPHB|锥状}区域内能看见幽魂的每名非亡灵生物。{@actSaveFail} 10（{@damage 2d6 + 3}）心灵伤害，目标陷入{@condition 恐慌|XPHB}状态，直至幽魂的下个回合的开始。{@actSaveSuccess} 目标在 24 小时内免疫此幽魂的恐怖面容。"
+        ]
+      },
+      {
+        "ENG_name": "Possession {@recharge}",
+        "name": "附身{@recharge}",
+        "entries": [
+          "{@actSave cha} {@dc 13}，5 尺内幽魂可见的一名类人生物。{@actSaveFail} 目标被幽魂附身；幽魂消失，目标陷入{@condition 失能|XPHB}状态并失去对身体的控制。现在由幽魂控制身体，但目标仍然保留自我意识。幽魂不能成为任意攻击、法术或其他效应的目标，针对不死生物的效应除外。幽魂仍然保留自己的游戏数据，但是使用附身目标的{@variantrule 速度|XPHB}，以及力量、敏捷与体质调整值。",
+          "附身持续至身体的生命值降至 0 {@variantrule 生命值|XPHB}，或在幽魂以{@variantrule 附赠动作|XPHB}解除附身时结束。附身结束时，幽魂会出现在目标 5 尺内一处未占据空间，且目标在 24 小时内免疫此幽魂的{@variantrule 附身|XPHB}。{@actSaveSuccess} 目标在接下来 24 小时内免疫幽魂的{@variantrule 附身|XPHB}。"
+        ]
+      }
+    ],
+    "ENG_name": "Ghost"
+  },
+  "en": {
+    "name": "Ghost",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      11
+    ],
+    "hp": {
+      "average": 45,
+      "formula": "10d8"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "Common plus one other language"
+    ],
+    "spellcasting": [
+      {
+        "name": "Etherealness",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The ghost casts the {@spell Etherealness|XPHB} spell, requiring no spell components and using Charisma as the spellcasting ability. The ghost is visible on the Material Plane while on the Border Ethereal and vice versa, but it can't affect or be affected by anything on the other plane."
+        ],
+        "will": [
+          "{@spell Etherealness|XPHB}"
+        ],
+        "ability": "cha",
+        "displayAs": "action",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Ethereal Sight",
+        "entries": [
+          "The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane."
+        ]
+      },
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The ghost can move through other creatures and objects as if they were {@variantrule Difficult Terrain|XPHB}. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ghost makes two Withering Touch attacks."
+        ]
+      },
+      {
+        "name": "Withering Touch",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}19 ({@damage 3d10 + 3}) Necrotic damage."
+        ]
+      },
+      {
+        "name": "Horrific Visage",
+        "entries": [
+          "{@actSave wis} {@dc 13}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can see the ghost and isn't an Undead. {@actSaveFail} 10 ({@damage 2d6 + 3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrific Visage for 24 hours."
+        ]
+      },
+      {
+        "name": "Possession {@recharge}",
+        "entries": [
+          "{@actSave cha} {@dc 13}, one Humanoid the ghost can see within 5 feet. {@actSaveFail} The target is possessed by the ghost; the ghost disappears, and the target has the {@condition Incapacitated|XPHB} condition and loses control of its body. The ghost now controls the body, but the target retains awareness. The ghost can't be targeted by any attack, spell, or other effect, except ones that specifically target Undead. The ghost's game statistics are the same, except it uses the possessed target's {@variantrule Speed|XPHB}, as well as the target's Strength, Dexterity, and Constitution modifiers.",
+          "The possession lasts until the body drops to 0 {@variantrule Hit Points|XPHB} or the ghost leaves as a {@variantrule Bonus Action|XPHB}. When the possession ends, the ghost appears in an unoccupied space within 5 feet of the target, and the target is immune to this ghost's {@variantrule Possession|XPHB} for 24 hours. {@actSaveSuccess} The target is immune to this ghost's {@variantrule Possession|XPHB} for 24 hours."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Ghost",
+          "entries": [
+            "Ghosts arise when living creatures die in a state of extreme emotion or having left an important task undone. These incorporeal spirits haunt locations that are meaningful to them, lingering until their business is complete or they're put to rest.",
+            "Ghosts typically appear as semitransparent versions of the creatures they were in life, though some bear evidence of the wounds that killed them or have nightmarish distortions to their forms. Many have extreme reactions to actions, objects, or individuals that remind them of emotionally charged aspects of their lives. Particularly desperate or vengeful ghosts might possess the living to fulfill their ends."
+          ],
+          "sum": "Lost Soul and Unquiet Spirit",
+          "habitat": "{@filter Underdark|bestiary|environment=underdark}, {@filter Urban|bestiary|environment=urban}",
+          "treasure": "Any"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Ghost.webp"
+          },
+          "width": 1198,
+          "height": 1500,
+          "credit": "Steven Belledin"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Ghost",
+          "name": "幽魂",
+          "type": "section",
+          "entries": [
+            "{@i 迷失的灵魂与不安的灵体}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 幽暗地域|bestiary|environment=幽暗地域}, {@filter 城市|bestiary|environment=城市}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "任意"
+                }
+              ]
+            },
+            "当生物在极端情绪状态下死亡或未完成重要任务时，便会产生幽灵。这些无形的灵体会在对它们有重要意义的地方游荡，徘徊直至它们的事务完成或被安息。",
+            "幽灵通常呈现为生前生物的半透明版本，尽管有些幽灵身上带有致死的伤口或形态上的噩梦般扭曲。许多幽灵会对那些让他们回想起生活中情感强烈方面的行为、物体或个体产生极端反应。特别绝望或复仇心切的幽灵可能会附身于生者以实现他们的目的。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Ghost.webp"
+          },
+          "width": 1198,
+          "height": 1500,
+          "credit": "Steven Belledin"
+        }
+      ]
+    }
+  }
+}

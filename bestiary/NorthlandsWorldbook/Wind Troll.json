@@ -1,0 +1,344 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Wind Troll|NorthlandsWorldbook",
+  "id": "Wind Troll|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "NorthlandsWorldbook",
+  "size": [
+    "S"
+  ],
+  "type": "giant",
+  "str": 14,
+  "dex": 18,
+  "con": 18,
+  "int": 11,
+  "wis": 12,
+  "cha": 16,
+  "save": {
+    "con": "+7"
+  },
+  "resist": [
+    "cold"
+  ],
+  "immune": [
+    "lightning",
+    "thunder"
+  ],
+  "conditionImmune": [
+    "deafened",
+    "exhaustion"
+  ],
+  "cr": "6",
+  "environment": [
+    "arctic",
+    "desert",
+    "grassland",
+    "hill",
+    "mountain"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Creatures/Tokens/Wind_Troll.webp"
+  },
+  "traitTags": [
+    "Regeneration"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW",
+    "RW"
+  ],
+  "conditionInflict": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "风巨魔",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "14d6 + 56",
+      "average": 105
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 45,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 14,
+    "languages": [
+      "巨人语",
+      "原初语（气族语）"
+    ],
+    "spellcasting": [
+      {
+        "name": "施法",
+        "ENG_name": "Spellcasting",
+        "headerEntries": [
+          "风巨魔施展以下一道法术，无需材料成分并使用魅力作为施法属性（法术豁免{@dc 14}）："
+        ],
+        "will": [
+          "{@spell 云雾术|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 造风术|XPHB}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 风墙术|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "type": "spellcasting",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "再生",
+        "ENG_name": "Regeneration",
+        "entries": [
+          "风巨魔在其每个回合开始时恢复15点{@variantrule 生命值|XPHB}。如果该巨魔受到酸或火焰伤害，此特性在其下个回合不起作用。该巨魔仅在其回合开始时{@variantrule 生命值|XPHB}为0且未再生的情况下才会死亡。"
+        ]
+      },
+      {
+        "name": "风暴吸收",
+        "ENG_name": "Storm Absorption",
+        "entries": [
+          "每当风巨魔受到闪电或雷鸣伤害时，它恢复等同于所受闪电与雷鸣伤害数值的{@variantrule 生命值|XPHB}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "风巨魔进行三次攻击，以任意组合使用撕裂或风暴打击。"
+        ]
+      },
+      {
+        "name": "撕裂",
+        "ENG_name": "Rend",
+        "entries": [
+          "{@atkr m} {@hit 7}，触及5尺，单一目标。{@h}11（{@damage 2d6 + 4}）挥砍伤害。"
+        ]
+      },
+      {
+        "name": "风暴打击",
+        "ENG_name": "Storm Strike",
+        "entries": [
+          "{@atkr r} {@hit 7}，射程60尺，单一目标。{@h}8（{@damage 1d8 + 4}）闪电伤害，外加4（{@damage 1d8}）雷鸣伤害。如果目标为中型或更小的生物，其陷入{@condition 倒地|XPHB}状态。"
+        ]
+      },
+      {
+        "name": "风暴 {@recharge 5}",
+        "ENG_name": "Windstorm {@recharge 5}",
+        "entries": [
+          "{@actSave str} {@dc 15} 巨魔周围20尺半径内的每个生物。{@actSaveFail} 9（{@damage 2d8}）钝击伤害外加9（{@damage 2d8}）雷鸣伤害，且目标被推离巨魔至多10尺。{@actSaveSuccess} 伤害减半。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "飞掠冲锋",
+        "ENG_name": "Flying Charge",
+        "entries": [
+          "风巨魔飞行至多其{@variantrule 飞行速度|XPHB}的一半。"
+        ]
+      }
+    ],
+    "languageTags": [
+      "GI",
+      "P",
+      "AU"
+    ],
+    "damageTags": [
+      "S",
+      "L",
+      "T",
+      "B"
+    ],
+    "ENG_name": "Wind Troll"
+  },
+  "en": {
+    "name": "Wind Troll",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "14d6 + 56",
+      "average": 105
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 45,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 14,
+    "languages": [
+      "Giant",
+      "Primordial (Auran)"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The wind troll casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save {@dc 14}):"
+        ],
+        "will": [
+          "{@spell Fog Cloud|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Gust of Wind|XPHB}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Wind Wall|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Regeneration",
+        "entries": [
+          "The wind troll regains 15 {@variantrule Hit Points|XPHB} at the start of each of its turns. If the troll takes Acid or Fire damage, this trait doesn't function on the troll's next turn. The troll dies only if it starts its turn with 0 {@variantrule Hit Points|XPHB} and doesn't regenerate."
+        ]
+      },
+      {
+        "name": "Storm Absorption",
+        "entries": [
+          "Whenever the wind troll is subjected to Lightning or Thunder damage, it regains a number of {@variantrule Hit Points|XPHB} equal to the Lightning and Thunder damage dealt."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The wind troll makes three attacks, using Rend or Storm Strike in any combination."
+        ]
+      },
+      {
+        "name": "Rend",
+        "entries": [
+          "{@atkr m} {@hit 7} to hit, reach 5 ft., one target. {@h}11 ({@damage 2d6 + 4}) Slashing damage."
+        ]
+      },
+      {
+        "name": "Storm Strike",
+        "entries": [
+          "{@atkr r} {@hit 7} to hit, range 60 feet, one target. {@h}8 ({@damage 1d8 + 4}) Lightning damage plus 4 ({@damage 1d8}) Thunder damage. If the target is a Medium or smaller creature, it has the {@condition Prone|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Windstorm {@recharge 5}",
+        "entries": [
+          "{@actSave str} {@dc 15} Each creature in a 20-foot radius around the troll. {@actSaveFail} 9 ({@damage 2d8}) Bludgeoning damage plus 9 ({@damage 2d8}) Thunder damage, and the target is pushed up to 10 feet away from the troll. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Flying Charge",
+        "entries": [
+          "The wind troll flies up to half its {@variantrule Fly Speed|XPHB}."
+        ]
+      }
+    ],
+    "languageTags": [
+      "AU",
+      "GI",
+      "P"
+    ],
+    "damageTags": [
+      "B",
+      "L",
+      "S",
+      "T"
+    ]
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "displayName": {
+    "zh": "风巨魔",
+    "en": "Wind Troll"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

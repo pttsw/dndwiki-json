@@ -1,0 +1,802 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Lunastra|MHMM",
+  "id": "Lunastra|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Elder Dragons"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "炎妃龙",
+    "en": "Lunastra"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "dragon",
+    "tags": [
+      "elder"
+    ]
+  },
+  "str": 21,
+  "dex": 17,
+  "con": 22,
+  "int": 12,
+  "wis": 15,
+  "cha": 10,
+  "save": {
+    "str": "+9",
+    "wis": "+6",
+    "cha": "+4"
+  },
+  "immune": [
+    "fire"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "12",
+  "environment": [
+    "desert",
+    "mountain",
+    "underdark"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/qWNSkOM.png",
+  "traitTags": [
+    "Charge"
+  ],
+  "senseTags": [
+    "B",
+    "SD"
+  ],
+  "actionTags": [
+    "Breath Weapon",
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DR"
+  ],
+  "damageTags": [
+    "B",
+    "F",
+    "O",
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "炎妃龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 150,
+      "formula": "12d12 + 72"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 40
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "盲视 60 尺",
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "龙语"
+    ],
+    "trait": [
+      {
+        "name": "火焰灵光",
+        "ENG_name": "Fire Aura",
+        "entries": [
+          "在炎妃龙的每个回合开始时，其 5 尺内的每个生物受到 3（{@damage 1d6}）点火焰伤害，且灵光中未被穿戴或携带的可燃物起火。一个生物在 5 尺内触碰炎妃龙或以近战攻击命中它时，受到 3（{@damage 1d6}）点火焰伤害。"
+        ]
+      },
+      {
+        "name": "毒素易伤",
+        "ENG_name": "Poison Susceptibility",
+        "entries": [
+          "当炎妃龙处于{@condition 中毒}状态时，其火焰灵光失效，它必须在其下个回合落地，并在{@condition 中毒}状态解除前无法飞行。一旦{@condition 中毒}状态解除，炎妃龙的火焰灵光重新生效。"
+        ]
+      },
+      {
+        "name": "冲锋",
+        "ENG_name": "Charge",
+        "entries": [
+          "如果炎妃龙向一个目标直线移动至少 20 尺，随后在同一回合内以啃咬攻击命中该目标，目标额外受到 13（{@damage 3d8}）点钝击伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "炎妃龙进行三次攻击：两次爪击，以及一次啃咬或尾击攻击。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 10 尺，单一目标。{@h}18（{@damage 3d8 + 5}）点穿刺伤害。"
+        ]
+      },
+      {
+        "name": "爪击",
+        "ENG_name": "Claws",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 5 尺，单一目标。{@h}15（{@damage 3d6 + 5}）点挥砍伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 9}，触及 10 尺，单一目标。{@h}18（{@damage 3d8 + 5}）点钝击伤害。命中时，目标必须进行一次{@dc 17}力量豁免，否则被击{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "火焰吐息{@recharge 5}",
+        "ENG_name": "Fire Breath {@recharge 5}",
+        "entries": [
+          "炎妃龙在一个 60 尺锥状区域内呼出烈焰。该区域内的每个生物必须进行一次{@dc 18}敏捷豁免，豁免失败者受到 36（{@damage 8d8}）点火焰伤害，成功则伤害减半。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "移动",
+        "ENG_name": "Move",
+        "entries": [
+          "炎妃龙移动至多其速度的距离，且不引发借机攻击。"
+        ]
+      },
+      {
+        "name": "攻击",
+        "ENG_name": "Attack",
+        "entries": [
+          "炎妃龙进行一次啃咬攻击。"
+        ]
+      },
+      {
+        "name": "恶魔之粉（消耗 2 个动作）",
+        "ENG_name": "Devil's Powder (Costs 2 Actions)",
+        "entries": [
+          "炎妃龙振翅散出爆炸性的粉末，并用牙齿迸出火花。炎妃龙 10 尺内的每个生物必须通过一次{@dc 18}敏捷豁免，否则受到 11（{@damage 2d10}）点火焰伤害外加 11（{@damage 2d10}）点力场伤害，并被击{@condition 倒地}。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "与红色的{@creature Teostra|MHMM|炎王龙}相对，炎妃龙通体呈蓝色。她的角更扁更宽，构成一种王冠般的结构。众所周知，她们能喷吐凝聚的火焰流，也能用灼热的光环包裹自身。炎妃龙在食物链中位置很高，以煤炭（为她的火焰能力提供燃料）和{@creature Apceros|MHMM|背甲龙}等活猎物为食。尽管炎妃龙十分强大，她们仍须与{@creature Rajang|MHMM|金狮子}、{@creature Deviljho|MHMM|恐暴龙}和{@creature 霸龙|MHMM}等其他物种竞争。",
+            "炎妃龙作为火焰之龙，天然精通对火的掌控。她们可以在狩猎时运用这种能力，确保猎物被迅速而毁灭性地杀死。尽管体型庞大，她步履迅捷，能轻松追上移动迅速的猎物。炎妃龙还能从角部在身体周围产生火焰灵光，这有助于防止{@creature Tigrex|MHMM|轰龙}等鲁莽的怪物对它们造成严重伤害。这些适应性使炎妃龙无论身在何处，都是可怕的顶级掠食者。她们的双翼覆盖着一种粉末，可以散出并随意点燃，使空气中的火焰发生爆炸。这种爆炸性的粉末其实是炎妃龙的旧皮。",
+            "炎妃龙是凶暴的雌性古龙，一有风吹草动便会立即发起攻击，不过不像炎王龙那样暴躁。在旧塔的遗迹中，常能发现炎妃龙与炎王龙一同在巢中。",
+            "这表明二者实际上会共同留在巢中守护幼崽。虽然从未有人见过它们同时待在巢中，但在旧巢和现用巢中都能找到二者留下的脚印。",
+            {
+              "name": "炎妃龙",
+              "ENG_name": "Lunastra",
+              "type": "inset",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "12",
+                      "剥取",
+                      "4"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-2",
+                      "古龙的血",
+                      "(其)"
+                    ],
+                    [
+                      "3-4",
+                      "古龙骨",
+                      "(其)"
+                    ],
+                    [
+                      "5-8",
+                      "炎妃龙的鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "9-11",
+                      "炎妃龙的坚壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "12-14",
+                      "炎妃龙的尾巴",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-16",
+                      "炎妃龙的翼",
+                      "(甲，武)"
+                    ],
+                    [
+                      "17-18",
+                      "炎妃龙的鬃毛",
+                      "(甲，武)"
+                    ],
+                    [
+                      "19",
+                      "炎妃龙的角",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "炎妃龙的宝玉",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "炎妃龙的鳞",
+                      "ENG_name": "Lunastra Scale",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 工具达人。}穿戴此护甲期间，你使用任何你熟练的工具进行的属性检定，其熟练加值加倍。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的坚壳",
+                      "ENG_name": "Lunastra Carapace",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，任何触碰你的生物或以近战武器攻击命中你的生物受到{@damage 1d6}点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的尾巴",
+                      "ENG_name": "Lunastra Tail",
+                      "type": "entries",
+                      "entries": [
+                        "穿戴此护甲期间，你具有火焰伤害抗性。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的翼",
+                      "ENG_name": "Lunastra Wing",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 回避性能。}此护甲拥有 3 枚符文，每天黎明恢复 1d3 枚已消耗的符文。当你穿着它进行敏捷豁免失败时，你可以用你的反应消耗其中 1 枚符文，改为在该豁免上成功。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的鬃毛",
+                      "ENG_name": "Lunastra Mane",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 地质学+。}当你成功采集一处采矿资源时，你额外多采集 1d4 份。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的角",
+                      "ENG_name": "Lunastra Horn",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 广域化。}当你使用{@table plants|AGMH|草药}、{@item Antidote|AGMH|解毒药}、{@item Cool Drink|AGMH|冷饮}、{@item Hot Drink|AGMH|热饮}、{@table plants|AGMH|硬化葛藤或怪力之种}时，你周围 10 尺半径内的所有其他生物也获得其效果。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的宝玉",
+                      "ENG_name": "Lunastra Gem",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 体力增强。}穿戴此护甲期间，你的生命值上限因你的每个角色等级而提高 1 点。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "炎妃龙的鳞",
+                      "ENG_name": "Lunastra Scale",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 防御。}当你挥持此武器时，你不会被推离或击退。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的坚壳",
+                      "ENG_name": "Lunastra Carapace",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 看破。}你的武器攻击的重击范围扩大 1。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的尾巴",
+                      "ENG_name": "Lunastra Tail",
+                      "type": "entries",
+                      "entries": [
+                        "你的武器额外造成 1d6 点火焰伤害。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的翼",
+                      "ENG_name": "Lunastra Wing",
+                      "type": "entries",
+                      "entries": [
+                        "当你以此武器进行的近战武器攻击命中一个生物时，你可以使目标陷入烈焰。在被点燃生物的每个回合开始时，它受到{@damage 1d4}点火焰伤害，然后可以进行一次{@dc 15}敏捷豁免，成功则扑灭火焰。或者，被点燃的生物或其 5 尺内的一个生物可以用一个动作扑灭火焰，结束该效应。一旦使用，此属性在完成一次短休或长休前无法再次使用。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的鬃毛",
+                      "ENG_name": "Lunastra Mane",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 龙封力。}被此武器命中的生物在你的下个回合开始前不能使用带有充能的动作。该生物仍可在其回合结束时掷骰为该能力充能。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的角",
+                      "ENG_name": "Lunastra Horn",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 无伤锐锋。}当你的生命值全满，且你以近战武器进行攻击的伤害骰掷出 1 或 2 时，你可以重掷该骰并必须使用新结果，即使新结果是 1 或 2。"
+                      ]
+                    },
+                    {
+                      "name": "炎妃龙的宝玉",
+                      "ENG_name": "Lunastra Gem",
+                      "type": "entries",
+                      "entries": [
+                        "{@i 心眼。}你以此武器进行的攻击无视任何生物的伤害抗性。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "name": "其他素材效果",
+                  "ENG_name": "OTHER MATERIAL EFFECTS",
+                  "type": "list",
+                  "style": "list-hang",
+                  "items": [
+                    {
+                      "name": "古龙的血",
+                      "ENG_name": "Elder Dragon Blood",
+                      "type": "entries",
+                      "entries": [
+                        "任意稀有度的武器升级素材。"
+                      ]
+                    },
+                    {
+                      "name": "古龙骨",
+                      "ENG_name": "Elder Dragon Bone",
+                      "type": "entries",
+                      "entries": [
+                        "任意稀有度的护甲升级素材。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Lunastra"
+  },
+  "en": {
+    "name": "Lunastra",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 150,
+      "formula": "12d12 + 72"
+    },
+    "speed": {
+      "walk": 50,
+      "fly": 40
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "blindsight 60 ft.",
+      "darkvision 120 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Draconic"
+    ],
+    "trait": [
+      {
+        "name": "Fire Aura",
+        "entries": [
+          "At the start of each of the lunastra's turns, each creature within 5 feet of it takes 3 ({@damage 1d6}) fire damage, and flammable objects in the aura that aren't being worn or carried ignite. A creature that touches the lunastra or hits it with a melee attack while within 5 feet of it takes 3 ({@damage 1d6}) fire damage."
+        ]
+      },
+      {
+        "name": "Poison Susceptibility",
+        "entries": [
+          "While {@condition poisoned}, the lunastra's Fire Aura is deactivated, it must land on its next turn, and is unable to fly until the {@condition poisoned} is removed. Once the {@condition poisoned} condition is removed, the lunastra's Fire Aura once again takes effect."
+        ]
+      },
+      {
+        "name": "Charge",
+        "entries": [
+          "If the lunastra moves at least 20 ft. straight toward a target and then hits it with a Bite attack on the same turn, the target takes an extra 13 ({@damage 3d8}) bludgeoning damage."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The Lunastra makes three attacks; two claw attacks one bite or tail attack."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}18 ({@damage 3d8 + 5}) piercing damage."
+        ]
+      },
+      {
+        "name": "Claws",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}15 ({@damage 3d6 + 5}) slashing damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}18 ({@damage 3d8 + 5}) bludgeoning damage. On hit, the target must make a {@dc 17} Strength saving throw or be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Fire Breath {@recharge 5}",
+        "entries": [
+          "The lunastra exhales fire in a 60-foot cone. Each creature in that area must make a {@dc 18} Dexterity saving throw, taking 36 ({@damage 8d8}) fire damage on a failed save, or half as much on a successful one."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Move",
+        "entries": [
+          "The lunastra moves up to its speed without provoking opportunity attacks."
+        ]
+      },
+      {
+        "name": "Attack",
+        "entries": [
+          "The lunastra makes a bite attack."
+        ]
+      },
+      {
+        "name": "Devil's Powder (Costs 2 Actions)",
+        "entries": [
+          "The lunastra beats its wings releasing an explosive powder and creating a spark with her teeth. Each creature within 10 feet of the lunastra must succeed on a {@dc 18} Dexterity saving throw or take 11 ({@damage 2d10}) fire damage plus 11 ({@damage 2d10}) force damage and be knocked {@condition prone}."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Lunastra is colored blue as opposed to {@creature Teostra|MHMM} who is red. Her horns are flatter and wider, making a sort of crown structure. They are known to breathe concentrated streams of fire, as well as cloak themselves in a scalding aura. Lunastra are high in the food chain, feeding on both coal, to fuel her fire abilities, and live prey like {@creature Apceros|MHMM}. Though Lunastra are powerful, they have to compete with other species like {@creature Rajang|MHMM}, {@creature Deviljho|MHMM}, and {@creature Akantor|MHMM}.",
+            "Lunastra, as fire dragons, naturally have expert control over fire. They can use this ability when hunting to ensure quick and devastating kills. Despite her large size, she is quick on foot and can easily chase down fast moving prey. Lunastra can also generate a fire aura around their bodies from their horns, which helps prevent brazen monsters like {@creature Tigrex|MHMM} from dealing serious damage to them. These adaptions enable Lunastra to become a formidable apex predator wherever she is. Their wings are covered in a powder that can be released and, at will, set a flame burning in the air resulting in explosions. This explosive powder is actually the Lunastra's old skin.",
+            "Lunastra are brutal female elder dragons, quick to attack at the first sign of trouble, though not as much as Teostra. In the ruins of the old Towers, Lunastra are commonly found in their nest together with Teostra.",
+            "This suggests that both actually stay in the nest together and guard their young. Though both haven't been seen in the nest together, both of their footprints can be found in the old nests and the active nests together.",
+            {
+              "type": "inset",
+              "name": "Lunastra",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "12",
+                      "Carves",
+                      "4"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-2",
+                      "Elder Dragon Blood",
+                      "(O)"
+                    ],
+                    [
+                      "3-4",
+                      "Elder Dragon Bone",
+                      "(O)"
+                    ],
+                    [
+                      "5-8",
+                      "Lunastra Scale",
+                      "(A,W)"
+                    ],
+                    [
+                      "9-11",
+                      "Lunastra Carapace",
+                      "(A,W)"
+                    ],
+                    [
+                      "12-14",
+                      "Lunastra Tail",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-16",
+                      "Lunastra Wing",
+                      "(A,W)"
+                    ],
+                    [
+                      "17-18",
+                      "Lunastra Mane",
+                      "(A,W)"
+                    ],
+                    [
+                      "19",
+                      "Lunastra Horn",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "Lunastra Gem",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Scale",
+                      "entries": [
+                        "{@i Tool Specialist.} While wearing this armor your proficiency bonus is double for any ability check made with a tool you are proficient with."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Carapace",
+                      "entries": [
+                        "While you wear this armor, any creature that touches you or hits you with a melee weapon attack takes {@damage 1d6} fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Tail",
+                      "entries": [
+                        "You have resistance to fire damage while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Wing",
+                      "entries": [
+                        "{@i Evade Window.} This armor has 3 runes, and it regains 1d3 expended runes daily at dawn. When you fail a Dexterity saving throw while wearing it, you can use your reaction to expend 1 of its runes to succeed on that saving throw instead."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Mane",
+                      "entries": [
+                        "{@i Geologist+.} When you successfully gather a mining resource, you gather an extra 1d4 more."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Horn",
+                      "entries": [
+                        "{@i Wide-Range.} When you use {@table plants|AGMH|Herbs}, {@item Antidote|AGMH}s, {@item Cool Drink|AGMH}s, {@item Hot Drink|AGMH}s, {@table plants|AGMH|Adamant Seeds, or Might Seeds}; all other creatures within a 10-foot radius of you gain its effect."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Gem",
+                      "entries": [
+                        "{@i Health Boost.} While wearing this armor, your hit point maximum increases by 1 for each character level you have."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Scale",
+                      "entries": [
+                        "{@i Guard.} You cannot be pushed or knocked backwards while you wield this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Carapace",
+                      "entries": [
+                        "{@i Critical Eye.} Your weapon attacks critical hit range is increased by 1."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Tail",
+                      "entries": [
+                        "Your weapon deals an extra 1d6 fire damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Wing",
+                      "entries": [
+                        "When you hit a creature with a melee weapon attack using this weapon, you can engulf the target in flames. At the start of each of the engulfed creature's turns, it takes {@damage 1d4} fire damage and it can then make a {@dc 15} Dexterity saving throw, putting out the flames on a successful save. Alternatively, the engulfed creature, or a creature within 5 feet of it, can use an action to smother the flames ending the effect. Once used, this property can't be used again until you finish a short or long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Mane",
+                      "entries": [
+                        "{@i Elderseal.} A creature hit by this weapon cannot use an action that has a recharge until the start of your next turn. The creature can still roll to recharge its ability at the end of its turn."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Horn",
+                      "entries": [
+                        "{@i Peak Performance.} When your hit points are full and you roll a 1 or 2 on a damage die for an attack you make with a melee weapon, you can reroll the die and must use the new roll, even if the new roll is a 1 or a 2."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lunastra Gem",
+                      "entries": [
+                        "{@i Mind's Eye.} Your attacks with this weapon bypass the damage resistances of any creature."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Elder Dragon Blood",
+                      "entries": [
+                        "Any rarity weapon upgrade material."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Elder Dragon Bone",
+                      "entries": [
+                        "Any rarity armor upgrade material."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,800 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Tempered Astalos|MHMM",
+  "id": "Tempered Astalos|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "历战电龙",
+    "en": "Tempered Astalos"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 21,
+  "dex": 15,
+  "con": 24,
+  "int": 11,
+  "wis": 14,
+  "cha": 16,
+  "save": {
+    "dex": "+7",
+    "con": "+12",
+    "wis": "+7",
+    "cha": "+8"
+  },
+  "immune": [
+    "lightning"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "paralyzed"
+  ],
+  "cr": "16",
+  "environment": [
+    "forest",
+    "grassland",
+    "hill",
+    "mountain",
+    "swamp"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/kr3nem9.png",
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "L",
+    "P"
+  ],
+  "conditionInflict": [
+    "paralyzed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "历战电龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 189,
+      "formula": "14d12 + 98"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 12,
+    "trait": [
+      {
+        "name": "带电状态（神话特性；短休或长休后充能）",
+        "ENG_name": "Charged State (Mythic Trait; Recharges after a Short or Long Rest)",
+        "entries": [
+          "若历战电龙的生命值将被降至 0，其当前生命值改为重置为 135（10d12 + 70）点，其闪电充能完毕，恢复一次已耗用的传奇抗性，并进入带电状态 1 分钟，或直到它使用闪电脉冲。处于此状态时，历战电龙的移动速度提高 10 尺，敏捷豁免检定具有优势，且其诸多动作得到强化（已计入动作说明中）。"
+        ]
+      },
+      {
+        "name": "传奇抗性（2/日）",
+        "ENG_name": "Legendary Resistance (2/Day)",
+        "entries": [
+          "历战电龙豁免失败时，可以选择改为成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "历战电龙进行一次角击和一次尾击。若闪电可用，它可以用闪电替换尾击。带电状态激活期间，它可以进行两次翼臂攻击。"
+        ]
+      },
+      {
+        "name": "角击",
+        "ENG_name": "Horn",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 5 尺，单一目标。{@h}12（{@damage 2d6 + 5}）点挥砍伤害外加 5（{@damage 1d10}）点闪电伤害。"
+        ]
+      },
+      {
+        "name": "翼臂",
+        "ENG_name": "Winged Arm",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 10 尺，单一目标。{@h}18（{@damage 3d8 + 5}）点钝击伤害外加 5（{@damage 1d10}）点闪电伤害；若其带电状态在过去 1 分钟内曾被激活，则改为 18（{@damage 3d8 + 5}）点钝击伤害外加 11（{@damage 2d10}）点闪电伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 10}，触及 10 尺，单一目标。{@h}15（{@damage 3d6 + 5}）点穿刺伤害外加 5（{@damage 1d10}）点闪电伤害；若其带电状态在过去 1 分钟内曾被激活，则改为 15（{@damage 3d6 + 5}）点穿刺伤害外加 16（{@damage 3d10}）点闪电伤害。若目标已陷入{@condition thunderblight|MHMM|雷属性异常}，它必须进行{@dc 20}体质豁免检定，否则{@condition 麻痹}1 分钟。目标可以在其每回合结束时重复豁免，成功则解除自身的麻痹。"
+        ]
+      },
+      {
+        "name": "闪电（带电状态激活期间为{@recharge 4}，否则{@recharge 5}）",
+        "ENG_name": "Lightning Bolt ({@recharge 5} or {@recharge 4} while Charged State is Active)",
+        "entries": [
+          "历战电龙从尾部释放出一道闪电，形成一条 60 尺长、5 尺宽的直线。该直线上的每个生物必须进行{@dc 20}敏捷豁免检定，失败者受到 21（{@damage 6d6}）点闪电伤害（若其带电状态在过去 1 分钟内曾被激活，则改为 28（{@damage 8d6}）点闪电伤害）并陷入{@condition thunderblight|MHMM|雷属性异常}1 分钟，成功则伤害减半且不陷入雷属性异常。一个生物可以在其每回合结束时重复豁免，成功则摆脱该效应。"
+        ]
+      },
+      {
+        "name": "闪电脉冲（仅带电状态；短休或长休后充能）",
+        "ENG_name": "Lightning Pulse (Charged State Only; Recharges after a Short or Long Rest)",
+        "entries": [
+          "若历战电龙在落地前作为其移动的一部分飞行至少 20 尺，它便可以使用此动作，在其周围 30 尺半径球形范围内引发一场闪电爆发，并结束其带电状态。该区域内的每个生物必须进行{@dc 20}敏捷豁免检定，失败者受到 49（{@damage 9d10}）点闪电伤害并陷入{@condition thunderblight|MHMM|雷属性异常}1 分钟，成功则伤害减半且不陷入雷属性异常。一个生物可以在其每回合结束时重复豁免，成功则摆脱该效应。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "攻击",
+        "ENG_name": "Attack",
+        "entries": [
+          "历战电龙进行一次翼臂攻击。"
+        ]
+      },
+      {
+        "name": "闪电之刃",
+        "ENG_name": "Lightning Blade",
+        "entries": [
+          "一道电流之刃从历战电龙的角上延伸而出，随后击中地面，形成一条 30 尺长、5 尺宽的直线。该直线上的每个生物必须进行 DC 18 敏捷豁免检定，失败者受到 16（{@damage 3d10}）点闪电伤害（若其带电状态在过去 1 分钟内曾被激活，则改为 22（{@damage 4d10}）点闪电伤害）并陷入{@condition thunderblight|MHMM|雷属性异常}1 分钟，成功则伤害减半且不陷入雷属性异常。一个生物可以在其每回合结束时重复豁免，成功则摆脱该效应。"
+        ]
+      },
+      {
+        "name": "冲刺（消耗 2 个动作）",
+        "ENG_name": "Dash (Costs 2 Actions)",
+        "entries": [
+          "历战电龙移动至多其速度的距离。在此移动期间，它可以穿过其他生物的空间而不引发借机攻击。被历战电龙穿过的每个生物必须通过{@dc 18}敏捷豁免检定，否则受到 16（{@damage 3d6 + 5}）点钝击伤害外加 11（{@damage 2d10}）点闪电伤害，并被击至{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "闪电桩击（消耗 2 个动作）",
+        "ENG_name": "Lightning Stake (Costs 2 Actions)",
+        "entries": [
+          "历战电龙将尾部刺入地面，使其周围 5 尺半径内落下闪电。该区域内的每个生物必须进行{@dc 20}敏捷豁免检定，失败者受到 22（{@damage 5d8}）点闪电伤害（若其带电状态在过去 1 分钟内曾被激活，则改为 36（{@damage 8d8}）点闪电伤害）并陷入{@condition thunderblight|MHMM|雷属性异常}1 分钟，成功则伤害减半且不陷入雷属性异常。一个生物可以在其每回合结束时重复豁免，成功则摆脱该效应。"
+        ]
+      },
+      {
+        "name": "闪电风暴（消耗 3 个动作）",
+        "ENG_name": "Lightning Storm (Costs 3 Actions)",
+        "entries": [
+          "历战电龙召唤出 15 尺高的闪电光柱，呈之字形掠过一片 45 尺锥形区域。该区域内的每个生物必须通过{@dc 20}敏捷豁免检定，失败者受到 38（{@damage 11d6}）点闪电伤害（若其带电状态在过去 1 分钟内曾被激活，则改为 56（{@damage 16d6}）点闪电伤害）并陷入{@condition thunderblight|MHMM|雷属性异常}1 分钟。一个生物可以在其每回合结束时重复豁免，成功则摆脱该效应。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "历战电龙素有\"雷之飞龙\"之称。{@creature Astalos|MHMM|电龙}的身体几乎完全覆有尖锐的深绿色甲片，但腹部颜色较为明亮。与任何其他飞龙种不同，电龙的翅膀形似昆虫之翼，最接近玻璃翼蝶的翅膀。它的细腿有三趾。尾巴很长，几乎占体长的一半，尾端生有两对蠼螋般的尾铗。它的头部相对较小，头顶有一只大角，双眼呈红色。",
+            "电龙在食物链中处于上层。它们是众所周知的掠食者，据发现会捕食{@creature Mosswine|MHMM|菌猪}和{@creature Aptonoth|MHMM|草食龙}等食草动物。还有人观察到电龙取食{@creature Vespoid|MHMM|巨蜂}等甲虫种，以及{@creature Velocidrome|MHMM|蓝速龙王}等较弱的掠食者。尽管身为顶级掠食者，电龙仍须与{@creature Rathalos|MHMM|火龙}、{@creature Najarala|MHMM|绞蛇龙}、{@creature Seregios|MHMM|千刃龙}和{@creature Seltas Queen|MHMM|重甲虫}等其他大型掠食性怪物竞争。",
+            "电龙的全身就是一个电气器官。电龙利用压电效应——随着战斗与活跃度的提升，它的尾巴、翅膀和头冠会开始积蓄电能。只要观察这些部位是否泛起绿色电光，便能轻易察觉这一点。凭借强劲的双翼，电龙的飞行能力足以与火龙比肩。它的双翼坚韧且布满尖刺，在地上甚至被当作武器使用。双翼还能产生用于捕捉猎物的特殊电荷。它那铗子般的尾巴则用来捕获并麻痹猎物。",
+            "曾有人目击它们攻击火龙等大型飞龙种，即使对方对电龙毫无兴趣。即使敌人已落于下风，电龙仍会穷追猛打，哪怕对方试图逃走也不例外。若敌人被杀死，电龙可能会取食其尸体——人们有时会看到这种情形。电龙偶尔甚至会在无意中同类相食，吃掉自己的幼崽。这是因为成体有时会把幼崽误认成巨蜂等甲虫种。为防止这种事发生，电龙会一直守着巢，直到卵即将孵化才离开，任由幼体自谋生路。即便年幼，电龙做起事来也毫不含糊——包括同类相食——且可能相当残暴。每当城镇收到这种怪物的报告，人们都会立即派出冒险者将其讨伐。这是因为电龙确实会破坏当地的生态平衡。",
+            {
+              "type": "inset",
+              "name": "历战电龙",
+              "ENG_name": "Tempered Astalos",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "16",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-3",
+                      "历战电龙的厚鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-8",
+                      "4-7",
+                      "历战电龙的重棘壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "9-10",
+                      "8-11",
+                      "历战电龙的翼膜",
+                      "(甲，武)"
+                    ],
+                    [
+                      "11-12",
+                      "12-13",
+                      "历战电龙的铗尾刃",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-17",
+                      "16-17",
+                      "历战电龙的重电冠",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-17",
+                      "16-17",
+                      "历战电龙的裂翼",
+                      "(甲，武)"
+                    ],
+                    [
+                      "18-19",
+                      "18-19",
+                      "历战雷鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "历战电龙的天鳞",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的厚鳞",
+                      "ENG_name": "Astalos Shard",
+                      "entries": [
+                        "与此护甲同调期间，电弧在其表面跃动，在 10 尺半径内散发明亮光芒，并向外 5 尺散发微光。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的重棘壳",
+                      "ENG_name": "Heavy Astalos Shell",
+                      "entries": [
+                        "穿戴此护甲期间，你的{@skill 特技}检定具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的翼膜",
+                      "ENG_name": "Astalos Wingmembrane",
+                      "entries": [
+                        "{@i 跑者+。}穿戴此护甲期间，你的步行速度提高 10 尺，且你可以无视非魔法效应造成的困难地形。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的铗尾刃",
+                      "ENG_name": "Astalos Scissortailblade",
+                      "entries": [
+                        "{@i 耐力恢复+。}当你进行一次长休时，你减少的{@condition 力竭}等级为 3 级而非 1 级。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的重电冠",
+                      "ENG_name": "Heavy Astalos Crest+",
+                      "entries": [
+                        "{@i 耐力急速回复+2。}穿戴此护甲期间，你可以用一个动作每天从其中施放一次{@spell 加速术}法术，但施放时只能以你自己为目标，且法术结束时你获得 1 级{@condition 力竭}。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的裂翼",
+                      "ENG_name": "Astalos Wingripper",
+                      "entries": [
+                        "{@i 精神抖擞。}当你在战斗中首次跌破生命值上限的一半时，你会肾上腺素飙升。在你的下一回合，你的移动速度翻倍，且你可以采取一个额外动作。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战雷鳞",
+                      "ENG_name": "Boltscale",
+                      "entries": [
+                        "穿戴此护甲期间，你无法被{@condition 震慑}。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的天鳞",
+                      "ENG_name": "Astalos Mantle",
+                      "entries": [
+                        "穿戴此护甲期间，你免疫闪电伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的厚鳞",
+                      "ENG_name": "Astalos Shard",
+                      "entries": [
+                        "你的武器看上去宛如闪电铸成，在你周围 5 尺半径内散发微光。置于剑中时，剑刃呈现闪电之貌；置于锤及其他武器中时，则是锤头呈现此状。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的重棘壳",
+                      "ENG_name": "Heavy Astalos Shell",
+                      "entries": [
+                        "{@i （仅德鲁伊）}与此武器同调期间，你可以用一个动作从其中施放{@spell 召雷术}法术，每次长休两次，且不消耗法术位。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的翼膜",
+                      "ENG_name": "Astalos Wingmembrane",
+                      "entries": [
+                        "与此武器同调期间，你的法术攻击掷骰和法术豁免 DC 获得+2 加值。当你施放的法术造成闪电或雷鸣伤害时（如{@spell 闪电束}或{@spell 雷鸣波}法术），该加值提升为+4。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的铗尾刃",
+                      "ENG_name": "Astalos Scissortailblade",
+                      "entries": [
+                        "{@i 攻击守势。}每当你使用一个提高 AC 的反应，你的下一次攻击便额外造成等同于该反应所提供 AC 加值的伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的重电冠",
+                      "ENG_name": "Heavy Astalos Crest+",
+                      "entries": [
+                        "{@i （仅远程武器）额外射击。}当你采取{@action 攻击}动作时，你可以用一个附赠动作用此武器进行一次额外攻击。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的裂翼",
+                      "ENG_name": "Astalos Wingripper",
+                      "entries": [
+                        "{@i （仅刃类武器）锋利度。}每回合一次，当你以此武器命中一个生物时，在其下一回合结束前，它每次回复生命值都只能回复一半。此外，若该生物负有一种伤口（如惨爪龙的流血伤口），该伤口在 1 分钟内只能通过魔法治疗愈合。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战雷鳞",
+                      "ENG_name": "Boltscale",
+                      "entries": [
+                        "与此武器同调期间，你的闪电法术无视生物的抗性。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "历战电龙的天鳞",
+                      "ENG_name": "Astalos Mantle",
+                      "entries": [
+                        "{@i 连击。}对同一生物的每次连续命中使你的重击范围扩大 1 点，直到你造成重击、攻击失手或命中另一个生物。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Tempered Astalos"
+  },
+  "en": {
+    "name": "Tempered Astalos",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 189,
+      "formula": "14d12 + 98"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 12,
+    "trait": [
+      {
+        "name": "Charged State (Mythic Trait; Recharges after a Short or Long Rest)",
+        "entries": [
+          "If the astalos would be reduced to 0 hit points, its current hit point total instead resets to 135 (10d12 + 70) hit points, it recharges its Lightning Bolt, it regains one expended legendary resistance and it enters a charged state for 1 minute, or until it uses Lightning Pulse. While in this state, the astalos' movement speed increases by 10 feet, it has advantage on Dexterity saving throws, and many of its actions are enhanced (included in the actions)."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (2/Day)",
+        "entries": [
+          "If the astalos fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The astalos makes one Horn attack and one Tail attack. It can replace its Tail attack with a use of Lightning Bolt if available. When Charged State is active, it can make two Winged Arm attacks."
+        ]
+      },
+      {
+        "name": "Horn",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 5 ft., one target. {@h}12 ({@damage 2d6 + 5}) slashing damage plus 5 ({@damage 1d10}) lightning damage."
+        ]
+      },
+      {
+        "name": "Winged Arm",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}18 ({@damage 3d8 + 5}) bludgeoning damage plus 5 ({@damage 1d10}) lightning damage, or 18 ({@damage 3d8 + 5}) bludgeoning damage plus 11 ({@damage 2d10}) lightning damage if its Charged State has been activated in the last minute."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}15 ({@damage 3d6 + 5}) piercing damage plus 5 ({@damage 1d10}) lightning damage, or 15 ({@damage 3d6 + 5}) piercing damage plus 16 ({@damage 3d10}) lightning damage if its Charged State has been activated in the last minute. If the target is afflicted with {@condition thunderblight|MHMM}, it must make a {@dc 20} Constitution saving throw or become {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the paralysis on itself on a success."
+        ]
+      },
+      {
+        "name": "Lightning Bolt ({@recharge 5} or {@recharge 4} while Charged State is Active)",
+        "entries": [
+          "The astalos releases a bolt of lightning from its tail in a 60-foot line that is 5 feet wide. Each creature in that line must make a {@dc 20} Dexterity saving throw, taking 21 ({@damage 6d6}) lightning damage or 28 ({@damage 8d6}) lightning damage if the astalos' Charged State has activated in the last minute, and be afflicted with {@condition thunderblight|MHMM} for 1 minute on a failed save, or half as much damage and isn't afflicted with {@condition thunderblight|MHMM} on a successful one. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Lightning Pulse (Charged State Only; Recharges after a Short or Long Rest)",
+        "entries": [
+          "If the astalos flies at least 20 feet as part of its movement before landing, it can then use this action to create a burst of lightning in a 30-foot-radius sphere around it and ending its Charged State. Each creature in that area must make a {@dc 20} Dexterity saving throw, taking 49 ({@damage 9d10}) lightning damage and be afflicted with {@condition thunderblight|MHMM} for 1 minute on a failed save, or half as much damage and isn't afflicted on a successful one. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Attack",
+        "entries": [
+          "The astalos makes one Winged Arm attack."
+        ]
+      },
+      {
+        "name": "Lightning Blade",
+        "entries": [
+          "A blade of electricity extends out from the astalos' horn before striking the ground in a 30-foot line that is 5 feet wide. Each creature in that line must make a DC 18 Dexterity saving throw, taking 16 ({@damage 3d10}) lightning damage or 22 ({@damage 4d10}) lightning damage if the astalos' Charged State has activated in the last minute, and be afflicted with {@condition thunderblight|MHMM} for 1 minute on a failed save, or half as much damage and isn't afflicted with {@condition thunderblight|MHMM} on a successful one. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Dash (Costs 2 Actions)",
+        "entries": [
+          "The astalos moves up to its speed. During this move it can move through the spaces of other creatures without provoking opportunity attacks. Each creature the astalos moves through must succeed on a {@dc 18} Dexterity saving throw or take 16 ({@damage 3d6 + 5}) bludgeoning damage plus 11 ({@damage 2d10}) lightning damage and be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Lightning Stake (Costs 2 Actions)",
+        "entries": [
+          "The astalos stabs its tail into the ground causing lightning to strike in a 5-foot radius around it. Each creature in that area must make a {@dc 20} Dexterity saving throw, taking 22 ({@damage 5d8}) lightning damage or 36 ({@damage 8d8}) if the astalos' Charged State has activated in the last minute, and be afflicted with {@condition thunderblight|MHMM} for 1 minute on a failed save, or half as much damage and isn't afflicted with {@condition thunderblight|MHMM} on a successful one. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Lightning Storm (Costs 3 Actions)",
+        "entries": [
+          "The astalos summons 15-foot high pillars of lightning that zigzag across a 45-foot cone. Each creature in that area must succeed on a {@dc 20} Dexterity saving throw, taking 38 ({@damage 11d6}) lightning damage or 56 ({@damage 16d6}) lightning damage if the astalos' Charged State has activated in the last minute, and be afflicted with {@condition thunderblight|MHMM} for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Known as the \"Thunder Wyvern.\" {@creature Astalos|MHMM} body is almost entirely covered in sharp, dark green plating, although it has a more bright colored underside. Unlike any other Flying Wyvern, Astalos' wings resemble those of an insect, most precisely a glasswing butterfly's wings. Its thin legs have three toes. Its tail is long, making up almost half of the monster's length, and it has two pair of earwig-like pincers at the tip. It has a relatively small head, with a big horn on top of it. Its eyes are red.",
+            "Astalos are high up in the food chain. They are known to be predators and have been found to feed on Herbivore like {@creature Mosswine|MHMM} and {@creature Aptonoth|MHMM}. Astalos have also been observed eating Neopteron like {@creature Vespoid|MHMM} and lesser predators like {@creature Velocidrome|MHMM}. Despite being top predators, Astalos have to compete with other large predatory monsters like {@creature Rathalos|MHMM}, {@creature Najarala|MHMM}, {@creature Seregios|MHMM}, and {@creature Seltas Queen|MHMM}.",
+            "Astalos's whole body is an electrical organ. Astalos uses Piezoelectricity - as an Astalos fights and becomes more active, Its tail, wings, and crest will begin to charge up with electricity. This can easily be seen by looking for green surges of electricity on those parts of its body. Astalos's flying abilities are comparable to a Rathalos with the help of its powerful wings. Its wings are tough, covered in spikes, and are even used as weapons on the ground. The wings can also produce a special electrical charge used for capturing prey. Its pincer-like tail is used for capturing and paralyzing prey.",
+            "They've been seen attacking large Flying Wyverns, like Rathalos, even if those monsters are not interested in the Astalos's presence. Even if the enemy is losing the fight, Astalos will fight them relentlessly, even if they are trying to escape. If the enemy is killed, the Astalos may feed on the enemy's corpse, as it is sometimes known to do. Astalos will even sometimes cannibalize their own young by accident. This is due to the adults mistaking the young for Neopteron like Vespoid occasionally. To prevent this, Astalos guard their nest up until the eggs are ready to hatch before leaving the young to fend for themselves. Even while young, Astalos don't hesitate about anything, including cannibalism, and can be quite violent. When a town gets reports of this monster, they are known to send adventurers immediately to hunt it down. This is due to Astalos actually disrupting the ecological balance in an area.",
+            {
+              "type": "inset",
+              "name": "Tempered Astalos",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "16",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-3",
+                      "Astalos Shard",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-8",
+                      "4-7",
+                      "Heavy Astalos Shell",
+                      "(A,W)"
+                    ],
+                    [
+                      "9-10",
+                      "8-11",
+                      "Astalos Wingmembrane",
+                      "(A,W)"
+                    ],
+                    [
+                      "11-12",
+                      "12-13",
+                      "Astalos Scissortailblade",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-17",
+                      "16-17",
+                      "Heavy Astalos Crest+",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-17",
+                      "16-17",
+                      "Astalos Wingripper",
+                      "(A,W)"
+                    ],
+                    [
+                      "18-19",
+                      "18-19",
+                      "Boltscale",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "Astalos Mantle",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Astalos Shard",
+                      "entries": [
+                        "While you are attuned to this armor, lightning arcs across it, creating bright light in a 10-foot radius and dim light for an additional 5 feet."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Heavy Astalos Shell",
+                      "entries": [
+                        "You have advantage on {@skill Acrobatics} checks while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Wingmembrane",
+                      "entries": [
+                        "{@i Marathon Runner+.} While wearing this armor, your walking speed increases by 10 feet and you ignore difficult terrain if it was not created by a magical effect."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Scissortailblade",
+                      "entries": [
+                        "{@i Stam Recov+.} When you take a long rest, you reduce your {@condition exhaustion} by 3 levels instead of 1."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Heavy Astalos Crest+",
+                      "entries": [
+                        "{@i Stamina Surge+2.} While wearing this armor, you can use an action to cast the {@spell haste} spell from it once per day, but can target only yourself when you do so and you gain 1 level of {@condition exhaustion} when the spell ends."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Wingripper",
+                      "entries": [
+                        "{@i Adrenaline.} The first time you drop below half of your hit point maximum in combat, you gain a rush of adrenaline. On your next turn your movement speed doubles and you can take one extra action."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Boltscale",
+                      "entries": [
+                        "You cannot be {@condition stunned} while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Mantle",
+                      "entries": [
+                        "You are immune to lightning damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Astalos Shard",
+                      "entries": [
+                        "Your weapon looks to be made of lightning and sheds dim light in a 5-foot radius around you. When placed in a sword, the blade has the appearance of lightning. For hammers and others, its the head."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Heavy Astalos Shell",
+                      "entries": [
+                        "{@i (Druids Only)} While attuned to this weapon, you can use an action to cast the {@spell Call Lightning} spell from it twice per long rest, without expending a spell slot."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Wingmembrane",
+                      "entries": [
+                        "You gain a +2 bonus to your spell attack rolls and spell save DC while attuned to this weapon. This bonus increases to +4 when the spell you are casting deals lightning or thunder damage, such as {@spell lightning bolt} or {@spell thunderwave} spells."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Scissortailblade",
+                      "entries": [
+                        "{@i Offensive Guard.} Whenever you use a reaction that increases your AC, the next attack you make deals extra damage equal to the bonus AC the reaction provided."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Heavy Astalos Crest+",
+                      "entries": [
+                        "{@i (Ranged Weapon Only) Bonus Shot.} When you take the {@action attack} action, you can make one additional attack with this weapon as a bonus action."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Wingripper",
+                      "entries": [
+                        "{@i (Bladed Weapon Only) Razor Sharp.} Once per turn, when you hit a creature with this weapon, anytime it would regain hit points before the end of its next turn, it regains half as many. Additionally, if the creature is afflicted with a wound, such as the odogaron's bloody wound, it can only be closed by magical healing for 1 minute."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Boltscale",
+                      "entries": [
+                        "While you are attuned to this weapon, your lightning spells bypass a creature's resistance."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Astalos Mantle",
+                      "entries": [
+                        "{@i Chain Crit.} Every consecutive hit on a creature increases your crit range by 1 until you score a critical hit, miss an attack, or hit a different creature."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

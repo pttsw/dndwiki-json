@@ -1,0 +1,260 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Frost Priest of Auril|MonsterManualExpanded24",
+  "id": "Frost Priest of Auril|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "cleric"
+    ]
+  },
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "incapacitated",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "dexterity",
+    "strength"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Frostmaiden of Auril|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Frostmaiden of Auril|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "13d8 + 39"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "religion": "+6",
+      "survival": "+7"
+    },
+    "passive": 0,
+    "resist": "",
+    "languages": [
+      "Common plus one other language"
+    ],
+    "cr": "",
+    "gear": "",
+    "spellcasting": "",
+    "action": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Frost Priest of Auril",
+    "source": "MonsterManualExpanded24",
+    "page": 310,
+    "size": [
+      "S",
+      "M"
+    ],
+    "alignment": [
+      "L",
+      "NX",
+      "C",
+      "NY",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "13d8 + 39"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 14,
+    "dex": 14,
+    "con": 16,
+    "int": 10,
+    "wis": 18,
+    "cha": 12,
+    "save": {
+      "con": "+6",
+      "wis": "+7",
+      "cha": "+4"
+    },
+    "skill": {
+      "religion": "+6",
+      "survival": "+7"
+    },
+    "passive": 14,
+    "resist": [
+      "cold"
+    ],
+    "languages": [
+      "Common plus one other language"
+    ],
+    "cr": "6",
+    "gear": [
+      "breastplate|xphb"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The priest casts one of the following spells, requiring no Material components and using Wisdom as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell Resistance|XPHB}",
+          "{@spell Thaumaturgy|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Banishment|XPHB}",
+              "{@spell Cone of Cold|XPHB}",
+              "{@spell Control Water|XPHB}",
+              "{@spell Ice Storm|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Auril's Aid (3/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The priest casts {@spell Armor of Agathys|XPHB}, {@spell Dispel Magic|XPHB}, {@spell Healing Word|XPHB}, or {@spell Sleet Storm|XPHB}, using the same spellcasting ability as Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Armor of Agathys|XPHB}",
+              "{@spell Dispel Magic|XPHB}",
+              "{@spell Healing Word|XPHB}",
+              "{@spell Sleet Storm|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The priest makes two attacks, using Frost Pick or Frost Ray in any combination."
+        ]
+      },
+      {
+        "name": "Frost Pick",
+        "entries": [
+          "{@atkr m} {@hit 5}, reach 5 ft. {@h}6 ({@damage 1d8 + 2}) Piercing damage plus 9 ({@damage 2d8}) Cold damage."
+        ]
+      },
+      {
+        "name": "Frost Ray",
+        "entries": [
+          "{@atkr r} {@hit 7}, range 120 ft. {@h}9 ({@damage 2d8}) Cold damage."
+        ]
+      },
+      {
+        "name": "Winter's Bloom {@recharge 5}",
+        "entries": [
+          "The priest conjures an explosion of freezing, ice shards. {@actSave con} {@dc 15}, each creature in a 20-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point the priest can see within 60 feet. {@actSaveFail} 27 ({@damage 6d8}) Cold damage, and the target is partially encased in ice. The target has the {@condition Restrained|XPHB} condition until the ice encasing it is destroyed (AC 10; HP 20; {@variantrule Immunity|XPHB} to Poison and Psychic damage). {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "languageTags": [
+      "C",
+      "X"
+    ],
+    "damageTags": [
+      "C",
+      "P"
+    ],
+    "damageTagsSpell": [
+      "B",
+      "C"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "AOE",
+      "MA",
+      "RA"
+    ],
+    "conditionInflict": [
+      "restrained"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Frostpriest of Auril.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Frost Priest of Auril"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 310
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 310
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

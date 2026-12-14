@@ -1,0 +1,761 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Tetranadon|MHMM",
+  "id": "Tetranadon|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Amphibians"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "河童蛙",
+    "en": "Tetranadon"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "amphibian"
+    ]
+  },
+  "str": 16,
+  "dex": 8,
+  "con": 18,
+  "int": 4,
+  "wis": 8,
+  "cha": 6,
+  "resist": [
+    "necrotic"
+  ],
+  "immune": [
+    "cold"
+  ],
+  "cr": "6",
+  "environment": [
+    "arctic",
+    "forest",
+    "grassland",
+    "hill",
+    "mountain",
+    "swamp",
+    "underwater"
+  ],
+  "traitTags": [
+    "Amphibious"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Swallow"
+  ],
+  "damageTags": [
+    "B",
+    "C"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RW"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "prone",
+    "restrained",
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "河童蛙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "passive": 9,
+    "trait": [
+      {
+        "name": "水陆两栖",
+        "ENG_name": "Amphibious",
+        "entries": [
+          "河童蛙可以呼吸空气和水。"
+        ]
+      },
+      {
+        "name": "鼓腹",
+        "ENG_name": "Bloated",
+        "entries": [
+          "当河童蛙吞下一个生物或其啃咬攻击未命中时，它的体型增大。鼓腹期间，河童蛙为巨型，进行力量检定和力量豁免检定时具有优势。如果河童蛙没有足够空间变为巨型，它会在可用空间中达到最大可能的体型。",
+          "如果河童蛙在体质豁免检定失败后吐出一个生物或一块地形，它被推回 10 尺，倒地{@condition 倒地}并{@condition 失能}直到其下回合结束。"
+        ]
+      },
+      {
+        "name": "立定跳远",
+        "ENG_name": "Standing Leap",
+        "entries": [
+          "河童蛙的跳远距离至多 20 尺，跳高距离至多 15 尺，且不需要助跑。此外，河童蛙在跳跃移动时不会引发借机攻击。"
+        ]
+      },
+      {
+        "name": "相扑打击",
+        "ENG_name": "Sumo Strike",
+        "entries": [
+          "每当河童蛙进行掌击时，它可以作为该攻击的一部分移动 5 尺。若河童蛙未鼓腹，此移动不会引发借机攻击。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "河童蛙进行两次掌击。体型增大时，它进行四次掌击。它可以用一次水弹攻击替换其中任一次攻击。"
+        ]
+      },
+      {
+        "name": "掌击",
+        "ENG_name": "Palm Strike",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及 5 尺，单一目标。{@h}10（{@damage 2d6 + 3}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "啃咬（仅未鼓腹时）",
+        "ENG_name": "Bite (When not bloated only)",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及 5 尺，单一目标。未命中：河童蛙吞下一块地形并进入鼓腹状态。{@h}17（{@damage 4d6 + 3}）点钝击伤害，且如果目标是中型或更小的生物，它被吞下。被吞的生物{@condition 目盲}且{@condition 束缚}，对来自河童蛙体外的攻击和其他效应有完全掩护，并在河童蛙的每个回合开始时受到 10（{@damage 3d6}）点酸伤害。",
+          "河童蛙的食道一次只能容纳一个生物或一块地形。只要河童蛙未{@condition 失能}，它可以随时（无需动作）吐出该生物，放在其 5 尺内的一个空间中，且不再鼓腹。该生物脱出时处于{@condition 倒地}状态。",
+          "如果河童蛙在单个回合内受到来自其体内生物的 20 点或更多伤害（或来自体外单个生物的 30 点或更多伤害），它必须在该回合结束时通过{@dc 15}体质豁免检定，否则吐出吞下的生物或地形块，且不再鼓腹。若被吐出的是生物，它在河童蛙 10 尺内的一个空间中倒地。如果河童蛙死亡，被吞的生物不再被它束缚，可以用 10 尺移动从尸体中脱出，脱出时处于倒地状态。"
+        ]
+      },
+      {
+        "name": "践踏（仅鼓腹时）",
+        "ENG_name": "Stomp (Bloated only)",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及 5 尺，单一目标。{@h}19（{@damage 3d10 + 3}）点钝击伤害，且河童蛙朝目标方向相邻的一块 10 尺见方区域变为困难地形。"
+        ]
+      },
+      {
+        "name": "巨石投掷（仅鼓腹时）",
+        "ENG_name": "Boulder Toss (Bloated only)",
+        "entries": [
+          "{@atk rw} 命中{@hit 6}，射程 30/120 尺，单一目标。{@h}12（{@damage 2d8 + 3}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "水弹（仅未鼓腹时）",
+        "ENG_name": "Water Bolt (When not bloated only)",
+        "entries": [
+          "{@atk rw} 命中{@hit 6}，射程 30/120 尺，单一目标。{@h}7（{@damage 2d6}）点寒冷伤害，且该生物必须通过{@dc 15}体质豁免检定，否则染患{@condition waterblight|MHMM|水属性异常}1 分钟。一个生物可以在其每回合结束时重复豁免，成功则自行摆脱该效应。"
+        ]
+      },
+      {
+        "name": "致命跳跃",
+        "ENG_name": "Deadly Leap",
+        "entries": [
+          "如果河童蛙作为其移动的一部分跳跃至少 15 尺，它可以用此动作双脚落在一个包含一个或多个其他生物的空间中。这些生物必须通过{@dc 15}力量或敏捷豁免检定（目标自选），失败者被击至{@condition 倒地}并受到 17（{@damage 4d6 + 3}）点钝击伤害。豁免成功的生物只受到一半伤害，不被击倒，并被推出河童蛙的空间 5 尺，进入该生物选择的一个未被占据的空间。若范围内没有未被占据的空间，该生物改为在河童蛙的空间中倒地。"
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "河童蛙可以采取 1 个传奇动作，从下列选项中选择。每次只能使用一个传奇动作选项，且只能在另一个生物的回合结束时使用。河童蛙在其回合开始时恢复已消耗的传奇动作。"
+    ],
+    "legendary": [
+      {
+        "name": "起身",
+        "ENG_name": "Stand",
+        "entries": [
+          "如果河童蛙处于倒地状态，它会站起身。"
+        ]
+      },
+      {
+        "name": "震慑打击",
+        "ENG_name": "Stunning Strike",
+        "entries": [
+          "河童蛙选择其 5 尺内的一个生物。该生物必须通过{@dc 14}体质豁免检定，否则{@condition 震慑}直到河童蛙的下回合结束。"
+        ]
+      },
+      {
+        "name": "污泥爆破",
+        "ENG_name": "Muck Blast",
+        "entries": [
+          "河童蛙在其前方 15 尺锥形范围内呼出砾石与水。该区域内的每个生物必须进行{@dc 15}敏捷豁免检定，失败者受到 4（{@damage 1d8}）点钝击伤害外加 4（{@damage 1d8}）点寒冷伤害，并染患{@condition waterblight|MHMM|水属性异常}1 分钟，成功则伤害减半且不染患水属性异常。一个生物可以在其每回合结束时进行{@dc 15}体质豁免检定，成功则自行解除水属性异常。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "河童蛙是一种腹部可膨胀、背上长着龟壳状甲壳的两栖动物。它的头部、前腿、甲壳和尾巴上长着藻类般的绒毛，长着鸭嘴兽般的无齿喙和蹼足。它的眼睛是橙色的，具有两栖动物常见的横向瞳孔。它的头上有一个冠，看上去与神话中河童头顶的碟子极为相似。",
+            "当腹部未膨胀时，它用四肢行走；而一旦吞下足够的碎屑，它的腹部就会膨胀到难以置信的大小，并开始用后腿站立。",
+            "众所周知，河童蛙会吞下大量砾石，使其腹部膨胀到惊人的比例。在鼓腹状态下，河童蛙变得十分迟缓，但其攻击变得更加有力，一记践踏就能震裂大地。河童蛙在这种状态下的攻击可以用\"相扑般\"来形容。令人惊讶的是，即使腹部胀满，它们也能高高跃起。",
+            "众所周知，河童蛙会与{@creature arzuros|MHMM|青熊兽}发生冲突。在鼓腹状态下，有人见过它们在这类争斗中试图吞下青熊兽。然而，这些矮壮的牙兽对这些贪吃的两栖动物来说实在难以下咽。",
+            {
+              "type": "inset",
+              "name": "河童蛙",
+              "ENG_name": "Tetranadon",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "6",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-2",
+                      "1-2",
+                      "龙骨【中】",
+                      "(其)"
+                    ],
+                    [
+                      "3-6",
+                      "3-5",
+                      "河童蛙的皮",
+                      "(甲，武)"
+                    ],
+                    [
+                      "7-11",
+                      "6-10",
+                      "河童蛙的坚壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "12-13",
+                      "11-12",
+                      "河童蛙的喙",
+                      "(甲，武)"
+                    ],
+                    [
+                      "14-15",
+                      "13",
+                      "闪亮珠母",
+                      "(其)"
+                    ],
+                    [
+                      "16-19",
+                      "14-19",
+                      "水袋",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "河童蛙的圆盘",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的皮",
+                      "ENG_name": "Tetranadon Hide",
+                      "entries": [
+                        "穿戴此护甲期间，你可以用你的反应或附赠动作获得冷冻伤害抗性，直到你的下一回合结束。此属性一经使用，直到你完成一次长休前无法再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的坚壳",
+                      "ENG_name": "Tetranadon Carapace",
+                      "entries": [
+                        "护甲的肩部生出苔藓，一只{@link urinamako|https://twitter.com/mhkogath/status/1329337633428803586}（海参）会魔法般现身取食。无论你做什么，只要一眼看不到它，它总会重新出现在你的肩上。除了看起来有点可爱之外，它不提供任何益处。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的喙",
+                      "ENG_name": "Tetranadon Beak",
+                      "entries": [
+                        "{@i 快速进食。}与此护甲同调期间，只要是你在使用，你可以用附赠动作使用任何消耗品（如药水或食物）。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "水袋",
+                      "ENG_name": "Aqua Sac",
+                      "entries": [
+                        "穿戴此护甲期间，你在水下闭气的时间是正常情况的两倍。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的圆盘",
+                      "ENG_name": "Tetranadon Disc",
+                      "entries": [
+                        "{@i 回避距离UP（小）。}穿戴此护甲期间，你的敏捷豁免检定获得+1 加值。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的皮",
+                      "ENG_name": "Tetranadon Hide",
+                      "entries": [
+                        "{@i （仅限武僧）}与此护甲同调期间，你可以花一分钟冥想刻在此武器表面的纹样，恢复数量等于你熟练加值一半的已消耗气点。一旦使用此属性，直到你完成一次长休前，你无法再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的坚壳",
+                      "ENG_name": "Tetranadon Carapace",
+                      "entries": [
+                        "{@i （仅轻弩）}你的通常弹药额外造成 2 点穿刺伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的喙",
+                      "ENG_name": "Tetranadon Beak",
+                      "entries": [
+                        "当你与此武器同调并进行无武装打击时，若攻击掷骰掷出 20，目标被推离你 5 尺。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "水袋",
+                      "ENG_name": "Aqua Sac",
+                      "entries": [
+                        "与此武器同调期间，你每次长休可以施放一次{@spell 水下呼吸}法术。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "河童蛙的圆盘",
+                      "ENG_name": "Tetranadon Disc",
+                      "entries": [
+                        "{@i （仅限远程武器）瞄准强化。}在你用此武器进行攻击前，你可以用你的附赠动作使你在该攻击检定上获得优势。你可以使用此属性的次数等于你熟练加值的一半，完成一次长休后恢复所有已耗用的次数。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "其他素材效果",
+                  "ENG_name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "闪亮珠母",
+                      "ENG_name": "Shiny Nacre",
+                      "entries": [
+                        "{@i 在河童蛙体内形成的珠子；或许由魂魄构成。}当你打破这颗珠子时，一个灵魂逃脱而出，使你可以如同施放{@spell 死者交谈}法术般提出一个问题。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "龙骨【中】",
+                      "ENG_name": "Med Monsterbone",
+                      "entries": [
+                        "稀有护甲升级素材。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Tetranadon"
+  },
+  "en": {
+    "name": "Tetranadon",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 30
+    },
+    "passive": 9,
+    "trait": [
+      {
+        "name": "Amphibious",
+        "entries": [
+          "The tetranadon can breathe air and water."
+        ]
+      },
+      {
+        "name": "Bloated",
+        "entries": [
+          "When the tetranadon swallows a creature or misses its bite attack, its size increases. While bloated, the tetranadon is Huge and makes Strength checks and Strength saving throws with advantage. If the tetranadon lacks the room to become Huge, it attains the maximum size possible in the space available.",
+          "If the tetranadon regurgitates a creature or terrain after failing its Constitution saving throw, it is pushed back 10 feet, knocked {@condition prone}, and {@condition incapacitated} until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Standing Leap",
+        "entries": [
+          "The tetranadon's long jump is up to 20 feet and its high jump is up to 15 feet, without a running start. In addition, the tetranadon does not incur attacks of opportunity while moving with a jump."
+        ]
+      },
+      {
+        "name": "Sumo Strike",
+        "entries": [
+          "Whenever the tetranadon makes a palm strike attack, it can move 5 feet as part of the attack. If the tetranadon is not bloated, it makes the movement without provoking opportunity attacks."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The tetranadon makes two palm strike attacks. While enlarged, it makes four palm strike attacks. It can replace any one of these attacks with a water bolt attack."
+        ]
+      },
+      {
+        "name": "Palm Strike",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Bite (When not bloated only)",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. Miss: The tetranadon swallows a chunk of terrain and becomes bloated. {@h}17 ({@damage 4d6 + 3}) bludgeoning damage and the target is swallowed if it is a Medium or smaller creature. A swallowed creature is {@condition blinded} and {@condition restrained}, has total cover against attacks and other effects outside the tetranadon, and takes 10 ({@damage 3d6}) acid damage at the start of each of the tetranadon's turns.",
+          "The tetranadon's gullet can hold one creature or chunk of terrain at a time. While the tetranadon isn't {@condition incapacitated}, it can regurgitate the creature at any time (no action required) in a space within 5 feet of it, and is no longer bloated. The creature exits {@condition prone}.",
+          "If the tetranadon takes 20 damage or more on a single turn from a creature inside it (or 30 damage or more from a single creature outside of it), the tetranadon must succeed on a {@dc 15} Constitution saving throw at the end of that turn or regurgitate the swallowed creature or chunk of terrain and is no longer bloated. If it is a creature, it falls prone in a space within 10 feet of the tetranadon. If the tetranadon dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 10 feet of movement, exiting prone."
+        ]
+      },
+      {
+        "name": "Stomp (Bloated only)",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}19 ({@damage 3d10 + 3}) bludgeoning damage and the ground in a 10-foot-squared area adjacent to the tetranadon in the direction of the target becomes difficult terrain."
+        ]
+      },
+      {
+        "name": "Boulder Toss (Bloated only)",
+        "entries": [
+          "{@atk rw} {@hit 6} to hit, range 30/120 ft., one target. {@h}12 ({@damage 2d8 + 3}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Water Bolt (When not bloated only)",
+        "entries": [
+          "{@atk rw} {@hit 6} to hit, range 30/120 ft., one target. {@h}7 ({@damage 2d6}) cold damage and the creature must succeed on a {@dc 15} Constitution saving throw or be afflicted with {@condition waterblight|MHMM} for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Deadly Leap",
+        "entries": [
+          "If the tetranadon jumps at least 15 feet as part of its movement, it can then use this action to land on its feet in a space that contains one or more other creatures. Each of those creatures must succeed on a {@dc 15} Strength or Dexterity saving throw (target's choice) or be knocked {@condition prone} and take 17 ({@damage 4d6 + 3}) bludgeoning damage. On a successful save, the creature takes only half the damage, isn't knocked prone, and is pushed 5 feet out of the tetranadon's space into an unoccupied space of the creature's choice. If no unoccupied space is within range, the creature instead falls prone in the tetranadon's space."
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "The tetranadon can take 1 legendary action, choosing from the options below. Only one legendary action option can be used at a time and only at the end of another creature's turn. The tetranadon regains spent legendary actions at the start of its turn."
+    ],
+    "legendary": [
+      {
+        "name": "Stand",
+        "entries": [
+          "If the tetranadon is prone, it stands up."
+        ]
+      },
+      {
+        "name": "Stunning Strike",
+        "entries": [
+          "The tetranadon chooses a creature within 5 feet of it. That creature must succeed on a {@dc 14} Constitution saving throw or be {@condition stunned} until the end of the tetranadon's next turn."
+        ]
+      },
+      {
+        "name": "Muck Blast",
+        "entries": [
+          "The tetranadon exhales gravel and water in a 15-foot cone in front of it. Each creature in that area must make a {@dc 15} Dexterity saving throw, taking 4 ({@damage 1d8}) bludgeoning damage plus 4 ({@damage 1d8}) cold damage and be afflicted with {@condition waterblight|MHMM} for 1 minute on a failed save, or half as much damage and isn't afflicted with waterblight on a successful one. A creature can make a {@dc 15} Constitution saving throw at the end of each of its turns, ending the waterblight on itself on a success."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "The tetranadon is an amphibian with an inflatable belly and a turtle-like shell on their back. It has algae-like fur on its head, front legs, shell, and tail. With a toothless, platypus-like beak and webbed feet. Its eyes are orange and have the horizontal pupil common to amphibians. On its head is a crest that looks very similar to the head dish of the mythological Kappa.",
+            "When its belly is not inflated, it walks on all fours; once enough debris is swallowed, however, its belly inflates to an incredible size, and it starts standing on its hindlegs.",
+            "The tetranadon are known to swallow large amounts of gravel, which causes their belly to inflate to enormous proportions. In their bloated state, tetranadon become very sluggish, yet their attacks become more powerful, capable of shattering earth with a stomp. The tetranadon's attacks in this state can be described as \"sumo-like\". Surprisingly, they are capable of jumping high in the air even when their belly is inflated.",
+            "The tetranadon are known to clash with {@creature arzuros|MHMM}. When in their bloated state, they have been seen trying to swallow an arzuros during this battle. However the stocky fanged beasts are too difficult for the greedy amphibians to consume.",
+            {
+              "type": "inset",
+              "name": "Tetranadon",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "6",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-2",
+                      "1-2",
+                      "Med Monsterbone",
+                      "(O)"
+                    ],
+                    [
+                      "3-6",
+                      "3-5",
+                      "Tetranadon Hide",
+                      "(A,W)"
+                    ],
+                    [
+                      "7-11",
+                      "6-10",
+                      "Tetranadon Carapace",
+                      "(A,W)"
+                    ],
+                    [
+                      "12-13",
+                      "11-12",
+                      "Tetranadon Beak",
+                      "(A,W)"
+                    ],
+                    [
+                      "14-15",
+                      "13",
+                      "Shiny Nacre",
+                      "(O)"
+                    ],
+                    [
+                      "16-19",
+                      "14-19",
+                      "Aqua Sac",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "Tetranadon Disc",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Hide",
+                      "entries": [
+                        "While you are wearing this armor, you can use your reaction or bonus action to gain resistance to cold damage until the end of your next turn. Once you use this property, you cannot use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Carapace",
+                      "entries": [
+                        "Moss grows on the shoulders of your armor where a {@link urinamako|https://twitter.com/mhkogath/status/1329337633428803586} (sea cucumber) magically appears to feed on it. No matter what you do, the urinamako always reappears on your shoulder as soon as you lose sight of it. It provides no benefit, other than looking kinda cute."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Beak",
+                      "entries": [
+                        "{@i Speed Eating.} While you are attuned to this armor, you can use any consumable, such as a potion or food, as a bonus action; so long as you are the one consuming it."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Aqua Sac",
+                      "entries": [
+                        "You can hold breath underwater for twice as long as normal while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Disc",
+                      "entries": [
+                        "{@i Evade Extender (S).} You have a +1 bonus to Dexterity saving throws while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Hide",
+                      "entries": [
+                        "{@i (Monk only)} While you are attuned to this armor, you may spend one minute contemplating the patterns etched on this weapon's surface and regain a number of expended ki points equal to half your proficiency modifier. Once you use this property, you cannot use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Carapace",
+                      "entries": [
+                        "{@i (Bowgun only)} Your normal ammo deals an extra 2 piercing damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Beak",
+                      "entries": [
+                        "When you make an unarmed strike while attuned to this weapon, and roll a 20 for the attack roll, the target is pushed 5 feet away from you."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Aqua Sac",
+                      "entries": [
+                        "You can cast the {@spell water breathing} spell once per long rest, while attuned to this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Tetranadon Disc",
+                      "entries": [
+                        "{@i (Ranged weapon only) Aim Booster.} Before you make an attack with this weapon, you can use your bonus action to grant yourself advantage on the attack roll. You can use this property a number of times equal to 1/2 your proficiency modifier, regaining all expended uses when you finish a long rest."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Shiny Nacre",
+                      "entries": [
+                        "{@i Orb formed within the body of a Tetranadon; possibly made of soul.} When you break the orb a soul escapes allowing you to ask one question as if by the {@spell speak with dead} spell."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Med Monsterbone",
+                      "entries": [
+                        "Rare armor upgrade material."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

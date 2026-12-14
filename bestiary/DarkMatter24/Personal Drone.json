@@ -1,0 +1,313 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Personal Drone|DarkMatter24",
+  "id": "Personal Drone|DarkMatter24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "construct",
+  "traitTags": [
+    "Flyby"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 10,
+      "formula": "4d4"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "Thermalsight 60 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Machine Code"
+    ],
+    "trait": "",
+    "action": "",
+    "tokenHref": "",
+    "damageTags": "",
+    "miscTags": "",
+    "hasToken": "",
+    "hasFluffImages": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Personal Drone",
+    "source": "DarkMatter24",
+    "page": 186,
+    "size": [
+      "T"
+    ],
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 10,
+      "formula": "4d4"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 7,
+    "dex": 16,
+    "con": 10,
+    "int": 3,
+    "wis": 10,
+    "cha": 1,
+    "senses": [
+      "Thermalsight 60 ft."
+    ],
+    "passive": 10,
+    "immune": [
+      "poison",
+      "psychic"
+    ],
+    "conditionImmune": [
+      "blinded",
+      "charmed",
+      "deafened",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone"
+    ],
+    "languages": [
+      "Machine Code"
+    ],
+    "trait": [
+      {
+        "name": "Flyby",
+        "entries": [
+          "The drone doesn't provoke an {@action Opportunity Attack|XPHB} when it flies out of an enemy's reach."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Integrated Blaster (Assault Only)",
+        "entries": [
+          "{@atkr r} {@hit 5}, range 30/120 ft. {@h}5 ({@damage 2d4}) Radiant damage."
+        ]
+      },
+      {
+        "name": "Revival Protocol (Medical Only, 1/Day)",
+        "entries": [
+          "The drone restores 9 ({@dice 2d8}) {@variantrule Hit Points|XPHB} to a creature within 5 feet of it."
+        ]
+      },
+      {
+        "name": "Shield Projector (Shield Only)",
+        "entries": [
+          "The drone projects a shield around a creature within 5 feet of it. The next time that the creature is hit by an attack roll before the start of the drone's next turn, roll a {@dice d6} and add it to the creature's AC, potentially causing the attack to miss."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/DarkMatter24/Token/Personal Drone.webp"
+    },
+    "damageTags": [
+      "R"
+    ],
+    "miscTags": [
+      "RA"
+    ],
+    "hasToken": true,
+    "hasFluffImages": true,
+    "_versions": [
+      {
+        "name": "Personal Drone (Assault)",
+        "source": "DarkMatter24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Integrated Blaster (Assault Only)",
+                "with": "Integrated Blaster"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Revival Protocol (Medical Only, 1/Day)",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "Shield Projector (Shield Only)",
+              "force": true
+            }
+          ]
+        }
+      },
+      {
+        "name": "Personal Drone (Medical)",
+        "source": "DarkMatter24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Revival Protocol (Medical Only, 1/Day)",
+                "with": "Revival Protocol (1/Day)"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Integrated Blaster (Assault Only)",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "Shield Projector (Shield Only)",
+              "force": true
+            }
+          ]
+        }
+      },
+      {
+        "name": "Personal Drone (Omega)",
+        "source": "DarkMatter24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "replaceArr",
+              "replace": "Integrated Blaster (Assault Only)",
+              "items": {
+                "name": "Integrated Blaster",
+                "entries": [
+                  "{@atkr r} {@hit 5}, range 30/120 ft. {@h}5 ({@damage 2d6}) Radiant damage."
+                ]
+              }
+            },
+            {
+              "mode": "replaceArr",
+              "replace": "Revival Protocol (Medical Only, 1/Day)",
+              "items": {
+                "name": "Revival Protocol (1/Day)",
+                "entries": [
+                  "The drone restores 18 ({@dice 4d8}) {@variantrule Hit Points|XPHB} to a creature within 5 feet of it."
+                ]
+              }
+            },
+            {
+              "mode": "replaceArr",
+              "replace": "Shield Projector (Shield Only)",
+              "items": {
+                "name": "Shield Projector",
+                "entries": [
+                  "The drone projects a shield around a creature within 5 feet of it. The next time that the creature is hit by an attack roll before the start of the drone's next turn, roll a {@dice d8} and add it to the creature's AC, potentially causing the attack to miss."
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Personal Drone (Omni)",
+        "source": "DarkMatter24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Integrated Blaster (Assault Only)",
+                "with": "Integrated Blaster"
+              }
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Revival Protocol (Medical Only, 1/Day)",
+                "with": "Revival Protocol (1/Day)"
+              }
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Shield Projector (Shield Only)",
+                "with": "Shield Projector"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Personal Drone (Shield)",
+        "source": "DarkMatter24",
+        "_mod": {
+          "action": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Shield Projector (Shield Only)",
+                "with": "Shield Projector"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Integrated Blaster (Assault Only)",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "Revival Protocol (Medical Only, 1/Day)",
+              "force": true
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Personal Drone"
+  },
+  "mainSource": {
+    "source": "DarkMatter24",
+    "page": 186
+  },
+  "allSources": [
+    {
+      "source": "DarkMatter24",
+      "page": 186
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Bestial Spirit|XPHB",
+  "id": "Bestial Spirit|XPHB",
+  "Rules2024": true,
+  "source": "XPHB",
+  "page": 323,
+  "displayName": {
+    "zh": "野兽灵魄",
+    "en": "Bestial Spirit"
+  },
+  "mainSource": {
+    "source": "XPHB",
+    "page": 323
+  },
+  "allSources": [
+    {
+      "source": "XPHB",
+      "page": 323
+    },
+    {
+      "source": "TCE",
+      "page": 109
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 2,
+  "size": [
+    "S"
+  ],
+  "type": "beast",
+  "str": 18,
+  "dex": 11,
+  "con": 16,
+  "int": 4,
+  "wis": 14,
+  "cha": 5,
+  "traitTags": [
+    "Flyby",
+    "Pack Tactics",
+    "Water Breathing"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.3,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Bestial Spirit|TCE"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Bestial Spirit|TCE"
+  ],
+  "zh": {
+    "name": "野兽灵魄",
+    "summonedBySpell": "野兽召唤术|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶"
+      }
+    ],
+    "hp": {
+      "special": "20（仅天空）或 30（仅大地与海洋）+5×每比 2 环高的法术环阶"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "（仅陆地）"
+      },
+      "fly": {
+        "number": 60,
+        "condition": "（仅气）"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "（仅水）"
+      }
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Flyby (Air Only)",
+        "name": "飞掠（仅天空）",
+        "entries": [
+          "灵魄飞行离开敌人的触及范围时不会引发{@action 借机攻击|XPHB|借机攻击}。"
+        ]
+      },
+      {
+        "ENG_name": "Pack Tactics (Land and Water Only)",
+        "name": "集群战术（仅大地与海洋）",
+        "entries": [
+          "若灵魄的攻击目标生物 5 尺内存在有至少一名灵魄未{@condition 失能|XPHB}的盟友，则灵魄对该生物进行的攻击检定具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Water Breathing (Water Only)",
+        "name": "水下呼吸（仅海洋）",
+        "entries": [
+          "灵魄只能在水下呼吸。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的撕裂攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Rend",
+        "name": "撕裂",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}， 触及 5 尺。 {@h}{@damage 1d8 + 4 + 法术等级}穿刺伤害。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Bestial Spirit (Air)",
+        "name": "野兽灵魄（天空）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "水下呼吸（仅海洋）",
+                "集群战术（仅大地与海洋）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "飞掠（仅天空）",
+                "with": "飞掠"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "traitTags": [
+          "Flyby"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Bestial Spirit (Land)",
+        "name": "野兽灵魄（大地）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "水下呼吸（仅海洋）",
+                "飞掠（仅天空）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "集群战术（仅大地与海洋）",
+                "with": "集群战术"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "traitTags": [
+          "Pack Tactics"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3,
+        "translator": "威世智慧汉化组"
+      },
+      {
+        "ENG_name": "Bestial Spirit (Water)",
+        "name": "野兽灵魄（海洋）",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "飞掠（仅天空）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "集群战术（仅大地与海洋）",
+                "with": "集群战术"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 每比二环高一法术环阶 5"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "traitTags": [
+          "Pack Tactics",
+          "Water Breathing"
+        ],
+        "hasToken": true,
+        "translator": "威世智慧汉化组"
+      }
+    ],
+    "ENG_name": "Bestial Spirit"
+  },
+  "en": {
+    "name": "Bestial Spirit",
+    "summonedBySpell": "Summon Beast|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "20 (Air only) or 30 (Land and Water only) + 5 for each spell level above 2"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "(Land only)"
+      },
+      "fly": {
+        "number": 60,
+        "condition": "(Air only)"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "(Water only)"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 12,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Flyby (Air Only)",
+        "entries": [
+          "The spirit doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks} when it flies out of an enemy's reach."
+        ]
+      },
+      {
+        "name": "Pack Tactics (Land and Water Only)",
+        "entries": [
+          "The spirit has {@variantrule Advantage|XPHB} on an attack roll against a creature if at least one of the spirit's allies is within 5 feet of the creature and the ally doesn't have the {@condition Incapacitated|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Water Breathing (Water Only)",
+        "entries": [
+          "The spirit can breathe only underwater."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of Rend attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Rend",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 4} + {@summonSpellLevel} Piercing damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Bestial Spirit (Air)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Water Breathing (Water Only)",
+                "Pack Tactics (Land and Water Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Flyby (Air Only)",
+                "with": "Flyby"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "traitTags": [
+          "Flyby"
+        ],
+        "hasToken": true
+      },
+      {
+        "name": "Bestial Spirit (Land)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Water Breathing (Water Only)",
+                "Flyby (Air Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Pack Tactics (Land and Water Only)",
+                "with": "Pack Tactics"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "traitTags": [
+          "Pack Tactics"
+        ],
+        "hasToken": true,
+        "foundryTokenScale": 1.3
+      },
+      {
+        "name": "Bestial Spirit (Water)",
+        "source": "XPHB",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Air Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Pack Tactics (Land and Water Only)",
+                "with": "Pack Tactics"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5 for each spell level above 2"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "traitTags": [
+          "Pack Tactics",
+          "Water Breathing"
+        ],
+        "hasToken": true
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Bestial Spirit.webp"
+          },
+          "width": 1475,
+          "height": 1440
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XPHB/Bestial Spirit.webp"
+          },
+          "width": 1475,
+          "height": 1440
+        }
+      ]
+    }
+  }
+}

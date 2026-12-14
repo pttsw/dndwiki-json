@@ -1,0 +1,778 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ukanlos|MHMM",
+  "id": "Ukanlos|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "崩龙",
+    "en": "Ukanlos"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "G"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 24,
+  "dex": 14,
+  "con": 26,
+  "int": 10,
+  "wis": 13,
+  "cha": 10,
+  "save": {
+    "dex": "+8",
+    "con": "+14",
+    "wis": "+7"
+  },
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "paralyzed"
+  ],
+  "cr": "20",
+  "environment": [
+    "arctic"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/rw6orli.png",
+  "traitTags": [
+    "Legendary Resistances",
+    "Magic Resistance"
+  ],
+  "senseTags": [
+    "SD",
+    "T"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "C",
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "prone",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "崩龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 277,
+      "formula": "15d20 + 120"
+    },
+    "speed": {
+      "walk": 40,
+      "burrow": 30
+    },
+    "skill": {
+      "perception": "+7"
+    },
+    "senses": [
+      "黑暗视觉 120 尺",
+      "震颤感知 120 尺"
+    ],
+    "passive": 17,
+    "immune": [
+      "cold",
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法武器",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "冰上行走",
+        "ENG_name": "Ice Walk",
+        "entries": [
+          "崩龙无需进行属性检定即可在冰面上移动和攀爬。此外，由冰或雪构成的困难地形不会让它消耗额外移动。"
+        ]
+      },
+      {
+        "name": "魔法抗性",
+        "ENG_name": "Magic Resistance",
+        "entries": [
+          "崩龙对抗法术和其他魔法效应的豁免检定具有优势。"
+        ]
+      },
+      {
+        "name": "传奇抗性（3/日）",
+        "ENG_name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "崩龙豁免检定失败时，可以选择改为成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "崩龙进行三次攻击：一次啃咬、一次爪击和一次尾击。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atk mw} 命中{@hit 13}，触及 10 尺，单一目标。{@h}29（{@damage 4d10 + 7}）点穿刺伤害。如果目标是生物，它被{@condition 受擒}（逃脱{@dc 21}）。此擒抱结束前，目标处于{@condition 束缚}状态，且崩龙无法啃咬其他目标。"
+        ]
+      },
+      {
+        "name": "爪击",
+        "ENG_name": "Claw",
+        "entries": [
+          "{@atk mw} 命中{@hit 13}，触及 15 尺，单一目标。{@h}14（{@damage 2d6 + 7}）点挥砍伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 13}，触及 20 尺，单一目标。{@h}25（{@damage 4d8 + 7}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "冰束{@recharge 5}",
+        "ENG_name": "Ice Beam {@recharge 5}",
+        "entries": [
+          "崩龙呼出一股冰流，形成一条 10 尺宽、120 尺长的直线。该直线内的每个生物必须进行{@dc 21}敏捷豁免检定，失败者受到 45（{@damage 13d6}）点寒冷伤害并被冰{@condition 束缚}，成功则伤害减半且不被束缚。",
+          "被{@condition 束缚}的生物可以进行{@dc 18}力量检定，成功则从冰中脱身。冰被摧毁则该效应结束。冰的 AC 为 12，生命值 30，对挥砍和穿刺伤害具有抗性，免疫毒素和心灵伤害，并且易受火焰伤害。"
+        ]
+      },
+      {
+        "name": "碾压",
+        "ENG_name": "Crush",
+        "entries": [
+          "如果崩龙用其全部移动直起身子以後腿站立，它可以用其动作将身体砸落在其位置 10 尺内一个包含一个或多个其他生物的区域。这些生物必须通过{@dc 22}力量或敏捷豁免检定（目标自选），失败者被击至{@condition 倒地}并受到 21（{@damage 4d6 + 7}）点钝击伤害外加 21（{@damage 4d6 + 7}）点寒冷伤害。豁免成功的生物只受到一半伤害，不被击倒，并被推出崩龙的空间 5 尺，进入该生物选择的一个未被占据的空间。若范围内没有未被占据的空间，该生物改为在崩龙的空间中倒地。"
+        ]
+      },
+      {
+        "name": "抛飞",
+        "ENG_name": "Launch",
+        "entries": [
+          "崩龙将其铲状颌部掘入一个生物或物件下方的地面。若是生物，它必须进行{@dc 22}敏捷豁免检定，否则被抛到 40 尺高的空中并飞离崩龙 15 尺，落地时受到 10（{@dice 3d6}）点伤害。若目标落点处有一个生物，该生物必须进行同样的豁免检定，否则受到同等的伤害。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "抛掷",
+        "ENG_name": "Toss",
+        "entries": [
+          "崩龙使用其抛飞。"
+        ]
+      },
+      {
+        "name": "侦查",
+        "ENG_name": "Detect",
+        "entries": [
+          "崩龙进行一次感知（{@skill 察觉}）检定。"
+        ]
+      },
+      {
+        "name": "游泳（消耗 2 个动作）",
+        "ENG_name": "Swim (Costs 2 Actions)",
+        "entries": [
+          "崩龙半潜入地下，露出其剃刀般锋利的背脊，并移动至多其掘地速度。此移动期间它可以穿过其他生物。崩龙穿过的任何生物必须通过{@dc 16}敏捷豁免检定，否则受到 20（{@damage 3d6 + 7}）点挥砍伤害并被击至{@condition 倒地}。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "据说这种神秘的飞龙只在大雪崩之后现身于雪山深处。人们常见它在行进间将冰块与岩石碾成粉末，多数人称之为崩龙，尽管也有传言说它可能就是白色之神……崩龙是一种与{@creature 霸龙|MHMM}关系密切的飞龙。起初，与霸龙一样，由于无法归入任何其他类别，崩龙被归类为古龙，但经过大量研究后发现它是一种大型飞龙。",
+            "崩龙是顶级掠食者，几乎可以随意取食任何东西。{@creature Popo|MHMM|波波}、{@creature Bulldrome|MHMM|野猪王}和{@creature Anteka|MHMM|雪鹿}等动物是常见的猎物。然而作为不加拣择的进食者，崩龙也会捕食其他掠食者，如{@creature Tigrex|MHMM|轰龙}、{@creature Barioth|MHMM|冰牙龙}、{@creature Khezu|MHMM|奇怪龙}、{@creature Blangonga|MHMM|雪狮子王}、阿比奥鲁古、多拉久罗斯、{@creature Deviljho|MHMM|恐暴龙}，甚至{@creature Kirin|MHMM|麒麟}或{@creature Kushala Daora|MHMM|钢龙}等古龙也是这些巨兽的盘中餐。崩龙还会吃冰并吸收矿物质，不过这种巨兽体型庞大，要吃的冰量将十分惊人。",
+            "崩龙的身体结构与霸龙十分相似，同样采取四足步态。它长着银白色的甲壳，背部排列着一排巨大而锯齿状的鳍。它的脸小而紧凑，生有发着黄光的眼睛、锋利的牙齿和一副巨大的铲状颌。这副巨大的锯齿铲状颌使它能铲起大块冰砾，也能轻松在冰中掘进。崩龙长有极为坚韧的流线型甲壳，脊背延伸出宽大的剃刀般锋利的鳍，使其能在冰中\"游泳\"。",
+            "崩龙能从口中射出冰束攻击任何胆敢伤害它的蠢货，还已知会用沉重的体重碾压对手，它的双颌足以咬碎冰块与岩石。尽管体型巨大、体重惊人，崩龙却能跳出相当远的距离。为了在严酷天气中生存，这种生物的硬壳之下可能积有一层厚厚的脂肪。这层肉在其前臂下方清晰可见，呈现出淡蓝色的下层肉。这头巨兽还会在进食后长时间冬眠以度过难关。",
+            "崩龙过着独居生活，只在偏远冰封地区被人遇到。它对任何入侵其领地者都凶猛异常。人们发现，崩龙会在冬眠醒来后袭击并摧毁建在其领地内的村庄。",
+            {
+              "type": "inset",
+              "name": "崩龙",
+              "ENG_name": "Ukanlos",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "20",
+                      "剥取",
+                      "6"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-7",
+                      "崩龙的坚壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "8-12",
+                      "崩龙的腹鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "13-14",
+                      "崩龙的掘爪",
+                      "(甲，武)"
+                    ],
+                    [
+                      "15-16",
+                      "崩龙的鳍",
+                      "(甲，武)"
+                    ],
+                    [
+                      "17-18",
+                      "崩龙的尾巴",
+                      "(甲，武)"
+                    ],
+                    [
+                      "19",
+                      "崩龙的铲颚",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "崩龙的宝玉",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "崩龙的坚壳",
+                      "ENG_name": "Ukanlos Carapace",
+                      "entries": [
+                        "与此护甲同调期间，你可以随意召唤一只{@item Decanter of Endless Water|DMG|无尽水瓶}（DMG 161），但它一旦离开你的手中，便会消失于空气中。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的腹鳞",
+                      "ENG_name": "Ukanlos Underscale",
+                      "entries": [
+                        "{@i 耐震。}穿戴此护甲期间，你不会被打成{@condition 倒地}状态。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的掘爪",
+                      "ENG_name": "Ukanlos Digger",
+                      "entries": [
+                        "与此护甲同调期间，你可以施放{@spell 地动术}法术。一旦使用此属性，直到你完成一次长休前，你无法再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的鳍",
+                      "ENG_name": "Ukanlos Fin",
+                      "entries": [
+                        "穿戴此护甲期间，你拥有 120 尺的黑暗视觉，且依赖视觉的感知（{@skill 察觉}）检定具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的尾巴",
+                      "ENG_name": "Ukanlos Tail",
+                      "entries": [
+                        "穿戴此护甲期间，你可以如同站在实地般在任何液体表面站立和移动。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的铲颚",
+                      "ENG_name": "Ukanlos Shoveljaw",
+                      "entries": [
+                        "你的护甲上有一枚水从碗中倾泻而出的纹章。你可以用一个动作说出护甲的命令词，召唤一个{@creature 水元素}，如同你施放了{@spell 咒唤元素}法术。一旦使用此属性，直到你完成一次长休前，你无法再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的宝玉",
+                      "ENG_name": "Ukanlos Gem",
+                      "entries": [
+                        "穿戴此护甲期间，你免疫冷冻伤害。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "崩龙的坚壳",
+                      "ENG_name": "Ukanlos Carapace",
+                      "entries": [
+                        "{@i 装填速度UP。}与此武器同调期间，你可以用自由动作进行装填。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的腹鳞",
+                      "ENG_name": "Ukanlos Underscale",
+                      "entries": [
+                        "与此武器同调期间，你的寒冷法术无视生物的寒冷伤害抗性。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的掘爪",
+                      "ENG_name": "Ukanlos Digger",
+                      "entries": [
+                        "{@i （仅限弓）}每当你为箭矢涂抹涂层时，你可以多涂抹 5 支。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的鳍",
+                      "ENG_name": "Ukanlos Fin",
+                      "entries": [
+                        "持握此武器时，你可以用一个动作发出刺耳的咆哮。15 尺半径内每个将你视为敌人的生物必须进行一次{@dc 16}的感知豁免。豁免失败的生物对你{@condition 恐慌}1 分钟。该生物在其每个回合结束时可以重复该豁免，成功则对自己结束此效应。如果生物豁免成功或效应对其结束，该生物在 24 小时内免疫此效应。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的尾巴",
+                      "ENG_name": "Ukanlos Tail",
+                      "entries": [
+                        "与此武器同调期间，你的法术攻击掷骰和法术豁免 DC 获得+2 加值。当你施放的法术造成寒冷伤害时（如{@spell 冰刃|XGE}或{@spell 史尼洛雪球群|XGE}法术），该加值提升为+4。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的铲颚",
+                      "ENG_name": "Ukanlos Shoveljaw",
+                      "entries": [
+                        "{@i （仅限术士和法师）}这件武器拥有 10 枚符文。持握它时，你可以用一个动作消耗 1 枚或多枚符文，用你的法术豁免 DC 从其中施放以下法术之一：{@spell 冰刃|XGE}（1 枚符文）、{@spell 冰风暴}（4 枚符文）或{@spell 冰墙术}（4 枚符文）。这把武器每天黎明恢复 1d6+4 枚已耗用的符文。若你耗尽最后一枚符文，它将有一周时间无法恢复任何符文。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "崩龙的宝玉",
+                      "ENG_name": "Ukanlos Gem",
+                      "entries": [
+                        "与这件武器同调时，你的寒冷法术对具有寒冷伤害抗性的生物造成全额伤害，对具有寒冷伤害免疫的生物造成一半伤害。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Ukanlos"
+  },
+  "en": {
+    "name": "Ukanlos",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 277,
+      "formula": "15d20 + 120"
+    },
+    "speed": {
+      "walk": 40,
+      "burrow": 30
+    },
+    "skill": {
+      "perception": "+7"
+    },
+    "senses": [
+      "darkvision 120 ft.",
+      "tremorsense 120 ft."
+    ],
+    "passive": 17,
+    "immune": [
+      "cold",
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical weapons",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Ice Walk",
+        "entries": [
+          "The ukanlos can move across and climb icy surfaces without needing to make an ability check. Additionally, difficult terrain composed of ice or snow doesn't cost it extra moment."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The ukanlos has advantage on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If the ukanlos fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ukanlos makes three attacks; one with its bite, one with its claw and one with its tail."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 13} to hit, reach 10 ft., one target. {@h}29 ({@damage 4d10 + 7}) piercing damage. If the target is a creature, it is {@condition grappled} (escape {@dc 21}) . Until this grapple ends, the target is {@condition restrained}, and the ukanlos can't bite another target."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 13} to hit, reach 15 ft., one target. {@h}14 ({@damage 2d6 + 7}) slashing damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 13} to hit, reach 20 ft., one target. {@h}25 ({@damage 4d8 + 7}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Ice Beam {@recharge 5}",
+        "entries": [
+          "The ukanlos exhales a stream of ice in a 120-foot line that is 10 feet wide. Each creature in that line must make a {@dc 21} Dexterity saving throw, taking 45 ({@damage 13d6}) cold damage and is {@condition restrained} by the ice on a failed save, or half as much damage on a successful one and is not {@condition restrained}.",
+          "The {@condition restrained} creature can make a {@dc 18} Strength check, escaping from the ice on a success. The effect ends if the ice is destroyed. The ice has AC 12, 30 hit points, resistance to slashing and piercing damage, immunity to poison and psychic damage, and vulnerable to fire damage."
+        ]
+      },
+      {
+        "name": "Crush",
+        "entries": [
+          "If the ukanlos uses all of its movement to rise up on its hindlegs, it can then use its action to slams its body in an area within 10 feet of its location that contains one or more other creatures. Each of those creatures must succeed on a {@dc 22} Strength or Dexterity saving throw (target's choice) or be knocked {@condition prone} and take 21 ({@damage 4d6 + 7}) bludgeoning damage + 21 ({@damage 4d6 + 7}) cold damage. On a successful save, the creature takes only half the damage, isn't knocked {@condition prone}, and is pushed 5 feet out of the ukanlos's space into an unoccupied space of the creature's choice. If no unoccupied space is with in range, the creature instead falls {@condition prone} in the ukanlos's space."
+        ]
+      },
+      {
+        "name": "Launch",
+        "entries": [
+          "The Ukanlos digs its shovel-like jaw into the ground under a creature or object. If it is a creature, they must make a {@dc 22} Dexterity saving throw or be tossed 40 feet up in the air and 15 feet away from the Ukanlos taking 10 ({@dice 3d6}) upon landing. If there is a creature in the location the target lands, they must make the same saving throw or take the same amount of damage."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Toss",
+        "entries": [
+          "The ukanlos uses its Launch."
+        ]
+      },
+      {
+        "name": "Detect",
+        "entries": [
+          "The ukanlos makes a Wisdom ({@skill Perception}) Check."
+        ]
+      },
+      {
+        "name": "Swim (Costs 2 Actions)",
+        "entries": [
+          "The ukanlos digs partially under the ground and exposing its razor sharp back and moves up to its burrow speed, during this move it may move through other creatures. Any creatures the ukanlos moves through must succeed on a {@dc 16} Dexterity saving throw or take 20 ({@damage 3d6 + 7}) slashing damage and be knocked {@condition prone}."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "A mysterious wyvern said only to appear after large avalanches deep in the snowy mountains. Often seen crushing ice balls and rock into powder in its stride, it's known to most as Ukanlos, although there are whisperings it may be the white god... Ukanlos is a Flying Wyvern that is closely related to the {@creature Akantor|MHMM}. Originally, like Akantor, Ukanlos was classified as a Elder Dragon due to it not fitting in any other class but after much research it has been found to be a large species of Flying Wyvern.",
+            "Ukanlos are apex predators that can virtually feed on anything they'd want. Animals like {@creature Popo|MHMM}, {@creature Bulldrome|MHMM}, and {@creature Anteka|MHMM} are common prey. However being indiscriminate feeders Ukanlos will also prey on other predators such as {@creature Tigrex|MHMM}, {@creature Barioth|MHMM}, {@creature Khezu|MHMM}, {@creature Blangonga|MHMM}, Abiorugu, Doragyurosu, {@creature Deviljho|MHMM} and even Elder Dragons such as {@creature Kirin|MHMM} or {@creature Kushala Daora|MHMM} are fair game for these behemoths. Ukanlos will also eat the ice and absorb minerals, however this beast is rather large so the amount of ice it would have to eat would be huge.",
+            "Ukanlos closely resembles Akantor in body structure and possesses the same quadrupedal gait. It has a silvery-white carapace which features a row of large, jagged fins along its back. It has a small, compact face which features glowing yellow eyes, sharp teeth, and a massive, shovel-like jaw. Its massive serrated shovel-like jaw allows it to fling up large chunks of ice and to dig through the ice with ease. Ukanlos has grown an extremely tough and streamlined carapace with large razor sharp fins running along its spine to \"swim\" though the ice.",
+            "The Ukanlos can produce an ice beam from its mouth to attack anything foolish enough to attempt to harm it, and is known to use its heavy body weight to crush opponents and its jaws are capable of crushing ice and rock alike. Despite its great size and weight, Ukanlos is known to be able to leap significant distances. In order to survive the weather this creature may have a large layer of fat underneath its hard shell. This layer of flesh is visible underneath its forearms, showing a light-blue underflesh. This beast also hibernate for vast periods of time to survive after feeding.",
+            "Ukanlos lives a solitary life, and has only ever been encountered in remote, frozen regions. It is fiercely territorial to any who intrude upon its land. Ukanlos have been found to attack and destroy villages that are built in its territory after waking from hibernation.",
+            {
+              "type": "inset",
+              "name": "Ukanlos",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "20",
+                      "Carves",
+                      "6"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-7",
+                      "Ukanlos Carapace",
+                      "(A,W)"
+                    ],
+                    [
+                      "8-12",
+                      "Ukanlos Underscale",
+                      "(A,W)"
+                    ],
+                    [
+                      "13-14",
+                      "Ukanlos Digger",
+                      "(A,W)"
+                    ],
+                    [
+                      "15-16",
+                      "Ukanlos Fin",
+                      "(A,W)"
+                    ],
+                    [
+                      "17-18",
+                      "Ukanlos Tail",
+                      "(A,W)"
+                    ],
+                    [
+                      "19",
+                      "Ukanlos Shoveljaw",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "Ukanlos Gem",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Carapace",
+                      "entries": [
+                        "You can conjure a {@item Decanter of Endless Water|DMG} (DMG 161) at will while you are attuned to this armor, but if it leaves your hands, it vanishes into thin air."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Underscale",
+                      "entries": [
+                        "{@i Tremor-Proof.} You cannot be knocked {@condition prone} while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Digger",
+                      "entries": [
+                        "While you are attuned to this armor, you can cast the {@spell move earth} spell. Once you use this property, you cannot use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Fin",
+                      "entries": [
+                        "You have {@sense darkvision} out to a range of 120 feet and you have advantage on Wisdom ({@skill Perception}) checks that rely on sight while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Tail",
+                      "entries": [
+                        "You can stand on and move across any liquid surface as if it were solid ground while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Shoveljaw",
+                      "entries": [
+                        "You have an emblem of water pouring out of a bowl on your armor. You can use an action to speak the armor's command word and summon a {@creature water elemental}, as if you had cast the {@spell conjure elemental} spell. Once you use this property, you cannot use it again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Gem",
+                      "entries": [
+                        "You have immunity to cold damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Carapace",
+                      "entries": [
+                        "{@i Quick Load.} You can reload as a free action while you are attuned to this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Underscale",
+                      "entries": [
+                        "Your cold spells ignore a creature's resistance to cold damage while you are attuned to this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Digger",
+                      "entries": [
+                        "{@i (Bow only)} Whenever you apply a coating to your arrows, you can coat up to 5 more."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Fin",
+                      "entries": [
+                        "While you are holding this weapon, you can use an action to let out a cacophonous roar. Each creature in a 15-foot radius that considers you an enemy, must make a {@dc 16} Wisdom saving throw. On a failed save, the creature becomes {@condition frightened} of you for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a creature's saving throw is successful or the effect ends for it, the creature is immune to this effect for 24 hours."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Tail",
+                      "entries": [
+                        "You gain a + 2 bonus to your spell attack rolls and spell save DC while attuned to this weapon. This bonus increases to +4 when the spell you are casting deals cold damage, such as {@spell ice knife|XGE} or {@spell snilloc's snowball swarm|XGE} spells."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Shoveljaw",
+                      "entries": [
+                        "{@i (Sorcerer & Wizard only)} This weapon has 10 runes. While holding it, you can use an action to expend 1 or more of its runes to cast one of the following spells from it, using your spell save DC: {@spell ice knife|XGE} (1 rune), {@spell ice storm} (4 runes), or {@spell wall of ice} (4 runes). The weapon regains 1d6 + 4 expended runes daily at dawn. If you expend the last rune it cannot regain any runes for one week."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Ukanlos Gem",
+                      "entries": [
+                        "While you are attuned to this weapon, your cold spells deal full damage to a creature that has resistance to cold damage and half damage to a creature that has immunity to cold damage."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

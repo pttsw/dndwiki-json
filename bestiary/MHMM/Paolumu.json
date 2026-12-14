@@ -1,0 +1,619 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Paolumu|MHMM",
+  "id": "Paolumu|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "浮空龙",
+    "en": "Paolumu"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 18,
+  "dex": 12,
+  "con": 18,
+  "int": 3,
+  "wis": 10,
+  "cha": 3,
+  "cr": "7",
+  "environment": [
+    "forest",
+    "grassland",
+    "hill",
+    "mountain",
+    "urban"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/mbtf1cM.png",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "P",
+    "T"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "浮空龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 142,
+      "formula": "15d10 + 60"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "skill": {
+      "acrobatics": "+4"
+    },
+    "passive": 10,
+    "trait": [
+      {
+        "name": "盲目恐慌",
+        "ENG_name": "Blind Panic",
+        "entries": [
+          "如果浮空龙在飞行中陷入{@condition 目盲}状态，它会惊慌失措，终止其膨胀效应并{@condition 倒地}坠落。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "浮空龙进行两次攻击：一次啃咬，一次尾击。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 7}，触及 10 尺，单一目标。{@h}15（{@damage 2d10 + 4}）点钝击伤害，膨胀状态下为 20（{@damage 3d10 + 4}）点钝击伤害。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atk mw} 命中{@hit 7}，触及 5 尺，单一目标。{@h}13（{@damage 2d8 + 4}）点穿刺伤害，膨胀状态下为 17（{@damage 3d8 + 4}）点穿刺伤害。"
+        ]
+      },
+      {
+        "name": "膨胀（短休或长休后充能）",
+        "ENG_name": "Enlarge (Recharges after a Short or Long Rest)",
+        "entries": [
+          "在 1 分钟内，浮空龙的体型连同它穿戴或携带的一切物品魔法般地增大。处于膨胀状态时，浮空龙为巨型，可以悬停，其基于力量的武器攻击额外掷一颗武器伤害骰（已计入攻击数据），且进行力量检定和力量豁免时具有优势。如果空间不足以让它变成巨型，它就增大到当前空间所能容纳的最大体型。"
+        ]
+      },
+      {
+        "name": "俯冲轰炸",
+        "ENG_name": "Dive Bomb",
+        "entries": [
+          "如果浮空龙处于飞行和膨胀状态，并朝一个目标直线俯冲至少 10 尺，它就可以使用此动作将自己的身体砸进一个包含一个或多个其他生物的空间。其中的每个生物必须通过{@dc 15}的力量或敏捷豁免（由目标选择），失败者被击倒为{@condition 倒地}状态并受到 31（{@damage 7d8}）点钝击伤害。豁免成功时，该生物只受一半伤害，不会{@condition 倒地}，并被推出浮空龙所在空间 5 尺，进入由其选择的一个未被占据的空间。若范围内没有未被占据的空间，该生物改为在浮空龙所在空间内{@condition 倒地}。"
+        ]
+      },
+      {
+        "name": "狂风爆裂{@recharge 5}",
+        "ENG_name": "Wind Burst {@recharge 5}",
+        "entries": [
+          "浮空龙呼出一股强风，形成 60 尺长、5 尺宽的直线。该直线内的每个生物必须通过{@dc 15}的力量豁免，失败者受到 38（{@damage 11d6}）点雷鸣伤害并被击倒为{@condition 倒地}状态，成功者伤害减半且不会{@condition 倒地}。这股风洞会驱散气体或蒸汽，并熄灭该区域内的蜡烛、火把和类似的无保护火焰；受保护的火焰（如提灯）会剧烈摇曳，并有 50%的概率被吹灭。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "浮空龙是一种形似蝙蝠的飞龙，外观略似洪都拉斯白蝙蝠。与那种蝙蝠一样，浮空龙全身覆盖白色毛皮，脸部呈粉色。虽然长有毛皮，浮空龙的背部、腹部和尾巴上也覆盖着一些棕色鳞片。浮空龙长着类似啮齿动物的门牙，这是因为它的食物是珊瑚上产下的卵——它凭借惊人的呼吸之力将卵吸入。",
+            "浮空龙的颈部内侧有一个特殊的气囊，吸入足够的空气后便会膨胀。气囊一旦膨胀，浮空龙就能像气球一样漂浮在空中，从上方攻击敌人。漂浮时，浮空龙会用坚硬的尾巴近距离痛击敌人。浮空龙还能向敌人吐出狂风，也可以利用吸气之力将猎人拉近，或使其踉跄。",
+            "浮空龙性情相当温和，除非受到威胁挑衅。一旦被激怒，它们会变得极富攻击性。",
+            {
+              "type": "inset",
+              "name": "浮空龙",
+              "ENG_name": "Paolumu",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "7",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-5",
+                      "浮空龙的鳞",
+                      "(甲，武)"
+                    ],
+                    [
+                      "6-8",
+                      "6-8",
+                      "浮空龙的甲壳",
+                      "(甲，武)"
+                    ],
+                    [
+                      "9-11",
+                      "9-12",
+                      "滋养提取物",
+                      "(其)"
+                    ],
+                    [
+                      "12-15",
+                      "13-16",
+                      "浮空龙的毛皮",
+                      "(甲，武)"
+                    ],
+                    [
+                      "16-19",
+                      "17-19",
+                      "浮空龙的翼膜",
+                      "(甲，武)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "浮空龙的宝玉",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的鳞",
+                      "ENG_name": "Paolumu Scale",
+                      "entries": [
+                        "穿戴此护甲期间，你可以用你的反应或附赠动作获得对寒冷伤害的抗性，直至你的下回合结束。你可以使用此属性两次，在完成一次长休后恢复所有已耗用的次数。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的甲壳",
+                      "ENG_name": "Paolumu Shell",
+                      "entries": [
+                        "穿戴此护甲期间，你的{@skill 特技}检定获得+2 加值。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的毛皮",
+                      "ENG_name": "Paolumu Pelt",
+                      "entries": [
+                        "{@i 耐力急速回复+1。}穿戴此护甲期间，你可以用一个动作每日一次从其中施放{@spell 加速术}法术，但施放时只能以你自己为目标，且在该法术结束时你获得 2 级{@condition 力竭}。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的翼膜",
+                      "ENG_name": "Paolumu Webbing",
+                      "entries": [
+                        "{@i 风压耐性。}穿戴此护甲期间，你施放的法术（如{@spell 云雾术}）不再能被风（无论魔法与否）驱散。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的宝玉",
+                      "ENG_name": "Lumu Gem",
+                      "entries": [
+                        "与此护甲同调期间，你可以从其中施放{@spell 变巨/缩小术}法术。一旦使用此属性，在完成一次长休前你不能再次使用。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的鳞",
+                      "ENG_name": "Paolumu Scale",
+                      "entries": [
+                        "与此武器同调期间，你的敏捷豁免获得+1 加值。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的甲壳",
+                      "ENG_name": "Paolumu Shell",
+                      "entries": [
+                        "与此武器同调期间，你可以用一个动作说出其命令语，呼出一股 45 尺长、5 尺宽的强风直线。该直线内的每个生物必须通过{@dc 14}的敏捷豁免，失败者受到{@damage 3d6}点雷鸣伤害并被击倒为{@condition 倒地}状态，成功者伤害减半且不会倒地。",
+                        "一旦使用，此属性在完成一次长休前无法再次使用。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的毛皮",
+                      "ENG_name": "Paolumu Pelt",
+                      "entries": [
+                        "持握此武器期间，你在飞行时可以用附赠动作采取{@action 回避}动作。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的翼膜",
+                      "ENG_name": "Paolumu Webbing",
+                      "entries": [
+                        "{@i 骑乘名手。}与此武器同调期间，你尝试{@action Climb Onto a Bigger Creature|DMG|攀上更大的生物}（DMG 第 271 页）时的力量（{@skill 运动}）检定具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "浮空龙的宝玉",
+                      "ENG_name": "Lumu Gem",
+                      "entries": [
+                        "{@i （仅铳枪）炮术+。}与此武器同调期间，你的龙击炮每次长休可使用两次，且你可以将你的力量调整值加到炮击伤害上。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "其他素材效果",
+                  "ENG_name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "滋养提取物",
+                      "ENG_name": "Nourishing Extract",
+                      "entries": [
+                        "一种在制作{@item demondrug|AGMH|鬼人药}或{@item armorskin|AGMH|硬化药}药剂时代替{@item catalyst|AGMH|催化剂}的素材。在制作{@item max potion|AGMH|秘药}或{@item ancient potion|AGMH|古代秘药}时，它也可以用来代替{@item mega nutrients|AGMH|营养剂G}。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Paolumu"
+  },
+  "en": {
+    "name": "Paolumu",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 142,
+      "formula": "15d10 + 60"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "skill": {
+      "acrobatics": "+4"
+    },
+    "passive": 10,
+    "trait": [
+      {
+        "name": "Blind Panic",
+        "entries": [
+          "If the paolumu is flying and becomes {@condition blinded}. It panics, ending its enlarge and falls {@condition prone}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The paolumu makes two attacks: one with its bite and one with its tail."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 10 ft., one target. {@h}15 ({@damage 2d10 + 4}) bludgeoning damage, or 20 ({@damage 3d10 + 4}) bludgeoning damage while enlarged."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) piercing damage, or 17 ({@damage 3d8 + 4}) piercing damage while enlarged."
+        ]
+      },
+      {
+        "name": "Enlarge (Recharges after a Short or Long Rest)",
+        "entries": [
+          "For 1 minute, the paolumu magically increases in size, along with anything it is wearing or carrying. While enlarged, the paolumu is Huge, it can hover, roll one additional weapon damage die on Strength-based weapon attacks (included in the attacks), and makes Strength checks and Strength saving throws with advantage. If the paolumu lacks the room to become Huge, it attains the maximum size possible in the space available."
+        ]
+      },
+      {
+        "name": "Dive Bomb",
+        "entries": [
+          "If the paolumu is flying, enlarged and dives at least 10 feet straight toward a target it can then use this action to slam its body in a space that contains one or more other creatures. Each of those creatures must succeed on a {@dc 15} Strength or Dexterity saving throw (target's choice) or be knocked {@condition prone} and take 31 ({@damage 7d8}) bludgeoning damage. On a successful save, the creature takes only half the damage, isn't knocked {@condition prone}, and is pushed 5 feet out of the paolumu's space into an unoccupied space of the creature's choice. If no unoccupied space is with in range, the creature instead falls {@condition prone} in the paolumu's space."
+        ]
+      },
+      {
+        "name": "Wind Burst {@recharge 5}",
+        "entries": [
+          "The paolumu exhales blast of strong wind in a 60 foot line that is 5 feet wide. Each creature in that line must succeed on a {@dc 15} Strength saving throw, taking 38 ({@damage 11d6}) thunder damage and knocked {@condition prone} on a failed save or half as much on a successful one and not knocked {@condition prone}. The wind tunnel disperses gas or vapor, and it extinguishes candles, torches, and similar unprotected flames in the area. It causes protected flames, such as those of lanterns, to dance wildly and has a 50 percent chance to extinguish them."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Paolumu is a bat-like wyvern that slightly resembles the Honduran white bat. Like said bat species, Paolumu is covered in white fur and has a pink face. Though it is covered in fur, Paolumu also has some brown scales covering its back, underbelly, and tail. The Paolumu has rodent-like buck teeth this is because its diet consists of the eggs that comes off the coral which it sucks in using its incredible breathing power.",
+            "Inside of Paolumu's neck is a special air sac that inflates once it has sucked in enough air. Once its air sac has inflated, Paolumu is able to float in the air like a balloon and able to attack foes from above. While floating, Paolumu will use its hardtail to batter foes at close range. Paolumu is also able to breathe wind at foes, it can also use its inhaling powers to draw in hunters closer or to make them stagger.",
+            "Paolumu are fairly calm unless provoked by a threat. Once provoked, they will become aggressive.",
+            {
+              "type": "inset",
+              "name": "Paolumu",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "7",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-5",
+                      "1-5",
+                      "Paolumu Scale",
+                      "(A,W)"
+                    ],
+                    [
+                      "6-8",
+                      "6-8",
+                      "Paolumu Shell",
+                      "(A,W)"
+                    ],
+                    [
+                      "9-11",
+                      "9-12",
+                      "Nourishing Extract",
+                      "(O)"
+                    ],
+                    [
+                      "12-15",
+                      "13-16",
+                      "Paolumu Pelt",
+                      "(A,W)"
+                    ],
+                    [
+                      "16-19",
+                      "17-19",
+                      "Paolumu Webbing",
+                      "(A,W)"
+                    ],
+                    [
+                      "20",
+                      "20",
+                      "Lumu Gem",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Scale",
+                      "entries": [
+                        "While you are wearing this armor, you can use your reaction or bonus action to gain resistance to cold damage until the end of your next turn. You can use this property twice, regaining all uses when you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Shell",
+                      "entries": [
+                        "You have a +2 bonus to {@skill Acrobatics} checks while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Pelt",
+                      "entries": [
+                        "{@i Stamina Surge+1.} While wearing this armor, you can use an action to cast the {@spell haste} spell from it once per day, but can target only yourself when you do so and you gain 2 levels of {@condition exhaustion} when the spell ends."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Webbing",
+                      "entries": [
+                        "{@i Windproof.} Spells you cast such as {@spell fog cloud}, can no longer be dispersed by wind, magical or otherwise while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lumu Gem",
+                      "entries": [
+                        "While you are attuned to this armor, you can cast the {@spell enlarge/reduce|PHB|enlarge} spell from it. Once you use this property, you can't use it again until you finish a long rest."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Scale",
+                      "entries": [
+                        "You gain a +1 bonus to Dexterity saving throws while attuned to this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Shell",
+                      "entries": [
+                        "While you are attuned to this weapon, you can use an action to speak its command word and exhale a blast of strong wind in a 45-foot line that is 5 feet wide. Each creature in that line must succeed on a {@dc 14} Dexterity saving throw, taking {@damage 3d6} thunder damage and be knocked {@condition prone} on a failed save or half as much on a successful one and is not knocked prone.",
+                        "Once used, this property cannot be used again until you finish a long rest."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Pelt",
+                      "entries": [
+                        "While flying, you can take the {@action dodge} action as a bonus action while you hold this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Paolumu Webbing",
+                      "entries": [
+                        "{@i Master Mounter.} You have advantage on Strength ({@skill Athletics}) checks when attempting to {@action Climb Onto a Bigger Creature|DMG} (DMG p.271) while you are attuned to this weapon."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Lumu Gem",
+                      "entries": [
+                        "{@i (Gunlance only) Artillery+.} While attuned to this weapon, your wyvernfire can now be used twice per long rest and you can add your Strength modifier to the damage of your shell attacks."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "OTHER MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Nourishing Extract",
+                      "entries": [
+                        "A material that replaces the {@item catalyst|AGMH} for crafting {@item demondrug|AGMH} or {@item armorskin|AGMH} potions. It can also be used in place of {@item mega nutrients|AGMH} when crafting {@item max potion|AGMH}s or {@item ancient potion|AGMH}s."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

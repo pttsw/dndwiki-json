@@ -1,0 +1,316 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Beholder Zombie|MM",
+  "id": "Beholder Zombie|MM",
+  "Rules2024": false,
+  "source": "MM",
+  "page": 316,
+  "displayName": {
+    "zh": "眼魔丧尸",
+    "en": "Beholder Zombie"
+  },
+  "mainSource": {
+    "source": "MM",
+    "page": 316
+  },
+  "allSources": [
+    {
+      "source": "MM",
+      "page": 316
+    },
+    {
+      "source": "XMM",
+      "page": 347
+    }
+  ],
+  "translator": "不全书",
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "undead",
+  "str": 10,
+  "dex": 8,
+  "con": 16,
+  "int": 3,
+  "wis": 8,
+  "cha": 5,
+  "save": {
+    "wis": "+2"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "poisoned",
+    "prone"
+  ],
+  "cr": "5",
+  "environment": [
+    "underdark"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/beholder-zombie.opus"
+  },
+  "traitTags": [
+    "Undead Fortitude"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "CS",
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "paralyzed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Beholder Zombie|XMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Beholder Zombie|XMM"
+  ],
+  "zh": {
+    "name": "眼魔丧尸",
+    "reprintedAs": [
+      "眼魔丧尸|XMM"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 93,
+      "formula": "11d10 + 33"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 9,
+    "languages": [
+      "能理解深渊语和地底通用语，但无法说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Undead Fortitude",
+        "name": "不死坚韧",
+        "entries": [
+          "当空骸丧尸因受非光耀非重击伤害而使其生命值减至 0 时，它必须进行一次 DC 为 5＋所受伤害值的体质豁免，豁免成功则生命值降至 1。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 3} ，触及 5 尺，单一目标。{@h}14 ({@damage 4d6}) 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Ray",
+        "name": "眼波射线",
+        "entries": [
+          "僵尸从下列选项中随机选择发射一束魔法眼波射线，并指定身边 60 尺内它可以看到的一个目标。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Paralyzing Ray",
+                "name": "1. 麻痹射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 14}的体质豁免，豁免失败者将{@condition 麻痹}1 分钟。该目标可以在每个其自己回合结束时再次进行该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "2. Fear Ray",
+                "name": "2. 恐惧射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 14}的感知豁免，豁免失败者将陷入{@condition 恐慌}1 分钟。该目标可以在每个其自己回合结束时再次进行该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "3. Enervation Ray",
+                "name": "3. 弱能射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 14}的体质豁免，豁免失败者将受到 36（{@damage 8d8}）点暗蚀伤害，豁免成功则伤害减半。"
+              },
+              {
+                "ENG_name": "4. Disintegration Ray",
+                "name": "4. 解离射线",
+                "type": "itemSub",
+                "entries": [
+                  "目标必须进行一次{@dc 14}的敏捷豁免，豁免失败者将受到 45（{@damage 10d8}）点力场伤害，如果该伤害将目标的生命值降至 0，则其身体将化为一堆灰尘。",
+                  "如果目标是一个大型或更小体型的非魔法物件或魔法造物，则它的豁免直接失败。如果目标是巨型或更大体型的非魔法物件或魔法造物，则解离射线可以分解其中 10 尺立方的部分区域。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Beholder Zombie"
+  },
+  "en": {
+    "name": "Beholder Zombie",
+    "reprintedAs": [
+      "Beholder Zombie|XMM"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 93,
+      "formula": "11d10 + 33"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 9,
+    "languages": [
+      "understands Deep Speech and Undercommon but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Undead Fortitude",
+        "entries": [
+          "If damage reduces the zombie to 0 hit points, it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}14 ({@damage 4d6}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Ray",
+        "entries": [
+          "The zombie uses a random magical eye ray, choosing a target that it can see within 60 feet of it.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Paralyzing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Constitution saving throw or be {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Fear Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Enervation Ray",
+                "entry": "The targeted creature must make a {@dc 14} Constitution saving throw, taking 36 ({@damage 8d8}) necrotic damage on a failed save, or half as much damage on a successful one."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Disintegration Ray",
+                "entries": [
+                  "If the target is a creature, it must succeed on a {@dc 14} Dexterity saving throw or take 45 ({@damage 10d8}) force damage. If this damage reduces the creature to 0 hit points, its body becomes a pile of fine gray dust.",
+                  "If the target is a Large or smaller nonmagical object or creation of magical force, it is disintegrated without a saving throw. If the target is a Huge or larger nonmagical object or creation of magical force, this ray disintegrates a 10-foot cube of it."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Zombie|MM",
+    "origin": "Zombie|MM"
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Beholder Zombie.webp"
+          },
+          "width": 700,
+          "height": 805
+        }
+      ]
+    },
+    "zh": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Beholder Zombie.webp"
+          },
+          "width": 700,
+          "height": 805
+        }
+      ]
+    }
+  }
+}

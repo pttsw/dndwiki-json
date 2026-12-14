@@ -1,0 +1,409 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Suncatcher Scarab|ToB3",
+  "id": "Suncatcher Scarab|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB3",
+  "page": 338,
+  "displayName": {
+    "zh": "圣甲虫捕日者",
+    "en": "Suncatcher Scarab"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 338
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 338
+    }
+  ],
+  "size": [
+    "G"
+  ],
+  "type": "beast",
+  "str": 20,
+  "dex": 14,
+  "con": 18,
+  "int": 1,
+  "wis": 12,
+  "cha": 16,
+  "immune": [
+    "poison",
+    "radiant",
+    "thunder"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "poisoned",
+    "restrained"
+  ],
+  "cr": "10",
+  "environment": [
+    "desert",
+    "underground"
+  ],
+  "traitTags": [
+    "Siege Monster"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "I",
+    "P",
+    "R",
+    "T"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "poisoned",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "圣甲虫捕日者",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "10d20 + 40",
+      "average": 145
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 40,
+      "fly": {
+        "number": 15,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "passive": 11,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Discordant Drone",
+        "name": "不谐蜂鸣",
+        "entries": [
+          "圣甲虫捕日者 15 尺内的生物听不见彼此的话语且无法施放带有言语成分的法术。"
+        ]
+      },
+      {
+        "ENG_name": "Siege Monster",
+        "name": "攻城怪物",
+        "entries": [
+          "圣甲虫捕日者对物件和建筑造成双倍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Unstoppable",
+        "name": "势不可挡",
+        "entries": [
+          "穿过困难地形不会花费圣甲虫捕日者额外的移动力，且它的速度不能被缩小。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "圣甲虫捕日者进行三次啃咬攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} {@hit 9} 命中，触及范围 5 尺，单一目标。{@h}14（{@damage 2d8 + 5}）穿刺伤害加 7（{@damage 2d6}）毒素伤害，且目标必须成功通过{@dc 16}体质豁免检定否则将陷入{@condition 中毒}状态直到其下个回合结束。"
+        ]
+      },
+      {
+        "ENG_name": "Burrowing Burst",
+        "name": "爆发",
+        "entries": [
+          "如果圣甲虫捕日者在移动过程中掘进至少 20 尺，它可以使用此动作在一个包含一个或多个其他生物的空间出壳。这些生物以及圣甲虫空间 10 尺范围内的每个生物必须进行一次{@dc 16}敏捷豁免检定。失败时，生物受到 27（{@damage 6d8}）钝击伤害并被击倒{@condition 倒地}。成功时，生物受到一半伤害并被推出圣甲虫空间最多 10 尺，进入该生物选择的一个未占据空间。如果范围内没有未占据空间，则该生物改为在圣甲虫空间倒地{@condition 倒地}。圣甲虫空间 10 尺范围内的区域随后变为困难地形。"
+        ]
+      },
+      {
+        "ENG_name": "Wing Beat {@recharge 5}",
+        "name": "振翅 {@recharge 5}",
+        "entries": [
+          "圣甲虫捕日者快速振翅，在 60 英尺锥状区域内释放声音或光照。该区域内的每个生物必须进行一次{@dc 16}体质豁免检定。效应取决于鞘翅是开放还是闭合：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Closed Elytra.",
+                "name": "闭合鞘翅。",
+                "type": "item",
+                "entry": "豁免失败时，生物受到 35（{@damage 10d6}）雷鸣伤害，被推离圣甲虫最多 15 尺，并被击倒{@condition 倒地}。豁免成功时，生物受到一半伤害且不会被推开或击倒{@condition 倒地}。"
+              },
+              {
+                "ENG_name": "Open Elytra.",
+                "name": "开放鞘翅。",
+                "type": "item",
+                "entry": "豁免失败时，生物受到 35（{@damage 10d6}）光耀伤害并陷入{@condition 目盲}状态直到其下个回合结束。豁免成功时，生物受到一半伤害且不会陷入{@condition 目盲}状态。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Suncatcher Scarab.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "巨大的圣甲虫呈现出光耀的金色和绿色。当它的鞘翅开放时，多彩的飞翼展开，响亮的风声充满了空气。"
+                  ]
+                },
+                "圣甲虫捕日者因其飞翼上的彩色玻璃图案而得名，当它飞过头顶时会施放出彩色的幽影。不幸的是，这种幽影往往预示着毁灭。",
+                {
+                  "ENG_name": "Product of Godly Intervention",
+                  "name": "神之干预的产物",
+                  "type": "entries",
+                  "entries": [
+                    "这只巨大的昆虫是一个远古时代的圣物，尽管细节很少。有人认为它曾经是一位神的化身，也有人说它是为了终结一个现已消亡的文明而被创造的，还有一些社会声称它帮助他们的祖先在一场几乎被遗忘的战争中取得了胜利。然而现在，圣甲虫捕日者只是一只简易的，尽管体型巨大的昆虫。"
+                  ]
+                },
+                {
+                  "ENG_name": "Destructive Force",
+                  "name": "毁灭力场",
+                  "type": "entries",
+                  "entries": [
+                    "圣甲虫捕日者通常留在地下，照料它巨石大小的卵或一次沉睡数十年。然而饥渴或诸如地震术等自然灾害会惊扰它，迫使它掘穴前往地表。一旦暴露在阳光下，这只圣甲虫就会开始横行，摧毁路途上任何东西并吞噬几乎所有东西以满足其杂食性的饥渴。若不被阻止，这只野兽最终会疲惫并返回其地下巢穴，在那里停留数十年后才会重返地表。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Suncatcher Scarab.webp"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Suncatcher Scarab",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Suncatcher Scarab.webp"
+  },
+  "en": {
+    "name": "Suncatcher Scarab",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "10d20 + 40",
+      "average": 145
+    },
+    "speed": {
+      "walk": 30,
+      "burrow": 40,
+      "fly": {
+        "number": 15,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "passive": 11,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Discordant Drone",
+        "entries": [
+          "Creatures within 15 feet of the suncatcher scarab can't hear each other's spoken words and can't cast spells with verbal components."
+        ]
+      },
+      {
+        "name": "Siege Monster",
+        "entries": [
+          "The suncatcher scarab deals double damage to objects and structures."
+        ]
+      },
+      {
+        "name": "Unstoppable",
+        "entries": [
+          "Moving through difficult terrain doesn't cost the suncatcher scarab extra movement, and its speed can't be reduced."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The suncatcher scarab makes three Bite attacks."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}14 ({@damage 2d8 + 5}) piercing damage plus 7 ({@damage 2d6}) poison damage, and the target must succeed on a {@dc 16} Constitution saving throw or be {@condition poisoned} until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Burrowing Burst",
+        "entries": [
+          "If the suncatcher scarab burrows at least 20 feet as part of its movement, it can use this action to emerge in a space that contains one or more other creatures. Each of those creatures and each creature within 10 of the scarab's space must make a {@dc 16} Dexterity saving throw. On a failure, a creature takes 27 ({@damage 6d8}) bludgeoning damage and is knocked {@condition prone}. On a success, a creature takes half the damage and is pushed up to 10 feet out of the scarab's space into an unoccupied space of the creature's choice. If no unoccupied space is within range, the creature instead falls {@condition prone} in the scarab's space. The area within 10 feet of the scarab's space then becomes difficult terrain."
+        ]
+      },
+      {
+        "name": "Wing Beat {@recharge 5}",
+        "entries": [
+          "The suncatcher scarab rapidly beats its wings, releasing sound or light in a 60-foot cone. Each creature in that area must make a {@dc 16} Constitution saving throw. The effect depends on if the elytra is closed or open:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Closed Elytra.",
+                "entry": "On a failed save, a creature takes 35 ({@damage 10d6}) thunder damage, is pushed up to 15 feet away from the scarab, and is knocked {@condition prone}. On a successful one, a creature takes half the damage and isn't pushed or knocked {@condition prone}."
+              },
+              {
+                "type": "item",
+                "name": "Open Elytra.",
+                "entry": "On a failed save, a creature takes 35 ({@damage 10d6}) radiant damage and is {@condition blinded} until the end of its next turn. On a successful one, a creature takes half the damage and isn't {@condition blinded}."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Suncatcher Scarab.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Suncatcher Scarab.webp"
+        },
+        "name": "Red border",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "The immense scarab is a radiant gold and green. As its elytra open, colorful wings unfurl, and a loud droning fills the air."
+                  ]
+                },
+                "The suncatcher scarab gets its name from the stained-glass pattern on its wings, which cast colorful shadows when it flies overhead. Unfortunately, such shadows often presage destruction.",
+                {
+                  "type": "entries",
+                  "name": "Product of Godly Intervention",
+                  "entries": [
+                    "This massive insect is a relic of a bygone age, though details are scant. Some believe it was once the avatar of a god, others say it was created to end a now dead civilization, and some societies claim it helped their ancestors triumph in an all-but-forgotten war. Now, however, the suncatcher scarab is a simple, if large, insect."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Destructive Force",
+                  "entries": [
+                    "A suncatcher scarab is usually remains underground, tending its boulder-sized eggs or slumbering for decades at a time. However, hunger or natural disasters such as an earthquake can disturb it, making it burrow for the surface. Once exposed to the sun, the scarab goes on a rampage, destroying anything in its path and devouring just about anything to sate its omnivorous hunger. If not stopped, the beast eventually tires and returns to its underground lair, where it remains for decades before returning to the surface."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Suncatcher Scarab.webp"
+          }
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

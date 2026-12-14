@@ -1,0 +1,509 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Plant Spirit|AU",
+  "id": "Plant Spirit|AU",
+  "Rules2024": true,
+  "source": "AU",
+  "page": 44,
+  "displayName": {
+    "zh": "植物灵魄",
+    "en": "Plant Spirit"
+  },
+  "mainSource": {
+    "source": "AU",
+    "page": 44
+  },
+  "allSources": [
+    {
+      "source": "AU",
+      "page": 44
+    }
+  ],
+  "summonedBySpellLevel": 5,
+  "size": [
+    "L"
+  ],
+  "type": "plant",
+  "str": 17,
+  "dex": 13,
+  "con": 14,
+  "int": 10,
+  "wis": 13,
+  "cha": 10,
+  "tokenCredit": "merillizaART",
+  "tokenCustom": true,
+  "traitTags": [
+    "Siege Monster"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "I"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "conditionInflict": [
+    "poisoned"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "植物灵魄",
+    "summonedBySpell": "植物召唤术|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶 + 2（仅巨树）"
+      }
+    ],
+    "hp": {
+      "special": "50 + 每比五环高一法术环阶 10"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": {
+        "number": 40,
+        "condition": "（仅藤蔓）"
+      }
+    },
+    "passive": 11,
+    "vulnerable": [
+      {
+        "vulnerable": [
+          "fire"
+        ],
+        "note": "（仅巨树）",
+        "cond": true
+      },
+      {
+        "vulnerable": [
+          "slashing"
+        ],
+        "note": "（仅真菌或藤蔓）",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Siege Monster (Tree Only)",
+        "name": "Siege Monster (Tree Only)",
+        "entries": [
+          "灵魄对物件和建筑造成双倍伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "灵魄发动等于法术环阶一半次数的攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Slam (Tree or Vine Only)",
+        "name": "Slam (Tree or Vine Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺。{@h}{@damage 1d10 + 3} + {@summonSpellLevel}钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Spore Spray (Fungus Only)",
+        "name": "Spore Spray (Fungus Only)",
+        "entries": [
+          "{@atkr m,r} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺或射程 30 尺。{@h}{@damage 1d4} + {@summonSpellLevel}毒素伤害，且目标陷入{@condition 中毒|XPHB}状态，直至其下个回合结束。若目标已陷入{@condition 中毒|XPHB}状态，则其改为额外受到{@damage 3d4}毒素伤害。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Twist Away (Vine Only)",
+        "name": "Twist Away (Vine Only)",
+        "entries": [
+          "灵魄执行{@action 疾走|XPHB}或{@action 撤离|XPHB}动作。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Plant Spirit (Fungus)",
+        "name": "Plant Spirit (Fungus)",
+        "source": "AU",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Slam (Tree or Vine Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Spore Spray (Fungus Only)",
+                "with": "孢子喷发"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "speed": {
+          "walk": 40
+        },
+        "vulnerable": [
+          "slashing"
+        ],
+        "trait": null,
+        "bonus": null,
+        "traitTags": null,
+        "damageTags": [
+          "I"
+        ]
+      },
+      {
+        "ENG_name": "Plant Spirit (Tree)",
+        "name": "Plant Spirit (Tree)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Siege Monster (Tree Only)",
+                "with": "攻城怪物"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Spore Spray (Fungus Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Slam (Tree or Vine Only)",
+                "with": "猛击"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + 法术环阶"
+          }
+        ],
+        "speed": {
+          "walk": 40
+        },
+        "vulnerable": [
+          "fire"
+        ],
+        "bonus": null,
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "conditionInflict": null
+      },
+      {
+        "ENG_name": "Plant Spirit (Vine)",
+        "name": "Plant Spirit (Vine)",
+        "source": "AU",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Spore Spray (Fungus Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Slam (Tree or Vine Only)",
+                "with": "猛击"
+              }
+            }
+          ],
+          "bonus": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Twist Away (Vine Only)",
+                "with": "迅捷脱身"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + 法术环阶"
+          }
+        ],
+        "speed": {
+          "walk": 40,
+          "climb": 40
+        },
+        "vulnerable": [
+          "slashing"
+        ],
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "conditionInflict": null
+      }
+    ],
+    "ENG_name": "Plant Spirit"
+  },
+  "en": {
+    "name": "Plant Spirit",
+    "summonedBySpell": "Summon Plant|AU",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level + 2 (Tree only)"
+      }
+    ],
+    "hp": {
+      "special": "50 + 10 for each spell level above 5"
+    },
+    "speed": {
+      "walk": 40,
+      "climb": {
+        "number": 40,
+        "condition": "(Vine only)"
+      }
+    },
+    "passive": 11,
+    "vulnerable": [
+      {
+        "vulnerable": [
+          "fire"
+        ],
+        "note": "(Tree only)",
+        "cond": true
+      },
+      {
+        "vulnerable": [
+          "slashing"
+        ],
+        "note": "(Fungus or Vine only)",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Siege Monster (Tree Only)",
+        "entries": [
+          "The spirit deals double damage to objects and structures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Slam (Tree or Vine Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d10 + 3} + {@summonSpellLevel} Bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Spore Spray (Fungus Only)",
+        "entries": [
+          "{@atkr m,r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. or range 30 ft. {@h}{@damage 1d4} + {@summonSpellLevel} Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the end of its next turn. If the target already has the {@condition Poisoned|XPHB} condition, it instead takes an extra {@damage 3d4} Poison damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Twist Away (Vine Only)",
+        "entries": [
+          "The spirit takes the {@action Dash|XPHB} or {@action Disengage|XPHB} action."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Plant Spirit (Fungus)",
+        "source": "AU",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Slam (Tree or Vine Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Spore Spray (Fungus Only)",
+                "with": "Spore Spray"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "speed": {
+          "walk": 40
+        },
+        "vulnerable": [
+          "slashing"
+        ],
+        "trait": null,
+        "bonus": null,
+        "traitTags": null,
+        "damageTags": [
+          "I"
+        ]
+      },
+      {
+        "name": "Plant Spirit (Tree)",
+        "source": "AU",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Siege Monster (Tree Only)",
+                "with": "Siege Monster"
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Spore Spray (Fungus Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Slam (Tree or Vine Only)",
+                "with": "Slam"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "13 + the spell's level"
+          }
+        ],
+        "speed": {
+          "walk": 40
+        },
+        "vulnerable": [
+          "fire"
+        ],
+        "bonus": null,
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "conditionInflict": null
+      },
+      {
+        "name": "Plant Spirit (Vine)",
+        "source": "AU",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Spore Spray (Fungus Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Slam (Tree or Vine Only)",
+                "with": "Slam"
+              }
+            }
+          ],
+          "bonus": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Twist Away (Vine Only)",
+                "with": "Twist Away"
+              }
+            }
+          ]
+        },
+        "ac": [
+          {
+            "special": "11 + the spell's level"
+          }
+        ],
+        "speed": {
+          "walk": 40,
+          "climb": 40
+        },
+        "vulnerable": [
+          "slashing"
+        ],
+        "trait": null,
+        "traitTags": null,
+        "damageTags": [
+          "B"
+        ],
+        "miscTags": [
+          "MA"
+        ],
+        "conditionInflict": null
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

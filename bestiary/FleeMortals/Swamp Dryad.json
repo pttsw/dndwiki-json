@@ -1,0 +1,334 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Swamp Dryad|FleeMortals",
+  "id": "Swamp Dryad|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 336,
+  "displayName": {
+    "zh": "沼泽树精",
+    "en": "Swamp Dryad"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 336
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 336
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "fey",
+    "tags": [
+      "Controller"
+    ]
+  },
+  "str": 18,
+  "dex": 12,
+  "con": 18,
+  "int": 12,
+  "wis": 21,
+  "cha": 10,
+  "save": {
+    "str": "+9",
+    "con": "+9",
+    "wis": "+10"
+  },
+  "conditionImmune": [
+    "poisoned"
+  ],
+  "cr": "13",
+  "traitTags": [
+    "Tree Stride"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "S"
+  ],
+  "damageTags": [
+    "B",
+    "I",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "grappled",
+    "poisoned",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength",
+    "wisdom"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Swamp%20Dryad.webp"
+        },
+        "width": 585,
+        "height": 943
+      }
+    ]
+  },
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "沼泽树精",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 171,
+      "formula": "18d10 + 72"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "acrobatics": "+6",
+      "animal handling": "+10",
+      "arcana": "+6",
+      "medicine": "+10",
+      "survival": "+10"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 15,
+    "resist": [
+      "acid",
+      "poison",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自寻常攻击",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "木族语",
+      "树精在被束缚前所说的任意语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Supernatural Resistance",
+        "name": "超然抗性",
+        "entries": [
+          "树精在对抗超自然效应的豁免检定上具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Speak with Beasts and Plants",
+        "name": "动植物交谈",
+        "entries": [
+          "树精可以与野兽和植物进行交流，如同共享同一门语言。"
+        ]
+      },
+      {
+        "ENG_name": "Tree Stride (1/Turn)",
+        "name": "树跃术（1/回合）",
+        "entries": [
+          "树精可以使用10尺移动力步入一棵在其触及范围内的活体树木，并从第一棵树60尺内的第二棵活体树木中出壳，出现在第二棵树5尺内的未占据空间。两棵树都必须是大型或更大。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "树精进行两次猛击攻击且使用纠缠根须（如果可用的话）。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} {@hit 9} 命中，触及10尺，单一目标。{@h}13（{@damage 2d8 + 4}）穿刺伤害，且目标必须进行一次{@dc 18}体质豁免检定。若豁免失败，目标受到14（{@damage 4d6}）毒素伤害并陷入{@condition 中毒}状态1分钟。若豁免成功，目标受到一半伤害且不陷入{@condition 中毒}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Entangling Roots {@recharge 5}",
+        "name": "纠缠根须{@recharge 5}",
+        "entries": [
+          "树精选择一个它们60尺内能看见的点，导致树根从地面拔出并在该点为中心的15尺半径内攻击。如果树精在它们的树5尺范围内，此效应的半径加倍至30尺。区域内的每个生物必须成功通过{@dc 18}的力量豁免检定否则受到22（{@damage 4d10}）钝击伤害且{@condition 受擒}（逃脱{@dc 14}）。",
+          "当生物以这种方式处于{@condition 受擒}状态时，它们会被{@condition 束缚}且其血肉开始硬化并转变为木质。",
+          "当一个生物以此方式被{@condition 受擒}连续三个回合结束时，他们将变为{@condition 石化}且转化为一座硬木雕塑。若树精用一个动作结束该状态，或树精死亡，则该生物的{@condition 石化}状态结束。"
+        ]
+      },
+      {
+        "ENG_name": "Fey Intimidation",
+        "name": "妖精威吓",
+        "entries": [
+          "树精可以指定其30尺内至多五个它能看见的生物为目标。每个能看到树精的目标必须成功通过{@dc 18}感知豁免检定，否则会对树精陷入{@condition 恐慌}状态（豁免通过则在回合结束时结束）。如果目标成功通过豁免或效应对其结束，则该目标在接下来的24小时内对沼泽树精的妖精威吓免疫。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Swamp Medicine (3/Day)",
+        "name": "沼泽医药（3/天）",
+        "entries": [
+          "树精触碰一个生物，该生物恢复18（{@dice 3d8 + 5}）点生命值。或者，该生物移除一个疾病或中和一个影响它们的毒素。"
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Swamp Dryad.png"
+    },
+    "ENG_name": "Swamp Dryad"
+  },
+  "en": {
+    "name": "Swamp Dryad",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "alignmentPrefix": "typically ",
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 171,
+      "formula": "18d10 + 72"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "acrobatics": "+6",
+      "animal handling": "+10",
+      "arcana": "+6",
+      "medicine": "+10",
+      "survival": "+10"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 15,
+    "resist": [
+      "acid",
+      "poison",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from mundane attacks",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "Sylvan",
+      "any languages the dryad spoke before their binding"
+    ],
+    "trait": [
+      {
+        "name": "Supernatural Resistance",
+        "entries": [
+          "The dryad has advantage on saving throws against supernatural effects."
+        ]
+      },
+      {
+        "name": "Speak with Beasts and Plants",
+        "entries": [
+          "The dryad can communicate with Beasts and Plants as if they shared a language."
+        ]
+      },
+      {
+        "name": "Tree Stride (1/Turn)",
+        "entries": [
+          "The dryad can use 10 feet of movement to step into one living tree within their reach and emerge from a second living tree within 60 feet of the first tree, appearing in an unoccupied space within 5 feet of the second tree. Both trees must be Large or larger."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The dryad makes two Slam attacks and uses Entangling Roots, if available."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}13 ({@damage 2d8 + 4}) piercing damage, and the target must make a {@dc 18} Constitution saving throw. On a failed save, the target takes 14 ({@damage 4d6}) poison damage and is {@condition poisoned} for 1 minute. On a successful save, the target takes half as much damage and isn't {@condition poisoned}."
+        ]
+      },
+      {
+        "name": "Entangling Roots {@recharge 5}",
+        "entries": [
+          "The dryad chooses a point they can see within 60 feet of them, causing tree roots to pull free of the ground and attack in a 15-foot radius centered on that point. If the dryad is within 5 feet of their tree, the radius of this effect doubles to 30 feet. Each creature in that area must succeed on a {@dc 18} Strength saving throw or take 22 ({@damage 4d10}) bludgeoning damage and be {@condition grappled} (escape {@dc 14}).",
+          "While {@condition grappled} in this way, a creature is {@condition restrained} and their flesh begins to harden and turn to wood.",
+          "At the end of a creature's third consecutive turn being {@condition grappled} in this way, they become {@condition petrified} and turn into a hardwood statue. The {@condition petrified} condition ends for that creature if the dryad uses an action to end it, or if the dryad dies."
+        ]
+      },
+      {
+        "name": "Fey Intimidation",
+        "entries": [
+          "The dryad targets up to five creatures they can see within 30 feet of them. Each target who can see the dryad must succeed on a {@dc 18} Wisdom saving throw or be {@condition frightened} of the dryad (save ends at end of turn). If a target succeeds on their saving throw or the effect ends for them, the target is immune to the swamp dryad's Fey Intimidation for the next 24 hours."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Swamp Medicine (3/Day)",
+        "entries": [
+          "The dryad touches a creature, who regains 18 ({@dice 3d8 + 5}) hit points. Alternatively, the creature removes one disease or neutralizes one poison afflicting them."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Swamp Dryad.webp"
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

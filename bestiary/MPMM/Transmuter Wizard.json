@@ -1,0 +1,391 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Transmuter Wizard|MPMM",
+  "id": "Transmuter Wizard|MPMM",
+  "Rules2024": false,
+  "source": "MPMM",
+  "page": 265,
+  "displayName": {
+    "zh": "变化法师",
+    "en": "Transmuter Wizard"
+  },
+  "mainSource": {
+    "source": "MPMM",
+    "page": 265
+  },
+  "allSources": [
+    {
+      "source": "MPMM",
+      "page": 265
+    },
+    {
+      "source": "VGM",
+      "page": 218
+    }
+  ],
+  "otherSources": [
+    {
+      "source": "VGM",
+      "page": 218
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid"
+  },
+  "str": 9,
+  "dex": 14,
+  "con": 11,
+  "int": 17,
+  "wis": 12,
+  "cha": 11,
+  "save": {
+    "int": "+6",
+    "wis": "+4"
+  },
+  "cr": "5",
+  "environment": [
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/transmuter.opus"
+  },
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "X"
+  ],
+  "damageTags": [
+    "A"
+  ],
+  "damageTagsSpell": [
+    "F"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "conditionInflictSpell": [
+    "restrained"
+  ],
+  "savingThrowForcedSpell": [
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [
+    {
+      "source": "VGM",
+      "page": 218
+    }
+  ],
+  "relatedVersions": [
+    "Transmuter|VGM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Transmuter|VGM"
+  ],
+  "zh": {
+    "name": "变化法师",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 49,
+      "formula": "11d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+6",
+      "history": "+6"
+    },
+    "passive": 11,
+    "languages": [
+      "任意四门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "变化法师施展下列的一个法术，其施法属性为智力（法术豁免{@dc 14}）："
+        ],
+        "will": [
+          "{@spell 光亮术}",
+          "{@spell 传讯术}",
+          "{@spell 魔法伎俩}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 火球术}",
+              "{@spell 定身类人}",
+              "{@spell 敲击术}",
+              "{@spell 法师护甲}",
+              "{@spell 变形术}",
+              "{@spell 缓慢术}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 心灵遥控}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Transmuter's Stone",
+        "name": "变化师之石",
+        "entries": [
+          "变化师随身携带自己制作的魔法石。在携带魔法石时，它可以获得以下的好处之一；变化师在每次长休结束时选择好处：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Darkvision",
+                "name": "黑暗视觉",
+                "type": "item",
+                "entry": "变化师的{@sense 黑暗视觉}范围为 60 尺。"
+              },
+              {
+                "ENG_name": "Resilience",
+                "name": "韧性",
+                "type": "item",
+                "entry": "变化师获得体质豁免熟练项。"
+              },
+              {
+                "ENG_name": "Resistance",
+                "name": "抗性",
+                "type": "item",
+                "entry": "变化师获得对强酸、寒冷、火焰、闪电或雷鸣伤害之一的抗性（每当变化师选择该增益时自选一种伤害类型）。"
+              },
+              {
+                "ENG_name": "Speed",
+                "name": "速度",
+                "type": "item",
+                "entry": "变化师的步行速度提高 10 尺。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "变化法师进行三次奥能爆发攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Arcane Burst",
+        "name": "奥能爆发",
+        "entries": [
+          "{@atk ms,rs} 命中{@hit 6}，触及 5 尺或射程 120 尺，单一目标。{@h}19（{@damage 3d10 + 3}）强酸伤害。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Transmute {@recharge 4}",
+        "name": "转化{@recharge 4}",
+        "entries": [
+          "变化师施展{@spell 变身术}，或改变变化师之石的效果（如果携带了变化师之石）。"
+        ]
+      }
+    ],
+    "ENG_name": "Transmuter Wizard"
+  },
+  "en": {
+    "name": "Transmuter Wizard",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 49,
+      "formula": "11d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+6",
+      "history": "+6"
+    },
+    "passive": 11,
+    "languages": [
+      "any four languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The transmuter casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 14}):"
+        ],
+        "will": [
+          "{@spell light}",
+          "{@spell message}",
+          "{@spell prestidigitation}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell fireball}",
+              "{@spell hold person}",
+              "{@spell knock}",
+              "{@spell mage armor}",
+              "{@spell polymorph}",
+              "{@spell slow}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell telekinesis}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Transmuter's Stone",
+        "entries": [
+          "The transmuter carries a magic stone it crafted. The stone grants it one of the following benefits while bearing the stone; the transmuter chooses the benefit at the end of each long rest:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Darkvision",
+                "entry": "The transmuter has {@sense darkvision} out to a range of 60 feet."
+              },
+              {
+                "type": "item",
+                "name": "Resilience",
+                "entry": "The transmuter has proficiency in Constitution saving throws. "
+              },
+              {
+                "type": "item",
+                "name": "Resistance",
+                "entry": "The transmuter has resistance to acid, cold, fire, lightning, or thunder damage (transmuter's choice whenever choosing this benefit)."
+              },
+              {
+                "type": "item",
+                "name": "Speed",
+                "entry": "The transmuter's walking speed is increased by 10 feet."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The transmuter makes three Arcane Burst attacks."
+        ]
+      },
+      {
+        "name": "Arcane Burst",
+        "entries": [
+          "{@atk ms,rs} {@hit 6} to hit, reach 5 ft. or range 120 ft., one target. {@h}19 ({@damage 3d10 + 3}) acid damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Transmute {@recharge 4}",
+        "entries": [
+          "The transmuter casts {@spell alter self} or changes the benefit of Transmuter's Stone if bearing the stone."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Wizards|MPMM",
+    "origin": "Wizards|MPMM"
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Transmuter Wizard.webp"
+          },
+          "width": 1700,
+          "height": 1316,
+          "credit": "Pindurski"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "变化师是转化物质形态的大师。他们通常将魔法转化视为通往财富、启迪或神化的途径。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Transmuter Wizard.webp"
+          },
+          "width": 1700,
+          "height": 1316,
+          "credit": "Pindurski"
+        }
+      ]
+    }
+  }
+}

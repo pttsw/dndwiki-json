@@ -1,0 +1,605 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gigginox|MHMM",
+  "id": "Gigginox|MHMM",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Flying Wyverns"
+  ],
+  "source": "MHMM",
+  "page": 0,
+  "displayName": {
+    "zh": "毒怪龙",
+    "en": "Gigginox"
+  },
+  "mainSource": {
+    "source": "MHMM",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "MHMM",
+      "page": 0
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "wyvern",
+    "tags": [
+      "flying"
+    ]
+  },
+  "str": 19,
+  "dex": 14,
+  "con": 21,
+  "int": 16,
+  "wis": 13,
+  "cha": 13,
+  "immune": [
+    "poison"
+  ],
+  "cr": "10",
+  "environment": [
+    "arctic",
+    "underdark"
+  ],
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/MHMM/rWKakB1.png",
+  "traitTags": [
+    "Keen Senses"
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "I",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "毒怪龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 157,
+      "formula": "15d10 + 75"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30,
+      "fly": 20
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "盲视 60 尺"
+    ],
+    "passive": 15,
+    "trait": [
+      {
+        "name": "敏锐视觉",
+        "ENG_name": "Keen Sight",
+        "entries": [
+          "毒怪龙依赖视觉的感知（{@skill 察觉}）检定具有优势。"
+        ]
+      },
+      {
+        "name": "立定跳远",
+        "ENG_name": "Standing Leap",
+        "entries": [
+          "毒怪龙的跳远距离至多 30 尺，跳高距离至多 15 尺，无论是否助跑。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "毒怪龙进行四次攻击：两次啃咬攻击和两次尾击攻击。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 15 尺，单一目标。{@h}13（{@damage 2d8 + 4}）点穿刺伤害外加 7（{@damage 2d6}）点毒素伤害。"
+        ]
+      },
+      {
+        "name": "尾击",
+        "ENG_name": "Tail",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 15 尺，单一目标。{@h}13（{@damage 2d8 + 4}）点钝击伤害外加 7（{@damage 2d6}）点毒素伤害。"
+        ]
+      },
+      {
+        "name": "毒气{@recharge 5}",
+        "ENG_name": "Poison Gas {@recharge 5}",
+        "entries": [
+          "毒怪龙从腹部释放毒气，覆盖 10 尺半径范围。该区域内的每个生物必须进行一次{@dc 17}体质豁免，失败者受到 44（{@damage 8d10}）点毒素伤害并陷入{@condition 中毒}状态 1 分钟。成功者伤害减半且不陷入{@condition 中毒}状态。"
+        ]
+      },
+      {
+        "name": "产卵（3/日）",
+        "ENG_name": "Lay Eggs (3/day)",
+        "entries": [
+          "毒怪龙产下一个凝胶状球块，在其回合开始时孵化出 2（{@dice 1d4}）只{@creature Giggi|MHMM|毒龙幼仔}。毒龙幼仔的先攻紧随毒怪龙之后。卵囊可被攻击并摧毁（AC 12；生命值 20；免疫钝击、毒素和心灵伤害）。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "毒性撤退",
+        "ENG_name": "Poisonous Retreat",
+        "entries": [
+          "被一次近战攻击命中后，毒怪龙可以用其反应向后跃出 15 尺（不引发借机攻击），并向攻击者喷射毒性孢子。该目标必须进行一次{@dc 17}体质豁免，否则陷入{@condition 中毒}状态直到其下回合结束为止。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "毒怪龙是一种飞龙，是{@creature Giggi|MHMM|毒龙幼仔}的成体形态。毒怪龙最近的近亲是{@creature Khezu|MHMM|奇怪龙}。它们是栖息在洞穴中的盲眼飞龙。不过，它们并非靠嗅觉来感知猎物；毒怪龙拥有一种特殊的器官，能够探测猎物的体温。",
+            "毒怪龙身体宽而扁平，不像奇怪龙那样粗壮并带有大量脂肪储备。此外，毒怪龙的皮肤也不像奇怪龙那样高度湿润，也没有可见的血管。毒怪龙明显比奇怪龙敏捷得多，能够轻松地翻转身体，速度也快得多，这大概要归功于它们扁平的身体，以及用热感而非嗅觉捕猎的能力。奇怪龙主要依靠发达的后腿在洞穴中跳跃或跳上天花板，而毒怪龙则会用四肢加上尾巴一起推进自身，这表明毒怪龙的四肢不像奇怪龙那样发达。毒怪龙有一张水蛭般的圆形口部，其中长有许多利齿。",
+            "与奇怪龙相似的还有毒怪龙富有弹性的颈部和尾巴，它们可以伸长到两倍长度来试图攻击猎手。毒怪龙背部皮肤呈灰白色，腹部皮肤呈深红色。毒怪龙有一张水蛭般的圆形口部，其中长有许多利齿。它们能喷出毒液，或通过身体下方的毛孔将毒素以气体形式释放。毒怪龙还能产下被称为\"毒龙幼仔囊\"的凝胶球块，从中孵出幼体毒龙幼仔。",
+            "毒怪龙的领地意识极强，会圈占一处洞穴或类似的区域来产卵。白天，它们的睡眠时间远长于同区域的大多数其他怪物，但一到夜晚便真正活跃起来。它们白天偶尔也会醒着活动，不过一旦立刻察觉到区域内有潜在猎物，就会在洞穴中主动跟踪该生物。这些猎物随后会被作为尸体留在洞穴中，以便更容易捕获猎物。别看毒怪龙其貌不扬，与其他一些飞龙相比，它们被认为相当聪明。毒怪龙甚至会在洞穴中储存食物。",
+            {
+              "type": "inset",
+              "name": "毒怪龙",
+              "ENG_name": "Gigginox",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "挑战等级",
+                      "10",
+                      "剥取/捕获",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "剥取概率",
+                    "捕获概率",
+                    "素材",
+                    "插槽"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-7",
+                      "1-3",
+                      "毒怪龙的皮",
+                      "(甲，武)"
+                    ],
+                    [
+                      "8-11",
+                      "4-10",
+                      "不可思议的皮",
+                      "(甲，武)"
+                    ],
+                    [
+                      "12-13",
+                      "11-15",
+                      "毒怪龙的爪",
+                      "(甲，武)"
+                    ],
+                    [
+                      "14-15",
+                      "16-18",
+                      "骇人的巨口",
+                      "(甲，武)"
+                    ],
+                    [
+                      "16-20",
+                      "19-20",
+                      "污秽的毒腺",
+                      "(甲，武)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "护甲素材效果",
+                  "ENG_name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "毒怪龙的皮",
+                      "ENG_name": "Gigginox Hide",
+                      "entries": [
+                        "{@i （仅牧师、德鲁伊、圣武士和游侠）}与此护甲同调期间，你可以每日一次施展{@spell 防护毒素}法术，而不消耗法术位也无需预先准备。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "不可思议的皮",
+                      "ENG_name": "Uncanny Hide",
+                      "entries": [
+                        "穿戴此护甲期间，你在对抗中毒和{@condition 中毒}状态的豁免检定中具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "毒怪龙的爪",
+                      "ENG_name": "Gigginox Talon",
+                      "entries": [
+                        "穿戴此护甲期间，你的攀爬速度等于你的步行速度。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "骇人的巨口",
+                      "ENG_name": "Fearsome Maw",
+                      "entries": [
+                        "穿戴此护甲期间，你可以在任何环境中正常呼吸，并且在对抗有害气体和蒸汽（如{@spell 死云术}和{@spell 臭云术}效应、吸入性毒素以及某些龙的吐息武器）的豁免检定中具有优势。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "污秽的毒腺",
+                      "ENG_name": "Foul Venom Gland",
+                      "entries": [
+                        "穿戴此护甲期间，你对毒素伤害具有抗性。"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "武器素材效果",
+                  "ENG_name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "毒怪龙的皮",
+                      "ENG_name": "Gigginox Hide",
+                      "entries": [
+                        "{@i 异常状态攻击强化（小）。}每当你使一个生物或物体陷入持续 1 分钟或更久的状态时，该状态的最大持续时间增加 6 秒（1 轮）。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "不可思议的皮",
+                      "ENG_name": "Uncanny Hide",
+                      "entries": [
+                        "手持此武器期间，你可以在竖直表面上上下左右移动，也可以倒挂在天花板上移动，同时双手保持空闲。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "毒怪龙的爪",
+                      "ENG_name": "Gigginox Talon",
+                      "entries": [
+                        "你的武器额外造成 1d6 点挥砍伤害。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "骇人的巨口",
+                      "ENG_name": "Fearsome Maw",
+                      "entries": [
+                        "你可以用一个动作说出命令语，恢复一个已消耗的 3 环或更低环阶法术位。使用此效果后，直到次日黎明你不能再使用它。"
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "污秽的毒腺",
+                      "ENG_name": "Foul Venom Gland",
+                      "entries": [
+                        "你的武器额外造成 1d6 点毒素伤害。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Gigginox"
+  },
+  "en": {
+    "name": "Gigginox",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 157,
+      "formula": "15d10 + 75"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": 30,
+      "fly": 20
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "blindsight 60 ft."
+    ],
+    "passive": 15,
+    "trait": [
+      {
+        "name": "Keen Sight",
+        "entries": [
+          "The gigginox has advantage on Wisdom ({@skill Perception}) checks that rely on sight."
+        ]
+      },
+      {
+        "name": "Standing Leap",
+        "entries": [
+          "The gigginox's long jump is up to 30 feet and its high jump is up to 15 feet, with or without a running start."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The gigginox makes four attacks, two bite attacks and two tail attacks."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 15 ft., one target. {@h}13 ({@damage 2d8 + 4}) piercing damage plus 7 ({@damage 2d6}) poison damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 15 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage plus 7 ({@damage 2d6}) poison damage."
+        ]
+      },
+      {
+        "name": "Poison Gas {@recharge 5}",
+        "entries": [
+          "The gigginox releases a poisonous gas from its underside in a 10-foot radius. Each creatures in that area must make a {@dc 17} Constitution saving throw, taking 44 ({@damage 8d10}) poison damage and become {@condition poisoned} for 1 minute. On a success the creature takes half damage is not {@condition poisoned}."
+        ]
+      },
+      {
+        "name": "Lay Eggs (3/day)",
+        "entries": [
+          "The gigginox lays a gelatinous glob that spawns 2 ({@dice 1d4}) Giggi at the start of its turn. The giggis initiative is right after the gigginox. The egg sac can be attacked and destroyed (AC 12; hp 20; immunity to bludgeoning, poison, and psychic damage)."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Poisonous Retreat",
+        "entries": [
+          "After being hit by a melee attack, the gigginox can use its reaction to leap backwards 15 feet, without provoking attacks of opportunity, and spray poisonous spores at the attacker. The target must make a {@dc 17} Constitution savng throw or become {@condition poisoned} until the end of their next turn."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "The Gigginox is a Flying Wyvern that is the adult form of the {@creature Giggi|MHMM}. Gigginox's closest relative is {@creature Khezu|MHMM}. They are blind, cave-dwelling Wyverns. However, they do not sense prey by smell; instead, Gigginox have a special organ that can detect the body heat of their prey.",
+            "Gigginox are wide and flat, unlike the Khezu, which is bulky and has large fat reserves. Also, Gigginox does not have highly moisturized skin, and unlike the Khezu, it does not have visible veins. Gigginox is notably much more agile than the Khezu, being able to flip around without difficulty, and being much faster, probably due to their flat body, and their ability to sense body-heat instead of smelling. While the Khezu primarily uses its developed hind legs to leap around or to the ceilings of caves, Gigginox will use all four limbs plus its tail to propel itself, suggesting that the Gigginox's limbs aren't as well developed as the Khezu. Gigginox have a circular, leech-like maw, which contains many sharp teeth.",
+            "Also similar to the Khezu is the Gigginox's elastic neck and tail, which can stretch out to twice their length in an attempt to attack the hunter. Their top skin is grey-white, and their under-skin is dark red. Gigginox have a circular, leech-like maw, which contains many sharp teeth. They can spit poison or release it as a form of gas from pores under their body. Gigginox can lay gelatinous globs, called Giggi Sacs, that spawn young Giggi.",
+            "The Gigginox is highly territorial, staking out a cavern or other such area to lay its eggs. During the day, they sleep much longer than most other monsters in the area but at night they become truly active. They will spend sometime awake during the day but if they instantly sense potential prey in the area, they will actively stalk the creature in the caves. Said prey items are later left behind as corpses in caves to make it easier to catch prey. Despite a Gigginox's looks, they are considered to be quite intelligent compared to some other Flying Wyverns. Gigginox even save food in their caves.",
+            {
+              "type": "inset",
+              "name": "Gigginox",
+              "entries": [
+                {
+                  "type": "table",
+                  "colStyles": [
+                    "col-1 bold",
+                    "col-1",
+                    "col-2 bold text-right",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "Challenge Rating",
+                      "10",
+                      "Carves/Capture",
+                      "3"
+                    ]
+                  ]
+                },
+                {
+                  "type": "table",
+                  "colLabels": [
+                    "Carve Chance",
+                    "Capture Chance",
+                    "Material",
+                    "Slots"
+                  ],
+                  "colStyles": [
+                    "col-1 text-center",
+                    "col-1 text-center",
+                    "col-2 text-center",
+                    "col-1 text-center"
+                  ],
+                  "rows": [
+                    [
+                      "1-7",
+                      "1-3",
+                      "Gigginox Hide",
+                      "(A,W)"
+                    ],
+                    [
+                      "8-11",
+                      "4-10",
+                      "Uncanny Hide",
+                      "(A,W)"
+                    ],
+                    [
+                      "12-13",
+                      "11-15",
+                      "Gigginox Talon",
+                      "(A,W)"
+                    ],
+                    [
+                      "14-15",
+                      "16-18",
+                      "Fearsome Maw",
+                      "(A,W)"
+                    ],
+                    [
+                      "16-20",
+                      "19-20",
+                      "Foul Venom Gland",
+                      "(A,W)"
+                    ]
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "ARMOR MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gigginox Hide",
+                      "entries": [
+                        "{@i (Cleric, Druid, Paladin, & Ranger only)} While attuned to this armor, you can cast the {@spell protection from poison} spell once a day, without expending a spell slot or having it prepared."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Uncanny Hide",
+                      "entries": [
+                        "You have advantage on saving throws against poison and the {@condition poisoned} condition while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gigginox Talon",
+                      "entries": [
+                        "You have a climbing speed equal to your walking speed while you wear this armor."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Fearsome Maw",
+                      "entries": [
+                        "While wearing this armor, you can breathe normally in any Environment, and you have advantage on saving throws made against harmful gases and vapors (such as {@spell cloudkill} and {@spell stinking cloud} effects, inhaled poisons, and the breath weapons of some dragons)."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Foul Venom Gland",
+                      "entries": [
+                        "You have resistance to poison damage while you wear this armor."
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "style": "list-hang",
+                  "name": "WEAPON MATERIAL EFFECTS",
+                  "items": [
+                    {
+                      "type": "entries",
+                      "name": "Gigginox Hide",
+                      "entries": [
+                        "{@i Abnormal Status Atk up (S).} Whenever you inflict a condition on a creature or object that has a duration of 1 minute or longer, the maximum duration of the condition is increased by 6 seconds."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Uncanny Hide",
+                      "entries": [
+                        "While you hold this weapon, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Gigginox Talon",
+                      "entries": [
+                        "Your weapon deals an extra 1d6 slashing damage."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Fearsome Maw",
+                      "entries": [
+                        "You can use an action to speak the command word and regain one expended spell slot of up to 3rd level. Once you have used this effect, it can't be used again until the next dawn."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Foul Venom Gland",
+                      "entries": [
+                        "Your weapon deals an extra 1d6 poison damage."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

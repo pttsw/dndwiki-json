@@ -1,0 +1,305 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Fiendish Host|MonstersOfDrakkenheim",
+  "id": "Fiendish Host|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 215,
+  "displayName": {
+    "zh": "恶魔军团",
+    "en": "Fiendish Host"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 215
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 215
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "fiend",
+    "tags": [
+      "Demon"
+    ]
+  },
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 6,
+    "average": 16
+  },
+  "str": 16,
+  "dex": 14,
+  "con": 16,
+  "int": 18,
+  "wis": 15,
+  "cha": 20,
+  "save": {
+    "dex": "+6",
+    "wis": "+6",
+    "cha": "+9"
+  },
+  "resist": [
+    "cold",
+    "fire",
+    "lightning"
+  ],
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "poisoned"
+  ],
+  "cr": "12",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Fiendish%20Host.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Fiendish%20Host.webp"
+      },
+      "name": "Roll20",
+      "source": "MonstersOfDrakkenheim"
+    }
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "AB",
+    "C",
+    "I"
+  ],
+  "damageTags": [
+    "F"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "conditionInflictSpell": [
+    "prone"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "恶魔军团",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "insight": "+6",
+      "intimidation": "+9"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 12,
+    "languages": [
+      "深渊语",
+      "通用语",
+      "炼狱语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "恶魔军团施放以下法术之一，无需材料成分并使用魅力作为施法属性（法术豁免{@dc 17}，法术攻击+9）："
+        ],
+        "will": [
+          "{@spell 奇术|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 命令术|XPHB}",
+              "{@spell 黑暗术|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "恶魔军团进行两次炽热爪击攻击并使用狱火链击（如果可用）。"
+        ]
+      },
+      {
+        "ENG_name": "Fiery Claws",
+        "name": "炽热爪击",
+        "entries": [
+          "{@atkr m,r} {@hit 9}，触及5尺或范围120尺 {@h}19（{@damage 4d6 + 5}）火焰伤害，且目标获得{@condition 燃烧|MonstersOfDrakkenheim}状态（{@dice 4d6}火焰）。"
+        ]
+      },
+      {
+        "ENG_name": "Hellfire Chain {@recharge 5}",
+        "name": "狱火链击 {@recharge 5}",
+        "entries": [
+          "{@actSave str} {@dc 17}，恶魔军团30尺内可视的一个生物。{@actSaveFail} 18（{@damage 4d8}）火焰伤害，且目标获得{@condition 束缚|XPHB}状态。处于{@condition 束缚|XPHB}状态时，目标在其每回合开始时受到10（{@damage 3d6}）火焰伤害。在其每回合结束时，目标进行一次{@dc 17}力量检定，成功则终止自身效应。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Fiendish Agility",
+        "name": "邪魔敏捷",
+        "entries": [
+          "恶魔军团采取{@action 疾走|XPHB}或{@action 撤离|XPHB}动作。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Hellish Rebuke",
+        "name": "炼狱叱喝",
+        "entries": [
+          "恶魔军团施放{@spell 炼狱叱喝|XPHB}（{@dc 17}，四环版本）以响应该法术的触发，使用施法属性进行施法。"
+        ]
+      }
+    ],
+    "ENG_name": "Fiendish Host"
+  },
+  "en": {
+    "name": "Fiendish Host",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": {
+        "number": 40,
+        "condition": "(Hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "insight": "+6",
+      "intimidation": "+9"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 12,
+    "languages": [
+      "Abyssal",
+      "Common",
+      "Infernal"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The host casts one of the following spells, requiring no Material components and using Charisma as the spellcasting ability (spell save {@dc 17}, +9 to spell attacks):"
+        ],
+        "will": [
+          "{@spell Thaumaturgy|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Command|XPHB}",
+              "{@spell Darkness|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The host makes two Fiery Claws attacks and uses Hellfire Chain, if available."
+        ]
+      },
+      {
+        "name": "Fiery Claws",
+        "entries": [
+          "{@atkr m,r} {@hit 9}, reach 5 ft. or range 120 ft. {@h}19 ({@damage 4d6 + 5}) Fire damage, and the target has the {@condition Burning|MonstersOfDrakkenheim} condition ({@dice 4d6} Fire)."
+        ]
+      },
+      {
+        "name": "Hellfire Chain {@recharge 5}",
+        "entries": [
+          "{@actSave str} {@dc 17}, one creature the host can see within 30 feet. {@actSaveFail} 18 ({@damage 4d8}) Fire damage, and the target has the {@condition Restrained|XPHB} condition. While {@condition Restrained|XPHB}, the target takes 10 ({@damage 3d6}) Fire damage at the start of each of its turns. At the end of each of its turns, the target makes a {@dc 17} Strength check, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Fiendish Agility",
+        "entries": [
+          "The host takes the {@action Dash|XPHB} or {@action Disengage|XPHB} action."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Hellish Rebuke",
+        "entries": [
+          "The host casts {@spell Hellish Rebuke|XPHB} ({@dc 17}, level 4 version) in response to that spell's trigger, using the spellcasting ability in Spellcasting."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

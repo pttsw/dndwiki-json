@@ -1,0 +1,260 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Minotaur Shaman of Baphomet|MonsterManualExpanded24",
+  "id": "Minotaur Shaman of Baphomet|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "monstrosity",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "charmed",
+    "incapacitated",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "environment": [
+    "underdark"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Minotaur Shaman|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Minotaur Shaman|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 119,
+      "formula": "14d10 + 42"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "skill": {
+      "perception": "+10",
+      "survival": "+10"
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 0,
+    "languages": [
+      "Abyssal"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Minotaur Shaman of Baphomet",
+    "source": "MonsterManualExpanded24",
+    "page": 194,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 119,
+      "formula": "14d10 + 42"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": 17,
+    "dex": 11,
+    "con": 16,
+    "int": 7,
+    "wis": 18,
+    "cha": 10,
+    "skill": {
+      "perception": "+10",
+      "survival": "+10"
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 20,
+    "languages": [
+      "Abyssal"
+    ],
+    "cr": "6",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The minotaur casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell Druidcraft|XPHB}",
+          "{@spell Guidance|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Entangle|XPHB}",
+              "{@spell Spike Growth|XPHB}",
+              "{@spell Thunderwave|XPHB}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Banishment|XPHB}",
+              "{@spell Conjure Animals|XPHB}",
+              "{@spell Dominate Beast|XPHB}",
+              "{@spell Stoneskin|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Hunter's Mark (2/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The minotaur casts {@spell Hunter's Mark|XPHB}, requiring no spell components and using Wisdom as the spellcasting ability"
+        ],
+        "daily": [
+          {
+            "times": "2",
+            "spells": [
+              "{@spell Hunter's Mark|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The minotaur makes two Venom Staff attacks. It can replace one attack with Gore, if available."
+        ]
+      },
+      {
+        "name": "Venom Staff",
+        "entries": [
+          "{@atkr m} {@hit 7}, reach 5 ft. {@h}8 ({@damage 1d8 + 4}) Bludgeoning damage plus 7 ({@damage 2d6}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the start of the minotaur's next turn."
+        ]
+      },
+      {
+        "name": "Toxic Burst",
+        "entries": [
+          "The minotaur conjures a cloud of noxious vapors. {@actSave con} {@dc 15}, each creature in a 10-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} centered on a point the minotaur can see within 60 feet. {@actSaveFail} 21 ({@damage 6d6}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition until the start of the minotaur's next turn.",
+          "While {@condition Poisoned|XPHB}, the target has the {@condition Incapacitated|XPHB} condition. {@actSaveSuccess} Half damage only."
+        ]
+      },
+      {
+        "name": "Gore {@recharge 5}",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 5 ft. {@h}17 ({@damage 4d6 + 3}) Piercing damage. If the target is a Large or smaller creature and the minotaur moved 10+ feet straight toward it immediately before the hit, the target takes an extra 10 ({@damage 3d6}) Piercing damage and has the {@condition Prone|XPHB} condition."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "AB"
+    ],
+    "damageTags": [
+      "B",
+      "I",
+      "P"
+    ],
+    "damageTagsSpell": [
+      "O",
+      "P",
+      "S",
+      "T"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA"
+    ],
+    "conditionInflict": [
+      "incapacitated",
+      "poisoned",
+      "prone"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Minotaur Earth Shaman.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Minotaur Shaman of Baphomet"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 194
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 194
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

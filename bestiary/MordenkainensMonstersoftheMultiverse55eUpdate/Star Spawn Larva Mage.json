@@ -1,0 +1,342 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Star Spawn Larva Mage|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "id": "Star Spawn Larva Mage|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "environment": [
+    "mountain"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "referenceSources": "",
+    "size": "",
+    "alignment": [],
+    "alignmentPrefix": "",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 168,
+      "formula": "16d8 + 96"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Deep Speech"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "legendary": "",
+    "senseTags": "",
+    "languageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "token": "",
+    "fluff": "",
+    "damageTags": ""
+  },
+  "en": {
+    "name": "Star Spawn Larva Mage",
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 228,
+    "referenceSources": [
+      "BMT"
+    ],
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 168,
+      "formula": "16d8 + 96"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 17,
+    "dex": 12,
+    "con": 23,
+    "int": 18,
+    "wis": 12,
+    "cha": 16,
+    "save": {
+      "dex": "+6",
+      "wis": "+6",
+      "cha": "+8"
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "psychic"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "restrained"
+    ],
+    "languages": [
+      "Deep Speech"
+    ],
+    "cr": "16",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The mage casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 16}):"
+        ],
+        "will": [
+          "{@spell mage hand}",
+          "{@spell message}",
+          "{@spell minor illusion}"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell dominate monster}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Return to Worms",
+        "entries": [
+          "When the mage is reduced to 0 {@variantrule hit points|xphb}, it breaks apart into a {@creature swarm of insects} in the same space. Unless the swarm is destroyed, the mage reforms from it 24 hours later."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The mage makes three Slam or Eldritch Bolt attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hit 8} to hit, reach 10 ft. {@h}7 ({@damage 1d8 + 3}) Bludgeoning damage, and the the target is subjected to the following effect. {@actSave con} {@dc 19}. {@actSaveFail} the target has the {@condition poisoned} condition until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Eldritch Bolt",
+        "entries": [
+          "{@atkr r} {@hit 8} to hit, range 60 ft. {@h}19 ({@damage 3d10 + 3}) Force damage."
+        ]
+      },
+      {
+        "name": "Plague of Worms {@recharge}",
+        "entries": [
+          "{@actSave dex} {@dc 19}, each creature other than a star spawn in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} centered on the mage. {@actSaveFail} 22 ({@damage 5d8}) Necrotic damage and the target has the {@condition blinded} and {@condition restrained} conditions. The target takes 22 ({@damage 5d8}) Necrotic damage at the start of each of the mage's turns. The target repeats the saving throw at the end of each of its turns, ending the effect on a success."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Feed on Weakness",
+        "entries": [
+          "When a creature within 20 feet of the mage fails a saving throw, the mage gains 10 {@variantrule temporary hit points|xphb}."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Slam",
+        "entries": [
+          "The mage makes one Slam attack."
+        ]
+      },
+      {
+        "name": "Eldritch Bolt (Costs 2 Actions)",
+        "entries": [
+          "The mage makes one Eldritch Bolt attack."
+        ]
+      },
+      {
+        "name": "Feed (Costs 3 Actions)",
+        "entries": [
+          "Each creature {@condition restrained} by the mage's Plague of Worms takes 13 ({@damage 3d8}) necrotic damage, and the mage gains 6 temporary hit points."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "DS"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH",
+      "RA"
+    ],
+    "conditionInflict": [
+      "poisoned"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "token": {
+      "name": "Star Spawn Larva Mage",
+      "source": "MPMM"
+    },
+    "fluff": {
+      "name": "Star Spawn Larva Mage",
+      "source": "MPMM",
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Star Spawn Larva Mage.webp"
+          },
+          "credit": "Ben Wootten",
+          "width": 750,
+          "height": 1000
+        }
+      ],
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "A larva mage is a nightmarish combination of a mortal body and otherworldly substance. When a powerful cultist of a wormlike entity such as Kyuss or Kezef—usually a warlock or other spellcaster—contacts the comet-borne emissary of an Elder Evil, the emissary can merge with a mortal consciousness to create a larva mage. None of the original cultist's personality survives the transformation; what emerges is wholly alien."
+          ]
+        },
+        {
+          "type": "section",
+          "name": "Star Spawn",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "Stars don't spawn these creatures.",
+                "Such beautiful lights shouldn't be blamed for such balefulness."
+              ],
+              "by": "Mordenkainen"
+            },
+            "The Material Plane represents only one small part of the multiverse. Beyond the best-known planes of existence lie realms alien to mortal life. Some are so hostile that even a moment's contact is enough to break a mortal's mind. Yet beings do exist that are native to these realms: entities that are ever hungering, searching, warring, and sometimes dreaming. These Elder Evils are far older than most of the mortal peoples and always inimical to such creatures' minds.",
+            "However much they might desire to enter and dominate the Material Plane, the Elder Evils are unable or unwilling to leave their realms. Some are imprisoned in their dimensions by external forces, some are inextricably bound to their home realities, and others simply can't find any way out.",
+            "The creatures known as star spawn are the heralds, servants, and soldiers of the Elder Evils, capable of taking on forms that can journey to the Material Plane. They arrive most often in the wake of a comet—or perhaps this phenomenon merely signals that star spawn are in the vicinity and available for communication. When the signs are right, cultists gather together, read aloud their blasphemous texts, and conduct the mind-searing rituals that guide star spawn into the world.",
+            {
+              "name": "Elder Evil Blessings",
+              "type": "entries",
+              "entries": [
+                "Disciples of certain Elder Evils can bestow supernatural gifts on those who serve that cult, including star spawn. The following powers are unique to specific cults; typically a creature has only one.",
+                {
+                  "type": "list",
+                  "columns": 3,
+                  "items": [
+                    "{@cult Cult of Atropus, the World Born Dead|MTF}",
+                    "{@cult Cult of Borem, of the Lake of Boiling Mud|MTF}",
+                    "{@cult Cult of Haask, the Voice of Hargut|MTF}",
+                    "{@cult Cult of Tharizdun, the Chained God|MTF}",
+                    "{@cult Cult of Tyranthraxus, the Flamed One|MTF}"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "damageTags": [
+      "B",
+      "N",
+      "O"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Star Spawn Larva Mage"
+  },
+  "mainSource": {
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 228
+  },
+  "allSources": [
+    {
+      "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+      "page": 228
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

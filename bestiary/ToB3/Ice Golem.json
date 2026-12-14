@@ -1,0 +1,408 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ice Golem|ToB3",
+  "id": "Ice Golem|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB3",
+  "page": 216,
+  "displayName": {
+    "zh": "冰魔像",
+    "en": "Ice Golem"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 216
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 216
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "str": 20,
+  "dex": 11,
+  "con": 18,
+  "int": 3,
+  "wis": 10,
+  "cha": 1,
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "cr": "8",
+  "environment": [
+    "any",
+    "arctic",
+    "urban"
+  ],
+  "traitTags": [
+    "Immutable Form",
+    "Magic Resistance"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "C",
+    "F"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "petrified",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "冰魔像",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "12d10 + 48",
+      "average": 114
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+3",
+      "survival": "+3"
+    },
+    "passive": 13,
+    "immune": [
+      "cold",
+      "poison",
+      "psychic",
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击且非由精金武器造成的",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Construct Nature",
+        "name": "构装本质",
+        "entries": [
+          "冰魔像不需要空气、食物、饮水或睡眠。"
+        ]
+      },
+      {
+        "ENG_name": "Ice Cavity",
+        "name": "冰腔",
+        "entries": [
+          "冰魔像的躯干是一块可以液化和重新冻结的冰块，能够困住并保存其中的生物。如果魔像在一个回合内受到 15 点或更多的火焰伤害，冰腔会在冻结状态下液化。",
+          "当冰腔被冻结时，一个生物在 5 尺内触碰魔像或用近战攻击命中它时，会受到 9（{@damage 2d8}）寒冷伤害。",
+          "当冰腔液化时，冰魔像 5 尺范围内的生物可以消耗一个动作将冰魔像内的一个{@condition 石化}生物拉出（如果冰魔像体内有的话）。这样做需要通过{@dc 16}的力量检定，且尝试创造的生物会受到 9（{@damage 2d8}）寒冷伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Immutable Form",
+        "name": "不变形态",
+        "entries": [
+          "冰魔像对任何会改变其形态的法术或效应免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "冰魔像对抗法术和其他魔法效应的豁免检定具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "冰魔像进行两次猛击攻击，或进行一次猛击攻击并使用保存生物。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} {@hit 8} 命中，触及 5 尺，单一目标。{@h}15（{@damage 3d6 + 5}）钝击伤害加 9（{@damage 2d8}）寒冷伤害。如果目标是中型或更小的生物且魔像没有{@condition 受擒}另一个生物，则目标陷入{@condition 受擒}状态（逃脱{@dc 16}）。"
+        ]
+      },
+      {
+        "ENG_name": "Preserve Creature",
+        "name": "保存生物",
+        "entries": [
+          "冰魔像保存一个被它{@condition 受擒}的中等或更小的生物。被保存的生物无法呼吸并开始冻结，处于{@condition 束缚}状态。{@condition 束缚}的生物必须在其下一回合结束时进行一次{@dc 16}体质豁免检定。若失败，它将受到 18（{@damage 4d8}）点寒冷伤害，被冻结在魔像的冰腔中{@condition 石化}，并获得来自魔像外攻击和其他效应的全身掩护。若此伤害将生物的生命值降至 0，该生物自动伤势稳定。从魔像冰腔中移除的{@condition 石化}生物将在{@dice 1d4}回合后解冻结束石化状态，或在受到火焰伤害后立即解冻。若成功，该生物受到一半伤害并被弹出，在魔像 5 尺内的未占据空间{@condition 倒地}。若魔像移动，被保存的生物随之移动。魔像一次只能保存一个生物。若冰腔冻结，魔像无法使用保存生物。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Freeze or Liquefy Cavity",
+        "name": "冻结或液化术腔体",
+        "entries": [
+          "冰魔像冻结或液化其冰腔。"
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Narrower zoom",
+        "name": "缩小变焦",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Ice Golem.webp",
+        "source": "ToB3"
+      },
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Ice Golem.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "这个木桶胸的类人生物有金属带从肩膀延伸到由相同金属制成的腿部。其躯干中的金属固定着一块冰。"
+                  ]
+                },
+                "冰魔像被创造出来代表其控制者失能和捕获生物，它会跟随被指定的目标，直到捕获猎物并返回其控制者身边。",
+                {
+                  "ENG_name": "Icy Hunters",
+                  "name": "冰霜追猎者",
+                  "type": "entries",
+                  "entries": [
+                    "冰魔像在寒冷气候或冬季运作最佳。虽然它们的创造允许它们承受一些高温，但它们无法在持续高于 100 华氏度的温度下有效执行任务。"
+                  ]
+                },
+                {
+                  "ENG_name": "Rogue Golems",
+                  "name": "游荡者魔像",
+                  "type": "entries",
+                  "entries": [
+                    "失控的冰魔像继续遵循它们的主要指令，但当它们有空箱子腔体时，它们会专注于捕获。这些魔像绑架它们的受害者并将俘虏们相对无恙地存放在它们宣布为家的位置。幸运的是，魔像没有隐藏移动力的概念，这使得它们和它们的目标容易追踪。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Ice Golem.webp"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Ice Golem",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Ice Golem.png"
+  },
+  "en": {
+    "name": "Ice Golem",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "12d10 + 48",
+      "average": 114
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+3",
+      "survival": "+3"
+    },
+    "passive": 13,
+    "immune": [
+      "cold",
+      "poison",
+      "psychic",
+      {
+        "immune": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks not made with adamantine weapons",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Construct Nature",
+        "entries": [
+          "The ice golem doesn't require air, food, drink, or sleep."
+        ]
+      },
+      {
+        "name": "Ice Cavity",
+        "entries": [
+          "The ice golem's torso is a block of ice that it can liquefy and refreeze, trapping and preserving creatures inside it. If the golem takes 15 fire damage or more on a single turn, the cavity liquefies if it was frozen.",
+          "When the cavity is frozen, a creature that touches the golem or hits it with a melee attack while within 5 feet of it takes 9 ({@damage 2d8}) cold damage.",
+          "When the cavity is liquefied, a creature within 5 feet of the golem can take an action to pull a {@condition petrified} creature out of the golem, if the golem has one inside it. Doing so requires a successful {@dc 16} Strength check, and the creature making the attempt takes 9 ({@damage 2d8}) cold damage."
+        ]
+      },
+      {
+        "name": "Immutable Form",
+        "entries": [
+          "The ice golem is immune to any spell or effect that would alter its form."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The ice golem has advantage on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ice golem makes two Slam attacks, or it makes one Slam attack and uses Preserve Creature."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}15 ({@damage 3d6 + 5}) bludgeoning damage plus 9 ({@damage 2d8}) cold damage. The target is {@condition grappled} (escape {@dc 16}) if it is a Medium or smaller creature and the golem doesn't have another creature {@condition grappled}."
+        ]
+      },
+      {
+        "name": "Preserve Creature",
+        "entries": [
+          "The ice golem preserves a Medium or smaller creature {@condition grappled} by it. The preserved creature can't breathe and is {@condition restrained} as it starts to freeze. The {@condition restrained} creature must make a {@dc 16} Constitution saving throw at the end of its next turn. On a failure, it takes 18 ({@damage 4d8}) cold damage, becomes {@condition petrified} in ice in the golem's Ice Cavity, and has total cover from attacks and other effects outside the golem. If this damage reduces a creature to 0 hp, the creature automatically becomes stable. A {@condition petrified} creature removed from the golem's Ice Cavity thaws, ending the petrification, in {@dice 1d4} rounds or immediately after taking fire damage. On a success, the creature takes half the damage and is ejected, landing {@condition prone} in an unoccupied space within 5 feet of the golem. If the golem moves, the preserved creature moves with it. The golem can have only one creature preserved at a time. The golem can't use Preserve Creature if its Ice Cavity is frozen."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Freeze or Liquefy Cavity",
+        "entries": [
+          "The ice golem freezes or liquefies its Ice Cavity."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Ice Golem.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt-2/Ice Golem.webp"
+        },
+        "source": "ToB3",
+        "name": "Narrower zoom"
+      },
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Ice Golem.webp"
+        },
+        "name": "Red border",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "This barrel-chested humanoid has metal straps leading from its shoulders to legs made from the same metal. The metal in its torso holds a block of ice in place."
+                  ]
+                },
+                "Created to incapacitate and capture creatures on behalf of its controller, an ice golem follows the target assigned to it until it captures its quarry and returns its controller.",
+                {
+                  "type": "entries",
+                  "name": "Icy Hunters",
+                  "entries": [
+                    "Ice golems operate best in cold climates or during winter. While their creation allows them to withstand some heat, they can't carry out their tasks effectively in constant temperatures above 100 degrees Fahrenheit."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Rogue Golems",
+                  "entries": [
+                    "Uncontrolled ice golems continue following their main directive, but they focus on capturing whenever they have an empty chest cavity. These golems kidnap their victims and deposit their captives relatively unharmed in a location they have declared as their home bases. Fortunately, the golems have no concept of concealing their movement, making them and their targets easy to track."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Ice Golem.webp"
+          }
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

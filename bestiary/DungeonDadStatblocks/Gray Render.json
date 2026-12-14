@@ -1,0 +1,230 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gray Render|DungeonDadStatblocks",
+  "id": "Gray Render|DungeonDadStatblocks",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "monstrosity",
+  "traitTags": [
+    "Keen Senses",
+    "Siege Monster"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "12d12 + 96",
+      "average": 174
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "tokenUrl": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": ""
+  },
+  "en": {
+    "name": "Gray Render",
+    "source": "DungeonDadStatblocks",
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "12d12 + 96",
+      "average": 174
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": 25,
+    "dex": 12,
+    "con": 26,
+    "int": 4,
+    "wis": 14,
+    "cha": 8,
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "cr": "9",
+    "trait": [
+      {
+        "name": "Keen Sight",
+        "entries": [
+          "The gray render has advantage on Wisdom ({@skill Perception}) checks that rely on sight."
+        ]
+      },
+      {
+        "name": "Siege Monster",
+        "entries": [
+          "The gray render deals double damage to objects and structures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The gray render makes a bite attack and two claw attacks."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 5 ft., one target.",
+          "{@h}16 ({@damage 2d8 + 7}) piercing damage.",
+          "Any creature hit by this attack is automatically {@condition grappled}."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 10 ft., one target.",
+          "{@h}11 ({@damage 1d8 + 7}) slashing damage, and if that target is a creature it must succeed on a {@dc 17} Athletics or Acrobats check. If the target fails the check, the gray render knocks them 10 ft. in a direction of its choosing."
+        ]
+      },
+      {
+        "name": "Rend",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 5 ft., one {@condition grappled} creature.",
+          "{@h}29 ({@damage 5d8 + 7}) slashing damage. A gray render has advantage on attack rolls made with rend, and may re-roll 1s and 2s on all damage dice rolls, but must use the re-rolled result, even if it is lower.",
+          "Any creature who takes more than 33 points of damage from a single Rend attack, loses a limb. Roll on the table below to determine which limb is lost. Any creature who is reduced to 0 hit points by a rend attack, is torn to shreds, and immediately dies. This creature can only be returned to life with a resurrection spell,  a combination of Regenerate and any resurrection spell, or an equivalent effect.",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d4}",
+              "Lost Limb"
+            ],
+            "colStyles": [
+              "col-2 text-center",
+              "col-10"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1
+                  }
+                },
+                "Right Arm"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 2
+                  }
+                },
+                "Right Leg"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 3
+                  }
+                },
+                "Left Arm"
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 4
+                  }
+                },
+                "Left Leg"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Body Sweep",
+        "entries": [
+          "{@atk mw} {@hit 11} to hit, reach 15 ft., one target.",
+          "{@h}20 ({@damage 2d12 + 7}) bludgeoning damage, and the creature hit by this attack is knocked {@condition prone}, and moved 20 ft. in a direction of the render's choosing.",
+          "The gray render must have a creature {@condition grappled} to use this ability. When a gray render takes damage from a melee attack, as a reaction, the gray render may swing the body of a creature it is currently grappling, and attempt to strike the creature that just caused damage to it. The {@condition grappled} creature takes half the amount of damage dealt by this attack, and may make a {@dc 17} Acrobatics or Athletics check to attempt to escape the grapple at the end of the attack."
+        ]
+      }
+    ],
+    "tokenUrl": "https://i.imgur.com/vy4QL1f.png",
+    "senseTags": [
+      "D"
+    ],
+    "damageTags": [
+      "B",
+      "P",
+      "S"
+    ],
+    "miscTags": [
+      "MW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "prone"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Gray Render"
+  },
+  "mainSource": {
+    "source": "DungeonDadStatblocks",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "DungeonDadStatblocks",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

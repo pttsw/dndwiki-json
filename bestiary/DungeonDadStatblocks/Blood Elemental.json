@@ -1,0 +1,261 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Blood Elemental|DungeonDadStatblocks",
+  "id": "Blood Elemental|DungeonDadStatblocks",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "elemental",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "1d8 + 4",
+      "average": 8
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 90
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Primordial"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "tokenUrl": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Blood Elemental",
+    "source": "DungeonDadStatblocks",
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "1d8 + 4",
+      "average": 8
+    },
+    "speed": {
+      "walk": 30,
+      "swim": 90
+    },
+    "str": 18,
+    "dex": 15,
+    "con": 18,
+    "int": 10,
+    "wis": 12,
+    "cha": 19,
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 11,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from Nonmagical Attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "stunned",
+      "unconscious"
+    ],
+    "languages": [
+      "Primordial"
+    ],
+    "cr": "5",
+    "trait": [
+      {
+        "name": "Blood Form",
+        "entries": [
+          "The elemental can enter a hostile creature's space and stop there. It can move through a space as narrow as 1 inch wide without squeezing."
+        ]
+      },
+      {
+        "name": "Nauseating Blood",
+        "entries": [
+          "When a creature enters a space occupied by the blood elemental or starts its turn there, it must succeed on a {@dc 15} Constitution saving throw or be {@condition poisoned} for 1 minute. The creature can attempt this saving throw again at the end of each of its turns. Once a creature has succeeded on this save it is immune to the effects of the elemental's  nauseating blood for 24 hours."
+        ]
+      },
+      {
+        "name": "Blood Drain",
+        "entries": [
+          "Whenever the elemental deals necrotic damage to a target that has blood it gains a number of temporary hit points equal to half the damage dealt and the creature's maximum hit points are reduced by the amount of necrotic damage they take until they finish a long rest."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The elemental makes two slam attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one creature.",
+          "{@h}11 ({@damage 2d6 + 4}) bludgeoning damage and 7 ({@damage 2d6}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Bloodbath {@recharge 5}",
+        "entries": [
+          "Each creature in the elemental's space must make a {@dc 15} Strength saving throw. On a failure, a target takes 11 ({@damage 2d6 + 4}) necrotic damage. If it is Large or smaller, it is also {@condition grappled} (escape {@dc 14}). Until this grapple ends, the target is {@condition restrained} and unable to breathe. If the saving throw is successful, the target is pushed out of the elemental's space."
+        ]
+      },
+      {
+        "name": "Cause Insanity {@recharge 6}",
+        "entries": [
+          "The elemental assaults and twists the mind of a single creature it can see within 60 feet, spawning delusions and provoking uncontrolled action. The target must succeed on a {@dc 15} Wisdom Saving Throw. On a failed save the target can't take reactions and must roll a {@dice d10} at the start of each of its turns to determine its behaviour for that turn, consulting the table below.  At the end of each of its turns, an affected target can make a {@dc 15} Wisdom Saving Throw. If it succeeds, this effect ends for that target and it is immune to the elemental's cause insanity action for 24 hours.",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d10}",
+              "Behavior"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 1,
+                    "max": 6
+                  }
+                },
+                "The creature doesn't move or take actions this turn."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 7,
+                    "max": 8
+                  }
+                },
+                "The creature uses its action to make a melee attack against a randomly determined creature within its reach. If there is no creature within its reach, the creature does nothing this turn."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 9,
+                    "max": 10
+                  }
+                },
+                "The creature can act and move normally."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenUrl": "https://i.imgur.com/rGIxyle.png",
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "P"
+    ],
+    "damageTags": [
+      "B",
+      "N"
+    ],
+    "miscTags": [
+      "MW"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "poisoned",
+      "restrained"
+    ],
+    "fluff": {
+      "entries": [
+        "A partially coagulated mass of blood stands twelve feet tall before you. Its vaguely humanoid shape leaves bloody footprints as it steps closer with an expression of horror simulated by air bubbles rising to where its face should be. An unmistakable odour similar to that of oxidising iron fills air, and the creature lets out a gurgling wail before moving to attack.",
+        "Unnatural Elementals. A blood elemental is an elemental being usually summoned from a large quantity of blood, or sometimes water extracted from the lungs of creatures who have drowned. While they are indeed animated by the same spiritual energy that fuels other elemental creatures, the blood elemental exists only as a result of arcane tampering. By using rituals similar to those used while summoning a water elemental, blood can be animated into a hideous form.",
+        "Drawn To Lifeblood. In much the same way other elementals are drawn to their primary element, blood elementals are drawn to the blood of living creatures. Similar to how a water elemental might be most comfortable in an exceptionally wet location filled with lots of water, the blood elemental is at its happiest when surrounded by the blood of other creatures. This instinct to find, absorb, and be surrounded by blood often leads to horrible acts of violence against living creatures that have blood. Once a blood elemental has absorbed a significant amount of blood into its form, it will split into two separate blood elementals and work together to find more blood they can feed on. If not kept in control, this process can very easily spiral to the point of no return for entire kingdoms.",
+        "Blood Cults. Most blood elementals are created by vile cultists devoted to gods or demons dedicated to spreading carnage and destruction. Blood elementals are notoriously hard to control for a summoner and will almost always turn on the one who summoned them unless they are provided with an ample amount of living creatures to gorge themselves on. It's for this reason that their summoning is considered taboo even among those who dabble in the dark arts."
+      ]
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Blood Elemental"
+  },
+  "mainSource": {
+    "source": "DungeonDadStatblocks",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "DungeonDadStatblocks",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

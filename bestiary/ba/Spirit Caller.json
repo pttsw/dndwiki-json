@@ -1,0 +1,467 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Spirit Caller|ba",
+  "id": "Spirit Caller|ba",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ba",
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "any race"
+    ]
+  },
+  "str": 16,
+  "dex": 14,
+  "con": 15,
+  "int": 12,
+  "wis": 18,
+  "cha": 12,
+  "save": {
+    "con": "+5",
+    "wis": "+7"
+  },
+  "resist": [
+    "necrotic"
+  ],
+  "cr": "8",
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/BA/creature/Spirit-Caller-Token.webp",
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "X"
+  ],
+  "damageTags": [
+    "B",
+    "N"
+  ],
+  "damageTagsSpell": [
+    "N",
+    "R"
+  ],
+  "spellcastingTags": [
+    "CC"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflictSpell": [
+    "paralyzed"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "dexterity",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "召灵者",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 16,
+        "condition": "拥有{@i 灵魂结界}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "insight": "+7",
+      "intimidation": "+4",
+      "religion": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 14,
+    "languages": [
+      "任意两种语言（通常是通用语和另一种）"
+    ],
+    "spellcasting": [
+      {
+        "name": "施法",
+        "ENG_name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "召灵者是一个 9 级施法者。它的施法能力是感知（法术豁免{@dc 15}，法术攻击命中{@hit 7}）。召灵者准备了以下牧师法术："
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell 光亮术}",
+              "{@spell 圣火术}",
+              "{@spell 维生术}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell 灾祸术}",
+              "{@spell 祝福术}",
+              "{@spell 疗伤术}",
+              "{@spell 致伤术}",
+              "{@spell 虔诚护盾}"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 遗体防腐}",
+              "{@spell 定身类人}",
+              "{@spell 治疗祷言}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 降咒}",
+              "{@spell 回生术}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 放逐术}",
+              "{@spell 防死结界}"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell 异界誓缚}",
+              "{@spell 死者复活}"
+            ],
+            "level": 5
+          }
+        ],
+        "ability": "wis"
+      }
+    ],
+    "trait": [
+      {
+        "name": "灵魂结界",
+        "ENG_name": "Spirit Ward",
+        "entries": [
+          "召灵者可以用一个附赠动作献祭一只它以{@i 召唤灵魂}能力召来的灵魂，使其 AC 提升至 16，持续 8 小时。"
+        ]
+      },
+      {
+        "name": "来世香炉",
+        "ENG_name": "Censer of the Afterlife",
+        "entries": [
+          "召灵者 10 尺内的所有敌对亡灵生物在所有豁免检定上具有劣势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "召灵者用其{@i 香炉连枷}进行两次攻击。"
+        ]
+      },
+      {
+        "name": "香炉连枷",
+        "ENG_name": "Censer Flail",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及 10 尺，单一目标。{@h}7（{@damage 1d8 + 3}）点钝击伤害，外加 5（{@damage 2d4}）点暗蚀伤害。"
+        ]
+      },
+      {
+        "name": "召唤灵魂 {@recharge 4}",
+        "ENG_name": "Summon Spirit {@recharge 4}",
+        "entries": [
+          "召灵者召唤一只灵魂。召灵者可以献出自身的一部分来指定某只特定的灵魂（受到{@damage 1d4 - 1}点暗蚀伤害），也可以掷骰依下表随机决定召唤出的灵魂。",
+          "召灵者可以用一个附赠动作指挥它召唤的任意或全部灵魂。被召唤的灵魂在先攻顺序中紧随召灵者之后行动。",
+          "召灵者在每次长休后最多可以召唤 10 只灵魂，且同一时间最多维持六只被召唤的灵魂。若试图再召唤一只灵魂，最早被召唤的那只灵魂将脱离召灵者的控制并转而与之为敌。",
+          {
+            "type": "table",
+            "caption": "灵魂",
+            "colLabels": [
+              "{@dice d6}",
+              "召唤的灵魂"
+            ],
+            "colStyles": [
+              "col-1 text-center"
+            ],
+            "rows": [
+              [
+                "1-2",
+                "{@creature 骇人之灵|ba}"
+              ],
+              [
+                "3-4",
+                "{@creature 怨毒之灵|ba}"
+              ],
+              [
+                "5-6",
+                "{@creature 复仇之灵|ba}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "召灵者呼唤迷途的灵魂在战斗中相助。他们游走于死灵术与神性之间的细线之上。他们中的一些崇拜神祇，另一些则为自身追寻力量。在某些文化中，他们作为通往灵魂与来世的导管而受人尊敬；但在另一些文化中，他们因与死亡和亡灵的牵连而令人畏惧。",
+            {
+              "type": "entries",
+              "name": "彼界之灵",
+              "ENG_name": "Spirits from Beyond",
+              "entries": [
+                "尽管人们对召灵者驱使的灵魂所知甚少，但普遍认为它们是受损灵魂的显现。召灵者掌握着支配这些灵魂的力量，以便它们在消殒之时终能在来世得到安息。"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/BA/creature/Spirit-Caller.webp"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Spirit Caller"
+  },
+  "en": {
+    "name": "Spirit Caller",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 16,
+        "condition": "with {@i Spirit Ward}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "insight": "+7",
+      "intimidation": "+4",
+      "religion": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 14,
+    "languages": [
+      "any two languages (usually Common and one other)"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The spirit caller is a 9th-level spellcaster. Their spellcasting ability is Wisdom (spell save {@dc 15}, {@hit 7} to hit with spell attacks). The spirit caller has following cleric spells prepared:"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell light}",
+              "{@spell sacred flame}",
+              "{@spell spare the dying}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell bane}",
+              "{@spell bless}",
+              "{@spell cure wounds}",
+              "{@spell inflict wounds}",
+              "{@spell shield of faith}"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell gentle repose}",
+              "{@spell hold person}",
+              "{@spell prayer of healing}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell bestow curse}",
+              "{@spell revivify}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell banishment}",
+              "{@spell death ward}"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell planar binding}",
+              "{@spell raise dead}"
+            ],
+            "level": 5
+          }
+        ],
+        "ability": "wis"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Spirit Ward",
+        "entries": [
+          "The spirit caller can use a bonus action to sacrifice one spirit they have summoned using their {@i Summon Spirit} ability to increase their AC to 16 for 8 hours."
+        ]
+      },
+      {
+        "name": "Censer of the Afterlife",
+        "entries": [
+          "All hostile undead creatures within 10 feet of the spirit caller have disadvantage on all saving throws."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit caller makes two attacks with their {@i Censer Flail}."
+        ]
+      },
+      {
+        "name": "Censer Flail",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 10 ft., one target. {@h}7 ({@damage 1d8 + 3}) bludgeoning damage plus 5 ({@damage 2d4}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Summon Spirit {@recharge 4}",
+        "entries": [
+          "The spirit caller summons one spirit. The spirit caller can sacrifice a piece of themselves to select a specific spirit (taking {@damage 1d4 - 1} necrotic damage), or you can roll to determine the spirit summoned randomly on the table below.",
+          "The spirit caller can use a bonus action to command any or all of the spirits they have summoned. The summoned spirit takes its turn directly after the spirit caller in the initiative order.",
+          "The spirit caller can summon up to 10 spirits per long rest, and can have a maximum of six spirits summoned at any given time. Attempting to summon another spirit will cause the least recently summoned spirit to break free of the spirit caller's control and become hostile toward them.",
+          {
+            "type": "table",
+            "caption": "Spirits",
+            "colLabels": [
+              "{@dice d6}",
+              "Spirit Summoned"
+            ],
+            "colStyles": [
+              "col-1 text-center"
+            ],
+            "rows": [
+              [
+                "1-2",
+                "{@creature frightful spirit|ba}"
+              ],
+              [
+                "3-4",
+                "{@creature spiteful spirit|ba}"
+              ],
+              [
+                "5-6",
+                "{@creature vengeful spirit|ba}"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "A spirit caller calls upon wayward spirits to aid them in battle. They walk a fine line between necromancy and divinity. Some of them worship deities, while others seek power for themselves. In some cultures they are respected as conduit to the spirits and the afterlife, but in others they are feared for their connection to death and the undead.",
+            {
+              "type": "entries",
+              "name": "Spirits from Beyond",
+              "entries": [
+                "Although little is known about the spirits that a spirit caller commands, it is generally believed that they are manifestations of damaged souls. Spirit callers possess the power to command these spirits so they may finally find peace in the afterlife when they perish."
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/BA/creature/Spirit-Caller.webp"
+          }
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "displayName": {
+    "zh": "召灵者",
+    "en": "Spirit Caller"
+  },
+  "mainSource": {
+    "source": "ba",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ba",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,420 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Star Spawn Larva Mage|MTF",
+  "id": "Star Spawn Larva Mage|MTF",
+  "Rules2024": false,
+  "source": "MTF",
+  "page": 235,
+  "displayName": {
+    "zh": "星之子蠕虫魔法师",
+    "en": "Star Spawn Larva Mage"
+  },
+  "mainSource": {
+    "source": "MTF",
+    "page": 235
+  },
+  "allSources": [
+    {
+      "source": "MTF",
+      "page": 235
+    },
+    {
+      "source": "MPMM",
+      "page": 228
+    }
+  ],
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": "aberration",
+  "str": 17,
+  "dex": 12,
+  "con": 23,
+  "int": 18,
+  "wis": 12,
+  "cha": 16,
+  "save": {
+    "dex": "+6",
+    "wis": "+6",
+    "cha": "+8"
+  },
+  "immune": [
+    "psychic"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "restrained"
+  ],
+  "cr": "16",
+  "environment": [
+    "mountain"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/star-spawn-larva-mage.opus"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "DS"
+  ],
+  "damageTags": [
+    "B",
+    "N"
+  ],
+  "damageTagsSpell": [
+    "N",
+    "O"
+  ],
+  "spellcastingTags": [
+    "I"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "poisoned",
+    "restrained"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Star Spawn Larva Mage|MPMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Star Spawn Larva Mage|MPMM"
+  ],
+  "zh": {
+    "name": "星之子蠕虫魔法师",
+    "reprintedAs": [
+      "星之子蠕虫魔法师|MPMM"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 168,
+      "formula": "16d8 + 96"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 16,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "深潜语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Innate Spellcasting",
+        "name": "天生施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "幼虫魔法师的天生施法能力是魅力（法术豁免{@dc 16}，法术攻击命中{@hit 8}）。它天生能够施展以下法术，无需任何材料："
+        ],
+        "will": [
+          "{@spell 魔能爆}*",
+          "{@spell 次级幻象}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell 支配怪物}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 死亡法阵}"
+            ]
+          }
+        ],
+        "footerEntries": [
+          "*3 束，每个伤害骰额外+3 点伤害"
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Return to Worms",
+        "name": "蠕虫重塑",
+        "entries": [
+          "当幼虫魔法师的生命值降至 0 点时，它会在同一空间内分解成一群{@creature 昆虫集群}。除非昆虫群被摧毁，否则幼虫魔法师将在 24 小时后从其中重新形成。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 10 尺，单一目标。{@h}7（{@damage 1d8 + 3}）钝击伤害，并且目标必须成功进行一次{@dc 19}体质豁免，否则将陷入{@condition 中毒}状态直到其下回合结束。"
+        ]
+      },
+      {
+        "ENG_name": "Plague of Worms {@recharge}",
+        "name": "蠕虫天灾 {@recharge}",
+        "entries": [
+          "除了星之子外，每个在幼虫魔法师 10 尺范围内的生物都必须进行一次敏捷豁免检定（{@dc 19}）。失败则目标受到 22（{@damage 5d8}）点暗蚀伤害，并被成群的蠕虫所{@condition 目盲}和{@condition 束缚}。受影响的生物在幼虫魔法师的每个回合开始时受到 22（{@damage 5d8}）点暗蚀伤害。该生物可以在自己的每个回合结束时重复进行豁免检定，成功则结束此效果。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Feed on Weakness",
+        "name": "吞噬虚弱",
+        "entries": [
+          "当 20 尺范围内的生物未能通过豁免检定时，幼虫魔法师获得 10 点临时生命值。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Cantrip (Costs 2 Actions)",
+        "name": "戏法（消耗2个动作）",
+        "entries": [
+          "幼虫魔法师施放一个戏法。"
+        ]
+      },
+      {
+        "ENG_name": "Slam (Costs 2 Actions)",
+        "name": "猛击（消耗2个动作）",
+        "entries": [
+          "幼虫魔法师进行一次猛击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Feed (Costs 3 Actions)",
+        "name": "进食（消耗3个动作）",
+        "entries": [
+          "每个被蛆虫法师的蠕虫瘟疫{@condition 束缚}的生物受到 13（{@damage 3d8}）暗蚀伤害，并且蛆虫法师获得 6 点临时生命值。"
+        ]
+      }
+    ],
+    "ENG_name": "Star Spawn Larva Mage"
+  },
+  "en": {
+    "name": "Star Spawn Larva Mage",
+    "reprintedAs": [
+      "Star Spawn Larva Mage|MPMM"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 168,
+      "formula": "16d8 + 96"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "Deep Speech"
+    ],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The larva mage's innate spellcasting ability is Charisma (spell save {@dc 16}, {@hit 8} to hit with spell attacks). It can innately cast the following spells, requiring no material components:"
+        ],
+        "will": [
+          "{@spell eldritch blast}*",
+          "{@spell minor illusion}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell dominate monster}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell circle of death}"
+            ]
+          }
+        ],
+        "footerEntries": [
+          "*3 beams, +3 bonus to each damage roll"
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Return to Worms",
+        "entries": [
+          "When the larva mage is reduced to 0 hit points, it breaks apart into a {@creature swarm of insects} in the same space. Unless the swarm is destroyed, the larva mage reforms from it 24 hours later."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 10 ft., one target. {@h}7 ({@damage 1d8 + 3}) bludgeoning damage, and the target must succeed on a {@dc 19} Constitution saving throw or be {@condition poisoned} until the end of its next turn."
+        ]
+      },
+      {
+        "name": "Plague of Worms {@recharge}",
+        "entries": [
+          "Each creature other than a star spawn within 10 feet of the larva mage must make a {@dc 19} Dexterity saving throw. On a failure the target takes 22 ({@damage 5d8}) necrotic damage and is {@condition blinded} and {@condition restrained} by masses of swarming worms. The affected creature takes 22 ({@damage 5d8}) necrotic damage at the start of each of the larva mage's turns. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Feed on Weakness",
+        "entries": [
+          "When a creature within 20 feet of the larva mage fails a saving throw, the larva mage gains 10 temporary hit points."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Cantrip (Costs 2 Actions)",
+        "entries": [
+          "The larva mage casts one cantrip."
+        ]
+      },
+      {
+        "name": "Slam (Costs 2 Actions)",
+        "entries": [
+          "The larva mage makes one slam attack."
+        ]
+      },
+      {
+        "name": "Feed (Costs 3 Actions)",
+        "entries": [
+          "Each creature {@condition restrained} by the larva mage's Plague of Worms takes 13 ({@damage 3d8}) necrotic damage, and the larva mage gains 6 temporary hit points."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Star Spawn|MTF",
+    "origin": "Star Spawn|MTF"
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MTF/Star Spawn Larva Mage.webp"
+          },
+          "width": 677,
+          "height": 800,
+          "credit": "Ben Wootten"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "section",
+          "entries": [
+            "星之子蠕虫魔法师是一种将凡人身体与异界物质结合在一起的噩梦般的存在。当像凯萨斯或克瑟夫这样的蠕虫实体的强大信徒——通常是魔契师或其他施法者——接触到来自上古邪物的彗星使者时，使者可以与凡人意识合并，创造出一个蠕虫魔法师。原始信徒的个性在转变过程中不复存在，因此出现的是完全异质的存在。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MTF/Star Spawn Larva Mage.webp"
+          },
+          "width": 677,
+          "height": 800,
+          "credit": "Ben Wootten"
+        }
+      ]
+    }
+  }
+}

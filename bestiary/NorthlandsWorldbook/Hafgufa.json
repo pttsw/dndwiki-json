@@ -1,0 +1,276 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Hafgufa|NorthlandsWorldbook",
+  "id": "Hafgufa|NorthlandsWorldbook",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "NorthlandsWorldbook",
+  "size": [
+    "G"
+  ],
+  "type": "monstrosity",
+  "str": 22,
+  "dex": 10,
+  "con": 20,
+  "int": 11,
+  "wis": 14,
+  "cha": 12,
+  "save": {
+    "con": "+9"
+  },
+  "cr": "12",
+  "environment": [
+    "coastal",
+    "underwater"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/JuliTutu/homebrew-img/main/img/NorthlandsWorldbook/Creatures/Tokens/Hafgufa.webp"
+  },
+  "traitTags": [
+    "Amphibious",
+    "Siege Monster"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "哈夫古法",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "14d20 + 70",
+      "average": 217
+    },
+    "speed": {
+      "walk": 10,
+      "swim": 60
+    },
+    "skill": {
+      "stealth": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "trait": [
+      {
+        "name": "水陆两栖",
+        "ENG_name": "Amphibious",
+        "entries": [
+          "哈夫古法可以呼吸空气和水。"
+        ]
+      },
+      {
+        "name": "深海潜伏者",
+        "ENG_name": "Seagoing Lurker",
+        "entries": [
+          "哈夫古法在水下进行的{@skill 隐匿|XPHB}检定具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "name": "攻城怪物",
+        "ENG_name": "Siege Monster",
+        "entries": [
+          "哈夫古法对物件和建筑造成双倍伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "多重攻击",
+        "ENG_name": "Multiattack",
+        "entries": [
+          "哈夫古法发动四次触须攻击。它可以用啃咬替换其中一次攻击。"
+        ]
+      },
+      {
+        "name": "啃咬",
+        "ENG_name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 10}，触及 10 尺，单一目标。{@h}28（{@damage 4d10 + 6}）穿刺伤害。哈夫古法对被其一条触须擒抱的生物发动的此攻击掷骰具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "name": "触须",
+        "ENG_name": "Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 10}，触及 30 尺，单一目标。{@h}11（{@damage 1d10 + 6}）钝击伤害。若目标为体型不超过巨型的生物，则其会被四条触须之一擒抱，陷入{@condition 受擒|XPHB}状态（逃脱{@dc 18}），且哈夫古法可以将其朝自身直线拉近至多 25 尺。"
+        ]
+      },
+      {
+        "name": "恶臭迷雾 {@recharge 5}",
+        "ENG_name": "Reeking Mist {@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 17}，40 尺{@variantrule 立方 [效应区域]|XPHB|立方}区域内的每名生物。{@actSaveFail} 目标陷入{@condition 失能|XPHB}状态，持续 10 分钟。目标在其每回合结束时可以重复该豁免检定，成功则结束此状态。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "吞咽",
+        "ENG_name": "Swallow",
+        "entries": [
+          "{@actSave str} {@dc 18}，哈夫古法 5 尺内一名被其{@condition 受擒|XPHB}、体型不超过大型的生物（它同时能吞咽的生物数上限为六）。{@actSaveFail} 目标被吞咽，其{@condition 受擒|XPHB}状态结束。被吞咽生物陷入{@condition 目盲|XPHB}和{@condition 束缚|XPHB}状态，对哈夫古法体外的攻击或其他效应而言处于{@variantrule 掩护|XPHB|全身掩护}，并在每个哈夫古法的回合开始时受到 28（{@damage 8d6}）强酸伤害。",
+          "若一回合内哈夫古法体内的一名生物对哈夫古法造成至少 40 伤害，哈夫古法在该回合结束时必须成功通过一次{@dc 20}的体质豁免，否则将吐出所有被吞咽生物，每名生物均落在哈夫古法 10 尺内的空间，并陷入{@condition 倒地|XPHB}状态。若哈夫古法死亡，被吞咽生物不再被{@condition 束缚|XPHB}，并可以使用 20 尺移动力逃离尸体，以{@condition 倒地|XPHB}状态脱离。"
+        ]
+      }
+    ],
+    "damageTags": [
+      "P",
+      "B",
+      "A"
+    ],
+    "miscTags": [
+      "MW",
+      "RCH",
+      "AOE"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "incapacitated",
+      "blinded",
+      "restrained",
+      "prone"
+    ],
+    "ENG_name": "Hafgufa"
+  },
+  "en": {
+    "name": "Hafgufa",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "formula": "14d20 + 70",
+      "average": 217
+    },
+    "speed": {
+      "walk": 10,
+      "swim": 60
+    },
+    "skill": {
+      "stealth": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "trait": [
+      {
+        "name": "Amphibious",
+        "entries": [
+          "The hafgufa can breathe air and water."
+        ]
+      },
+      {
+        "name": "Seagoing Lurker",
+        "entries": [
+          "The hafgufa has {@variantrule Advantage|XPHB} on {@skill Stealth|XPHB} checks when underwater."
+        ]
+      },
+      {
+        "name": "Siege Monster",
+        "entries": [
+          "The hafgufa deals double damage to objects and structures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The hafgufa makes four Tentacle attacks. It can replace one attack with its Bite."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 10} to hit, reach 10 ft., one target. {@h}28 ({@damage 4d10 + 6}) Piercing damage. The hafgufa has {@variantrule Advantage|XPHB} on this attack roll against a creature grappled by one of its tentacles."
+        ]
+      },
+      {
+        "name": "Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 10} to hit, reach 30 ft., one target. {@h}11 ({@damage 1d10 + 6}) Bludgeoning damage. If the target is a Huge or smaller creature, the target has the {@condition Grappled|XPHB} condition (escape {@dc 18}) from one of four tentacles, and the hafgufa can pull the target up to 25 feet straight toward itself."
+        ]
+      },
+      {
+        "name": "Reeking Mist {@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 17} Each creature in a 40-foot {@variantrule Cube [Area of Effect]|XPHB|Cube}. {@actSaveFail} The target has the {@condition Incapacitated|XPHB} condition for 10 minutes. At the end of each of its turns, a target can repeat the saving throw, ending the condition on a success."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Swallow",
+        "entries": [
+          "{@actSave str} {@dc 18} One Large or smaller creature within 5 feet that is {@condition Grappled|XPHB} by the hafgufa (it can have up to six creatures swallowed at a time). {@actSaveFail} The target is swallowed, and the {@condition Grappled|XPHB} condition ends. A swallowed creature has the {@condition Blinded|XPHB} and {@condition Restrained|XPHB} conditions, it has {@variantrule Cover|XPHB|Total Cover} against attacks and other effects outside the hafgufa, and it takes 28 ({@damage 8d6}) Acid damage at the start of each of the hafgufa's turns.",
+          "If the hafgufa takes 40 damage or more on a single turn from a creature inside it, the hafgufa must succeed on a {@dc 20} Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, each of which falls in a space within 10 feet of the hafgufa and has the {@condition Prone|XPHB} condition. If the hafgufa dies, any swallowed creature no longer has the {@condition Restrained|XPHB} condition and can escape from the corpse using 20 feet of movement, exiting {@condition Prone|XPHB}."
+        ]
+      }
+    ],
+    "damageTags": [
+      "A",
+      "B",
+      "P"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "grappled",
+      "incapacitated",
+      "prone",
+      "restrained"
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "displayName": {
+    "zh": "哈夫古法",
+    "en": "Hafgufa"
+  },
+  "mainSource": {
+    "source": "NorthlandsWorldbook",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "NorthlandsWorldbook",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Qunbraxel|PaBTSO",
+  "id": "Qunbraxel|PaBTSO",
+  "Rules2024": false,
+  "name": "Qunbraxel",
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "PaBTSO",
+  "page": 135,
+  "displayName": {
+    "zh": null,
+    "en": "Qunbraxel"
+  },
+  "mainSource": {
+    "source": "PaBTSO",
+    "page": 135
+  },
+  "allSources": [
+    {
+      "source": "PaBTSO",
+      "page": 135
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "aberration",
+    "tags": [
+      "mind flayer",
+      "warlock"
+    ]
+  },
+  "str": 11,
+  "dex": 14,
+  "con": 17,
+  "int": 19,
+  "wis": 15,
+  "cha": 19,
+  "save": {
+    "int": "+8",
+    "wis": "+6",
+    "cha": "+8"
+  },
+  "cr": "9",
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "languageTags": [
+    "DS",
+    "TP",
+    "U"
+  ],
+  "damageTags": [
+    "O",
+    "P",
+    "Y"
+  ],
+  "spellcastingTags": [
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "stunned"
+  ],
+  "conditionInflictSpell": [
+    "charmed",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "insight": "+6",
+      "perception": "+6",
+      "stealth": "+6"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "深潜语",
+      "心灵感应 60 尺",
+      "地底通用语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting (Psionics)",
+        "name": "施法（灵能）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Qunbraxel 施放以下任意一个法术，无需法术材料，并使用魅力作为施法能力（法术豁免{@dc 16}）:"
+        ],
+        "will": [
+          "{@spell 侦测魔法}",
+          "{@spell 侦测思想}",
+          "{@spell 浮空术}",
+          "{@spell 法师护甲}（仅自身）",
+          "{@spell 法师之手}（生成隐形的手）",
+          "{@spell 魔法伎俩}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 困惑术}",
+              "{@spell 短讯术}",
+              "{@spell 心灵遥控}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 支配怪物}",
+              "{@spell 位面转移}（仅自身）"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "昆布拉克塞尔对法术和其他魔法效果的豁免检定具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "昆布拉克塞尔进行两次奥术飞弹攻击，或者一次奥术飞弹攻击和一次触手攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Tentacle",
+        "name": "触须",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 5 尺，单一生物。{@h}15 ({@damage 2d10 + 4}) 心灵伤害。如果目标是中型或更小，它将处于{@condition 受擒}状态（逃脱{@dc 16}），并且必须在智力豁免检定上成功（{@dc 16}），否则直到抓握结束前都会处于{@condition 震慑}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Eldritch Bolt",
+        "name": "魔能矢",
+        "entries": [
+          "{@atk rs} 命中{@hit 8}，射程 120 尺，单一目标。{@h}20（{@damage 3d10 + 4}）力场伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Extract Brain",
+        "name": "采脑",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 5 尺，一个被 Qunbraxel 以{@condition 震慑}状态{@condition 受擒}的人型生物。{@h}55（{@damage 10d10}）点穿刺伤害。如果此伤害使目标生命值降至 0 点，Qunbraxel 会通过提取并吞噬其大脑来杀死它。"
+        ]
+      },
+      {
+        "ENG_name": "Mind Blast {@recharge 5}",
+        "name": "心灵震爆 {@recharge 5}",
+        "entries": [
+          "昆布拉克塞尔魔法性地在 60 尺的锥形区域内释放精神能量。该区域内的每个生物都必须成功进行一次{@dc 16}智力豁免检定，否则将受到 26 ({@damage 5d8 + 4})点心灵伤害，并在 1 分钟内处于{@condition 震慑}状态。处于{@condition 震慑}状态的生物可以在自己的每个回合结束时重新进行豁免检定，成功则结束该效果。"
+        ]
+      }
+    ],
+    "ENG_name": "Qunbraxel"
+  },
+  "en": {
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 112,
+      "formula": "15d8 + 45"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "insight": "+6",
+      "perception": "+6",
+      "stealth": "+6"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Deep Speech",
+      "telepathy 60 ft.",
+      "Undercommon"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting (Psionics)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Qunbraxel casts one of the following spells, requiring no spell components and using Charisma as the spellcasting ability (spell save {@dc 16}):"
+        ],
+        "will": [
+          "{@spell detect magic}",
+          "{@spell detect thoughts}",
+          "{@spell levitate}",
+          "{@spell mage armor} (self only)",
+          "{@spell mage hand} (the hand is invisible)",
+          "{@spell prestidigitation}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell confusion}",
+              "{@spell sending}",
+              "{@spell telekinesis}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell dominate monster}",
+              "{@spell plane shift} (self only)"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "Qunbraxel has advantage on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Qunbraxel makes two Eldritch Bolt attacks, or one Eldritch Bolt attack and one Tentacle attack."
+        ]
+      },
+      {
+        "name": "Tentacle",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one creature. {@h}15 ({@damage 2d10 + 4}) psychic damage. If the target is Medium or smaller, it has the {@condition grappled} condition (escape {@dc 16}) and must succeed on a {@dc 16} Intelligence saving throw or have the {@condition stunned} condition until the grapple ends."
+        ]
+      },
+      {
+        "name": "Eldritch Bolt",
+        "entries": [
+          "{@atk rs} {@hit 8} to hit, range 120 ft., one target. {@h}20 ({@damage 3d10 + 4}) force damage."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one Humanoid with the {@condition stunned} condition who is {@condition grappled} by Qunbraxel. {@h}55 ({@damage 10d10}) piercing damage. If this damage reduces the target to 0 hit points, Qunbraxel kills it by extracting and devouring its brain."
+        ]
+      },
+      {
+        "name": "Mind Blast {@recharge 5}",
+        "entries": [
+          "Qunbraxel magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a {@dc 16} Intelligence saving throw or take 26 ({@damage 5d8 + 4}) psychic damage and have the {@condition stunned} condition for 1 minute. A {@condition stunned} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Qunbraxel is an arrogant mind flayer warlock. Qunbraxel is always attended by four loyal grimlocks. They swap this duty with other grimlocks nearby, although Qunbraxel can hardly be bothered to tell one grimlock minion from another.",
+            "Cut off from any elder brain Qunbraxel considers worthy, the mind flayer hopes to join the Ilvaash fanatics and receive power and insight from the Far Realm."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/PaBTSO/Qunbraxel.webp"
+          },
+          "width": 865,
+          "height": 1000
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Qunbraxel 是一个傲慢的灵吸怪魔契师。Qunbraxel 总是由四个忠诚的幽邃盲族侍从陪同。他们与其他附近的幽邃盲族侍从轮流担任这个职责，尽管 Qunbraxel 几乎懒得分辨一个幽邃盲族侍从和另一个。",
+            "由于与任何值得的主脑魔 Qunbraxel 隔离，灵吸怪希望加入 Ilvaash 狂热者，并从遥远国度获得力量和洞察力。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/PaBTSO/Qunbraxel.webp"
+          },
+          "width": 865,
+          "height": 1000
+        }
+      ]
+    }
+  }
+}

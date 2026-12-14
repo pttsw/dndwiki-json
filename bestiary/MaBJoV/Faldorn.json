@@ -1,0 +1,509 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Faldorn|MaBJoV",
+  "id": "Faldorn|MaBJoV",
+  "Rules2024": false,
+  "isNamedCreature": true,
+  "source": "MaBJoV",
+  "page": 50,
+  "displayName": {
+    "zh": "法尔多恩",
+    "en": "Faldorn"
+  },
+  "mainSource": {
+    "source": "MaBJoV",
+    "page": 50
+  },
+  "allSources": [
+    {
+      "source": "MaBJoV",
+      "page": 50
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "human"
+    ]
+  },
+  "str": 12,
+  "dex": 12,
+  "con": 14,
+  "int": 12,
+  "wis": 20,
+  "cha": 15,
+  "save": {
+    "int": "+6",
+    "wis": "+10"
+  },
+  "cr": "13",
+  "actionTags": [
+    "Multiattack",
+    "Shapechanger"
+  ],
+  "languageTags": [
+    "C",
+    "DU",
+    "E",
+    "S"
+  ],
+  "damageTags": [
+    "A",
+    "B",
+    "R"
+  ],
+  "damageTagsSpell": [
+    "I"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "blinded"
+  ],
+  "conditionInflictSpell": [
+    "restrained"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "法尔多恩",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      11,
+      {
+        "ac": 16,
+        "condition": "{@spell 树肤术}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 130,
+      "formula": "20d8 + 40"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "medicine": "+10",
+      "nature": "+11",
+      "perception": "+10",
+      "survival": "+15"
+    },
+    "passive": 20,
+    "languages": [
+      "通用语",
+      "德鲁伊语",
+      "精灵语",
+      "木族语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Faldorn 施放以下任意一个法术，使用感知作为施法能力（法术豁免 {@dc 18}）："
+        ],
+        "will": [
+          "{@spell 德鲁伊伎俩}",
+          "{@spell 毒气喷涌}",
+          "{@spell 橡棍术}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 纠缠术}",
+              "{@spell 生物定位术}",
+              "{@spell 动物交谈}",
+              "{@spell 石肤术}",
+              "{@spell 树跃术}",
+              "{@spell 水下呼吸}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 预见术}",
+              "{@spell 医疗术}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Staff of the Woodlands",
+        "name": "丛林法杖",
+        "entries": [
+          "这根法杖可以作为魔法长棍使用，它提供了+2 的加值，用于攻击和伤害骰的判定，并且为 Faldorn 提供了+2 的加值，用于法术攻击判定（已经计入 Faldorn 的攻击中）。法杖有 10 个充能点。每个黎明时分，它恢复{@dice 1d6 + 4}个消耗的充能点。Faldorn 可以使用一个动作来消耗 1 个或多个法杖的充能点，从以下法术中施展一个，法术豁免 DC 为 14：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "0 充能：{@spell 行动无踪}",
+              "每个 1 次充能：{@spell 化兽为友}，{@spell 动物交谈}",
+              "每个 2 次充能：{@spell 树肤术}, {@spell 动植物定位术}",
+              "3 次充能：{@spell 植物交谈}",
+              "5 发充能：{@spell 启蒙术}",
+              "6 次充能：{@spell 棘墙术}"
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "法尔多恩进行两次林地法杖攻击并使用施法能力。或者，如果可用，她先使用施法能力然后使用变形。"
+        ]
+      },
+      {
+        "ENG_name": "Staff of the Woodlands",
+        "name": "丛林法杖",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 5 尺，单一目标。{@h}6（{@damage 1d6 + 3}）钝击伤害，或者如果用双手使用则为 7（{@damage 1d8 + 3}）钝击伤害加上 7（{@damage 2d6}）强酸伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Shadowlight {@recharge}",
+        "name": "暗影之光{@recharge}",
+        "entries": [
+          "一束微弱的光线从 Faldorn 发出，形成 5 尺宽，300 尺长的线。在线中的每个生物都必须进行一次体质豁免检定。检定失败的生物会受到 27（{@damage 6d8}）点光耀伤害，并在 Faldorn 的下一个回合之前处于{@condition 目盲}状态。如果豁免成功，则受到的伤害减半，并且不会{@condition 目盲}。"
+        ]
+      },
+      {
+        "ENG_name": "Change Shape (2/Day)",
+        "name": "变形 (2/日)",
+        "entries": [
+          "Faldorn 可以魔法般地变形为一个挑战等级 6 或以下的野兽或元素，并且可以在这个形态中保持最多 9 小时。如果 Faldorn 死亡或陷入{@condition 昏迷}状态，她将恢复其真实形态。她可以在她的回合上使用附赠动作来恢复其真实形态。在新形态中，Faldorn 保留了她的游戏具体数值和说话能力，但她的 AC、移动方式、力量和敏捷被新形态的相应属性所取代，并且她获得了新形态所拥有的任何特殊感官、熟练度、特征、动作和反应（除了职业特性、传说动作和巢穴动作），但她本身没有的。她可以在新形态中施展需要言语或肢体动作成分的法术。新形态的攻击在克服抗性和免疫非魔法攻击方面被视为魔法攻击。"
+        ]
+      }
+    ],
+    "ENG_name": "Faldorn"
+  },
+  "en": {
+    "name": "Faldorn",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      11,
+      {
+        "ac": 16,
+        "condition": "with {@spell barkskin}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 130,
+      "formula": "20d8 + 40"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "medicine": "+10",
+      "nature": "+11",
+      "perception": "+10",
+      "survival": "+15"
+    },
+    "passive": 20,
+    "languages": [
+      "Common",
+      "Druidic",
+      "Elvish",
+      "Sylvan"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Faldorn casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 18}):"
+        ],
+        "will": [
+          "{@spell druidcraft}",
+          "{@spell poison spray}",
+          "{@spell shillelagh}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell entangle}",
+              "{@spell locate creature}",
+              "{@spell speak with animals}",
+              "{@spell stoneskin}",
+              "{@spell tree stride}",
+              "{@spell water breathing}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell foresight}",
+              "{@spell heal}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Staff of the Woodlands",
+        "entries": [
+          "This staff can be wielded as a magic quarterstaff that grants a +2 bonus to attack and damage rolls made with it and grants Faldorn a +2 bonus to spell attack rolls (already factored into Faldorn's attacks). The staff has 10 charges. It regains {@dice 1d6 + 4} expended charges each dawn. Faldorn can use an action to expend 1 or more of the staff's charges to cast one of the following spells from it, with a spell save DC of 14:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "0 charges: {@spell pass without trace}",
+              "1 charge each: {@spell animal friendship}, {@spell speak with animals}",
+              "2 charges each: {@spell barkskin}, {@spell locate animals or plants}",
+              "3 charges: {@spell speak with plants}",
+              "5 charges: {@spell awaken}",
+              "6 charges: {@spell wall of thorns}"
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Faldorn makes two Staff of the Woodlands attacks and uses Spellcasting. Or she uses Spellcasting and then Change Shape if available."
+        ]
+      },
+      {
+        "name": "Staff of the Woodlands",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) bludgeoning damage, or 7 ({@damage 1d8 + 3}) bludgeoning damage if wielded with two hands plus 7 ({@damage 2d6}) acid damage."
+        ]
+      },
+      {
+        "name": "Shadowlight {@recharge}",
+        "entries": [
+          "A beam of dim light emerges from Faldorn in a 5-foot-wide, 300-foot-long line. Each creature in the line must make a Constitution saving throw. On a failed save, a creature takes 27 ({@damage 6d8}) radiant damage and is {@condition blinded} until Faldorn's next turn. On a successful save, it takes half as much damage and isn't {@condition blinded}."
+        ]
+      },
+      {
+        "name": "Change Shape (2/Day)",
+        "entries": [
+          "Faldorn magically polymorphs into a Beast or Elemental with a challenge rating of 6 or less, and can remain in this form for up to 9 hours. Faldorn reverts to her true form if she dies or falls {@condition unconscious}. She can revert to her true form using a bonus action on her turn. While in a new form, Faldorn retains her game statistics and ability to speak, but her AC, movement modes, Strength, and Dexterity are replaced by those of the new form, and she gains any special senses, proficiencies, traits, actions, and reactions (except class features, legendary actions, and lair actions) that the new form has but that she lacks. She can cast her spells with verbal or somatic components in her new form. The new form's attacks count as magical for the purpose of overcoming resistances and immunity to nonmagical attacks."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        "Faldorn is a human druid who is secretly a Shadow Master, one of the leaders of a militant sect of druids called the Shadow Druids. She is a devout follower of the beliefs of the Shadow Druids, believing that civilization is a cancer that threatens to make all the mortal races into weaklings.",
+        "Faldorn was born into the Black Raven Uthgardt tribe of the North. Her tribe resided within the Spine of the World, an icy mountain range in far northwest Faerûn. As an infant, Faldorn was offered to a Shadow Druid enclave and was later inducted into their ranks. Never knowing any other family, she grew to become a fervent worshipper of nature and the Shadow Druid's tenets. Over the decades, Faldorn rose through the ranks of her order until she eventually claimed leadership in a battle with the former Shadow Master. She returned to her Uthgardt tribe for a few years to take a husband, but abandoned him and the son that they had together after a few years.",
+        "Recently, Faldorn has taken it upon herself to infiltrate the Emerald Enclave. She joined the order and quickly rose through the ranks to become a Hierophant. She now is biding her time for one of the three members of the Elder Circle to die, so that she can take their place. Once she is a member of the Elder Circle, it will be easy for her to subvert the Emerald Enclave to do the bidding of the Shadow Druids. Her only worry is one of her former henchmen, an elven ranger named Kivan. He knows of her connections to the Shadow Druids and could potentially out her to the Elder Circle.",
+        "Faldorn is usually accompanied by corrupted fey creatures known as hamadryads. She claims that she is the only one willing to take in these sad creatures cast aside by nature.",
+        {
+          "type": "entries",
+          "name": "Faldorn as a Contact",
+          "entries": [
+            "Faldorn becomes available as a contact for the Emerald Enclave at 7th level. Faldorn can give you a small magic item that can be used to summon a powerful ally that will help you for 24 hours. You must use the item as described below to summon the ally. When the ally is summoned you must use an action and succeed at a {@skill Persuasion} check to convince it to help you. Faldorn gives these items for free, but she only grants each item once.",
+            {
+              "type": "table",
+              "caption": "Summoning Allies with Faldorn",
+              "colLabels": [
+                "Item Required",
+                "Required Level",
+                "Activation",
+                "Summoned Ally",
+                "Persuasion Check DC"
+              ],
+              "colStyles": [
+                "col-1",
+                "col-1 text-right",
+                "col-6",
+                "col-4",
+                "col-1 text-right"
+              ],
+              "rows": [
+                [
+                  "Magical acorn",
+                  "7",
+                  "Plant it in the ground with an action",
+                  "In one round the acorn grows into an awakened tree",
+                  "10"
+                ],
+                [
+                  "Apple",
+                  "8",
+                  "Eat the apply and spit out the seeds with an action",
+                  "The seeds transform into {@dice 1d4} hamadryads",
+                  "10"
+                ],
+                [
+                  "Decanter of oil",
+                  "9",
+                  "Use an action to burn the body of a beast killed only 1 minute earlier with the oil from the decanter",
+                  "A salamander bursts from the body",
+                  "15"
+                ],
+                [
+                  "Crown of thorns",
+                  "10",
+                  "Succeed with an attack roll to place the crown of thorns on a humanoid of CR 5 or less",
+                  "The humanoid permanently transforms into a shambling mound",
+                  "15"
+                ],
+                [
+                  "Bone Knife",
+                  "11",
+                  "Use the knife to cut out the heart of a dragon slain within 8 hours",
+                  "The heart transforms into a wyvern",
+                  "10"
+                ],
+                [
+                  "Vial of tree sap",
+                  "12",
+                  "Succeed with an attack roll to pour the sap on a Plant creature of CR 5 or less",
+                  "The plant creature transforms into a treant with an evil alignment",
+                  "15"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MaBJoV/Faldorn.webp"
+          },
+          "width": 2060,
+          "height": 2727
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        "法尔多恩是一个人类德鲁伊，她秘密地是影之大师，一个被称为影德鲁伊的激进德鲁伊派别的领导者之一。她虔诚地追随影德鲁伊的信仰，认为文明是一种癌症，威胁着将所有凡人种族变成弱者。",
+        "法尔多恩出生在北地的乌瑟加德特部落，黑乌鸦部落。她的部落居住在世界之脊，这是位于费伦极西北部的冰冷山脉。还是婴儿时，法尔多恩被献给了一个影德鲁伊的聚居地，并后来被纳入了他们的行列。她从未知晓过其他的家庭，她成长为自然和影德鲁伊信条的狂热信徒。数十年来，法尔多恩在她的秩序中晋升，直到她最终在与前影主的战斗中宣称了领导地位。她回到了她的乌瑟加德特部落几年，去娶一个丈夫，但在几年后她抛弃了他和他们所生的儿子。",
+        "最近，法尔登自行决定潜入翡翠联盟。她加入了这个组织，并迅速提升地位，成为了一个神职人员。现在她正在等待长老会的三名成员中的一个去世，以便她可以取而代之。一旦她成为长老会的成员，她就很容易让翡翠联盟为暗影德鲁伊服务。她唯一的担忧是她的一个前手下，一个名叫基万的精灵游侠。他知道她与暗影德鲁伊的联系，可能会把她的秘密泄露给长老会。",
+        "Faldorn 通常由被称为树精的堕落精类生物陪伴。她声称她是唯一愿意接纳这些被自然抛弃的悲伤生物的人。",
+        {
+          "ENG_name": "Faldorn as a Contact",
+          "name": "法尔多恩作为联系人",
+          "type": "entries",
+          "entries": [
+            "在 7 级时，法尔多恩可作为翠绿闲庭的联系人。法尔多恩可以给你一件小型魔法物品，用于召唤一位强大的盟友，该盟友将帮助你 24 小时。你必须按照以下描述使用该物品来召唤盟友。当盟友被召唤时，你必须使用一个动作并通过一个{@skill 游说}检定来说服它帮助你。法尔多恩免费提供这些物品，但每种物品仅提供一次。",
+            {
+              "type": "table",
+              "caption": "与法尔多恩召唤盟友",
+              "colLabels": [
+                "所需物品",
+                "所需等级",
+                "激活效应",
+                "召唤盟友",
+                "说服检定难度等级"
+              ],
+              "colStyles": [
+                "col-1",
+                "col-1 text-right",
+                "col-6",
+                "col-4",
+                "col-1 text-right"
+              ],
+              "rows": [
+                [
+                  "魔法橡子",
+                  "7",
+                  "用一个动作将其植入地下",
+                  "在一个回合内，橡子长成了一棵觉醒树",
+                  "10"
+                ],
+                [
+                  "苹果",
+                  "8",
+                  "吃下苹果并以一个动作吐出种子",
+                  "这些种子变成了{@dice 1d4}个哈马德里亚德",
+                  "10"
+                ],
+                [
+                  "油瓶",
+                  "9",
+                  "使用动作，用壶中的油燃烧一具野兽的尸体，这头野兽仅在 1 分钟前被杀死",
+                  "一只火蜥蜴从身体中爆裂而出",
+                  "15"
+                ],
+                [
+                  "荆棘之冠",
+                  "10",
+                  "成功进行攻击判定，将荆棘之冠放置在挑战等级 5 或更低的人形生物上",
+                  "这个类人生物永久地转变成一个蔓生怪",
+                  "15"
+                ],
+                [
+                  "骨刃",
+                  "11",
+                  "使用刀子取出在 8 小时内被杀死的龙的心脏",
+                  "心脏变成了一只飞龙",
+                  "10"
+                ],
+                [
+                  "一瓶树液",
+                  "12",
+                  "攻击检定成功，将树液泼向挑战等级 5 或以下的植物生物",
+                  "植物生物转变成了一个邪恶阵营的树精",
+                  "15"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MaBJoV/Faldorn.webp"
+          },
+          "width": 2060,
+          "height": 2727
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Chaos Zombie|TCEE2",
+  "id": "Chaos Zombie|TCEE2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "TCEE2",
+  "page": 0,
+  "displayName": {
+    "zh": "混沌僵尸",
+    "en": "Chaos Zombie"
+  },
+  "mainSource": {
+    "source": "TCEE2",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "TCEE2",
+      "page": 0
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "str": 20,
+  "dex": 9,
+  "con": 19,
+  "int": 6,
+  "wis": 8,
+  "cha": 13,
+  "save": {
+    "wis": "+2",
+    "cha": "+4"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "poisoned"
+  ],
+  "cr": "8",
+  "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/TCEE2/hvtBhgq.png",
+  "traitTags": [
+    "Undead Fortitude"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "TP",
+    "XX"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "混沌僵尸",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 128,
+      "formula": "15d8 + 60"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 9,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "所有",
+      "心灵感应 120 尺"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Undead Fortitude",
+        "name": "不死坚韧",
+        "entries": [
+          "如果伤害将僵尸的生命值降至 0，它必须进行一次 DC 为 5+所受伤害的体质豁免检定，除非该伤害是光耀伤害或来自重击。豁免成功则僵尸的生命值降为 1 而非 0。"
+        ]
+      },
+      {
+        "ENG_name": "Wellspring of Chaos",
+        "name": "混沌源泉",
+        "entries": [
+          "混沌僵尸是混沌能量之泉。",
+          "混沌僵尸不断长出新的肢体、迸发创生的原始能量火花，或追问自己在宇宙中的位置。在混沌僵尸的回合开始时，掷{@dice 1d4}并参照此列表。",
+          {
+            "type": "list",
+            "style": "list-decimal",
+            "items": [
+              "暗蚀",
+              "光耀",
+              "心灵",
+              "力场"
+            ]
+          },
+          "混沌僵尸对掷出的伤害类型获得免疫。此外，混沌僵尸的猛击攻击额外造成该伤害类型的伤害。详情见下方的猛击攻击。",
+          "在确定流经混沌僵尸的能量类型后，在混沌僵尸的回合开始时掷{@dice 1d8}并参照以下列表，以决定创造这只僵尸的混沌原质所产生的效应。此效应持续到僵尸的下个回合开始。",
+          {
+            "type": "list",
+            "style": "list-decimal",
+            "items": [
+              "混沌僵尸的智力、感知和魅力全部提升为 30。本回合内，僵尸能说并读懂所有语言。它愿意与附近任何人交谈，并对其在宇宙中的位置深具哲思。",
+              "混沌僵尸的 AC 提升 5 点。",
+              "混沌僵尸受到加速术（如同该法术）影响。",
+              "混沌僵尸猛击攻击的触及增加 5 尺。",
+              "混沌僵尸恢复 10 点生命值。",
+              "混沌僵尸免疫重击，且其猛击攻击造成双倍伤害。",
+              "混沌僵尸可以用它的反应移动至多其一半的移动距离。",
+              "混沌僵尸说出一个蕴含创生原质的词。混沌僵尸周围 100 尺内的每个生物（包括混沌僵尸自己）必须进行一次{@dc 15}的感知豁免检定。豁免失败的生物{@condition 失能}，直到混沌僵尸的下个回合结束。"
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "混沌僵尸发动两次猛击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 5 尺，单一目标。{@h}12（{@dice 2d6 + 5}）点钝击伤害，外加 14（{@dice 4d6}）点上方所掷伤害类型的伤害。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        "大多数混沌僵尸是变化不定的梦魇化身。有时凡人暴露在混沌的原初力量之下，其灵魂会被轰出躯壳。灵魂去往属于它的奖赏或惩罚，而躯壳则在一小时后或一个世纪后自行活动起来。没有两只混沌僵尸长得一样，同一只混沌僵尸也往往在一分钟前后便判若两物。",
+        {
+          "ENG_name": "Nexus of Chaos",
+          "type": "entries",
+          "name": "混沌枢纽",
+          "entries": [
+            "混沌僵尸永不停歇地变化。它们从不在一处久留，随时可能大笑、恸哭，或对宇宙的本质高谈阔论。它们是被逼至疯狂的混沌，是未经滤净、原始而翻涌的混沌被赋予了可怕的亡生。"
+          ]
+        }
+      ]
+    },
+    "ENG_name": "Chaos Zombie"
+  },
+  "en": {
+    "name": "Chaos Zombie",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 128,
+      "formula": "15d8 + 60"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 9,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "all",
+      "telepathy 120 ft."
+    ],
+    "trait": [
+      {
+        "name": "Undead Fortitude",
+        "entries": [
+          "If damage reduces the zombie to 0 hit points it must make a Constitution saving throw with a DC of 5 + the damage taken, unless the damage is radiant or from a critical hit. On a success, the zombie drops to 1 hit point instead."
+        ]
+      },
+      {
+        "name": "Wellspring of Chaos",
+        "entries": [
+          "The chaos zombie is a font of chaos energy.",
+          "The chaos zombie is constantly growing new limbs, sparking with the raw energy of creation, or questioning its place in the universe. At the start of the chaos zombie's turn roll {@dice 1d4} and consult this list.",
+          {
+            "type": "list",
+            "style": "list-decimal",
+            "items": [
+              "Necrotic",
+              "Radiant",
+              "Psychic",
+              "Force"
+            ]
+          },
+          "The chaos zombie becomes immune to the damage type rolled. In addition, the chaos zombie's slam attacks deal extra damage of that damage type. See the slam attack below for details.",
+          "After determining the type of energy coursing through the chaos zombie. Roll {@dice 1d8} and consult the following list at the start of the chaos zombie's turn to determine the effects of the raw chaos that created the zombie. This effect lasts until the start of the zombie's next turn.",
+          {
+            "type": "list",
+            "style": "list-decimal",
+            "items": [
+              "The chaos zombie's Intelligence, Wisdom and Charisma all increase to 30. For this turn the zombie can speak and read every language. The zombie will be willing to talk to anyone nearby and is deeply philosophical about its place in the universe.",
+              "The chaos zombie's AC increases by 5.",
+              "The chaos zombie is hasted (as the spell).",
+              "The reach of the chaos zombie's slam attack is increased by 5 ft.",
+              "The chaos zombie regenerates 10 hit points.",
+              "The chaos zombie is immune to critical hits and its slam attack deals double damage.",
+              "The chaos zombie can use its reaction to move up to half its movement.",
+              "The chaos zombie speaks a single word of raw creation. Every creature within 100 feet of the chaos zombie, including the chaos zombie, must make a {@dc 15} Wisdom saving throw. Creatures that fail the save are {@condition incapacitated} until the end of the chaos zombie's next turn."
+            ]
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The chaos zombie makes two slam attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}12 ({@dice 2d6 + 5}) bludgeoning damage plus 14 ({@dice 4d6}) damage of the type of damage rolled above."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        "Most chaos zombies are ever changing nightmares made flesh. Sometimes when a mortal is exposed to the raw power of chaos their soul is blasted out of their body. The soul goes to whatever reward or punishment awaits it. The body, on the other hand, after an hour or a century starts to move on its own. No two chaos zombies look the same. Often the same chaos zombie isn't recognizable from one minute to the next.",
+        {
+          "type": "entries",
+          "name": "Nexus of Chaos",
+          "entries": [
+            "Chaos zombies are constantly changing. They never stay in one place for long and may laugh, weep, or pontificate about the nature of the universe at any given points. They are chaos driven to madness. They are unfiltered, raw, roiling chaos given horrible unlife."
+          ]
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

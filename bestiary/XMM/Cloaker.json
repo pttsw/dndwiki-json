@@ -1,0 +1,350 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Cloaker|XMM",
+  "id": "Cloaker|XMM",
+  "Rules2024": true,
+  "source": "XMM",
+  "page": 73,
+  "displayName": {
+    "zh": "斗篷怪",
+    "en": "Cloaker"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 73
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 73
+    },
+    {
+      "source": "MM",
+      "page": 41
+    }
+  ],
+  "translator": "不全书",
+  "srd52": true,
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 5,
+    "average": 15
+  },
+  "str": 17,
+  "dex": 15,
+  "con": 12,
+  "int": 13,
+  "wis": 14,
+  "cha": 7,
+  "conditionImmune": [
+    "frightened"
+  ],
+  "cr": "8",
+  "environment": [
+    "underdark"
+  ],
+  "treasure": [
+    "implements"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/cloaker.opus"
+  },
+  "traitTags": [
+    "Light Sensitivity"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "P",
+    "S"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "frightened"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Cloaker|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Cloaker|MM"
+  ],
+  "zh": {
+    "name": "斗篷怪",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 91,
+      "formula": "14d10 + 14"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 40
+    },
+    "skill": {
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 12,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Phantasms (Recharge after a Short or Long Rest)",
+        "name": "幻象（短休或长休后充能）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "斗篷怪施展法术{@spell 镜影术|XPHB}，无需法术成分并使用感知作为施法属性。若斗篷怪在{@variantrule 明亮光照|XPHB}中开始或结束其回合，法术会提前结束。"
+        ],
+        "will": [
+          "{@spell 镜影术|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Light Sensitivity",
+        "name": "光照敏感",
+        "entries": [
+          "若斗篷怪身处{@variantrule 明亮光照|XPHB}中，其攻击检定具有{@variantrule 劣势|XPHB}。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "斗篷怪发动一次吸附攻击和两次尾击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Attach",
+        "name": "吸附",
+        "entries": [
+          "{@atkr m} ：{@hit 6}，触及 5 尺。{@h}：13（ {@damage 3d6 + 3} ）穿刺伤害。若目标生物体型不超过大型，斗篷怪会吸附在其身上。斗篷怪吸附期间，目标陷入{@condition 目盲|XPHB}状态，且斗篷怪无法对其他生物发动吸附攻击。此外，斗篷怪所受的伤害减半（向下取整），且目标承受等额的伤害。",
+          "斗篷怪可以消耗 5 尺移动力解除吸附。目标或其 5 尺内的生物可以用动作来尝试解除斗篷怪的吸附，这么做需要成功通过一次{@dc 14} 力量（{@skill 运动|XPHB}运动）检定。"
+        ]
+      },
+      {
+        "ENG_name": "Tail",
+        "name": "尾击",
+        "entries": [
+          "{@atkr m}： {@hit 6}，触及 10 尺。{@h}：8（ {@damage 1d10 + 3} ）挥砍伤害。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Moan",
+        "name": "低吟",
+        "entries": [
+          "{@actSave wis} ：{@dc 13}，源自斗篷怪 60 尺{@variantrule 光环 [效应区域]|XPHB|光环}区域内的每名生物。{@actSaveFail} ：目标陷入{@condition 恐慌|XPHB}状态，直到斗篷怪的下个回合结束。{@actSaveSuccess}： 目标在 24 小时内免疫此斗篷怪的呼嚎。"
+        ]
+      }
+    ],
+    "ENG_name": "Cloaker"
+  },
+  "en": {
+    "name": "Cloaker",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 91,
+      "formula": "14d10 + 14"
+    },
+    "speed": {
+      "walk": 10,
+      "fly": 40
+    },
+    "skill": {
+      "stealth": "+5"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 12,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "spellcasting": [
+      {
+        "name": "Phantasms (Recharge after a Short or Long Rest)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The cloaker casts the {@spell Mirror Image|XPHB} spell, requiring no spell components and using Wisdom as the spellcasting ability. The spell ends early if the cloaker starts or ends its turn in {@variantrule Bright Light|XPHB}."
+        ],
+        "will": [
+          "{@spell Mirror Image|XPHB}"
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Light Sensitivity",
+        "entries": [
+          "While in {@variantrule Bright Light|XPHB}, the cloaker has {@variantrule Disadvantage|XPHB} on attack rolls."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The cloaker makes one Attach attack and two Tail attacks."
+        ]
+      },
+      {
+        "name": "Attach",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6 + 3}) Piercing damage. If the target is a Large or smaller creature, the cloaker attaches to it. While the cloaker is attached, the target has the {@condition Blinded|XPHB} condition, and the cloaker can't make Attach attacks against other targets. In addition, the cloaker halves the damage it takes (round down), and the target takes the same amount of damage.",
+          "The cloaker can detach itself by spending 5 feet of movement. The target or a creature within 5 feet of it can take an action to try to detach the cloaker, doing so by succeeding on a {@dc 14} Strength ({@skill Athletics|XPHB}) check."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 10 ft. {@h}8 ({@damage 1d10 + 3}) Slashing damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Moan",
+        "entries": [
+          "{@actSave wis} {@dc 13}, each creature in a 60-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the cloaker. {@actSaveFail} The target has the {@condition Frightened|XPHB} condition until the end of the cloaker's next turn. {@actSaveSuccess} The target is immune to this cloaker's Moan for the next 24 hours."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Cloaker",
+          "entries": [
+            "Cloakers are mysterious Underdark predators, named by adventurers for their resemblance to hanging cloaks when they cling to walls. What cloakers call themselves is unknown, if they refer to themselves at all. Though they're undeniably intelligent, their behavior is often inscrutable.",
+            "Cloakers sometimes gather in Underdark enclaves, but they rarely build settlements or form social structures. Most operate as solitary predators, lurking in dismal subterranean reaches or abandoned dungeons—sometimes for months at a time—as they wait for prey to pass. They use their mottled hides to blend in with their surroundings. When unsuspecting prey nears, cloakers unfurl and attempt to latch on and then smother their victims in their powerful wings.",
+            "Cloakers delight in frightening foes. In addition to their methods of ambush, cloakers can create illusory duplicates of themselves and emit surreal moans that non-cloakers find terrifying in unexplainable, primal ways. Cloakers might antagonize explorers lost in the Underdark for days, terrorizing and scattering them before attacking. They rarely converse with other beings, except to whisper eerie riddles to those they're about to consume."
+          ],
+          "sum": "Haunter in the Dark",
+          "habitat": "{@filter Underdark|bestiary|environment=underdark}",
+          "treasure": "{@table Random Magic Items - Implements|XDMG|Implements}"
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Cloaker.webp"
+          },
+          "width": 1330,
+          "height": 1551,
+          "credit": "Alex Stone"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Cloaker",
+          "name": "斗篷怪",
+          "type": "section",
+          "entries": [
+            "{@i 黑暗中的潜伏者}",
+            {
+              "type": "list",
+              "style": "list-hang-notitle",
+              "items": [
+                {
+                  "ENG_name": "Habitat:",
+                  "name": "栖息地：",
+                  "type": "item",
+                  "entry": "{@filter 幽暗地域|bestiary|environment=幽暗地域}"
+                },
+                {
+                  "ENG_name": "Treasure:",
+                  "name": "宝藏：",
+                  "type": "item",
+                  "entry": "{@table 随机魔法物品 - 器具|XDMG|器具}"
+                }
+              ]
+            },
+            "披风怪是幽暗地域中神秘的掠食者，因其攀附在墙壁上时状似悬挂的斗篷而被冒险者们如此命名。它们自称什么尚不得而知，甚至它们是否会自称也是个谜。尽管它们无疑具有智慧，但它们的行为往往令人难以捉摸。",
+            "夺心魔有时会聚集在幽暗地域的飞地中，但它们很少建立定居点或形成社会结构。大多数夺心魔作为孤独的掠食者行动，潜伏在阴暗的地下深处或被遗弃的地牢中——有时一次会潜伏数月——等待猎物经过。它们利用斑驳的皮肤与周围环境融为一体。当毫无戒心的猎物靠近时，夺心魔会展开身体，试图抓住并用它们强大的翅膀将受害者窒息。",
+            "潜影怪喜欢恐吓敌人。除了伏击手段外，潜影怪可以创造自身的幻象复制体，并发出超现实的呻吟声，这些声音以无法解释的原始方式令非潜影怪生物感到恐惧。潜影怪可能会连续数日戏弄迷失在地底世界的探险者，在攻击之前恐吓并驱散他们。它们很少与其他生物交谈，除了对那些即将被它们吞噬的生物低声说出诡异的谜语。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/XMM/Cloaker.webp"
+          },
+          "width": 1330,
+          "height": 1551,
+          "credit": "Alex Stone"
+        }
+      ]
+    }
+  }
+}

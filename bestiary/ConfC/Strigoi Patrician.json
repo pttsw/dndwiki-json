@@ -1,0 +1,273 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Strigoi Patrician|ConfC",
+  "id": "Strigoi Patrician|ConfC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "monstrosity",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "insight": "+7",
+      "perception": "+7",
+      "persuasion": "+7"
+    },
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "conditionImmune": "",
+    "languages": [
+      "Common",
+      "telepathy 120 ft. (stirges only)"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "legendaryActions": "",
+    "legendary": "",
+    "token": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Strigoi Patrician",
+    "source": "ConfC",
+    "page": 0,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 135,
+      "formula": "18d8 + 54"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 40
+    },
+    "str": 17,
+    "dex": 16,
+    "con": 17,
+    "int": 14,
+    "wis": 16,
+    "cha": 17,
+    "save": {
+      "str": "+7",
+      "dex": "+7",
+      "wis": "+7"
+    },
+    "skill": {
+      "insight": "+7",
+      "perception": "+7",
+      "persuasion": "+7"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 17,
+    "resist": [
+      "necrotic"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "frightened"
+    ],
+    "languages": [
+      "Common",
+      "telepathy 120 ft. (stirges only)"
+    ],
+    "cr": "9",
+    "trait": [
+      {
+        "name": "Weakness-Seeker",
+        "entries": [
+          "The strigoi has advantage on attacks that target creatures afflicted with a disease."
+        ],
+        "sort": 0
+      },
+      {
+        "name": "Bursting Flock",
+        "entries": [
+          "When the strigoi dies, 10 ({@dice 3d6}) {@creature stirge harrier|confc|Stirge Harriers} burst from its corpse."
+        ],
+        "sort": 1
+      },
+      {
+        "name": "Lord of the Swarm",
+        "entries": [
+          "Stirges within 120 feet of the strigoi may use its attack bonus, rather than their own."
+        ],
+        "sort": 2
+      },
+      {
+        "name": "Oppressive Mastery",
+        "entries": [
+          "If the strigoi fails a saving throw against a spell or magical effect that targets it, it can choose to cause that effect to target a stirge within 15 feet of it instead.",
+          "Then, if the strigoi has used this ability two or more times since its last long rest, it must succeed on a {@dc 10} Charisma saving throw or have each stirge that can see it become hostile to it and indifferent to each other creature for the next minute."
+        ],
+        "sort": 3
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The strigoi makes three attacks, up to two of which may be with its Malformed Proboscis."
+        ]
+      },
+      {
+        "name": "Dripping Talons",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one target. {@h}7 ({@dice 1d8 + 3}) slashing plus 7 ({@damage 2d6}) acid damage.",
+          "Instead of dealing damage, the strigoi may grapple the target (escape {@dc 15})"
+        ]
+      },
+      {
+        "name": "Malformed Proboscis",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one {@condition grappled} target. {@h}8 ({@damage 2d4 + 3}) piercing damage, plus one additional effect of the strigoi's choice:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "Liquefying Regurgitation",
+                "entries": [
+                  "The target takes an additional 7 ({@damage 2d6}) acid damage and gains vulnerability to the next source of necrotic damage it takes before the end of the strigoi's next turn."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "Drain Innards",
+                "entries": [
+                  "The target takes 11 ({@damage 2d10}) necrotic damage and the strigoi regains an equal number of hit points. A creature killed by this damage has its bones and soft tissues liquefied and extracted, leaving only its skin behind."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Hacking Birth",
+        "entries": [
+          "As a reaction when a creature takes 15 or more necrotic damage from the strigoi's Drain Innards, the strigoi releases each creature {@condition grappled} by it and violently coughs up a {@creature stirge harrier|confc|Stirge Harrier} in the nearest unoccupied space."
+        ]
+      }
+    ],
+    "legendaryActions": 1,
+    "legendary": [
+      {
+        "name": "Precipitous Drop",
+        "entries": [
+          "The strigoi flies up to half its speed, then may drop each creature {@condition grappled} by it."
+        ]
+      },
+      {
+        "name": "Incite Frenzy",
+        "entries": [
+          "The strigoi chooses a creature it can see that has one or more stirges attached to it. Each stirge not attached to that creature within 120 feet of the strigoi may use its reaction to move up to half its speed toward that creature or make an attack against it."
+        ]
+      },
+      {
+        "name": "Bloodsucker's Command",
+        "entries": [
+          "Up to 3 {@creature stirge harrier|confc|Stirge Harriers} or {@creature stirge skullpiercer|confc|Stirge Skullpiercers} within 120 feet of the strigoi may each use their reactions to use their Draw Blood ability."
+        ]
+      }
+    ],
+    "token": {
+      "name": "Stirge",
+      "source": "MM"
+    },
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "C",
+      "TP"
+    ],
+    "damageTags": [
+      "A",
+      "N",
+      "P"
+    ],
+    "miscTags": [
+      "MW"
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Stirge",
+        "source": "ConfC"
+      }
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Strigoi Patrician"
+  },
+  "mainSource": {
+    "source": "ConfC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ConfC",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Catonoctrix|ToB3",
+  "id": "Catonoctrix|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB3",
+  "page": 75,
+  "displayName": {
+    "zh": "卡托诺克特里克斯",
+    "en": "Catonoctrix"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 75
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 75
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "str": 21,
+  "dex": 12,
+  "con": 21,
+  "int": 18,
+  "wis": 15,
+  "cha": 19,
+  "save": {
+    "dex": "+5",
+    "con": "+9",
+    "int": "+8",
+    "cha": "+8"
+  },
+  "immune": [
+    "psychic"
+  ],
+  "cr": "10",
+  "environment": [
+    "badlands",
+    "planar"
+  ],
+  "senseTags": [
+    "SD",
+    "U"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DR",
+    "DS",
+    "TP"
+  ],
+  "damageTags": [
+    "P",
+    "S",
+    "Y"
+  ],
+  "spellcastingTags": [
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "卡托诺克特里克斯",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "16d10 + 80",
+      "average": 168
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8",
+      "insight": "+6",
+      "investigation": "+8",
+      "perception": "+6",
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 尺",
+      "真实视觉 30 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "通用语",
+      "龙语",
+      "深潜语",
+      "心灵感应 120 尺"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting (Psionics)",
+        "name": "施法（灵能）",
+        "type": "spellcasting",
+        "headerEntries": [
+          "卡托诺克特里克斯施放下列法术之一，无需法术成分并使用智力作为施法属性（法术豁免{@dc 15}）："
+        ],
+        "ability": "int",
+        "displayAs": "action",
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 困惑术}",
+              "{@spell 探知术}",
+              "{@spell 暗示术}"
+            ]
+          }
+        ],
+        "will": [
+          "{@spell 侦测思想}",
+          "{@spell 预言术}"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Pierce the Veil",
+        "name": "刺穿面纱",
+        "entries": [
+          "当卡托诺克特里克斯能看见的生物因心灵蹂躏而处于{@condition 震慑}状态时，卡托诺克特里克斯会得知该生物知晓的一个秘密。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "卡托诺克特里克斯可以进行一次啃咬攻击和两次爪击攻击，或者进行三次灵能矢攻击。它可以替换一次攻击为使用施法。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} {@hit 9} 命中，触及范围 10 尺，单一目标。{@h}18（{@damage 3d8 + 5}）穿刺伤害加 7（{@damage 2d6}）心灵伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} {@hit 9} 命中，触及 5 尺，单一目标。{@h}15（{@damage 3d6 + 5}）挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Psychic Bolt",
+        "name": "灵能矢",
+        "entries": [
+          "{@atk rs} {@hit 8} 命中，范围 60 尺，单一目标。{@h}18（{@damage 4d6 + 4}）心灵伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Mind Ravage {@recharge 5}",
+        "name": "心灵蹂躏 {@recharge 5}",
+        "entries": [
+          "卡托诺克特里克斯释放出一股心灵能量的洪流。卡托诺克特里克斯 20 尺内的每个生物必须进行一次{@dc 16}的智力豁免检定。失败时，生物受到 45（{@damage 10d8}）点心灵伤害并被{@condition 震慑}1 分钟。成功时，生物受到一半伤害且不会被{@condition 震慑}。被{@condition 震慑}的生物可以在其每个回合结束时重复豁免检定，成功时终止对其自身的效应。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Precognitive Dodge",
+        "name": "预知回避",
+        "entries": [
+          "卡托诺克特里克斯对一次将命中它的攻击在其 AC 上增加 4 点。为此，卡托诺克特里克斯必须看见攻击手并位于其 30 尺范围内。"
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Wider zoom",
+        "name": "更广视角",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Catonoctrix.webp",
+        "source": "ToB3"
+      },
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Catonoctrix.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "ENG_name": "Catonoctrix",
+        "name": "卡托诺克特里克斯",
+        "source": "ToB3"
+      }
+    },
+    "ENG_name": "Catonoctrix",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Catonoctrix.png"
+  },
+  "en": {
+    "name": "Catonoctrix",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "16d10 + 80",
+      "average": 168
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 80
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8",
+      "insight": "+6",
+      "investigation": "+8",
+      "perception": "+6",
+      "stealth": "+5"
+    },
+    "senses": [
+      "darkvision 120 ft.",
+      "truesight 30 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Common",
+      "Draconic",
+      "Deep Speech",
+      "telepathy 120 ft."
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting (Psionics)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The catonoctrix casts one of the following spells, requiring no spell components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell detect thoughts}",
+          "{@spell divination}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell confusion}",
+              "{@spell scrying}",
+              "{@spell suggestion}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Pierce the Veil",
+        "entries": [
+          "When a creature the catonoctrix can see is {@condition stunned} by Mind Ravage, the catonoctrix learns one secret the creature knows."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The catonoctrix makes one Bite attack and two Claw attacks, or it makes three Psychic Bolt attacks. It can replace one attack with a use of Spellcasting."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 10 ft., one target. {@h}18 ({@damage 3d8 + 5}) piercing damage plus 7 ({@damage 2d6}) psychic damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}15 ({@damage 3d6 + 5}) slashing damage."
+        ]
+      },
+      {
+        "name": "Psychic Bolt",
+        "entries": [
+          "{@atk rs} {@hit 8} to hit, range 60 ft., one target. {@h}18 ({@damage 4d6 + 4}) psychic damage."
+        ]
+      },
+      {
+        "name": "Mind Ravage {@recharge 5}",
+        "entries": [
+          "The catonoctrix unleashes a torrent of psychic energy. Each creature within 20 feet of the catonoctrix must make a {@dc 16} Intelligence saving throw. On a failure, a creature takes 45 ({@damage 10d8}) psychic damage and is {@condition stunned} for 1 minute. On a success, a creature takes half the damage and isn't {@condition stunned}. A {@condition stunned} creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Precognitive Dodge",
+        "entries": [
+          "The catonoctrix adds 4 to its AC against one attack that would hit it. To do so, the catonoctrix must see the attacker and be within 30 feet of it."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Catonoctrix.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt-2/Catonoctrix.webp"
+        },
+        "source": "ToB3",
+        "name": "Wider zoom"
+      },
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Catonoctrix.webp"
+        },
+        "name": "Red border",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Catonoctrix",
+        "source": "ToB3"
+      }
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,524 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Drake Hatchling Companion|TMR",
+  "id": "Drake Hatchling Companion|TMR",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "TMR",
+  "page": 34,
+  "displayName": {
+    "zh": "龙兽幼雏伴侣",
+    "en": "Drake Hatchling Companion"
+  },
+  "mainSource": {
+    "source": "TMR",
+    "page": 34
+  },
+  "allSources": [
+    {
+      "source": "TMR",
+      "page": 34
+    }
+  ],
+  "size": [
+    "S"
+  ],
+  "type": "dragon",
+  "str": 15,
+  "dex": 12,
+  "con": 13,
+  "int": 10,
+  "wis": 11,
+  "cha": 13,
+  "save": {
+    "dex": "PB+1",
+    "cha": "PB+1"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Breath Weapon"
+  ],
+  "languageTags": [
+    "DR"
+  ],
+  "damageTags": [
+    "P",
+    "S"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "龙兽幼雏伴侣",
+    "summonedByClass": "武艺游侠|TMR",
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "4 + 每游侠等级 4（龙兽的生命骰[d6]数量等同于你的游侠等级）"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "senses": [
+      "黑暗视觉 40 尺"
+    ],
+    "passive": "10+PB",
+    "resist": [
+      {
+        "special": "由龙族精粹类型决定。"
+      }
+    ],
+    "languages": [
+      "龙语"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Draconic Essence",
+        "name": "龙族精粹",
+        "entries": [
+          "依据{@table 龙族精粹|TMR}表，根据龙兽的颜色选择一种伤害类型。所选类型决定龙兽的伤害抗性与吐息武器。",
+          {
+            "type": "statblock",
+            "tag": "table",
+            "name": "龙族精粹",
+            "source": "TMR",
+            "page": 34,
+            "style": "inset",
+            "ENG_name": "Draconic Essence"
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 2+PB}，触及 5 尺，单一目标。{@h}{@damage 1d6 + 2}点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} 命中{@hit 2+PB}，触及 5 尺，单一目标。{@h}{@damage 1d4 + 2}点挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Hatchling Breath Weapon {@recharge}",
+        "name": "幼雏吐息武器 {@recharge}",
+        "entries": [
+          "{@atk rs} 命中{@hit 1+PB}，射程 30 尺，单一目标。{@h}{@damage 2d6}点伤害，伤害类型由{@table 龙族精粹|TMR}类型决定。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "name": "龙兽幼雏伴侣（{{color}}）",
+          "source": "TMR",
+          "_mod": {
+            "resist": [
+              {
+                "mode": "replaceArr",
+                "replace": {
+                  "index": 0
+                },
+                "items": [
+                  "{{damageType}}"
+                ]
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "幼雏吐息武器 {@recharge}",
+                "items": {
+                  "ENG_name": "Hatchling Breath Weapon {@recharge}",
+                  "name": "幼雏吐息武器 {@recharge}",
+                  "entries": [
+                    "{@atk rs} 命中{@hit 1+PB}，射程 30 尺，单一目标。{@h}{@damage 2d6}点{{damageType}}伤害。"
+                  ]
+                }
+              }
+            ],
+            "trait": [
+              {
+                "mode": "removeArr",
+                "names": "龙族精粹"
+              }
+            ]
+          }
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "color": "金",
+              "damageType": "火焰",
+              "aoe": "15 尺锥形",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "红",
+              "damageType": "火焰",
+              "aoe": "15 尺锥形",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黄铜",
+              "damageType": "火焰",
+              "aoe": "5 尺×30 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "银",
+              "damageType": "寒冷",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "白",
+              "damageType": "寒冷",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "青铜",
+              "damageType": "闪电",
+              "aoe": "5 尺×30 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "蓝",
+              "damageType": "闪电",
+              "aoe": "5 尺×30 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "铜",
+              "damageType": "强酸",
+              "aoe": "5 尺×30 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黑",
+              "damageType": "强酸",
+              "aoe": "5 尺×30 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "绿",
+              "damageType": "毒素",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "紫水晶",
+              "damageType": "力场",
+              "aoe": "15 尺锥形",
+              "save": "力量"
+            }
+          },
+          {
+            "_variables": {
+              "color": "水晶",
+              "damageType": "光耀",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "绿宝石",
+              "damageType": "心灵",
+              "aoe": "15 尺锥形",
+              "save": "智力"
+            }
+          },
+          {
+            "_variables": {
+              "color": "蓝宝石",
+              "damageType": "雷鸣",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黄玉",
+              "damageType": "暗蚀",
+              "aoe": "15 尺锥形",
+              "save": "体质"
+            }
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Drake Hatchling Companion"
+  },
+  "en": {
+    "name": "Drake Hatchling Companion",
+    "summonedByClass": "Martial Ranger|TMR",
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "4 + four times your ranger level (the drake has a number of Hit Dice [d6s] equal to your ranger level)"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 30
+    },
+    "senses": [
+      "darkvision 40 ft."
+    ],
+    "passive": "10+PB",
+    "resist": [
+      {
+        "special": "determined by draconic essence type."
+      }
+    ],
+    "languages": [
+      "Draconic"
+    ],
+    "pbNote": "equals your bonus",
+    "trait": [
+      {
+        "name": "Draconic Essence",
+        "entries": [
+          "Choose a damage type based on the drake's color, according to the {@table Draconic Essence|TMR} Table. The chosen type determines the drake's damage resistance and breath weapon.",
+          {
+            "type": "statblock",
+            "tag": "table",
+            "name": "Draconic Essence",
+            "source": "TMR",
+            "page": 34,
+            "style": "inset"
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 2+PB}, 5 ft., one target. {@h}{@damage 1d6 + 2} piercing damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 2+PB}, 5 ft., one target. {@h}{@damage 1d4 + 2} slashing damage."
+        ]
+      },
+      {
+        "name": "Hatchling Breath Weapon {@recharge}",
+        "entries": [
+          "{@atk rs} {@hit 1+PB}, 30 ft., one target. {@h}{@damage 2d6} damage determined by {@table Draconic Essence|TMR} type."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "name": "Drake Hatchling Companion ({{color}})",
+          "source": "TMR",
+          "_mod": {
+            "resist": [
+              {
+                "mode": "replaceArr",
+                "replace": {
+                  "index": 0
+                },
+                "items": [
+                  "{{damageType}}"
+                ]
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "Hatchling Breath Weapon {@recharge}",
+                "items": {
+                  "name": "Hatchling Breath Weapon {@recharge}",
+                  "entries": [
+                    "{@atk rs} {@hit 1+PB}, 30 ft., one target. {@h}{@damage 2d6} {{damageType}} damage"
+                  ]
+                }
+              }
+            ],
+            "trait": [
+              {
+                "mode": "removeArr",
+                "names": "Draconic Essence"
+              }
+            ]
+          }
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "color": "Gold",
+              "damageType": "fire",
+              "aoe": "15 ft. cone",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Red",
+              "damageType": "fire",
+              "aoe": "15 ft. cone",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Brass",
+              "damageType": "fire",
+              "aoe": "5 ft. by 30 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Silver",
+              "damageType": "cold",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "White",
+              "damageType": "cold",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Bronze",
+              "damageType": "lightning",
+              "aoe": "5 ft. by 30 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Blue",
+              "damageType": "lightning",
+              "aoe": "5 ft. by 30 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Copper",
+              "damageType": "acid",
+              "aoe": "5 ft. by 30 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Black",
+              "damageType": "acid",
+              "aoe": "5 ft. by 30 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Green",
+              "damageType": "poison",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Amethyst",
+              "damageType": "force",
+              "aoe": "15 ft. cone",
+              "save": "Strength"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Crystal",
+              "damageType": "radiant",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Emerald",
+              "damageType": "psychic",
+              "aoe": "15 ft. cone",
+              "save": "Intelligence"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Sapphire",
+              "damageType": "thunder",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Topaz",
+              "damageType": "necrotic",
+              "aoe": "15 ft. cone",
+              "save": "Constitution"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

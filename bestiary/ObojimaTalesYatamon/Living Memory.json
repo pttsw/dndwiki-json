@@ -1,0 +1,602 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Living Memory|ObojimaTalesYatamon",
+  "id": "Living Memory|ObojimaTalesYatamon",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "ObojimaTalesYatamon",
+  "size": [
+    "M"
+  ],
+  "type": "construct",
+  "str": 16,
+  "dex": 16,
+  "con": 16,
+  "int": 7,
+  "wis": 8,
+  "cha": 10,
+  "immune": [
+    "poison"
+  ],
+  "vulnerable": [
+    "psychic"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "exhaustion",
+    "frightened",
+    "poisoned"
+  ],
+  "cr": "4",
+  "environment": [
+    "any"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ObojimaTalesYatamon/Creatures/Tokens/Living_Memory.webp"
+  },
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "CS"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "savingThrowForced": [
+    "intelligence",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "活体记忆",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "formula": "16d8 + 24",
+      "average": 96
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "intimidation": "+5（狂怒）",
+      "performance": "+4（欢欣）",
+      "stealth": "+5（悲恸）"
+    },
+    "senses": [
+      "盲视 30 尺"
+    ],
+    "passive": 15,
+    "languages": [
+      "理解通用语，但不会说"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Emotional",
+        "name": "情绪化",
+        "entries": [
+          "活体记忆可以不消耗{@variantrule 反应|XPHB}地使用其冲动反应（由其性情触发）。"
+        ]
+      },
+      {
+        "ENG_name": "Not Yourself (Fury Only)",
+        "name": "身不由己（仅狂怒）",
+        "entries": [
+          "{@actSave wis} {@dc 13} 活体记忆每回合造成伤害的第一个生物。{@actSaveFail} 目标在其下回合必须采取{@action 攻击|XPHB}动作。"
+        ]
+      },
+      {
+        "ENG_name": "Overwhelming Aura (Joy Only)",
+        "name": "压倒灵光（仅欢欣）",
+        "entries": [
+          "{@actSave int} {@dc 15} 一个生物在其每回合首次看到活体记忆时。{@actSaveFail} 目标陷入{@condition 被安抚|ObojimaTallGrass}状态，直至其回合结束。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "活体记忆进行两次猛击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atkr m} {@hit 5}，触及5尺。{@h}8（{@damage 1d10 + 3}）钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Mental Haze {@recharge 6}",
+        "name": "心智迷雾 {@recharge 6}",
+        "entries": [
+          "活体记忆释出一种几乎无法察觉的心智噪声，漫过附近的生物。{@actSave wis} {@dc 13} 以活体记忆为源点的20尺{@variantrule 光环 [效应区域]|XPHB|光环}内、由活体记忆选择的每个生物。{@actSaveFail} 目标陷入{@condition 魅惑|XPHB}状态1分钟。处于{@condition 魅惑|XPHB}状态期间，目标陷入{@condition 失能|XPHB}状态，且{@variantrule 速度|XPHB}为0。若目标受到任何伤害，或另一生物用一个动作将其从恍惚中摇醒，该效应对目标结束。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Misery Loves Company (Sorrow Only)",
+        "name": "同病相怜（仅悲恸）",
+        "entries": [
+          "活体记忆在自己5尺内一个未被占据的空间中，造出一尊与自己一模一样的雕像状复制品。此复制品无法移动，且一眼便知是无生命的复本。此复制品可以如同被一个3环法术创造般被解除，并在1小时后，或受到单个来源10点或更多伤害时毁弃。活体记忆300尺内的每具复制品，都使它的所有豁免DC获得+1加值，最高至{@dc 16}。"
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "ENG_name": "Disposition: Joy",
+        "name": "性情：欢欣",
+        "type": "variant",
+        "entries": [
+          {
+            "ENG_name": "HP below 90",
+            "name": "生命值低于90",
+            "type": "entries",
+            "entries": [
+              "{@actSave wis} {@dc 15} 触发此冲动反应时，最后一个被活体记忆造成伤害的生物。{@actSaveFail} 目标陷入{@condition 魅惑|XPHB}状态1分钟。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 75",
+            "name": "生命值低于75",
+            "type": "entries",
+            "entries": [
+              "压倒灵光的豁免DC降为14。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 60",
+            "name": "生命值低于60",
+            "type": "entries",
+            "entries": [
+              "活体记忆施展{@spell 奥图迷舞|XPHB|迷舞}，以体质作为施法属性（法术豁免{@dc 14}）；以此方式施展时，该法术不需要{@status 专注|XPHB}。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 45",
+            "name": "生命值低于45",
+            "type": "entries",
+            "entries": [
+              "压倒灵光的豁免DC降为13。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 30",
+            "name": "生命值低于30",
+            "type": "entries",
+            "entries": [
+              "活体记忆使用心智迷雾，随后移动至多其{@variantrule 速度|XPHB}。受此版本心智迷雾影响的生物在{@condition 魅惑|XPHB}状态期间原地起舞。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 10",
+            "name": "生命值低于10",
+            "type": "entries",
+            "entries": [
+              "活体记忆移动至多其{@variantrule 速度|XPHB}。"
+            ]
+          }
+        ],
+        "_version": {
+          "ENG_name": "Living Memory (Joy)",
+          "name": "活体记忆（欢欣）",
+          "addAs": "reaction"
+        }
+      },
+      {
+        "ENG_name": "Disposition: Sorrow",
+        "name": "性情：悲恸",
+        "type": "variant",
+        "entries": [
+          {
+            "ENG_name": "HP below 90",
+            "name": "生命值低于90",
+            "type": "entries",
+            "entries": [
+              "{@actSave wis} {@dc 13} 以活体记忆为源点的10尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物。{@actSaveFail} 目标在其下回合只能采取一个动作或一个{@variantrule 附赠动作|XPHB}，不能两者皆取。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 75",
+            "name": "生命值低于75",
+            "type": "entries",
+            "entries": [
+              "活体记忆立即两次使用其同病相怜能力。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 60",
+            "name": "生命值低于60",
+            "type": "entries",
+            "entries": [
+              "{@actSave wis} {@dc 13} 将活体记忆的生命值降至该阈值以下的生物。{@actSaveFail} 目标获得1级{@condition 力竭|XPHB}。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 45",
+            "name": "生命值低于45",
+            "type": "entries",
+            "entries": [
+              "活体记忆移动至多其{@variantrule 速度|XPHB}，并采取{@action 躲藏|XPHB}动作。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 30",
+            "name": "生命值低于30",
+            "type": "entries",
+            "entries": [
+              "以活体记忆及其雕像状复制品为源点的10尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个敌人，其{@variantrule 先攻|XPHB}计数在本次战斗的剩余时间内承受-10罚值。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 10",
+            "name": "生命值低于10",
+            "type": "entries",
+            "entries": [
+              "活体记忆移动至多其{@variantrule 速度|XPHB}。"
+            ]
+          }
+        ],
+        "_version": {
+          "ENG_name": "Living Memory (Sorrow)",
+          "name": "活体记忆（悲恸）",
+          "addAs": "reaction"
+        }
+      },
+      {
+        "ENG_name": "Disposition: Fury",
+        "name": "性情：狂怒",
+        "type": "variant",
+        "entries": [
+          {
+            "ENG_name": "HP below 90",
+            "name": "生命值低于90",
+            "type": "entries",
+            "entries": [
+              "活体记忆移动至多其{@variantrule 速度|XPHB}的一半，并进行一次猛击攻击。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 75",
+            "name": "生命值低于75",
+            "type": "entries",
+            "entries": [
+              "{@actSave wis} {@dc 13} 以活体记忆为源点的20尺{@variantrule 光环 [效应区域]|XPHB|光环}内的每个生物。{@actSaveFail} 目标陷入{@condition 恐慌|XPHB}状态，直至其下回合结束。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 60",
+            "name": "生命值低于60",
+            "type": "entries",
+            "entries": [
+              "将活体记忆的生命值降至该阈值以下的生物受到16（{@damage 3d10}）心灵伤害。直至活体记忆的下回合结束，该生物受到活体记忆造成的伤害时具有{@variantrule 易伤|XPHB}。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 45",
+            "name": "生命值低于45",
+            "type": "entries",
+            "entries": [
+              "活体记忆对触及范围内的物件和结构进行至多三次猛击攻击。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 30",
+            "name": "生命值低于30",
+            "type": "entries",
+            "entries": [
+              "活体记忆移动至多其{@variantrule 速度|XPHB}，并对至多两个不同目标各进行一次猛击攻击。"
+            ]
+          },
+          {
+            "ENG_name": "HP below 10",
+            "name": "生命值低于10",
+            "type": "entries",
+            "entries": [
+              "活体记忆朝该距离内{@variantrule 生命值|XPHB}最少的敌人移动至多其{@variantrule 速度|XPHB}，然后对其发动一次猛击攻击。"
+            ]
+          }
+        ],
+        "_version": {
+          "ENG_name": "Living Memory (Fury)",
+          "name": "活体记忆（狂怒）",
+          "addAs": "reaction"
+        }
+      }
+    ],
+    "miscTags": [
+      "MW",
+      "AOE"
+    ],
+    "conditionInflict": [
+      "被安抚",
+      "charmed",
+      "incapacitated"
+    ],
+    "ENG_name": "Living Memory"
+  },
+  "en": {
+    "name": "Living Memory",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      15
+    ],
+    "hp": {
+      "formula": "16d8 + 24",
+      "average": 96
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "intimidation": "+5 (Fury)",
+      "performance": "+4 (Joy)",
+      "stealth": "+5 (Sorrow)"
+    },
+    "senses": [
+      "blindsight 30 ft."
+    ],
+    "passive": 15,
+    "languages": [
+      "Understands Common but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Emotional",
+        "entries": [
+          "The living memory can use its Impulsive Reactions (triggered by its Disposition) without taking a {@variantrule Reaction|XPHB}."
+        ]
+      },
+      {
+        "name": "Not Yourself (Fury Only)",
+        "entries": [
+          "{@actSave wis} {@dc 13} The first creature the living memory deals damage to each turn. {@actSaveFail} The target must take the {@action Attack|XPHB} action on its next turn."
+        ]
+      },
+      {
+        "name": "Overwhelming Aura (Joy Only)",
+        "entries": [
+          "{@actSave int} {@dc 15} The first time a creature sees the living memory on each of its turns. {@actSaveFail} The target has the {@condition Pacified|XPHB} condition until the end of its turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The living memory makes two Slam attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hit 5} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d10 + 3}) Bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Mental Haze {@recharge 6}",
+        "entries": [
+          "The living memory emits a near-undetectable mental static that passes over nearby creatures. {@actSave wis} {@dc 13} Each creature of the living memory's choice in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the living memory. {@actSaveFail} The target has the {@condition Charmed|XPHB} condition for 1 minute. While {@condition Charmed|XPHB}, the target has the {@condition Incapacitated|XPHB} condition and a {@variantrule Speed|XPHB} of 0. The effect ends for the target if it takes any damage or if another creature uses an action to shake the creature out of its stupor."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Misery Loves Company (Sorrow Only)",
+        "entries": [
+          "The living memory creates a statuelike copy of itself in an unoccupied space within 5 feet of it. This copy is immobile and is easily understood to be a lifeless duplicate. The copy can be dispelled as if it were created by a level 3 spell, and it's destroyed after 1 hour or when it takes 10 or more damage from a single source. The living memory gains a +1 bonus to all its save DCs for each of its copies within 300 feet of it, to a maximum of {@dc 16}."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Disposition: Joy",
+        "entries": [
+          {
+            "type": "entries",
+            "name": "HP below 90",
+            "entries": [
+              "{@actSave wis} {@dc 15} Last creature dealt damage when this Impulsive Reaction was triggered. {@actSaveFail} The target has the {@condition Charmed|XPHB} condition for 1 minute."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 75",
+            "entries": [
+              "The save DC for Overwhelming Aura decreases to 14."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 60",
+            "entries": [
+              "The living memory cast {@spell Otto's Irresistible Dance|XPHB|Irresistible Dance}, using Constitution as the spellcasting ability (spell save {@dc 14}); when cast in this way, the spell doesn't require {@status Concentration|XPHB}."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 45",
+            "entries": [
+              "The save DC for Overwhelming Aura decreases to 13."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 30",
+            "entries": [
+              "The living memory uses Mental Haze and then moves up to its {@variantrule Speed|XPHB}. Creatures affected by this version of Mental Haze dance in place while {@condition Charmed|XPHB}."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 10",
+            "entries": [
+              "The living memory moves up to its {@variantrule Speed|XPHB}."
+            ]
+          }
+        ],
+        "_version": {
+          "name": "Living Memory (Joy)",
+          "addAs": "reaction"
+        }
+      },
+      {
+        "type": "variant",
+        "name": "Disposition: Sorrow",
+        "entries": [
+          {
+            "type": "entries",
+            "name": "HP below 90",
+            "entries": [
+              "{@actSave wis} {@dc 13} Each creature in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the living memory. {@actSaveFail} On the target's next turn, it can take either an action of a {@variantrule Bonus Action|XPHB}, not both."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 75",
+            "entries": [
+              "The living memory immediately uses its Misery Loves Company ability twice."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 60",
+            "entries": [
+              "{@actSave wis} {@dc 13} The creature that reduced the living memory past this Threshold. {@actSaveFail} The target gains 1 {@condition Exhaustion|XPHB} level."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 45",
+            "entries": [
+              "The living memory moves up to its {@variantrule Speed|XPHB} and takes the {@action Hide|XPHB} action."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 30",
+            "entries": [
+              "Each enemy in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from The living memory and its statue-like copies takes a -10 penalty to its {@variantrule Initiative|XPHB} count for the resto of the combat."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 10",
+            "entries": [
+              "The living memory moves up to its {@variantrule Speed|XPHB}."
+            ]
+          }
+        ],
+        "_version": {
+          "name": "Living Memory (Sorrow)",
+          "addAs": "reaction"
+        }
+      },
+      {
+        "type": "variant",
+        "name": "Disposition: Fury",
+        "entries": [
+          {
+            "type": "entries",
+            "name": "HP below 90",
+            "entries": [
+              "The living memory moves up to half its {@variantrule Speed|XPHB} and makes one Slam attack."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 75",
+            "entries": [
+              "{@actSave wis} {@dc 13} Each creature in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the living memory. {@actSaveFail} The target has the {@condition Frightened|XPHB} condition until the end of its next turn."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 60",
+            "entries": [
+              "The creature that reduced the living memory past this Threshold takes 16 ({@damage 3d10}) Psychic damage. Until the end of the living memory's next turn, that creature has {@variantrule Vulnerability|XPHB} to damage dealt by the living memory."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 45",
+            "entries": [
+              "The living memory makes up to three Slam attacks against objects and structures within its reach."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 30",
+            "entries": [
+              "The living memory moves up to its {@variantrule Speed|XPHB} and makes a Slam attack against up to two different targets."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "HP below 10",
+            "entries": [
+              "The living memory moves up to its {@variantrule Speed|XPHB} toward the enemy that has the fewest {@variantrule Hit Points|XPHB} within that distance and then makes a Slam attack against it."
+            ]
+          }
+        ],
+        "_version": {
+          "name": "Living Memory (Fury)",
+          "addAs": "reaction"
+        }
+      }
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "charmed",
+      "incapacitated",
+      "pacified"
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "displayName": {
+    "zh": "活体记忆",
+    "en": "Living Memory"
+  },
+  "mainSource": {
+    "source": "ObojimaTalesYatamon",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ObojimaTalesYatamon",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

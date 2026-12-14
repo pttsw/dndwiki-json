@@ -1,0 +1,432 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mindwitness|VGM",
+  "id": "Mindwitness|VGM",
+  "Rules2024": false,
+  "source": "VGM",
+  "page": 176,
+  "displayName": {
+    "zh": "证心者",
+    "en": "Mindwitness"
+  },
+  "mainSource": {
+    "source": "VGM",
+    "page": 176
+  },
+  "allSources": [
+    {
+      "source": "VGM",
+      "page": 176
+    },
+    {
+      "source": "MPMM",
+      "page": 181
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "str": 10,
+  "dex": 14,
+  "con": 14,
+  "int": 15,
+  "wis": 15,
+  "cha": 10,
+  "save": {
+    "int": "+5",
+    "wis": "+5"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": "5",
+  "environment": [
+    "underdark"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/mindwitness.opus"
+  },
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "languageTags": [
+    "DS",
+    "TP",
+    "U"
+  ],
+  "damageTags": [
+    "P",
+    "Y"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "grappled",
+    "restrained",
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "charisma",
+    "constitution",
+    "dexterity",
+    "intelligence",
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Mindwitness|MPMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Mindwitness|MPMM"
+  ],
+  "zh": {
+    "name": "证心者",
+    "reprintedAs": [
+      "证心者|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 18,
+    "languages": [
+      "深潜语",
+      "地底通用语",
+      "心灵感应 600 尺"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Telepathic Hub",
+        "name": "心灵感应中枢",
+        "entries": [
+          "当证心者接收到心灵感应信息，它可以通过心灵感应分享该信息给它能看到的 600 尺内的其他七个生物。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "证心者发动两次攻击：一次用触须，一次用啃咬。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} {@hit 5}命中，触及 5 尺，一个生物。{@h}16（{@damage 4d6 + 2}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Tentacles",
+        "name": "触须",
+        "entries": [
+          "{@atk mw} {@hit 5}命中，触及 5 尺，一个生物。{@h}20（{@damage 4d8 + 2}）心灵伤害。如果目标是大型或更小，它被{@condition 受擒}（逃脱{@dc 13}）并且必须成功通过{@dc 13}的智力豁免检定否则被{@condition 震慑}直到这个擒抱结束。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "证心者随机发射三束下列魔法眼波射线（重复则重骰），选择一至三个它 120 尺内可以看到的目标：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Aversion Ray",
+                "name": "1. 厌恶射线",
+                "type": "itemSub",
+                "entry": "目标生物必须进行一次{@dc 13}的魅力豁免。豁免失败时目标在攻击检定上将具有劣势，持续 1 分钟。目标可以在每个自己回合结束时重复豁免，成功则结束对自己的效果。"
+              },
+              {
+                "ENG_name": "2. Fear Ray",
+                "name": "2. 恐惧射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过{@dc 13}的感知豁免否则陷入{@condition 恐慌}状态 1 分钟。目标可以在其每回合结束时重复豁免，豁免成功则结束此效应。"
+              },
+              {
+                "ENG_name": "3. Psychic Ray",
+                "name": "3. 心灵射线",
+                "type": "itemSub",
+                "entry": "目标必须成功通过{@dc 13}的智力豁免，否则受到 27（{@damage 6d8}）点心灵伤害。"
+              },
+              {
+                "ENG_name": "4. Slowing Ray",
+                "name": "4. 缓慢射线",
+                "type": "itemSub",
+                "entry": "目标生物必须进行一次{@dc 13}的敏捷豁免。豁免失败时，目标的速度减半，持续 1 分钟。此外，该生物不能采取反应，它在自己的回合里可以采取行动或附赠行动，但不能同时进行。该生物可以在自己的每个回合结束时重复豁免，成功则结束对自己的效果。"
+              },
+              {
+                "ENG_name": "5. Stunning Ray",
+                "name": "5. 震慑射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过{@dc 13}的体质豁免检定否则被{@condition 震慑}1 分钟。目标可以在自己每个回合开始时重复豁免检定，成功则终止对自己的效应。"
+              },
+              {
+                "ENG_name": "6. Telekinetic Ray",
+                "name": "6. 念力射线",
+                "type": "itemSub",
+                "entries": [
+                  "如果目标是一个生物，它必须进行一次{@dc 13}的力量豁免。豁免失败时，证心者将其向任意方向移动至多 30 尺，并且它被射线的念力抓握所{@condition 束缚}，直到证心者的下个回合开始或者证心者{@condition 失能}。",
+                  "如果目标是一个重量不超过 300 磅、且没有被穿戴或携带的物体，则以念力将其向任意方向移动至多 30 尺。证心者也可以用此射线精确地控制物件，比如操控一件简单的工具或打开一扇门或一个容器。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Mindwitness"
+  },
+  "en": {
+    "name": "Mindwitness",
+    "reprintedAs": [
+      "Mindwitness|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 18,
+    "languages": [
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 600 ft."
+    ],
+    "trait": [
+      {
+        "name": "Telepathic Hub",
+        "entries": [
+          "When the mindwitness receives a telepathic message, it can telepathically share that message with up to seven other creatures within 600 feet of it that it can see."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The mindwitness makes two attacks: one with its tentacles and one with its bite."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}16 ({@damage 4d6 + 2}) piercing damage."
+        ]
+      },
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}20 ({@damage 4d8 + 2}) psychic damage. if the target is Large or smaller, it is {@condition grappled} (escape {@dc 13}) and must succeed on a {@dc 13} Intelligence saving throw or be {@condition stunned} until this grapple ends."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The mindwitness shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Aversion Ray",
+                "entry": "The targeted creature must make a {@dc 13} Charisma saving throw. On a failed save, the target has disadvantage on attack rolls for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Fear Ray",
+                "entry": "The targeted creature must succeed on a {@dc 13} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Psychic Ray",
+                "entry": "The target must succeed on a {@dc 13} Intelligence saving throw or take 27 ({@damage 6d8}) psychic damage."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Slowing Ray",
+                "entry": "The targeted creature must make a {@dc 13} Dexterity saving throw. On a failed save, the target's speed is halved for 1 minute. In addition, the creature can't take reactions, and it can take either an action or a bonus action on its turn but not both. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "5. Stunning Ray",
+                "entry": "The targeted creature must succeed on a {@dc 13} Constitution saving throw or be {@condition stunned} for 1 minute. The target can repeat the saving throw at the start of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "6. Telekinetic Ray",
+                "entries": [
+                  "If the target is a creature, it must make a {@dc 13} Strength saving throw. On a failed save, the mindwitness moves it up to 30 feet in any direction, and it is {@condition restrained} by the ray's telekinetic grip until the start of the mindwitness's next turn or until the mindwitness is {@condition incapacitated}.",
+                  "If the target is an object weighing 300 pounds or less that isn't being worn or carried, it is telekinetically moved up to 30 feet in any direction. The mindwitness can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a door or a container."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "If the beholder can be stunned and brought safely to the brine pool of the elder brain, it can be converted through ceremorphosis into a mindwitness. The process of ceremorphosis transforms four of the beholder's eyestalks into tentacles similar to those of a mind flayer, and alters some of the beholder's eye rays.",
+                "Less intelligent than beholders and less liable to endanger the colony, mindwitnesses are psionically imprinted with devotion to the elder brain and submission to illithid commands, making them almost as obedient as intellect devourers.",
+                {
+                  "type": "entries",
+                  "name": "Telepathic Hub",
+                  "entries": [
+                    "The primary function of a mindwitness is to improve telepathic communication in a mind flayer colony. A creature in telepathic communication with a mindwitness can converse telepathically through it to as many as seven other creatures the mindwitness can see, allowing the rapid spread of commands and other information."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Solitary Seekers",
+                  "entries": [
+                    "If separated from its illithid masters, a mindwitness seeks out other telepathic creatures to tell it what to do. Mindwitnesses have been known to ally with flumphs and telepathic planar beings such as demons, shifting their worldview and changing their alignment to match that of their new masters."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/VGM/Mindwitness.webp"
+          },
+          "width": 350,
+          "height": 711,
+          "credit": "Dave Dorman"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "如果眼魔可以被震慑并安全地带到主脑的盐水池中，它就可以通过蜕变转化为证心者。蜕变过程将眼魔的四根眼柄转化为类似于夺心魔触须的触角，并改变眼魔的一部分眼波射线。",
+                "证心者比眼魔智力更低，且更不容易危及殖民地，它们被灵能印记了奉献于主脑并服从灵吸怪的命令，这使得它们几乎和噬脑怪一样服从。",
+                {
+                  "ENG_name": "Telepathic Hub",
+                  "name": "心灵感应中枢",
+                  "type": "entries",
+                  "entries": [
+                    "证心者的主要功能是改善夺心魔群体的心灵感应交流。与证心者心灵感应交流的生物可以借由心灵感应与证心者所能看到的至多七个其他生物进行意念交流，从而使得命令和其他消息得以快速传递。"
+                  ]
+                },
+                {
+                  "ENG_name": "Solitary Seekers",
+                  "name": "流浪探索者",
+                  "type": "entries",
+                  "entries": [
+                    "如果一个证心者的灵吸怪主人分离，它会寻找其他心灵感应生物来给予它指令。人们已经得知，证心者与呋噜和心灵感应生物（如恶魔）结盟，他们的世界观、阵营及行为准则随之改变，变得与他们的新主人相匹配。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/VGM/Mindwitness.webp"
+          },
+          "width": 350,
+          "height": 711,
+          "credit": "Dave Dorman"
+        }
+      ]
+    }
+  }
+}

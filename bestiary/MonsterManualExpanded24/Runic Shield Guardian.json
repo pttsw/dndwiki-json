@@ -1,0 +1,253 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Runic Shield Guardian|MonsterManualExpanded24",
+  "id": "Runic Shield Guardian|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "construct",
+  "traitTags": [
+    "Regeneration"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Runic Shield Guardian|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Runic Shield Guardian|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d10 + 100"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "Blindsight 10 ft.",
+      "Darkvision 60 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "understands commands given in any language but can't speak"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "bonus": "",
+    "reaction": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Runic Shield Guardian",
+    "source": "MonsterManualExpanded24",
+    "page": 245,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d10 + 100"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": 20,
+    "dex": 12,
+    "con": 20,
+    "int": 9,
+    "wis": 12,
+    "cha": 5,
+    "senses": [
+      "Blindsight 10 ft.",
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "languages": [
+      "understands commands given in any language but can't speak"
+    ],
+    "cr": "10",
+    "spellcasting": [
+      {
+        "name": "Force Field (1/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The guardian casts {@spell Wall of Force|XPHB} using Wisdom as the spellcasting ability."
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Wall of Force|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Bound",
+        "entries": [
+          "The guardian is magically bound to an amulet. While the guardian and its amulet are on the same plane of existence, the amulet's wearer can telepathically call the guardian to travel to it, and the guardian knows the distance and direction to the amulet.",
+          "If the guardian is within 60 feet of the amulet's wearer, half of any damage the wearer takes (round up) is transferred to the guardian."
+        ]
+      },
+      {
+        "name": "Regeneration",
+        "entries": [
+          "The guardian regains 15 {@variantrule Hit Points|XPHB} at the start of each of its turns if it has at least 1 {@variantrule Hit Points|XPHB|Hit Point}."
+        ]
+      },
+      {
+        "name": "Spell Storing",
+        "entries": [
+          "A spellcaster who wears the guardian's amulet can cause the guardian to store one spell of level 5 or lower. To do so, the wearer must cast the spell on the guardian while within 5 feet of it. The spell has no effect but is stored within the guardian.",
+          "Any previously stored spell is lost when a new spell is stored. The guardian can cast the spell stored with any parameters set by the original caster, requiring no spell components and using the caster's spellcasting ability. The stored spell is then lost."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The guardian makes two Fist attacks."
+        ]
+      },
+      {
+        "name": "Fist",
+        "entries": [
+          "{@atkr m} {@hit 9}, reach 10 ft. {@h}12 ({@damage 2d6 + 5}) Bludgeoning damage plus 10 ({@damage 3d6}) Force damage."
+        ]
+      },
+      {
+        "name": "Explosive Grenade (Recharges after a Short or Long Rest)",
+        "entries": [
+          " {@actSave dex} {@dc 17}, each creature in a 10-foot-radius {@variantrule Sphere [Area of Effect]|XPHB|Sphere} centered on a point the guardian can see within 60 feet. {@actSaveFail} 28 ({@damage 8d6}) Fire damage. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Shock Nova {@recharge 5}",
+        "entries": [
+          "Lightning erupts from the shield guardian. {@actSave con} {@dc 17}, each creature in a 5-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the guardian. {@actSaveFail} 18 ({@damage 4d8}) Lightning damage and the target has the {@condition Incapacitated|XPHB} condition until the end of the guardian's next turn. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Protection",
+        "entries": [
+          "{@actTrigger} An attack roll hits the wearer of the guardian's amulet while the wearer is within 5 feet of the guardian. {@actResponse} The wearer gains a +5 bonus to AC, including against the triggering attack and possibly causing it to miss, until the start of the guardian's next turn."
+        ]
+      }
+    ],
+    "senseTags": [
+      "B",
+      "D"
+    ],
+    "languageTags": [
+      "CS",
+      "X"
+    ],
+    "damageTags": [
+      "B",
+      "F",
+      "L",
+      "O"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "AOE",
+      "MA",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "incapacitated"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Runic Shield Guardian.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Runic Shield Guardian"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 245
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 245
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

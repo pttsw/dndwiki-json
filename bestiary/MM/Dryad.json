@@ -1,0 +1,417 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Dryad|MM",
+  "id": "Dryad|MM",
+  "Rules2024": false,
+  "source": "MM",
+  "page": 121,
+  "displayName": {
+    "zh": "树精",
+    "en": "Dryad"
+  },
+  "mainSource": {
+    "source": "MM",
+    "page": 121
+  },
+  "allSources": [
+    {
+      "source": "MM",
+      "page": 121
+    },
+    {
+      "source": "XMM",
+      "page": 107
+    }
+  ],
+  "translator": "不全书",
+  "srd": true,
+  "referenceSources": [],
+  "size": [
+    "M"
+  ],
+  "type": "fey",
+  "str": 10,
+  "dex": 12,
+  "con": 11,
+  "int": 14,
+  "wis": 15,
+  "cha": 18,
+  "cr": "1",
+  "environment": [
+    "forest"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/dryad.opus"
+  },
+  "traitTags": [
+    "Magic Resistance",
+    "Tree Stride"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "E",
+    "S"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "spellcastingTags": [
+    "I"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed"
+  ],
+  "conditionInflictSpell": [
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Dryad|XMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Dryad|XMM"
+  ],
+  "zh": {
+    "name": "树精",
+    "reprintedAs": [
+      "树精|XMM"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      11,
+      {
+        "ac": 16,
+        "condition": "{@spell 树肤术}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 22,
+      "formula": "5d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 14,
+    "languages": [
+      "精灵语",
+      "木族语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Innate Spellcasting",
+        "name": "天生施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "树精天生施法属性为魅力（法术豁免{@dc 14}），它天生即可施展以下法术且不需要任何相应的材料成分："
+        ],
+        "will": [
+          "{@spell 德鲁伊伎俩}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell 纠缠术}",
+              "{@spell 神莓术}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 树肤术}",
+              "{@spell 行动无踪}",
+              "{@spell 橡棍术}"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "树精为抵抗法术和其它魔法效应而作的豁免检定具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Speak with Beasts and Plants",
+        "name": "动植物交谈",
+        "entries": [
+          "树精可以与任何野兽和植物进行交流，如同它们掌握同一种语言一样。"
+        ]
+      },
+      {
+        "ENG_name": "Tree Stride",
+        "name": "树跃术",
+        "entries": [
+          "树精每回合有一次机会，消耗其自身 10 尺移动力以魔法进入一棵她可以触及的活体树木中，然后从距离这棵树 60 尺范围内的另一棵活体树木中出现，并现身在后者周边 5 尺内一处未被占据空间。两棵树的体型必须是大型或更大。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Club",
+        "name": "短棒",
+        "entries": [
+          "{@atk mw} 命中{@hit 2}（带橡棍术{@hit 6}），触及 5 尺，单一目标。{@h}2 ({@damage 1d4}) 点钝击伤害，或使用橡棍术时造成 8 ({@damage 1d8 + 4}) 点钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Fey Charm",
+        "name": "妖精魅惑",
+        "entries": [
+          "树精指定 30 尺内她能看见的一个类人生物或野兽。若该目标也能看见树精，则其必须进行一次{@dc 14}的感知豁免，豁免失败者将被树精的魔法所{@condition 魅惑}。被{@condition 魅惑}的生物将该树精视为一个可信且必须顺从和保护的朋友。尽管目标并不受树精控制，但它依然会满足树精的要求，或是尽量按她意愿行事。",
+          "树精及其盟友每次对该目标造成伤害时，目标都可以再进行一次该豁免，并在豁免成功时终止其身上的效应。否则，该效应将持续 24 小时。树精死亡或身处与目标不同的另一存在位面时效应也将终止，而她也可以用一个附赠动作终止该效应。如果某目标的豁免检定成功，则该目标在随后 24 小时内免疫该树精的妖精魅惑。",
+          "树精能以该方式同时{@condition 魅惑}至多一个类人生物和至多三只野兽。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "短棒|phb"
+    ],
+    "ENG_name": "Dryad"
+  },
+  "en": {
+    "name": "Dryad",
+    "reprintedAs": [
+      "Dryad|XMM"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      11,
+      {
+        "ac": 16,
+        "condition": "with {@spell barkskin}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 22,
+      "formula": "5d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+5"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 14,
+    "languages": [
+      "Elvish",
+      "Sylvan"
+    ],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The dryad's innate spellcasting ability is Charisma (spell save {@dc 14}). The dryad can innately cast the following spells, requiring no material components:"
+        ],
+        "will": [
+          "{@spell druidcraft}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell entangle}",
+              "{@spell goodberry}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell barkskin}",
+              "{@spell pass without trace}",
+              "{@spell shillelagh}"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The dryad has advantage on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Speak with Beasts and Plants",
+        "entries": [
+          "The dryad can communicate with beasts and plants as if they shared a language."
+        ]
+      },
+      {
+        "name": "Tree Stride",
+        "entries": [
+          "Once on her turn, the dryad can use 10 feet of her movement to step magically into one living tree within her reach and emerge from a second living tree within 60 feet of the first tree, appearing in an unoccupied space within 5 feet of the second tree. Both trees must be large or bigger."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Club",
+        "entries": [
+          "{@atk mw} {@hit 2} to hit ({@hit 6} to hit with shillelagh), reach 5 ft., one target. {@h}2 ({@damage 1d4}) bludgeoning damage, or 8 ({@damage 1d8 + 4}) bludgeoning damage with shillelagh."
+        ]
+      },
+      {
+        "name": "Fey Charm",
+        "entries": [
+          "The dryad targets one humanoid or beast that she can see within 30 feet of her. If the target can see the dryad, it must succeed on a {@dc 14} Wisdom saving throw or be magically {@condition charmed}. The {@condition charmed} creature regards the dryad as a trusted friend to be heeded and protected. Although the target isn't under the dryad's control, it takes the dryad's requests or actions in the most favorable way it can.",
+          "Each time the dryad or its allies do anything harmful to the target, it can repeat the saving throw, ending the effect on itself on a success. Otherwise, the effect lasts 24 hours or until the dryad dies, is on a different plane of existence from the target, or ends the effect as a bonus action. If a target's saving throw is successful, the target is immune to the dryad's Fey Charm for the next 24 hours.",
+          "The dryad can have no more than one humanoid and up to three beasts {@condition charmed} at a time."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "club|phb"
+    ]
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "Travelers entering a forest might catch a glimpse of a feminine form flitting through the trees. Warm laughter hangs on the air, drawing those who hear it deeper into the emerald shadows.",
+                {
+                  "type": "entries",
+                  "name": "Treebound",
+                  "entries": [
+                    "Powerful fey will sometimes bind lesser fey spirits to trees, transforming them into dryads. This is sometimes done as a punishment when the fey spirit falls in love with a mortal and that love is forbidden.",
+                    "A dryad can emerge from the tree and travel the lands around it, but the tree remains her home and roots her to the world. As long as the tree remains healthy and unharmed, the dryad stays forever youthful and alluring. If the tree is harmed, she suffers. If the tree is ever destroyed, the dryad descends into madness."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Reclusive Fey",
+                  "entries": [
+                    "Dryads act as guardians of their woodland demesnes. Shy and reclusive, they watch interlopers from the trees. A dryad struck by the beauty of a stranger might investigate more closely, perhaps even try to lure the individual away to be {@condition charmed}.",
+                    "Dryads work with other sylvan creatures to defend their forests. Unicorns, treants, and satyrs live alongside them, in addition to druids that share the dryads' devotion to the woods they call home."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Woodland Magic",
+                  "entries": [
+                    "Dryads can speak with plants and animals. They can teleport from one tree to another, luring interlopers away from their groves. If pressed, a dryad can beguile humanoids with her enchantments, turning enemies into friends. They also know a handful of useful spells."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Dryad.webp"
+          },
+          "width": 355,
+          "height": 1000
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "进入森林的旅行者可能会瞥见一个女性身影在树木间穿梭。温暖的笑声在空中回荡，吸引那些听到它的人更深入翡翠色的阴影之中。",
+                {
+                  "ENG_name": "Treebound",
+                  "name": "与树相连",
+                  "type": "entries",
+                  "entries": [
+                    "有时强大的精类会将较弱的精类精灵绑定到树上，将它们转变为树精。当精类精灵爱上了凡人，而这种爱情被禁止时，有时会作为惩罚这样做。",
+                    "一位树精可以从树中出现并周游其周围的土地，但树仍然是她的家，将她与世界联系在一起。只要树木保持健康且未受伤害，树精就会永远保持年轻和迷人。如果树木受到伤害，她也会遭受痛苦。如果树木被摧毁，树精会陷入疯狂。"
+                  ]
+                },
+                {
+                  "ENG_name": "Reclusive Fey",
+                  "name": "隐居精类",
+                  "type": "entries",
+                  "entries": [
+                    "树精充当它们林地领域的守护者。它们害羞且孤僻，从树上观察入侵者。如果树精被一个陌生人的美丽所吸引，它可能会更仔细地调查，甚至尝试引诱这个人远离，以便进行{@condition 魅惑}（魅惑）。",
+                    "树精与其他森林生物合作，保卫他们的森林。独角兽、树灵和半羊人与它们一起生活，此外还有与树精一样对它们称之为家的森林怀有深厚情感的德鲁伊。"
+                  ]
+                },
+                {
+                  "ENG_name": "Woodland Magic",
+                  "name": "林地魔法",
+                  "type": "entries",
+                  "entries": [
+                    "树精能够与植物和动物交谈。她们可以从一棵树传送到另一棵树，诱使入侵者远离她们的林区。如果受到压力，树精可以用她的魔法迷惑人形生物，将敌人变成朋友。她们还知道一些有用的法术。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Dryad.webp"
+          },
+          "width": 355,
+          "height": 1000
+        }
+      ]
+    }
+  }
+}

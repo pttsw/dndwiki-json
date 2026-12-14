@@ -1,0 +1,395 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Primal Striker|GrimHollowPG24",
+  "id": "Primal Striker|GrimHollowPG24",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "GrimHollowPG24",
+  "page": 62,
+  "displayName": {
+    "zh": "原初打击者",
+    "en": "Primal Striker"
+  },
+  "mainSource": {
+    "source": "GrimHollowPG24",
+    "page": 62
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowPG24",
+      "page": 62
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "beast",
+  "str": 15,
+  "dex": 15,
+  "con": 15,
+  "int": 4,
+  "wis": 12,
+  "cha": 7,
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/GrimHollowPG24/Creature/Primal%20Spirit.webp"
+  },
+  "traitTags": [
+    "Flyby"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "hasToken": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "原初打击者",
+    "summonedByClass": "野蛮人|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "12加上你的体质调整值"
+      }
+    ],
+    "hp": {
+      "special": "5加上四倍你的野蛮人等级（该野兽的生命骰[d6s]数量等于你的野蛮人等级）"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 60,
+        "condition": "(仅限天空)"
+      },
+      "swim": {
+        "number": 60,
+        "condition": "(仅限海洋)"
+      }
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "理解你说的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Aquatic Assault (Sea Only)",
+        "name": "水生攻击（仅限海洋）",
+        "entries": [
+          "当野兽浸入水中时，它对没有{@variantrule 游泳速度|XPHB}且浸入水中的生物进行攻击检定时具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Enraged Strikes",
+        "name": "狂怒打击",
+        "entries": [
+          "当你的狂暴激活时，野兽的攻击检定具有{@variantrule 优势|XPHB}。"
+        ]
+      },
+      {
+        "ENG_name": "Flyby (Sky Only)",
+        "name": "飞掠（仅限天空）",
+        "entries": [
+          "野兽飞行离开敌人的触及时不会引发{@action 借机攻击|XPHB|借机攻击}。"
+        ]
+      },
+      {
+        "ENG_name": "Wild Bond",
+        "name": "狂野牵挂",
+        "entries": [
+          "将你的{@variantrule 熟练|XPHB|熟练加值}添加到野兽进行的任何属性检定、攻击检定或豁免检定中。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Natural Weapon",
+        "name": "天生武器",
+        "entries": [
+          "{@atkr m} 加值等于你使用力量的攻击调整值，触及范围5尺。{@h}{@damage 1d8 + 2}加上你的狂暴伤害加值钝击、穿刺或挥砍伤害（当你召唤野兽时选择）。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Harry (Land Only)",
+        "name": "哈利（仅限大地）",
+        "entries": [
+          "{@actTrigger} 当野兽可以看到5尺内的一个生物进行攻击检定时。{@actResponse} 触发攻击检定具有{@variantrule 优势|XPHB}。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Primal Striker (Land)",
+        "name": "原初打击者（大地）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": "飞掠（仅限天空）",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "水生攻击（仅限海洋）",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "哈利（仅限大地）",
+              "with": "哈利"
+            }
+          }
+        },
+        "speed": {
+          "walk": 40
+        }
+      },
+      {
+        "ENG_name": "Primal Striker (Sea)",
+        "name": "原初打击者（海洋）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "水生攻击（仅限海洋）",
+                "with": "水下突击"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "飞掠（仅限天空）",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "removeArr",
+            "names": "哈利（仅限大地）",
+            "force": true
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 60
+        }
+      },
+      {
+        "ENG_name": "Primal Striker (Sky)",
+        "name": "原初打击者（天空）",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "飞掠（仅限天空）",
+                "with": "飞掠"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "水生攻击（仅限海洋）",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "removeArr",
+            "names": "哈利（仅限大地）",
+            "force": true
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "fly": 60
+        }
+      }
+    ],
+    "ENG_name": "Primal Striker"
+  },
+  "en": {
+    "name": "Primal Striker",
+    "summonedByClass": "Barbarian|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "12 plus your Constitution modifier"
+      }
+    ],
+    "hp": {
+      "special": "5 plus four times your Barbarian level (the beast has a number of Hit Dice [d6s] equal to your Barbarian level)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": {
+        "number": 60,
+        "condition": "(Sky only)"
+      },
+      "swim": {
+        "number": 60,
+        "condition": "(Sea only)"
+      }
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Aquatic Assault (Sea Only)",
+        "entries": [
+          "While the beast is submerged in water, it has {@variantrule Advantage|XPHB} on attack rolls against creatures without a {@variantrule Swim Speed|XPHB} submerged in water."
+        ]
+      },
+      {
+        "name": "Enraged Strikes",
+        "entries": [
+          "While your {@classFeature Rage|Barbarian|XPHB|1} is active, the beast's attack rolls have {@variantrule Advantage|XPHB}."
+        ]
+      },
+      {
+        "name": "Flyby (Sky Only)",
+        "entries": [
+          "The beast doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks} when it flies out of an enemy's reach."
+        ]
+      },
+      {
+        "name": "Wild Bond",
+        "entries": [
+          "Add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check, attack roll, or saving throw the beast makes."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Natural Weapon",
+        "entries": [
+          "{@atkr m} Bonus equals your attack modifier using Strength, reach 5 ft. {@h}{@damage 1d8 + 2} plus your Rage Damage bonus Bludgeoning, Piercing, or Slashing damage (your choice when you summon the beast)."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Harry (Land Only)",
+        "entries": [
+          "{@actTrigger} When a creature the beast can see within 5 feet of it makes an attack roll. {@actResponse} The triggering attack roll has {@variantrule Advantage|XPHB}."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Primal Striker (Land)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": "Flyby (Sky Only)",
+              "force": true
+            },
+            {
+              "mode": "removeArr",
+              "names": "Aquatic Assault (Sea Only)",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "renameArr",
+            "renames": {
+              "rename": "Harry (Land Only)",
+              "with": "Harry"
+            }
+          }
+        },
+        "speed": {
+          "walk": 40
+        }
+      },
+      {
+        "name": "Primal Striker (Sea)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Aquatic Assault (Sea Only)",
+                "with": "Aquatic Assault"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Flyby (Sky Only)",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "removeArr",
+            "names": "Harry (Land Only)",
+            "force": true
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "swim": 60
+        }
+      },
+      {
+        "name": "Primal Striker (Sky)",
+        "source": "GrimHollowPG24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Flyby (Sky Only)",
+                "with": "Flyby"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Aquatic Assault (Sea Only)",
+              "force": true
+            }
+          ],
+          "reaction": {
+            "mode": "removeArr",
+            "names": "Harry (Land Only)",
+            "force": true
+          }
+        },
+        "speed": {
+          "walk": 40,
+          "fly": 60
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,435 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Manifested Ghost|WoSpHa",
+  "id": "Manifested Ghost|WoSpHa",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Ghost"
+  ],
+  "type": "undead",
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "summonedBySpell": "",
+    "summonedBySpellLevel": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "special": "12 + [Level of the Spell]"
+      }
+    ],
+    "hp": {
+      "special": "30 + 10 for each spell level above 3rd"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "darkvison 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Understands the languages you know"
+    ],
+    "pbNote": "",
+    "trait": "",
+    "action": "",
+    "bonus": "",
+    "token": "",
+    "hasToken": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Manifested Ghost",
+    "source": "WoSpHa",
+    "summonedBySpell": "Manifest Ghost|WoSpHa",
+    "summonedBySpellLevel": 3,
+    "size": [
+      "S",
+      "M"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "12 + [Level of the Spell]"
+      }
+    ],
+    "hp": {
+      "special": "30 + 10 for each spell level above 3rd"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 7,
+    "dex": 10,
+    "con": 13,
+    "int": 12,
+    "wis": 10,
+    "cha": 17,
+    "senses": [
+      "darkvison 60 ft."
+    ],
+    "passive": 10,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "piercing",
+          "slashing",
+          "thunder"
+        ]
+      },
+      {
+        "resist": [
+          "fire"
+        ],
+        "cond": true,
+        "note": "(Hateful)"
+      },
+      {
+        "resist": [
+          "force"
+        ],
+        "cond": true,
+        "note": "(Poltergeist)"
+      },
+      {
+        "resist": [
+          "lightning"
+        ],
+        "cond": true,
+        "note": "(Energised)"
+      },
+      {
+        "resist": [
+          "psychic"
+        ],
+        "cond": true,
+        "note": "(Possession)"
+      }
+    ],
+    "immune": [
+      {
+        "immune": [
+          "necrotic",
+          "poison"
+        ]
+      },
+      {
+        "immune": [
+          "cold"
+        ],
+        "cond": true,
+        "note": "(Chilling)"
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "grappled",
+      "frightened",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained"
+    ],
+    "languages": [
+      "Understands the languages you know"
+    ],
+    "pbNote": "equals to your bonus",
+    "trait": [
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The ghosts can move through other creatures and objects as if it is {@variantrule Difficult Terrain|XPHB}. It takes 5 ({@dice 1d10}) Force damage if it ends its turn inside an object."
+        ]
+      },
+      {
+        "name": "Spectral Form",
+        "entries": [
+          "The ghost cannot move or pick up objects or creatures, unless an ability allows them to."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ghost makes a number of Withering Touch attacks equal to half this spell's level (round down)."
+        ]
+      },
+      {
+        "name": "Withering Touch",
+        "entries": [
+          "{@atk mw} equal to your spellcasting modifier, reach 5 ft., one target. {@h}{@damage 2d6 + 3} + {@{@{@summonSpellLevel}}} Necrotic damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Ghostly Strike",
+        "entries": [
+          "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "Controlling Strike (Possession)",
+                "type": "item",
+                "entries": [
+                  "{@actSave cha} {@actSaveFail} Target uses its reaction to make a weapon attack roll against a target within range (the ghost's choice)."
+                ]
+              },
+              {
+                "name": "Forceful Strike (Poltergeist)",
+                "type": "item",
+                "entries": [
+                  "{@actSave str} {@actSaveFail} Be pushed 10 feet away or knocked {@condition Prone} (the ghost's choice)."
+                ]
+              },
+              {
+                "name": "Hateful Strike (Hateful)",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@actSaveFail} Take {@damage 2d6} Fire damage. {@actSaveSuccess} half damage."
+                ]
+              },
+              {
+                "name": "Jolting Strike (Energised)",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} Up to two creatures within 5 feet of the target. {@actSaveFail} take {@damage 1d10} Lightning damage. {@actSaveSuccess} Half damage."
+                ]
+              },
+              {
+                "name": "Slowing Strike (Chilling)",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@actSaveFail} The target has their speed halved and a -2 penalty to AC and Dexterity saving throws, until the end of its next turn."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "token": {
+      "name": "Ghost",
+      "source": "XMM"
+    },
+    "hasToken": true,
+    "_versions": [
+      {
+        "name": "Manifested Ghost (Chilling)",
+        "source": "WoSpHa",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing",
+          "thunder"
+        ],
+        "immune": [
+          "cold",
+          "necrotic",
+          "poison"
+        ],
+        "bonus": [
+          {
+            "name": "Ghostly Strike",
+            "entries": [
+              "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "Slowing Strike",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@actSaveFail} The target has their speed halved and a -2 penalty to AC and Dexterity saving throws, until the end of its next turn."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifested Ghost (Energised)",
+        "source": "WoSpHa",
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "lightning",
+          "piercing",
+          "slashing",
+          "thunder"
+        ],
+        "bonus": [
+          {
+            "name": "Ghostly Strike",
+            "entries": [
+              "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "Jolting Strike",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} Up to two creatures within 5 feet of the target. {@actSaveFail} take {@damage 1d10} Lightning damage. {@actSaveSuccess} Half damage."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifested Ghost (Hateful)",
+        "source": "WoSpHa",
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "fire",
+          "piercing",
+          "slashing",
+          "thunder"
+        ],
+        "bonus": [
+          {
+            "name": "Ghostly Strike",
+            "entries": [
+              "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "Hateful Strike",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@actSaveFail} Take {@damage 2d6} Fire damage. {@actSaveSuccess} half damage."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifested Ghost (Poltergeist)",
+        "source": "WoSpHa",
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "force",
+          "piercing",
+          "slashing",
+          "thunder"
+        ],
+        "bonus": [
+          {
+            "name": "Ghostly Strike",
+            "entries": [
+              "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "Forceful Strike",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave str} {@actSaveFail} Be pushed 10 feet away or knocked {@condition Prone} (the ghost's choice)."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifested Ghost (Possession)",
+        "source": "WoSpHa",
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "piercing",
+          "psychic",
+          "slashing",
+          "thunder"
+        ],
+        "bonus": [
+          {
+            "name": "Ghostly Strike",
+            "entries": [
+              "The ghost can add an additional effect when it hits with a Withering Touch attack. The effect depends on the ghost type, listed below. The DC for all the features is equal to your spellcasting saving throw DC.",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "Controlling Strike",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave cha} {@actSaveFail} Target uses its reaction to make a weapon attack roll against a target within range (the ghost's choice)."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Manifested Ghost"
+  },
+  "mainSource": {
+    "source": "WoSpHa",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "WoSpHa",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Reautomata Wrecker|MonstersOfDrakkenheim",
+  "id": "Reautomata Wrecker|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 211,
+  "displayName": {
+    "zh": "机械再造体破坏者",
+    "en": "Reautomata Wrecker"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 211
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 211
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 5,
+    "average": 15
+  },
+  "str": 25,
+  "dex": 10,
+  "con": 21,
+  "int": 10,
+  "wis": 17,
+  "cha": 11,
+  "save": {
+    "int": "+5",
+    "wis": "+8",
+    "cha": "+5"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "poisoned"
+  ],
+  "cr": "13",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim-Pop/Reautomata%20Wrecker.webp"
+  },
+  "traitTags": [
+    "Siege Monster"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "CS",
+    "LF"
+  ],
+  "damageTags": [
+    "A",
+    "B",
+    "N",
+    "P"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "机械再造体破坏者",
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d8 + 100"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "athletics": "+12",
+      "perception": "+8"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 18,
+    "languages": [
+      "理解它生前所知的语言，但不能说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Siege Monster",
+        "name": "攻城怪物",
+        "entries": [
+          "该自动机兵对物件和建筑造成双倍伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该自动机兵发动一次钻头攻击和一次粉碎球攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Drill",
+        "name": "钻头",
+        "entries": [
+          "{@atkr m} {@hit 12}，触及5尺。{@h}21（{@damage 4d6 + 7}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Wrecking Ball",
+        "name": "粉碎球",
+        "entries": [
+          "{@atkr m} {@hit 12}，触及20尺。{@h}21（{@damage 4d6 + 7}）钝击伤害。{@actSave str} {@dc 20}。{@actSaveFail} 目标获得{@condition 恍惚|MonstersOfDrakkenheim}状态（豁免终止）和{@condition 倒地|XPHB}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Destructive Rampage {@recharge}",
+        "name": "毁灭横行 {@recharge}",
+        "entries": [
+          "该自动机兵沿直线移动最多相当于其{@variantrule 速度|XPHB}的距离，移动过程中会穿过路径上任意中等或更小体型生物的空间。在此次移动中首次进入某个生物的空间时，它可以对该生物发动一次钻头或粉碎球攻击。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Overdrive Engine (1/Day; {@status Bloodied|XPHB} Only)",
+        "name": "过载引擎（1/天；仅限{@status 浴血|XPHB}）",
+        "entries": [
+          "机械再造体破坏者的毁灭横行充能完毕，并获得对所有伤害和状态的{@variantrule 免疫|XPHB}，持续到其下个回合结束。在此期间，机械再造体自动通过所有豁免检定和基于力量、敏捷和体质的属性检定，并在攻击检定上获得{@variantrule 优势|XPHB}。除非它自愿，否则不能被强制移动或受到8环或更低法术的影响。忽略{@variantrule 抗性|XPHB|抗性}和{@variantrule 免疫|XPHB|免疫}的特性和效应（例如斩首武器）对机械再造体无效，除非这些效应是由9环法术或神器引起的。",
+          "在其下一个回合结束时，该自动机兵死亡并爆炸。{@actSave dex} {@dc 20}，每个生物在该自动机兵死亡时产生的20尺{@variantrule 光环 [效应区域]|XPHB|光环}内。{@actSaveFail} 20（{@damage 8d4}）强酸伤害加36（{@damage 8d8}）暗蚀伤害。{@actSaveSuccess} 伤害减半。"
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "ENG_name": "Alternate Drakkenheim",
+        "name": "德拉肯海姆",
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Reautomata%20Wrecker.webp"
+        },
+        "source": "MonstersOfDrakkenheim",
+        "foundryTokenScale": 1.1
+      },
+      {
+        "ENG_name": "Roll20",
+        "name": "Roll20",
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Reautomata%20Wrecker.webp"
+        },
+        "source": "MonstersOfDrakkenheim"
+      }
+    ],
+    "ENG_name": "Reautomata Wrecker"
+  },
+  "en": {
+    "name": "Reautomata Wrecker",
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d8 + 100"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "athletics": "+12",
+      "perception": "+8"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 18,
+    "languages": [
+      "understands the languages it knew in life but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Siege Monster",
+        "entries": [
+          "The reautomata deals double damage to objects and structures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The reautomata makes one Drill attack and one Wrecking Ball attack."
+        ]
+      },
+      {
+        "name": "Drill",
+        "entries": [
+          "{@atkr m} {@hit 12}, reach 5 ft. {@h}21 ({@damage 4d6 + 7}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Wrecking Ball",
+        "entries": [
+          "{@atkr m} {@hit 12}, reach 20 ft. {@h}21 ({@damage 4d6 + 7}) Bludgeoning damage. {@actSave str} {@dc 20}. {@actSaveFail} The target has the {@condition Dazed|MonstersOfDrakkenheim} condition (save ends) and the {@condition Prone|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Destructive Rampage {@recharge}",
+        "entries": [
+          "The reautomata moves up to its {@variantrule Speed|XPHB} in a straight line, moving through the space of any Medium or smaller creature on its path. The first time its enters each creature's space during this move, it can make a Drill or Wrecking Ball attack against that creature."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Overdrive Engine (1/Day; {@status Bloodied|XPHB} Only)",
+        "entries": [
+          "The reautomata's Destructive Rampage recharges, and it gains {@variantrule Immunity|XPHB} to all damage and conditions until the end of its next turn. For the duration, the reautomata automatically succeeds on all saving throws and Strength, Dexterity, and Constitution-based ability checks and has {@variantrule Advantage|XPHB} on attack rolls. It can't be forced to move or affected by spells of level 8 or lower unless it chooses to be. Features and effects that ignore {@variantrule Resistance|XPHB|Resistances} and {@variantrule Immunity|XPHB|Immunities}, such as a Vorpal Weapon, don't function against the reautomata unless those effects are caused by a level 9 spell or an artifact.",
+          "At the end of its next turn, the reautomata dies and explodes. {@actSave dex} {@dc 20}, each creature in a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the reautomata when it dies. {@actSaveFail} 20 ({@damage 8d4}) Acid damage plus 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage."
+        ]
+      }
+    ],
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Reautomata%20Wrecker.webp"
+        },
+        "name": "Alternate Drakkenheim",
+        "source": "MonstersOfDrakkenheim",
+        "foundryTokenScale": 1.1
+      },
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Reautomata%20Wrecker.webp"
+        },
+        "name": "Roll20",
+        "source": "MonstersOfDrakkenheim"
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Beholder Zombie|ConfC",
+  "id": "Beholder Zombie|ConfC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": {
+      "choose": [
+        "aberration",
+        "undead"
+      ]
+    }
+  },
+  "traitTags": [
+    "Undead Fortitude"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 133,
+      "formula": "14d10 + 56"
+    },
+    "speed": {
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "understands Deep Speech and Undercommon but can't speak"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "token": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Beholder Zombie",
+    "source": "ConfC",
+    "page": 0,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 133,
+      "formula": "14d10 + 56"
+    },
+    "speed": {
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 14,
+    "dex": 8,
+    "con": 16,
+    "int": 3,
+    "wis": 8,
+    "cha": 5,
+    "save": {
+      "wis": "+2"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 8,
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "poisoned",
+      "prone"
+    ],
+    "languages": [
+      "understands Deep Speech and Undercommon but can't speak"
+    ],
+    "cr": "5",
+    "trait": [
+      {
+        "name": "Undead Fortitude",
+        "entries": [
+          "If the beholder starts its turn with 0 hit points, it makes a {@dc 10} Constitution saving throw, unless it was dealt radiant damage or a critical hit since the end of its last turn.",
+          "On a success, the beholder regains 1 hit point. A zombie with 0 hit points is killed instantly if it is attacked."
+        ],
+        "sort": 0
+      },
+      {
+        "name": "Rotting Eyestalks",
+        "entries": [
+          "Attacks that deal slashing damage score a critical hit on an 18-20 against the beholder.",
+          "When the beholder is dealt a critical hit, the beholder must succeed on a {@dc 10} Constitution saving throw or lose the use of an eye ray of the attacker's choice."
+        ],
+        "sort": 1
+      }
+    ],
+    "action": [
+      {
+        "name": "Befouling Bite",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}12 ({@dice 3d6 + 2}) piercing plus 3 ({@damage 1d6}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Moan of the Undreaming {@recharge}",
+        "entries": [
+          "A fetid gasp escapes the beholder's mouth, carried from beyond this world.",
+          "Each creature within 20 feet that can hear it must succeed on a {@dc 14} Wisdom saving throw or take 9 ({@dice 2d8}) necrotic plus 11 ({@damage 2d10}) psychic damage and be {@condition frightened} until the end of the beholder's next turn."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "What Dreams May Come",
+        "entries": [
+          "When the beholder is forced to make an Intelligence, Wisdom, or Charisma saving throw, it may create a"
+        ]
+      },
+      {
+        "name": "Clouded Rays",
+        "entries": [
+          "When a creature the beholder can see ends its movement within 30 feet of the beholder, the beholder forces it to succeed on a {@dc 14} Constitution saving throw or suffer one of the following effects:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "1. Wasting Ray",
+                "entries": [
+                  "The target's Dexterity score is reduced by a cumulative 7 ({@dice 2d6}), to a minimum of 1 (Save Ends at end of turn). A creature reduced to 1 Dexterity in this way is {@condition paralyzed}."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "2. Flickering Panic Ray",
+                "entries": [
+                  "The target is {@condition blinded} until the end of its next turn. While {@condition blinded} in this way, a creature cannot distinguish friend from foe."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "3. Stumbling Ray",
+                "entries": [
+                  "The target takes 18 ({@damage 4d8}) necrotic damage and falls {@condition prone}."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "4. Flaying Ray",
+                "entries": [
+                  "A portion of the target's skin begins to disintegrate, taking 16 ({@damage 3d10}) force damage. A creature reduced to 0 hit points in this way gains vulnerability to all damage until cured by Greater Restoration or similar magic."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "token": {
+      "name": "Beholder Zombie",
+      "source": "MM"
+    },
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "CS",
+      "DS",
+      "U"
+    ],
+    "damageTags": [
+      "N",
+      "O",
+      "Y"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "blinded",
+      "frightened",
+      "prone"
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Beholder Zombie",
+        "source": "ConfC"
+      }
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Beholder Zombie"
+  },
+  "mainSource": {
+    "source": "ConfC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ConfC",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

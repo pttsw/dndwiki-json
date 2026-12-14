@@ -1,0 +1,368 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Arcane Scavenger|ToB3",
+  "id": "Arcane Scavenger|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB3",
+  "page": 41,
+  "displayName": {
+    "zh": "奥术拾荒者",
+    "en": "Arcane Scavenger"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 41
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 41
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "str": 19,
+  "dex": 18,
+  "con": 14,
+  "int": 16,
+  "wis": 16,
+  "cha": 13,
+  "save": {
+    "dex": "+8",
+    "wis": "+7"
+  },
+  "immune": [
+    "force",
+    "poison",
+    "psychic"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "cr": "9",
+  "environment": [
+    "badlands"
+  ],
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "senseTags": [
+    "U"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "F",
+    "O"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "奥术拾荒者",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "17d10 + 34",
+      "average": 127
+    },
+    "speed": {
+      "walk": 10,
+      "fly": {
+        "number": 40,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "真实视觉 60 尺"
+    ],
+    "passive": 17,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "奥术拾荒者施放下列法术之一，无需材料成分并使用智力作为施法属性（法术豁免{@dc 15}）："
+        ],
+        "ability": "int",
+        "displayAs": "action",
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell 法术反制}",
+              "{@spell 解除魔法}"
+            ]
+          }
+        ],
+        "will": [
+          "{@spell 侦测魔法}",
+          "{@spell 物件定位术}"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Construct Nature",
+        "name": "构装本质",
+        "entries": [
+          "奥术拾荒者不需要空气、食物、饮水或睡眠。"
+        ]
+      },
+      {
+        "ENG_name": "Eldritch Overload",
+        "name": "诡术过载",
+        "entries": [
+          "当奥术拾荒者的生命值缩小至其最大值的一半或更少时，它的速度翻倍，并且每回合获得一个额外动作。该动作必须用于{@action 疾走}、{@action 撤离}、{@action 躲藏}或{@action 使用物件}，或进行一次擒拿爪击或挖掘光束攻击。此效应持续 3 回合。在其第三回合结束时，拾荒者受到 10（{@damage 3d6}）火焰伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "奥术拾荒者在对抗法术和其他魔法效应的豁免检定中具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Ruinous Detonation",
+        "name": "毁灭性爆炸",
+        "entries": [
+          "当奥术拾荒者死亡时，它会爆炸，30 尺内的每个生物必须进行一次{@dc 16}敏捷豁免检定。若失败，该生物受到 21（{@damage 6d6}）力场伤害，被抛至距离拾荒者 40 尺远处并陷入{@condition 倒地}状态。若成功，该生物受到一半伤害且不会被抛掷或陷入{@condition 倒地}状态。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "该拾荒者发动三次擒拿爪击或挖掘光束攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Grabbing Claw",
+        "name": "擒拿爪击",
+        "entries": [
+          "{@atk mw} {@hit 8}命中，触及范围 15 尺，单一目标。{@h}13（{@damage 2d8 + 4}）钝击伤害加 7（{@damage 2d6}）力场伤害，且目标陷入{@condition 受擒}状态（逃脱{@dc 16}）。该拾荒者有八只爪击，每只爪击只能擒抱一个目标。"
+        ]
+      },
+      {
+        "ENG_name": "Excavation Beam",
+        "name": "挖掘光束",
+        "entries": [
+          "{@atk rs} {@hit 7} 命中，范围 60 尺，单一目标。{@h}20（{@damage 5d6 + 3}）火焰伤害。"
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Arcane Scavenger.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "ENG_name": "Arcane Scavenger",
+        "name": "奥术拾荒者",
+        "source": "ToB3"
+      }
+    },
+    "ENG_name": "Arcane Scavenger",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Arcane Scavenger.png"
+  },
+  "en": {
+    "name": "Arcane Scavenger",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "formula": "17d10 + 34",
+      "average": 127
+    },
+    "speed": {
+      "walk": 10,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "truesight 60 ft."
+    ],
+    "passive": 17,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The arcane scavenger casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell detect magic}",
+          "{@spell locate object}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell counterspell}",
+              "{@spell dispel magic}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Construct Nature",
+        "entries": [
+          "An arcane scavenger doesn't require air, food, drink, or sleep."
+        ]
+      },
+      {
+        "name": "Eldritch Overload",
+        "entries": [
+          "When the arcane scavenger is reduced to half its maximum hp or fewer, its speed is doubled, and it gains an additional action each turn. The action must be to {@action Dash}, {@action Disengage}, {@action Hide}, or {@action Use an Object} or to make one Grabbing Claws or Excavation Beam attack. This effect lasts for 3 rounds. At the end of its third turn, the scavenger takes 10 ({@damage 3d6}) fire damage."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The arcane scavenger has advantage on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Ruinous Detonation",
+        "entries": [
+          "When the arcane scavenger dies, it explodes, and each creature within 30 feet of it must make a {@dc 16} Dexterity saving throw. On a failure, a creature takes 21 ({@damage 6d6}) force damage, is flung up to 40 feet away from the scavenger, and is knocked {@condition prone}. On a success, a creature takes half the damage and isn't flung or knocked {@condition prone}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The scavenger makes three Grabbing Claw or Excavation Beam attacks."
+        ]
+      },
+      {
+        "name": "Grabbing Claw",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 15 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage plus 7 ({@damage 2d6}) force damage, and the target is {@condition grappled} (escape {@dc 16}). The scavenger has eight claws, each of which can grapple only one target."
+        ]
+      },
+      {
+        "name": "Excavation Beam",
+        "entries": [
+          "{@atk rs} {@hit 7} to hit, range 60 ft., one target. {@h}20 ({@damage 5d6 + 3}) fire damage."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Arcane Scavenger.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Arcane Scavenger.webp"
+        },
+        "name": "Red border",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Arcane Scavenger",
+        "source": "ToB3"
+      }
+    }
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

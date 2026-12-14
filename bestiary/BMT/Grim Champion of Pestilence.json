@@ -1,0 +1,449 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Grim Champion of Pestilence|BMT",
+  "id": "Grim Champion of Pestilence|BMT",
+  "Rules2024": false,
+  "source": "BMT",
+  "page": 163,
+  "displayName": {
+    "zh": "灾疫之死惧大君",
+    "en": "Grim Champion of Pestilence"
+  },
+  "mainSource": {
+    "source": "BMT",
+    "page": 163
+  },
+  "allSources": [
+    {
+      "source": "BMT",
+      "page": 163
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "str": 10,
+  "dex": 18,
+  "con": 16,
+  "int": 17,
+  "wis": 15,
+  "cha": 21,
+  "save": {
+    "dex": "+9",
+    "cha": "+10"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "blinded",
+    "charmed",
+    "deafened",
+    "exhaustion",
+    "frightened",
+    "poisoned",
+    "stunned",
+    "unconscious"
+  ],
+  "cr": "15",
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "I"
+  ],
+  "damageTags": [
+    "B",
+    "I",
+    "N"
+  ],
+  "damageTagsSpell": [
+    "I",
+    "N"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflictSpell": [
+    "blinded",
+    "deafened",
+    "poisoned",
+    "stunned"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "灾疫之死惧大君",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14,
+      {
+        "ac": 17,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 120,
+      "formula": "16d8 + 48"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "arcana": "+8",
+      "perception": "+7",
+      "stealth": "+9"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 17,
+    "resist": [
+      "cold",
+      "necrotic",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "通用语",
+      "炼狱语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "大君施展以下一道法术，无需任何材料成分并使用魅力作为施法属性（法术豁免{@dc 18}）："
+        ],
+        "will": [
+          "{@spell 侦测魔法}",
+          "{@spell 法师护甲}（仅自身）"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 枯萎术}",
+              "{@spell 目盲术/耳聋术}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 死云术}",
+              "{@spell 疫病术}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Halo of Pestilence",
+        "name": "灾疫光环",
+        "entries": [
+          "大君身边环绕着致命的魔法光环，形态为发光的白色虫群。每一个在大君 10 尺内开始回合的生物都必须成功通过{@dc 18}的体质豁免否则陷入{@condition 失能}状态直到其下个回合开始，因为虫群对其身体的破坏。"
+        ]
+      },
+      {
+        "ENG_name": "Legendary Resistance (3/Day)",
+        "name": "传奇抗性 (3/日)",
+        "entries": [
+          "如果大君在一次豁免检定中失败，它可以选择直接成功豁免。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "大君发动两次枯木杖攻击，两次瘟疫矢攻击，或两者各一。"
+        ]
+      },
+      {
+        "ENG_name": "Blight Staff",
+        "name": "枯木杖",
+        "entries": [
+          "{@atk mw} {@hit 9} 命中，触及 5 尺，单一目标。{@h}8（{@damage 1d8 + 4}）钝击伤害外加 21（{@damage 6d6}）暗蚀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Plague Bolt",
+        "name": "瘟疫矢",
+        "entries": [
+          "{@atk rs} {@hit 10} 命中，射程 120 尺，单一目标。{@h}23（{@damage 4d8 + 5}）毒素伤害，且目标陷入{@condition 中毒}状态直至大君的下个回合开始。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Attack",
+        "name": "攻击",
+        "entries": [
+          "大君发动一次枯木杖或瘟疫矢攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Furious Pursuit",
+        "name": "狂怒追击",
+        "entries": [
+          "大君移动至多等于自己速度的距离或命令其坐骑移动至多等于其速度的距离。此移动不会触发借机攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Cast a Spell (Costs 2 Actions)",
+        "name": "施展法术（消耗2动作）",
+        "entries": [
+          "该大君使用施法特性。"
+        ]
+      }
+    ],
+    "ENG_name": "Grim Champion of Pestilence"
+  },
+  "en": {
+    "name": "Grim Champion of Pestilence",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14,
+      {
+        "ac": 17,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 120,
+      "formula": "16d8 + 48"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "arcana": "+8",
+      "perception": "+7",
+      "stealth": "+9"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 17,
+    "resist": [
+      "cold",
+      "necrotic",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "Common",
+      "Infernal"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The champion casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 18}):"
+        ],
+        "will": [
+          "{@spell Detect Magic}",
+          "{@spell Mage Armor} (self only)"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Blight}",
+              "{@spell Blindness/Deafness}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Cloudkill}",
+              "{@spell Contagion}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Halo of Pestilence",
+        "entries": [
+          "The champion is surrounded by an aura of deadly magic that takes the form of a host of glowing white insects. Each creature that starts its turn within 10 feet of the champion must succeed on a {@dc 18} Constitution saving throw or have the {@condition incapacitated} condition until the start of its next turn, as the insects ravage its body."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If the champion fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The champion makes two Blight Staff attacks, two Plague Bolt attacks, or one of each."
+        ]
+      },
+      {
+        "name": "Blight Staff",
+        "entries": [
+          "{@atk mw} {@hit 9} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) bludgeoning damage plus 21 ({@damage 6d6}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Plague Bolt",
+        "entries": [
+          "{@atk rs} {@hit 10} to hit, range 120 ft., one target. {@h}23 ({@damage 4d8 + 5}) poison damage, and the target has the {@condition poisoned} condition until the start of the champion's next turn."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Attack",
+        "entries": [
+          "The champion makes one Blight Staff or Plague Bolt attack."
+        ]
+      },
+      {
+        "name": "Furious Pursuit",
+        "entries": [
+          "The champion moves up to its speed or commands its mount to move up to its speed. This movement doesn't provoke opportunity attacks."
+        ]
+      },
+      {
+        "name": "Cast a Spell (Costs 2 Actions)",
+        "entries": [
+          "The champion uses Spellcasting."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Aleron was once a tiefling adventurer, but unlike so many victims of the Deck of Many Things, he never drew the Skull card. Instead, when one of his allies drew the card and faced the avatar of death, Aleron came to his ally's aid. A second avatar of death appeared, and Aleron was slain; soon after, his Undead corpse crawled from Withered Vineyard, tainted with plague. Aleron resents his fellow Undead in the Grim Harrow, considering himself better than all of them and unjustly condemned to the Gardens of Decay for an act of altruism.",
+            "Though the weakest of the Harrow's three leaders, the Grim Champion of Pestilence is nonetheless a fearsome entity of sickness and blight. A swarm of insects surrounds him in a mockery of a halo, and debilitating plagues flow from his fingertips. Aleron rides a warhorse skeleton with flies buzzing in its gaping eye sockets."
+          ]
+        },
+        {
+          "type": "section",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "The Grim Champions",
+              "entries": [
+                "The Grim Harrow is led by three powerful entities with the title of grim champion. Each champion embodies a terrible facet of death. Jyn Corvis, Grim Champion of Desolation, is the oldest and most powerful of the three and embodies all-consuming nothingness. She led the Grim Harrow to the Gardens of Delight long ago and is the nominal leader of all the Undead in the demiplane. The other two champions—Wynemar Brack, Grim Champion of Bloodshed, and Aleron, Grim Champion of Pestilence—rival Jyn for power and together can oppose her. The fact that the three champions rarely agree on anything is a major check on the group's power. Instead of the Grim Harrow acting as a unified force, each of the three champions usually pursues their own interests, seldom cooperating or sharing intelligence or resources."
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/BMT/Grim Champion of Pestilence.webp"
+          },
+          "width": 751,
+          "height": 1000
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "埃利隆曾是一位提夫林冒险者，但不像其他许多万象无常牌的受害者，他从未抽到过头骨卡。相反，当他的一个盟友抽到这张卡牌并面对死亡化身时，埃利隆前来援助他的盟友。第二个死亡化身出现了，埃利隆被杀死；不久后，他的亡灵尸体从枯藤庭院中爬出，沾染了瘟疫。埃利隆怨恨他在死惧刑徒中的亡灵同伴，认为自己比它们所有都要优秀，却因为一个无私的行为而被不公正地流放到衰朽花园之中。",
+            "尽管他是苦难寻猎会三位领袖中最弱的一位，但灾疫之死惧大君无疑也是一个被疾病和枯萎环绕的可怕存在。虫群在他周身飞翔，形成一圈嘲弄的神光。令人衰竭的瘟疫从他的指尖流下。埃利隆骑着一匹骷髅战马，坐骑空洞的眼窝里满是嗡嗡作响的蝇群。"
+          ]
+        },
+        {
+          "type": "section",
+          "entries": [
+            {
+              "ENG_name": "The Grim Champions",
+              "name": "死惧大君",
+              "type": "entries",
+              "entries": [
+                "死惧刑徒由三位被尊为\"死惧大君\"的强大存在所领导。每一位大君都体现了死亡的一个恐怖面向。烬·柯维斯，即寂灭之死惧大君，是三者中最古老也最强大的，体现了噬尽一切的虚无。很久以前，她率领死惧刑徒来到了欢乐花园，是这处半位面中所有亡灵名义上的领袖。另外两位大君——血海之死惧大君薇玛·布拉克与灾疫之死惧大君埃利隆——与烬争夺权力，二人联手便能与她抗衡。三位大君极少在任何事情上达成一致，这是对死惧刑徒力量的重大制约。三位大君通常各谋己利，很少合作或分享情报与资源，而非让死惧刑徒作为统一的力量行动。"
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/BMT/Grim Champion of Pestilence.webp"
+          },
+          "width": 751,
+          "height": 1000
+        }
+      ]
+    }
+  }
+}

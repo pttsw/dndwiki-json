@@ -1,0 +1,401 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Magnetic Elemental|ToB2",
+  "id": "Magnetic Elemental|ToB2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB2",
+  "page": 134,
+  "displayName": {
+    "zh": "磁性元素",
+    "en": "Magnetic Elemental"
+  },
+  "mainSource": {
+    "source": "ToB2",
+    "page": 134
+  },
+  "allSources": [
+    {
+      "source": "ToB2",
+      "page": 134
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "elemental",
+  "str": 18,
+  "dex": 12,
+  "con": 18,
+  "int": 6,
+  "wis": 10,
+  "cha": 6,
+  "immune": [
+    "lightning",
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "unconscious"
+  ],
+  "cr": "6",
+  "environment": [
+    "hill",
+    "mountain"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/token/Magnetic%20Elemental%20%28Token%29.png"
+  },
+  "senseTags": [
+    "D",
+    "T"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "T"
+  ],
+  "damageTags": [
+    "B",
+    "O"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "grappled"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "磁性元素",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "from": [
+          "天生护甲"
+        ],
+        "ac": 16
+      }
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "burrow": 20,
+      "canHover": true,
+      "walk": 30
+    },
+    "senses": [
+      "黑暗视觉 60 尺",
+      "颤动感知 30 尺"
+    ],
+    "passive": 10,
+    "resist": [
+      {
+        "note": "来自非魔法攻击",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "cond": true
+      }
+    ],
+    "languages": [
+      "土族语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Controlled Polarity",
+        "name": "可控极性",
+        "entries": [
+          "磁性元素对穿着金属护甲的生物进行攻击检定时具有优势。生物在 10 尺内用金属武器攻击磁性元素时，其攻击检定具有劣势。"
+        ]
+      },
+      {
+        "ENG_name": "Magnetism",
+        "name": "磁性",
+        "entries": [
+          "当磁性元素移动时，未被穿戴或携带的中等及更小的金属物件会被拉近磁性元素最多 5 尺。如果此移动将物件拉入元素生物的空间，该物品会粘附在元素生物上。成功的{@dc 15}力量检定可从元素生物上移除粘附的物品。由金和银制成的物件不受此特质影响。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "磁性元素生物进行二次猛击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} {@hit +7} 命中，触及范围 5 尺，单一目标。{@h}13（{@damage 2d8 + 4}）钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Magnetic Pulse {@recharge 4}",
+        "name": "磁性脉冲 {@recharge 4}",
+        "entries": [
+          "这个磁性元素释放出一个磁性脉冲，选择拉近或推离附近的金属物件。由金或银制成的物件不受该元素生物的脉冲影响。",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Pull.",
+                "name": "牵引。",
+                "type": "item",
+                "entries": [
+                  "每个穿着金属护甲或持有金属武器的生物，若处于磁性元素 5 尺范围内，必须成功通过{@dc 15}的力量豁免检定，否则其穿戴或携带的金属物品会粘附在磁性元素上。由金属构成或穿着金属护甲且豁免失败的生物会被粘附在元素生物上并{@condition 受擒}（逃脱{@dc 15}）。如果物品是武器且持有者无法或不愿放开武器，持有者会被粘附在元素生物上并{@condition 受擒}（逃脱{@dc 15}）。被粘附的物品无法使用。{@condition 受擒}且被粘附的生物和物件会随磁性元素移动而移动。生物可以用其动作通过成功进行{@dc 15}的力量检定来从磁性元素上移除一个生物或物件。磁性元素的护甲等级每以此方式{@condition 受擒}一个生物便增加 1 点。"
+                ]
+              },
+              {
+                "ENG_name": "Push.",
+                "name": "推动。",
+                "type": "item",
+                "entries": [
+                  "每个穿着金属护甲或持有金属武器的生物，若处于该元素生物 10 尺范围内，必须进行一次{@dc 15}力量豁免检定。若失败，目标受到 21（{@damage 6d6}）力场伤害并被推离该元素生物最多 10 尺。若成功，目标受到一半伤害且不会被推动。被该元素生物{@condition 受擒}的生物在此豁免检定中具有劣势。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "这个大型光滑的岩石矗立着，周围的空气中嗡嗡作响。当它行走时，附近的匕首、提灯和扣紧的靴子会随之移动。"
+                  ]
+                },
+                "磁性元素会自发地出现在土之位面与气之位面交界处。他们是磁化的岩石生物，能够切换极性以排斥攻击并将敌人拉近。",
+                {
+                  "ENG_name": "Smooth Stone",
+                  "name": "光滑石头",
+                  "type": "entries",
+                  "entries": [
+                    "磁性元素被创造它们的气元素打磨得光滑。它们能够驾驭这种风来施展飞行术，并且在物质位面时，它们占据着大片岩石暴露在天空下的范围，例如山地顶峰和深地峡谷。"
+                  ]
+                },
+                {
+                  "ENG_name": "Iron Summons",
+                  "name": "钢铁召唤",
+                  "type": "entries",
+                  "entries": [
+                    "想要召唤磁性元素的施法者必须将铁屑混入软粘土中。然而，这些施法者必须小心，因为元素生物经常会无意间吸引附近生物的护甲和武器。"
+                  ]
+                },
+                {
+                  "ENG_name": "Elemental Nature",
+                  "name": "元素本质",
+                  "type": "entries",
+                  "entries": [
+                    "磁性元素不需要空气、食物、饮水或睡眠。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Magnetic%20Elemental.webp"
+          },
+          "width": 814,
+          "height": 971
+        }
+      ]
+    },
+    "ENG_name": "Magnetic Elemental"
+  },
+  "en": {
+    "name": "Magnetic Elemental",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "from": [
+          "natural armor"
+        ],
+        "ac": 16
+      }
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "burrow": 20,
+      "canHover": true,
+      "walk": 30
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "tremorsense 30 ft."
+    ],
+    "passive": 10,
+    "resist": [
+      {
+        "note": "from nonmagical attacks",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "cond": true
+      }
+    ],
+    "languages": [
+      "Terran"
+    ],
+    "trait": [
+      {
+        "name": "Controlled Polarity",
+        "entries": [
+          "The magnetic elemental has advantage on attack rolls against a creature if the creature is wearing metal armor. A creature attacking the magnetic elemental with a metal weapon while within 10 feet of it has disadvantage on the attack roll."
+        ]
+      },
+      {
+        "name": "Magnetism",
+        "entries": [
+          "When the magnetic elemental moves, Medium and smaller metal objects that aren't being worn or carried are pulled up to 5 feet closer to the magnetic elemental. If this movement pulls the object into the elemental's space, the item sticks to the elemental. A successful {@dc 15} Strength check removes a stuck item from the elemental. Objects made of gold and silver are unaffected by this trait."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The magnetic elemental makes two slam attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hit +7} to hit, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Magnetic Pulse {@recharge 4}",
+        "entries": [
+          "The magnetic elemental releases a magnetic pulse, choosing to pull or push nearby metal objects. Objects made of gold or silver are unaffected by the elemental's Pulse.",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Pull.",
+                "entries": [
+                  "Each creature that is wearing metal armor or holding a metal weapon within 5 feet of the magnetic elemental must succeed on a {@dc 15} Strength saving throw or the metal items worn or carried by it stick to the magnetic elemental. A creature that is made of metal or is wearing metal armor and that fails the saving throw is stuck to the elemental and {@condition grappled} (escape {@dc 15}). If the item is a weapon and the wielder can't or won't let go of the weapon, the wielder is stuck to the elemental and {@condition grappled} (escape {@dc 15}). A stuck object can't be used. {@condition Grappled} and stuck creatures and objects move with the elemental when it moves. A creature can take its action to remove one creature or object from the elemental by succeeding on a {@dc 15} Strength check. The magnetic elemental's Armor Class increases by 1 for each creature {@condition grappled} in this way."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Push.",
+                "entries": [
+                  "Each creature that is wearing metal armor or holding a metal weapon within 10 feet of the elemental must make a {@dc 15} Strength saving throw. On a failure, a target takes 21 ({@damage 6d6}) force damage and is pushed up to 10 feet away from the elemental. On a success, a target takes half the damage and isn't pushed. A creature {@condition grappled} by the elemental has disadvantage on this saving throw."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "The large, smooth rock stands, the air around it humming with energy. As it walks, nearby daggers, lanterns, and buckled boots move to follow it."
+                  ]
+                },
+                "Magnetic elementals spontaneously appear where the Plane of Earth meets the Plane of Air. They are magnetized, rocky creatures capable of switching their polarity to repel attacks and pull enemies closer.",
+                {
+                  "type": "entries",
+                  "name": "Smooth Stone",
+                  "entries": [
+                    "Magnetic elementals are worn smooth by the elemental air that creates them. They are able to harness this air to fly, and, when on the Material Plane, they occupy areas where vast swaths of stone are exposed to the sky, such as mountain peaks and deep canyons."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Iron Summons",
+                  "entries": [
+                    "Spellcasters who want to conjure a magnetic elemental must mix iron shavings into the soft clay. Such spellcasters must take caution, however, as the elementals often inadvertently attract the armor and weapons of those nearby."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Elemental Nature",
+                  "entries": [
+                    "The magnetic elemental doesn't require air, food, drink, or sleep."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Magnetic%20Elemental.webp"
+          },
+          "width": 814,
+          "height": 971
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 1,
+    "average": 11
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

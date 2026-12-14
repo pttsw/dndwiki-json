@@ -1,0 +1,380 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Overmind|FleeMortals",
+  "id": "Overmind|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 219,
+  "displayName": {
+    "zh": "超念",
+    "en": "Overmind"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 219
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 219
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": {
+    "type": "aberration",
+    "tags": [
+      "Artillery"
+    ]
+  },
+  "str": 10,
+  "dex": 15,
+  "con": 18,
+  "int": 18,
+  "wis": 14,
+  "cha": 16,
+  "save": {
+    "int": "+8",
+    "wis": "+6",
+    "cha": "+7"
+  },
+  "cr": "11",
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "C",
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "F",
+    "L",
+    "O",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "intelligence",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "超念",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "deception": "+7",
+      "insight": "+6",
+      "intimidation": "+7",
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 16,
+    "conditionImmune": [
+      "charmed",
+      "夹击|FleeMortals",
+      "frightened",
+      "prone"
+    ],
+    "languages": [
+      "通用语",
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Detached Eyes",
+        "name": "分离之眼",
+        "entries": [
+          "六只眼睛悬浮在超念周围并创造它们的灵能之眼效应。每只眼睛是一个物件，具有AC 24、1点生命值和一个使其免疫伤害的灵能护盾。在眼睛创造一个灵能效应后，它会失去灵能护盾直到超念的下个回合开始。如果一只眼睛被摧毁，一只新的眼睛会在它们下个回合结束时从超念的面部弹出以替换它。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} {@hit 4} 命中，触及5尺，单一目标。{@h}14（{@damage 4d6}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Psionics",
+        "name": "眼睛灵能",
+        "entries": [
+          "超念创造以下三种灵能眼睛效应。除非另有说明，每只眼睛以超念120尺内能看见的一个生物为目标。它们不能在同一回合内使用相同的效应两次。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Charm Beam",
+                "name": "1. 魅惑光束",
+                "type": "item",
+                "entries": [
+                  "目标生物必须成功通过{@dc 16}的感知豁免检定，否则将被超念{@condition 魅惑}1小时，或直到超念伤害该生物或其盟友之一。"
+                ]
+              },
+              {
+                "ENG_name": "2. Compulsion Beam",
+                "name": "2. 强迫术光束",
+                "type": "item",
+                "entries": [
+                  "目标生物必须成功通过{@dc 16}的智力豁免检定，否则将使用其反应（如果可用）以移动至多其速度的距离，向它们能看见的最近盟友移动并对其发动一次武器攻击。无法被{@condition 魅惑}的生物不受影响。"
+                ]
+              },
+              {
+                "ENG_name": "3. Toxic Vapors",
+                "name": "3. 毒雾",
+                "type": "item",
+                "entries": [
+                  "超念选择一个它们能看到的120尺内的点。该点10尺范围内的每个生物必须成功通过{@dc 16}的体质豁免检定，否则将陷入{@condition 中毒}状态1分钟（豁免成功则在回合结束时结束）。"
+                ]
+              },
+              {
+                "ENG_name": "4. Telekinetic Beam",
+                "name": "4. 念动力光束",
+                "type": "item",
+                "entries": [
+                  "目标生物必须成功通过{@dc 16}的力量豁免检定，否则被移动至多30尺到任意方向且在该移动结束时受到7（{@damage 2d6}）力场伤害。或者，超念可以以它们120尺内能看见的一个重量不超过300磅且未被穿戴或携带的物件为目标，将其移动至多30尺到任意方向。超念还可以用此效应对物件施加精细控制，例如操纵一个简易工具或打开一扇门或一个容器。"
+                ]
+              },
+              {
+                "ENG_name": "5. Lightning Bolt",
+                "name": "5. 闪电束",
+                "type": "item",
+                "entries": [
+                  "超念射击出一道5尺宽、60尺长的线状闪电。线上的每个生物必须成功通过{@dc 16}的敏捷豁免检定，豁免失败则受到21（{@damage 6d6}）点闪电伤害，豁免成功则只受到一半伤害。"
+                ]
+              },
+              {
+                "ENG_name": "6. Fire Beam",
+                "name": "6. 火焰光束",
+                "type": "item",
+                "entries": [
+                  "目标生物必须进行一次{@dc 16}敏捷豁免检定。若豁免失败，目标将受到36（{@damage 8d8}）火焰伤害且着火，在其每回合开始时受到9（{@damage 2d8}）火焰伤害，持续1分钟（可在回合结束时通过豁免终止）。任意生物可用动作扑灭火焰，提前终止该效果。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "The Great Eye {@recharge}",
+        "name": "伟大之眼{@recharge}",
+        "entries": [
+          "超念的中央眼睛变为纯黑并投射出一道150尺的能量锥状区域。如果超念或该区域内的任意生物受到法术影响，该法术的效应立即对该生物结束。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Away with You!",
+        "name": "滚开！",
+        "entries": [
+          "当一个生物在超念5尺范围内用近战攻击命中它们时，超念可以对攻击手使用念动力光束。"
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "ENG_name": "Overmind",
+      "name": "超念",
+      "source": "FleeMortals"
+    },
+    "tokenHref": "",
+    "ENG_name": "Overmind"
+  },
+  "en": {
+    "name": "Overmind",
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "alignmentPrefix": "typically ",
+    "ac": [
+      {
+        "ac": 17,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "arcana": "+8",
+      "deception": "+7",
+      "insight": "+6",
+      "intimidation": "+7",
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 16,
+    "conditionImmune": [
+      "charmed",
+      "flanked|FleeMortals",
+      "frightened",
+      "prone"
+    ],
+    "languages": [
+      "Common",
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Detached Eyes",
+        "entries": [
+          "Six eyes float around the overmind and create their Eye Psionics effects. Each eye is an object that has AC 24, 1 hit point, and a psionic shield that makes it immune to damage. After an eye creates a psionic effect, it loses its psionic shield until the start of the overmind's next turn. If an eye is destroyed, a new eye pops out of the overmind's face to replace it at the end of their next turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}14 ({@damage 4d6}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Psionics",
+        "entries": [
+          "The overmind creates three of the following psionic eye effects. Unless otherwise stated, each eye targets a creature who the overmind can see within 120 feet of them. They can't use the same effect twice in a turn.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1. Charm Beam",
+                "entries": [
+                  "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or be {@condition charmed} by the overmind for 1 hour, or until the overmind harms the creature or one of their allies."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2. Compulsion Beam",
+                "entries": [
+                  "The targeted creature must succeed on a {@dc 16} Intelligence saving throw or use their reaction, if available, to move up to their speed toward the closest ally they can see and make a weapon attack against them. Creatures who can't be {@condition charmed} are unaffected."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3. Toxic Vapors",
+                "entries": [
+                  "The overmind chooses a point they can see within 120 feet of them. Each creature within 10 feet of the point must succeed on a {@dc 16} Constitution saving throw or be {@condition poisoned} for 1 minute (save ends at end of turn)."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "4. Telekinetic Beam",
+                "entries": [
+                  "The targeted creature must succeed on a {@dc 16} Strength saving throw or be moved up to 30 feet in any direction and take 7 ({@damage 2d6}) force damage at the end of the move. Alternatively, the overmind can target an object they can see within 120 feet of them that weighs 300 pounds or less and isn't being worn or carried, moving it up to 30 feet in any direction. The overmind can also exert fine control on objects with this effect, such as manipulating a simple tool or opening a door or a container."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "5. Lightning Bolt",
+                "entries": [
+                  "The overmind shoots a 5-foot-wide, 60-foot-long line of lightning. Each creature in the line must succeed on a {@dc 16} Dexterity saving throw, taking 21 ({@damage 6d6}) lightning damage on a failed save, or half as much damage on a successful one."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "6. Fire Beam",
+                "entries": [
+                  "The targeted creature must make a {@dc 16} Dexterity saving throw. On a failed save, the target takes 36 ({@damage 8d8}) fire damage and catches fire, taking 9 ({@damage 2d8}) fire damage at the start of each of their turns for 1 minute (save ends at end of turn). Any creature can use their action to douse the fire, ending the effect early."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "The Great Eye {@recharge}",
+        "entries": [
+          "The overmind's central eye turns solid black and projects a 150-foot cone of energy. If the overmind or any creature in that area is affected by a spell, the spell's effects immediately end for that creature."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Away with You!",
+        "entries": [
+          "When a creature within 5 feet of the overmind hits them with a melee attack, the overmind can use Telekinetic Beam on the attacker."
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "name": "Overmind",
+      "source": "FleeMortals"
+    },
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Overmind.webp"
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

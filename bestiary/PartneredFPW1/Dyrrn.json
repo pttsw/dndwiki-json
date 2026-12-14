@@ -1,0 +1,159 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Dyrrn|PartneredFPW1",
+  "id": "Dyrrn|PartneredFPW1",
+  "ispartnered": true,
+  "Rules2024": false,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "isNpc": "",
+    "isNamedCreature": "",
+    "source": "",
+    "_copy": "",
+    "ac": [
+      21
+    ],
+    "senses": [
+      "Truesight 120 ft."
+    ],
+    "languages": [
+      "Deep Speech; telepathy 120 ft."
+    ],
+    "action": "",
+    "legendary": "",
+    "token": "",
+    "miscTags": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Dyrrn",
+    "isNpc": true,
+    "isNamedCreature": true,
+    "source": "PartneredFPW1",
+    "_copy": {
+      "name": "Dyrrn",
+      "source": "ERLW",
+      "_mod": {
+        "trait": [
+          {
+            "mode": "replaceTxt",
+            "replace": "psychic damage",
+            "with": "Psychic damage"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "radiant damage",
+            "with": "Radiant damage"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "@condition stunned(?=\\x7d)",
+            "with": "@condition Stunned|XPHB",
+            "tagInsensitive": true
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "advantage",
+            "with": "{@variantrule Advantage|XPHB}"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "hit points",
+            "with": "{@variantrule Hit Points|XPHB}"
+          },
+          {
+            "mode": "replaceTxt",
+            "replace": "bonus action",
+            "with": "{@variantrule Bonus Action|XPHB}"
+          }
+        ],
+        "damageTagsLegendary": "remove",
+        "conditionInflictLegendary": "remove",
+        "savingThrowForcedLegendary": "remove"
+      }
+    },
+    "ac": [
+      21
+    ],
+    "senses": [
+      "Truesight 120 ft."
+    ],
+    "languages": [
+      "Deep Speech; telepathy 120 ft."
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Dyrrn makes one Tentacle Whip attack and uses its Corruption once. Dyrrn can replace its Tentacle Whip attack with Extract Brain if it has a creature {@condition Grappled|XPHB}."
+        ]
+      },
+      {
+        "name": "Tentacle Whip",
+        "entries": [
+          "{@atkr m} {@hit 15} to hit, reach 10 ft., one target. {@h}24 ({@damage 3d10 + 8}) Slashing damage. If the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 23}), is pulled into an unoccupied space within 5 feet of Dyrrn, and must succeed on a {@dc 23} Intelligence saving throw or have the {@condition Stunned|XPHB} condition until this Grapple ends. Dyrrn can't use the same Tentacle Whip on another target until this Grapple ends. Dyrrn has two tentacle whips."
+        ]
+      },
+      {
+        "name": "Corruption",
+        "entries": [
+          "{@actSave con} {@dc 23}, one creature Dyrrn can see within 60 feet of it. {@actSaveFail} 22 ({@damage 4d6 + 8}) Necrotic damage and the target becomes corrupted for 1 minute. A corrupted creature's flesh twists in alien ways. The creature has {@variantrule Disadvantage|XPHB} on attack rolls, its {@variantrule Speed|XPHB} is reduced by half, and if it tries to cast a spell, it must first succeed on a {@dc 15} Intelligence check or the spell fails and is wasted. The corrupted creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@atkr m} {@hit 15} to hit, reach 5 ft., one {@condition Incapacitated|XPHB} creature {@condition Grappled|XPHB} by Dyrrn. {@h}55 ({@damage 10d10}) Piercing damage. If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, Dyrrn kills the target by extracting and devouring its brain."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Tentacle Whip",
+        "entries": [
+          "Dyrrn makes one attack with its Tentacle Whip."
+        ]
+      },
+      {
+        "name": "Spawn Aberration (Costs 2 Uses)",
+        "entries": [
+          "Dyrrn regurgitates an {@creature intellect devourer|XMM} in an unoccupied space within 5 feet of it. The intellect devourer is under Dyrrn's control and acts immediately after Dyrrn in the {@variantrule Initiative|XPHB} order."
+        ]
+      },
+      {
+        "name": "Mind Blast (Costs 3 Uses)",
+        "entries": [
+          "{@actSave int} {@dc 23}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} emanating from Dyrrn. {@actSaveFail} 30 ({@damage 5d8 + 8}) Psychic damage and the target has the {@condition Stunned|XPHB} condition for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "token": {
+      "name": "Dyrrn",
+      "source": "ERLW"
+    },
+    "miscTags": [
+      "MLW",
+      "RCH"
+    ],
+    "hasFluff": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Dyrrn"
+  },
+  "mainSource": {
+    "source": "PartneredFPW1",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredFPW1",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Zythan|CoA",
+  "id": "Zythan|CoA",
+  "Rules2024": false,
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "CoA",
+  "page": 26,
+  "displayName": {
+    "zh": "齐坦",
+    "en": "Zythan"
+  },
+  "mainSource": {
+    "source": "CoA",
+    "page": 26
+  },
+  "allSources": [
+    {
+      "source": "CoA",
+      "page": 26
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "humanoid",
+  "str": 10,
+  "dex": 14,
+  "con": 14,
+  "int": 20,
+  "wis": 15,
+  "cha": 16,
+  "save": {
+    "int": "+10",
+    "wis": "+7"
+  },
+  "cr": "13",
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "CE",
+    "DR",
+    "E",
+    "I",
+    "P"
+  ],
+  "damageTags": [
+    "P",
+    "R"
+  ],
+  "damageTagsSpell": [
+    "C"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "AOE",
+    "MLW",
+    "MW",
+    "RW",
+    "THW"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "齐坦",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+15",
+      "history": "+15",
+      "investigation": "+10",
+      "religion": "+10"
+    },
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击（来自石肤术）",
+        "cond": true
+      },
+      {
+        "special": "法术伤害"
+      }
+    ],
+    "languages": [
+      "天界语",
+      "通用语",
+      "龙语",
+      "精灵语",
+      "炼狱语",
+      "原初语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "齐坦施放以下法术之一，使用智力作为施法能力（法术豁免{@dc 18}）。"
+        ],
+        "will": [
+          "{@spell 秘法眼}",
+          "{@spell 侦测魔法}",
+          "{@spell 侦测思想}",
+          "{@spell 飞行术}",
+          "{@spell 光亮术}",
+          "{@spell 物件定位术}",
+          "{@spell 法师护甲}",
+          "{@spell 法师之手}",
+          "{@spell 传讯术}",
+          "{@spell 魔法伎俩}"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 寒冰锥}",
+              "{@spell 预见术}",
+              "{@spell 石肤术}",
+              "{@spell 拉瑞心灵联结}",
+              "{@spell 真知术}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Battlemage",
+        "name": "战斗法师",
+        "entries": [
+          "在敌对生物 5 尺范围内不会给齐坦的远程攻击检定带来不利影响。"
+        ]
+      },
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "齐坦在对抗法术和其他魔法效果的豁免投骰上具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "齐坦 进行三次匕首攻击或奥术爆发攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Dagger",
+        "name": "匕首",
+        "entries": [
+          "{@atk mw,rw} 命中{@hit 7}，触及 5 尺或 20/60 尺，单一目标。{@h}4 ({@damage 1d4 + 2}) 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Arcane Burst",
+        "name": "奥能爆发",
+        "entries": [
+          "{@atk rs} 命中{@hit 10}，射程 120 英尺，单一目标。 {@h}27 ({@damage 4d10 + 5}) 点光耀伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Spirit Fissure {@recharge 4}",
+        "name": "灵魂裂隙 {@recharge 4}",
+        "entries": [
+          "齐坦 在一条 300 尺长、5 尺宽的线上引起奥术能量的干扰。线上的每个生物都必须进行一次 {@dc 18} 体质豁免检定，未成功豁免会受到 65 ({@damage 10d12}) 光耀伤害，成功豁免则只受到一半的伤害。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Portent (3/Day)",
+        "name": "预兆（3/日）",
+        "entries": [
+          "作为对 齐坦 能看到的生物进行攻击检定、豁免检定或属性检定时的反应，齐坦 掷一个 {@dice d20} 并选择是否用这个掷骰结果代替原始的投掷结果。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "匕首|phb"
+    ],
+    "ENG_name": "Zythan"
+  },
+  "en": {
+    "name": "Zythan",
+    "alignment": [
+      "L",
+      "N"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 117,
+      "formula": "18d8 + 36"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+15",
+      "history": "+15",
+      "investigation": "+10",
+      "religion": "+10"
+    },
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks (from Stoneskin)",
+        "cond": true
+      },
+      {
+        "special": "damage from spells"
+      }
+    ],
+    "languages": [
+      "Celestial",
+      "Common",
+      "Draconic",
+      "Elvish",
+      "Infernal",
+      "Primordial"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Zythan casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 18})."
+        ],
+        "will": [
+          "{@spell Arcane Eye}",
+          "{@spell Detect Magic}",
+          "{@spell Detect Thoughts}",
+          "{@spell Fly}",
+          "{@spell Light}",
+          "{@spell Locate Object}",
+          "{@spell Mage Armor}",
+          "{@spell Mage Hand}",
+          "{@spell Message}",
+          "{@spell Prestidigitation}"
+        ],
+        "daily": [
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Cone of Cold}",
+              "{@spell Foresight}",
+              "{@spell Stoneskin}",
+              "{@spell Rary's telepathic bond}",
+              "{@spell True Seeing}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Battlemage",
+        "entries": [
+          "Being within 5 feet of a hostile creature doesn't impose disadvantage on Zythan's ranged attack rolls."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "Zythan has advantage on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Zythan makes three Dagger or Arcane Burst attacks."
+        ]
+      },
+      {
+        "name": "Dagger",
+        "entries": [
+          "{@atk mw,rw} {@hit 7} to hit, reach 5 ft. or range 20/60 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage."
+        ]
+      },
+      {
+        "name": "Arcane Burst",
+        "entries": [
+          "{@atk rs} {@hit 10} to hit, range 120 ft., one target. {@h}27 ({@damage 4d10 + 5}) radiant damage."
+        ]
+      },
+      {
+        "name": "Spirit Fissure {@recharge 4}",
+        "entries": [
+          "Zythan causes a disruption in arcane energies in a 300-foot line that is 5 feet wide. Each creature in the line must make a {@dc 18} Constitution saving throw, taking 65 ({@damage 10d12}) radiant damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Portent (3/Day)",
+        "entries": [
+          "As a reaction to a creature Zythan can see making an attack roll, a saving throw, or an ability check, Zythan rolls a {@dice d20} and chooses whether to use that roll in place of the original roll."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "dagger|phb"
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        "Zythan, like many other Halruaans, spent his early years studying the arcane arts. His talent in Divination magic made him particularly useful to the Conclave, and they quickly sought him out. Under their tutelage, his skill flourished, and he became a powerful mage. Those that know him personally recount his matter-of-fact personality, his green hair, and his third eye that seems to open when he performs magic. He rarely speaks of himself, however, choosing instead to focus his attention on the future.",
+        "When he first received an official position within the Conclave, Zythan wanted to prove himself. He spent countless hours peering into the future and examining potential outcomes. One fateful night, he just barely caught sight of a forbidden ritual being prepared—a ritual that could cost the lives of many Halruaans. Because of his sight, the Conclave was able to intervene in time, and he was quickly promoted and showered with praise.",
+        "For the past few months, Zythan has felt like something was off: at first, he suspected another ritual within Halruaa. He requisitioned the help of the other diviners, as well as a powerful Crystal Ball, and together they were able to piece together a vision. The dark lord of the Nine Hells, Asmodeus, will unleash a great evil very soon. Though the Conclave often stays out of non-Halruaan affairs, they had no choice but to act. It is for this reason that the adventurers were called to Halruaa.",
+        "Zythan's skill in arcane magic, while particularly focused on Divination, extends to every school. While he lacks proficiency in martial combat, he can wield both offensive and defensive magic effectively. Outside of his magical talent, he is also known to be highly intelligent, though his social skills could use work. Much of his time is spent viewing alternate futures and preparing for potential dangers, leaving little for himself. He often goes without meals until he starts to feel weak, and if he had friends, they might be concerned about how much time he spends working."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/CoA/Zythan.webp"
+          },
+          "width": 1854,
+          "height": 2454,
+          "credit": "Lius Lasahido"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        "齐坦，像许多其他哈鲁阿人一样，早年学习奥术艺术。他在占卜魔法方面的天赋使他对秘议会非常有用，他们很快就找到了他。在他们的指导之下，他的技能蓬勃发展，成为了一个强大的法师。那些亲自认识他的人回忆起他实事求是的个性，他的绿色头发，以及当他施法时似乎会打开的第三只眼。然而，他很少谈论自己，选择将注意力集中在未来。",
+        "当他在秘议会中首次获得正式职位时，齐坦想要证明自己。他花费了无数小时窥视未来，检查可能的结果。在一个命运的夜晚，他勉强瞥见了一个被禁止的仪式正在准备——这个仪式可能会夺去许多哈鲁阿的生命。因为他的远见，秘议会及时介入，他很快就被提升并受到了赞誉。",
+        "在过去的几个月里，齐坦一直感觉有些不对劲：起初，他怀疑是哈鲁阿内部的另一个仪式。他征用了其他占卜师的帮助，以及一个强大的水晶球，他们一起拼凑出了一个幻象。九层地狱的黑暗领主阿斯蒙蒂斯将很快释放一个巨大的邪恶。尽管议会通常不干预非哈鲁阿的事务，但他们别无选择，只能采取行动。因此，冒险家们被召唤到哈鲁阿。",
+        "齐坦在奥术魔法方面的技能，虽然特别专注于占卜，但也延伸到每个学派。尽管他在武术战斗上缺乏熟练度，但他可以有效地使用攻击性和防御性魔法。除了他的魔法天赋外，他还以高智力著称，尽管他的社交技能还有待提高。他的大部分时间都花在观察替代未来和准备潜在危险上，留给自己的时间很少。他经常不吃饭直到感到虚弱，如果他有朋友，他们可能会担心他花了多少时间在工作上。"
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/CoA/Zythan.webp"
+          },
+          "width": 1854,
+          "height": 2454,
+          "credit": "Lius Lasahido"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Aspect of Yeenoghu|mme2-v2",
+  "id": "Aspect of Yeenoghu|mme2-v2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "fiend",
+    "tags": [
+      "Demon"
+    ]
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "frightened",
+    "invisible"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "shortName": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 142,
+      "formula": "15d12 + 45"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "skill": {
+      "intimidation": "+6",
+      "perception": "+9"
+    },
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "all",
+      "telepathy 60 ft."
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "legendary": "",
+    "tokenUrl": "",
+    "altArt": "",
+    "attachedItems": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "conditionInflictLegendary": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Aspect of Yeenoghu",
+    "shortName": "aspect",
+    "source": "mme2-v2",
+    "page": 25,
+    "size": [
+      "H"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 142,
+      "formula": "15d12 + 45"
+    },
+    "speed": {
+      "walk": 50
+    },
+    "str": 21,
+    "dex": 12,
+    "con": 17,
+    "int": 11,
+    "wis": 18,
+    "cha": 12,
+    "skill": {
+      "intimidation": "+6",
+      "perception": "+9"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 19,
+    "resist": [
+      "cold",
+      "fire",
+      "lightning",
+      {
+        "note": "that is nonmagical",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "cond": true
+      }
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "poisoned"
+    ],
+    "languages": [
+      "all",
+      "telepathy 60 ft."
+    ],
+    "cr": "13",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The aspect casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 14}):"
+        ],
+        "will": [
+          "{@spell detect magic}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell dispel magic}",
+              "{@spell fear}",
+              "{@spell invisibility}",
+              "{@spell teleport}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (1/Day)",
+        "entries": [
+          "If the aspect fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The aspect makes three Flail attacks."
+        ]
+      },
+      {
+        "name": "Flail",
+        "entries": [
+          "{@atk mw} {@hit +10} to hit, reach 15 ft., one target. {@h}10 ({@damage 1d10 + 5}) bludgeoning damage plus 5 ({@damage 1d10}) force damage. If it's his turn, the aspect can cause the target to suffer one of the following additional effects, each of which he can apply only once per turn:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Confusion.",
+                "entry": "The target must succeed on a {@dc 14} Wisdom saving throw or be affected by the {@spell confusion} spell until the start of the aspect's next turn."
+              },
+              {
+                "type": "item",
+                "name": "Force.",
+                "entry": "The target takes an extra 11 ({@damage 2d10}) force damage."
+              },
+              {
+                "type": "item",
+                "name": "Paralysis.",
+                "entry": "The target must succeed on a {@dc 14} Constitution saving throw or be {@condition paralyzed} until the start of the aspect's next turn."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit +10} to hit, reach 10 ft., one target. {@h}9 ({@damage 1d8 + 5}) piercing damage plus 4 ({@damage 1d8}) acid damage."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Charge",
+        "entries": [
+          "The aspect moves up to its speed."
+        ]
+      },
+      {
+        "name": "Swat Away",
+        "entries": [
+          "The aspect makes one Flail attack. If the attack hits, the target must succeed on a {@dc 18} Strength saving throw or be pushed up to 10 feet in a straight line away from the aspect. If the saving throw fails by 5 or more, the target is also knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Savage (Costs 2 Actions)",
+        "entries": [
+          "The aspect makes a separate Bite attack against each creature within 10 feet of it."
+        ]
+      }
+    ],
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/mme2_v2/creatures/tokens/Aspect_of_Yeenoghu.webp",
+    "altArt": [
+      {
+        "name": "Roll20-style border",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/mme2_v2/creatures/token2/Aspect of Yeenoghu.webp",
+        "source": "mme2-v2"
+      }
+    ],
+    "attachedItems": [
+      "flail|phb"
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "TP",
+      "XX"
+    ],
+    "damageTags": [
+      "A",
+      "B",
+      "O",
+      "P"
+    ],
+    "miscTags": [
+      "MLW",
+      "MW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "paralyzed"
+    ],
+    "conditionInflictLegendary": [
+      "prone"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "fluff": {
+      "_monsterFluff": {
+        "name": "Aspect of Yeenoghu",
+        "source": "mme2-v2"
+      }
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Aspect of Yeenoghu"
+  },
+  "mainSource": {
+    "source": "mme2-v2",
+    "page": 25
+  },
+  "allSources": [
+    {
+      "source": "mme2-v2",
+      "page": 25
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

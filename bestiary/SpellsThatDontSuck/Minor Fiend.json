@@ -1,0 +1,230 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Minor Fiend|SpellsThatDontSuck",
+  "id": "Minor Fiend|SpellsThatDontSuck",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "fiend",
+    "tags": [
+      "Demon"
+    ]
+  },
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "summonedBySpell": "",
+    "summonedBySpellLevel": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "formula": "5d8+10",
+      "average": 32
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Abyssal or Infernal",
+      "understands one language you can speak"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": ""
+  },
+  "en": {
+    "name": "Minor Fiend",
+    "source": "SpellsThatDontSuck",
+    "page": 12,
+    "summonedBySpell": "Conjure Minor Fiends|STDS",
+    "summonedBySpellLevel": 3,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "formula": "5d8+10",
+      "average": 32
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 16,
+    "dex": 14,
+    "con": 16,
+    "int": 8,
+    "wis": 14,
+    "cha": 8,
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 12,
+    "resist": [
+      "cold",
+      "fire",
+      "lightning"
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "frightened",
+      "poisoned"
+    ],
+    "languages": [
+      "Abyssal or Infernal",
+      "understands one language you can speak"
+    ],
+    "cr": "1",
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The fiend has advantage on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The fiend can make two attacks, only one of which can be Abyssal Bile."
+        ]
+      },
+      {
+        "name": "Claws",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}7 ({@damage 1d8 + 3 slashing}) damage."
+        ]
+      },
+      {
+        "name": "Abyssal Bile",
+        "entries": [
+          "The fiend sprays abyssal bile at one creature within 10 feet of it. The target must make a Charisma saving throw. On a failure, it rolls {@dice 1d4} and is afflicted by a condition according to the result.",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d4}",
+              "Condition"
+            ],
+            "colStyles": [
+              "col-1 text-center",
+              "col-11"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1,
+                    "pad": true
+                  }
+                },
+                "The target is {@condition frightened} of the fiend."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 2
+                  }
+                },
+                "The target is {@condition poisoned}."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 3
+                  }
+                },
+                "The target is {@condition restrained}."
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 4
+                  }
+                },
+                "The target erupts into black flames, taking {@damage 1d6 fire} damage at the start of each of its turns."
+              ]
+            ]
+          },
+          "The target can repeat the saving throw at the end of each of its turns, ending the effect on a success. Once a creature successfully saves against this ability, it is immune for 24 hours."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D"
+    ],
+    "languageTags": [
+      "AB",
+      "I"
+    ],
+    "damageTags": [
+      "S"
+    ],
+    "miscTags": [
+      "MW"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "poisoned",
+      "restrained"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Minor Fiend"
+  },
+  "mainSource": {
+    "source": "SpellsThatDontSuck",
+    "page": 12
+  },
+  "allSources": [
+    {
+      "source": "SpellsThatDontSuck",
+      "page": 12
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Stomatosuchus|PartneredDDDoD",
+  "id": "Stomatosuchus|PartneredDDDoD",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "PartneredDDDoD",
+  "size": [
+    "L",
+    "H"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "crocodylomorph"
+    ]
+  },
+  "str": 20,
+  "dex": 10,
+  "con": 16,
+  "int": 3,
+  "wis": 12,
+  "cha": 8,
+  "save": {
+    "con": "+5",
+    "wis": "+3"
+  },
+  "resist": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "poisoned"
+  ],
+  "cr": "4",
+  "environment": [
+    "swamp",
+    "coastal",
+    "freshwater"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredDDDoD/bestiary/tokens/Stomatosuchus.webp"
+  },
+  "actionTags": [
+    "Multiattack",
+    "Swallow"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "腔鳄",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "厚鳞片"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 82,
+      "formula": "12d8 + 34"
+    },
+    "speed": {
+      "walk": 20,
+      "swim": 30
+    },
+    "skill": {
+      "stealth": "+2",
+      "survival": "+2"
+    },
+    "passive": 12,
+    "trait": [
+      {
+        "ENG_name": "Aquatic",
+        "name": "水栖",
+        "entries": [
+          "腔鳄浸没在水中时，隐匿检定具有{@variantrule 优势|XPHB}。它可以闭气长达30分钟。"
+        ]
+      },
+      {
+        "ENG_name": "Size Matters",
+        "name": "体型攸关",
+        "entries": [
+          "腔鳄不会攻击中型或更大的生物，除非是为了保卫自身或其觅食地。"
+        ]
+      },
+      {
+        "ENG_name": "Throat Pouch",
+        "name": "喉囊",
+        "entries": [
+          "腔鳄可以将小型或超小型生物含在喉囊中（见针牙巨口）。",
+          "若腔鳄进入{@status 浴血|XPHB}状态，它会吐出喉囊中的任何生物。若有生物在喉囊中死亡，腔鳄会将其吞食。"
+        ]
+      },
+      {
+        "ENG_name": "Crocodilian Immune System",
+        "name": "鳄类免疫系统",
+        "entries": [
+          "腔鳄具有毒素伤害{@variantrule 抗性|XPHB}，并免疫{@condition 中毒|XPHB}状态（已计入上文）。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "腔鳄进行一次针牙巨口攻击和一次尾部横扫攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Needle Maw",
+        "name": "针牙巨口",
+        "entries": [
+          "{@atkr m} {@hit 8}，触及5尺，单一目标。{@h}13（{@damage 2d8 + 4}）点钝击伤害，外加：{@actSave str} {@dc 14}（腔鳄的喉囊同一时间只能容纳一个生物）。{@actSaveFail} 该生物被吞入喉囊，陷入{@condition 束缚|XPHB}和{@condition 目盲|XPHB}状态，对来自腔鳄外部的攻击和效应具有{@variantrule 掩护|XPHB|全身掩护}，并在其每个回合开始时受到5（{@damage 2d4}）点钝击伤害（以{@dc 14}力量检定逃脱）。"
+        ]
+      },
+      {
+        "ENG_name": "Tail Swipe",
+        "name": "尾部横扫",
+        "entries": [
+          "{@atkr m} {@hit 7}，触及10尺，单一目标。{@h}15（{@damage 2d8 + 6}）点钝击伤害。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Stomatosuchus (Magical Variant)",
+        "name": "腔鳄（魔法变种）",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "Careless Swallow",
+                "name": "胡乱吞咽",
+                "entries": [
+                  "腔鳄每天吞入大量的水，滤出小鱼吞食。在此过程中，它偶尔会吞下被冲入水中的小宝石或小饰物。掷一个{@dice d6}并对照以下列表，腔鳄获得对应的效应。",
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "ENG_name": "Gemstone",
+                        "name": "宝石",
+                        "type": "item",
+                        "entry": "从寒冷、火焰、闪电或毒素中选择一种伤害类型。腔鳄的针牙巨口攻击造成额外{@damage 1d4}点该类型伤害，其喉囊的伤害也改为该类型。"
+                      },
+                      {
+                        "ENG_name": "Ring of Protection",
+                        "name": "防护戒指",
+                        "type": "item",
+                        "entry": "腔鳄的AC提高1。"
+                      },
+                      {
+                        "ENG_name": "Holy Symbol",
+                        "name": "圣徽",
+                        "type": "item",
+                        "entry": "腔鳄具有光耀伤害{@variantrule 免疫|XPHB}。"
+                      },
+                      {
+                        "ENG_name": "Gold Coins",
+                        "name": "金币",
+                        "type": "item",
+                        "entry": "腔鳄的喉囊造成额外{@damage 1d6}点钝击伤害，且被杀时会吐出100 GP。"
+                      },
+                      {
+                        "ENG_name": "Wand Shard",
+                        "name": "魔杖碎片",
+                        "type": "item",
+                        "entry": "腔鳄会使用{@spell 火焰箭|XPHB}、{@spell 冷冻射线|XPHB}或{@spell 鸣雷破|XPHB}戏法之一（法术豁免{@dc 14}，法术攻击命中{@hit 4}）。它施展此戏法时视同5环。"
+                      },
+                      {
+                        "ENG_name": "Ticking Clock",
+                        "name": "滴答时钟",
+                        "type": "item",
+                        "entry": "腔鳄失去其{@variantrule 体型|XPHB}攸关特性，变得异常凶猛。它还会持续发出轻微的滴答声。"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "ENG_name": "Treasure Trove",
+                "name": "囤积宝物",
+                "entries": [
+                  "腔鳄被杀时，其喉囊中藏有{@dice 1d4}件小饰物、小物品或宝石（由DM决定，通常包括上文所述的任何物品）。"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "ENG_name": "Stomatosuchus"
+  },
+  "en": {
+    "name": "Stomatosuchus",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "thick scales"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 82,
+      "formula": "12d8 + 34"
+    },
+    "speed": {
+      "walk": 20,
+      "swim": 30
+    },
+    "skill": {
+      "stealth": "+2",
+      "survival": "+2"
+    },
+    "passive": 12,
+    "trait": [
+      {
+        "name": "Aquatic",
+        "entries": [
+          "Stomatosuchus has {@variantrule Advantage|XPHB} on Stealth checks while submerged in water. It can hold its breath for up to 30 minutes."
+        ]
+      },
+      {
+        "name": "Size Matters",
+        "entries": [
+          "Stomatosuchus will not attack a creature of Medium size or larger, unless to defend itself or its feeding grounds."
+        ]
+      },
+      {
+        "name": "Throat Pouch",
+        "entries": [
+          "Stomatosuchus can hold Small or Tiny creatures in its throat pouch (see Needle Maw).",
+          "If Stomatosuchus becomes {@status Bloodied|XPHB}, it will regurgitate any creature in its throat pouch. If a creature dies while in the throat pouch, Stomatosuchus consumes it."
+        ]
+      },
+      {
+        "name": "Crocodilian Immune System",
+        "entries": [
+          "Stomatosuchus has {@variantrule Resistance|XPHB} to Poison damage and immune to the {@condition Poisoned|XPHB} condition (included above)."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Stomatosuchus makes one Needle Maw attack and one Tail Swipe attack."
+        ]
+      },
+      {
+        "name": "Needle Maw",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 5 ft., one target. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage, plus: {@actSave str} {@dc 14} (Stomatosuchus can only have one creature in its Throat Pouch at a time). {@actSaveFail} The creature is swallowed into the Throat Pouch, has the {@condition Restrained|XPHB} and {@condition Blinded|XPHB} conditions, has {@variantrule Cover|XPHB|Total Cover} from attacks and effects outside of Stomatosuchus, and takes 5 ({@damage 2d4}) Bludgeoning damage at the start of each of their turns (escape {@dc 14} Strength Check)."
+        ]
+      },
+      {
+        "name": "Tail Swipe",
+        "entries": [
+          "{@atkr m} {@hit 7}, reach 10 ft., one target. {@h}15 ({@damage 2d8 + 6}) Bludgeoning damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Stomatosuchus (Magical Variant)",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Careless Swallow",
+                "entries": [
+                  "Stomatosuchus gulps huge volumes of water daily as it filters out tiny fish to devour. In doing so, it occasionally swallows small gemstones or trinkets that wash into the water. Roll a {@dice d6} and consult the list below, Stomatosuchus gains the corresponding effect.",
+                  {
+                    "type": "list",
+                    "items": [
+                      {
+                        "type": "item",
+                        "name": "Gemstone",
+                        "entry": "Select a damage type from Cold, Fire, Lightning, or Poison. Stomatosuchus' Needle Maw attack deals an additional {@damage 1d4} damage of that type and also change the damage of its Throat Pouch to that type."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Ring of Protection",
+                        "entry": "Increase Stomatosuchus' AC by 1."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Holy Symbol",
+                        "entry": "Stomatosuchus has {@variantrule Immunity|XPHB} to Radiant damage."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Gold Coins",
+                        "entry": "Stomatosuchus' throat pouch deals an additional {@damage 1d6} Bludgeoning damage and it regurgitates 100 GP when slain."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Wand Shard",
+                        "entry": "Stomatosuchus knows either the {@spell Fire Bolt|XPHB}, {@spell Ray of Frost|XPHB}, or {@spell Thunderclap|XPHB} cantrip (spell save {@dc 14}, {@hit 4} to hit with spell attacks). It may cast this cantrip as though it were level 5."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Ticking Clock",
+                        "entry": "Stomatosuchus loses its {@variantrule Size|XPHB} Matters Trait and becomes exceptionally aggressive. It also constantly makes a faint ticking sound."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Treasure Trove",
+                "entries": [
+                  "When Stomatosuchus is slain, its throat pouch contains {@dice 1d4} trinkets, small items, or gemstones (DM's choice, typically including whatever is described above)."
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "displayName": {
+    "zh": "腔鳄",
+    "en": "Stomatosuchus"
+  },
+  "mainSource": {
+    "source": "PartneredDDDoD",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredDDDoD",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

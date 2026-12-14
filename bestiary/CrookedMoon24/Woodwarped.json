@@ -1,0 +1,272 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Woodwarped|CrookedMoon24",
+  "id": "Woodwarped|CrookedMoon24",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "CrookedMoon24",
+  "page": 540,
+  "displayName": {
+    "zh": "木化症",
+    "en": "Woodwarped"
+  },
+  "mainSource": {
+    "source": "CrookedMoon24",
+    "page": 540
+  },
+  "allSources": [
+    {
+      "source": "CrookedMoon24",
+      "page": 540
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "plant",
+  "str": 18,
+  "dex": 8,
+  "con": 17,
+  "int": 1,
+  "wis": 10,
+  "cha": 3,
+  "resist": [
+    "bludgeoning",
+    "piercing"
+  ],
+  "cr": "4",
+  "environment": [
+    "forest"
+  ],
+  "treasure": [
+    "armaments"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/CrookedMoon24/Creatures/Tokens/Flat/Woodwarped.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/CrookedMoon24/Creatures/Tokens/Top-Down/Woodwarped.webp"
+      },
+      "tokenTags": [
+        "topDown"
+      ]
+    }
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "I",
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "grappled",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "木化症",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 82,
+      "formula": "11d8 + 33"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "盲视 60 尺"
+    ],
+    "passive": 10,
+    "vulnerable": [
+      {
+        "vulnerable": [
+          "slashing"
+        ],
+        "note": "来自战斧",
+        "cond": true
+      },
+      {
+        "special": "手斧"
+      }
+    ],
+    "conditionImmune": [
+      {
+        "conditionImmune": [
+          "deafened",
+          "exhaustion",
+          "frightened"
+        ],
+        "note": "（除持有战斧的生物外）",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Aversion to Axes",
+        "name": "木化症：对斧头的厌恶",
+        "entries": [
+          "在木化症患者的回合开始时，如果它能看到一个持有战斧、巨斧或手斧的生物，它获得{@condition 恐慌|XPHB}状态直到其下一回合开始。"
+        ]
+      },
+      {
+        "ENG_name": "Thorns",
+        "name": "荆棘",
+        "entries": [
+          "在每个其回合开始时，木化症对任何它擒抱的生物或任何擒抱它的生物造成5（{@damage 2d4}）穿刺伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "木化症发动两次爪击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atkr m} {@hit 6}，触及5尺。{@h}7（{@damage 1d6 + 4}）挥砍伤害加4（{@damage 1d8}）毒素伤害。如果目标是中型或更小的生物，它会因其中一只爪子而陷入{@condition 受擒|XPHB}状态（逃脱{@dc 14}）。"
+        ]
+      },
+      {
+        "ENG_name": "Thorn Spray {@recharge 5}",
+        "name": "荆棘喷射 {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 13}，15尺{@variantrule 光环 [效应区域]|XPHB|光环}范围内的每个生物，如果被木化症{@condition 受擒|XPHB}则具有{@variantrule 劣势|XPHB}。{@actSaveFail} 14（{@damage 4d6}）穿刺伤害，且目标获得{@condition 中毒|XPHB}状态。在其每个回合结束时，目标重复该豁免，豁免成功则终止自身的效果。1分钟后，它自动成功。{@actSaveSuccess} 仅伤害减半。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Splintered Propagation (1/Day)",
+        "name": "分裂传播（1/天）",
+        "entries": [
+          "{@actTrigger} 木化症受到非来自战斧、巨斧或手斧的挥砍伤害。{@actResponse} 木化症的一个碎片脱落并在原木化症5尺内一个未占据空间迅速生长成一个新的木化症。新的木化症为小型，拥有10{@variantrule 生命值|XPHB}，只有爪抓动作，没有此{@variantrule 反应|XPHB}，并在原木化症的{@variantrule 先攻|XPHB}上行动。"
+        ]
+      }
+    ],
+    "ENG_name": "Woodwarped"
+  },
+  "en": {
+    "name": "Woodwarped",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 82,
+      "formula": "11d8 + 33"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "blindsight 60 ft."
+    ],
+    "passive": 10,
+    "vulnerable": [
+      {
+        "vulnerable": [
+          "slashing"
+        ],
+        "note": "from Battleaxes",
+        "cond": true
+      },
+      {
+        "special": "Handaxes"
+      }
+    ],
+    "conditionImmune": [
+      {
+        "conditionImmune": [
+          "deafened",
+          "exhaustion",
+          "frightened"
+        ],
+        "note": "(except by creatures holding an axe)",
+        "cond": true
+      }
+    ],
+    "trait": [
+      {
+        "name": "Aversion to Axes",
+        "entries": [
+          "At the start of the woodwarped's turn, if it can see a creature holding a Battleaxe, a Greataxe, or a Handaxe, it has the {@condition Frightened|XPHB} condition until the start of its next turn."
+        ]
+      },
+      {
+        "name": "Thorns",
+        "entries": [
+          "At the start of each of its turns, the woodwarped deals 5 ({@damage 2d4}) Piercing damage to any creature it is grappling or any creature grappling it."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The woodwarped makes two Claw attacks."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 5 ft. {@h}7 ({@damage 1d6 + 4}) Slashing damage plus 4 ({@damage 1d8}) Poison damage. If the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 14}) from one of two claws."
+        ]
+      },
+      {
+        "name": "Thorn Spray {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 13}, each creature in a 15-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the woodwarped, with {@variantrule Disadvantage|XPHB} if {@condition Grappled|XPHB} by it. {@actSaveFail} 14 ({@damage 4d6}) Piercing damage, and the target has the {@condition Poisoned|XPHB} condition. At the end of each of its turns, the target repeats the save, ending the effect on itself on a success. After 1 minute, it succeeds automatically. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Splintered Propagation (1/Day)",
+        "entries": [
+          "{@actTrigger} The woodwarped takes Slashing damage that isn't from a Battleaxe, Greataxe, or Handaxe. {@actResponse} A fragment of the woodwarped breaks off and rapidly grows into a new Woodwarped in an unoccupied space within 5 feet of the original. The new woodwarped is Small, has 10 {@variantrule Hit Points|XPHB}, only has the Claw action, lacks this {@variantrule Reaction|XPHB}, and takes its turn on the original woodwarped's {@variantrule Initiative|XPHB}."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

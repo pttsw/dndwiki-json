@@ -1,0 +1,396 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Hadronox|WoW",
+  "id": "Hadronox|WoW",
+  "Rules2024": true,
+  "isNpc": true,
+  "isNamedCreature": true,
+  "source": "WoW",
+  "page": 170,
+  "displayName": {
+    "zh": "哈多诺克斯",
+    "en": "Hadronox"
+  },
+  "mainSource": {
+    "source": "WoW",
+    "page": 170
+  },
+  "allSources": [
+    {
+      "source": "WoW",
+      "page": 170
+    }
+  ],
+  "translator": "Kiwee",
+  "size": [
+    "G"
+  ],
+  "type": "monstrosity",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 9,
+    "average": 19
+  },
+  "str": 26,
+  "dex": 16,
+  "con": 21,
+  "int": 3,
+  "wis": 12,
+  "cha": 9,
+  "save": {
+    "int": "+2",
+    "wis": "+7"
+  },
+  "resist": [
+    "acid",
+    "bludgeoning",
+    "cold",
+    "fire",
+    "lightning",
+    "piercing",
+    "slashing",
+    "thunder"
+  ],
+  "immune": [
+    "necrotic",
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "frightened"
+  ],
+  "cr": "18",
+  "traitTags": [
+    "Legendary Resistances",
+    "Spider Climb",
+    "Web Walker"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "I",
+    "O",
+    "P"
+  ],
+  "damageTagsSpell": [
+    "I"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "poisoned",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "哈多诺克斯",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 232,
+      "formula": "15d20 + 75"
+    },
+    "speed": {
+      "walk": 50,
+      "climb": 50
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "通用语",
+      "被遗忘者语",
+      "兽人语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Acid Cloud",
+        "name": "酸蚀云雾",
+        "type": "spellcasting",
+        "headerEntries": [
+          "哈德罗诺克斯施展{@spell 死云术|XPHB}，无需法术成分并使用体质作为施法属性（豁免{@dc 19}）。直到其下个回合开始，它不能再次执行此动作。"
+        ],
+        "legendary": {
+          "1": [
+            "{@spell 死云术|XPHB}"
+          ]
+        },
+        "ability": "con",
+        "displayAs": "legendary",
+        "hidden": [
+          "legendary"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Legendary Resistance (3/Day)",
+        "name": "传奇抗性（3/日）",
+        "entries": [
+          "如果哈多诺克斯豁免失败，它可以选择改为成功。"
+        ]
+      },
+      {
+        "ENG_name": "Spider Climb",
+        "name": "蛛行术",
+        "entries": [
+          "哈多诺克斯可以攀爬困难表面（包括沿天花板移动）而无需进行属性检定。"
+        ]
+      },
+      {
+        "ENG_name": "Web Walker",
+        "name": "蛛网行者",
+        "entries": [
+          "哈多诺克斯无视蛛网造成的移动限制，且它知道接触同一张蛛网的任何其他生物的位置。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "哈多诺克斯使用缠网抓取，随后进行两次啃咬攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atkr m} 命中{@hit 14}，触及 20 尺。{@h}19 ({@damage 2d10 + 8}) 点穿刺伤害，外加 7 ({@damage 2d6}) 点毒素伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Leech Poison {@recharge 5}",
+        "name": "吮毒{@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 19}，哈多诺克斯 30 尺内选定的每个生物。{@actSaveFail} 目标处于{@condition 中毒|XPHB}状态，并在其每个回合结束时重复豁免，成功则该效应对其结束。1 分钟后，它自动成功。目标处于{@condition 中毒|XPHB}状态期间，在其回合开始时受 14 ({@damage 4d6}) 点毒素伤害，而哈多诺克斯若拥有至少 1 点{@variantrule 生命值|XPHB|生命值}，则回复等量数值。"
+        ]
+      },
+      {
+        "ENG_name": "Web Grab",
+        "name": "缠网抓取",
+        "entries": [
+          "{@actSave str} {@dc 19}，哈多诺克斯 60 尺内可见的一个生物。{@actSaveFail} 10 ({@damage 3d6}) 点力场伤害，且目标处于{@condition 束缚|XPHB}状态，并被向哈多诺克斯拖至多 60 尺。目标处于{@condition 束缚|XPHB}状态，直到蛛网被摧毁（AC 10；HP 30；对火焰伤害具有{@variantrule 易伤|XPHB}；对钝击、毒素和心灵伤害具有{@variantrule 免疫|XPHB}）。"
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Pierce Armor",
+        "name": "穿透护甲",
+        "entries": [
+          "哈多诺克斯进行一次啃咬攻击。若命中，目标的护甲所提供的 AC 也受 -1 减值。若减值使其 AC 降到 10，护甲即被摧毁。对护甲施展{@spell 修复术|XPHB}法术，或在{@variantrule 短休|XPHB|短}或{@variantrule 长休|XPHB}期间用相应的{@item 工匠工具|XPHB}修理护甲，即可移除该减值。"
+        ]
+      },
+      {
+        "ENG_name": "Skitter",
+        "name": "疾行",
+        "entries": [
+          "哈多诺克斯移动至多它的{@variantrule 速度|XPHB}且不引发{@action 借机攻击|XPHB|借机攻击}，随后使用缠网抓取。"
+        ]
+      }
+    ],
+    "ENG_name": "Hadronox"
+  },
+  "en": {
+    "name": "Hadronox",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      20
+    ],
+    "hp": {
+      "average": 232,
+      "formula": "15d20 + 75"
+    },
+    "speed": {
+      "walk": 50,
+      "climb": 50
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "Common (WoW)",
+      "Forsaken",
+      "Orcish"
+    ],
+    "spellcasting": [
+      {
+        "name": "Acid Cloud",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Hadronox casts {@spell Cloudkill|XPHB}, requiring no spell components and using Constitution as the spellcasting ability (save {@dc 19}). It can't take this action again until the start of its next turn."
+        ],
+        "legendary": {
+          "1": [
+            "{@spell Cloudkill|XPHB}"
+          ]
+        },
+        "ability": "con",
+        "displayAs": "legendary",
+        "hidden": [
+          "legendary"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If Hadronox fails a saving throw, it can choose to succeed instead."
+        ]
+      },
+      {
+        "name": "Spider Climb",
+        "entries": [
+          "Hadronox can climb difficult surfaces, including along ceilings, without needing to make an ability check."
+        ]
+      },
+      {
+        "name": "Web Walker",
+        "entries": [
+          "Hadronox ignores movement restrictions caused by webs, and it knows the location of any other creature in contact with the same web."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Hadronox uses Web Grab, then makes two Bite attacks."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 14}, reach 20 ft. {@h}19 ({@damage 2d10 + 8}) Piercing damage plus 7 ({@damage 2d6}) Poison damage."
+        ]
+      },
+      {
+        "name": "Leech Poison {@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 19}, each creature of Hadronox's choice within 30 feet. {@actSaveFail} The target has the {@condition Poisoned|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While the target is {@condition Poisoned|XPHB}, it takes 14 ({@damage 4d6}) Poison damage at the start of its turn, and Hadronox heals the same amount if it has at least 1 {@variantrule Hit Points|XPHB|Hit Point}."
+        ]
+      },
+      {
+        "name": "Web Grab",
+        "entries": [
+          "{@actSave str} {@dc 19}, one creature Hadronox can see within 60 feet. {@actSaveFail} 10 ({@damage 3d6}) Force damage, and the target has the {@condition Restrained|XPHB} condition and is pulled up to 60 feet toward Hadronox. The target has the {@condition Restrained|XPHB} condition until the web is destroyed (AC 10; HP 30; {@variantrule Vulnerability|XPHB} to Fire damage; {@variantrule Immunity|XPHB} to Bludgeoning, Poison, and Psychic damage)."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Pierce Armor",
+        "entries": [
+          "Hadronox makes one Bite attack. If it hits, the target's armor also takes a -1 penalty to the AC it offers. Armor is destroyed if the penalty reduces its AC to 10. The penalty can be removed by casting the {@spell Mending|XPHB} spell on the armor or repairing it with the appropriate {@item Artisan's Tools|XPHB} during a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+        ]
+      },
+      {
+        "name": "Skitter",
+        "entries": [
+          "Hadronox moves up to its {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}, then uses Web Grab."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Hadronox",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "SKREEEEEE!"
+              ]
+            },
+            "During the fall of Azjol-Nerub, nerubian viziers released a single spider that would one day grow to challenge the unyielding forces of the {@creature Lich King Arthas|WoW|Lich King}. Hadronox was instilled with a desire to avenge the fallen and reclaim its home from any that dare threaten it.",
+            "{@creature Anub'arak|WoW|Anub'arak's} minions fight relentlessly (but fruitlessly) to drive Hadronox from their realm. When the characters breach the Gilded Gate, these minions turn to fight the characters. Hadronox temporarily acts as the characters' ally against Anub'arak's minions—but only for a moment. Hadronox craves the taste of fresh flesh and eagerly fights the characters as soon as the nerubians are destroyed."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/WoW/Hadronox.webp"
+          },
+          "width": 972,
+          "height": 1000,
+          "credit": "Zoltan Boros"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Hadronox",
+          "name": "哈多诺克斯",
+          "type": "section",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "嘶嘎嘎嘎——！"
+              ]
+            },
+            "艾卓-尼鲁布陷落之际，蛛魔的大臣们放出了一只蜘蛛；终有一日，它将成长到足以挑战{@creature 巫妖王阿尔萨斯|WoW}那不屈大军的地步。哈多诺克斯被注入了为阵亡者复仇的渴望，以及从任何胆敢威胁家园者手中夺回家园的执念。",
+            "{@creature 阿努巴拉克|WoW}的仆从们不知疲倦（却徒劳无功）地想把哈多诺克斯逐出他们的国度。当角色们攻破鎏金之门时，这些仆从便转而与角色们交战。哈多诺克斯会暂时与角色们联手，共同对付阿努巴拉克的仆从——但仅止一时。哈多诺克斯嗜好新鲜血肉的滋味，蛛魔一被消灭，它便急不可耐地扑向角色们。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/WoW/Hadronox.webp"
+          },
+          "width": 972,
+          "height": 1000,
+          "credit": "Zoltan Boros"
+        }
+      ]
+    }
+  }
+}

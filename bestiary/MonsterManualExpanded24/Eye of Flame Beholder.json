@@ -1,0 +1,286 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Eye of Flame Beholder|MonsterManualExpanded24",
+  "id": "Eye of Flame Beholder|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "initiative": {
+    "proficiency": 2
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Eye of Flame|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Eye of Flame|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "legendaryGroup": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 144,
+      "formula": "17d10 + 51"
+    },
+    "speed": {
+      "walk": 5,
+      "alternate": {
+        "walk": [
+          {
+            "number": 40,
+            "condition": "(hover)"
+          }
+        ]
+      }
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+10"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "bonus": "",
+    "legendaryActionsLair": "",
+    "legendary": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Eye of Flame Beholder",
+    "source": "MonsterManualExpanded24",
+    "legendaryGroup": {
+      "name": "Eye of Flame Beholder",
+      "source": "MonsterManualExpanded24"
+    },
+    "page": 28,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 144,
+      "formula": "17d10 + 51"
+    },
+    "speed": {
+      "walk": 5,
+      "alternate": {
+        "walk": [
+          {
+            "number": 40,
+            "condition": "(hover)"
+          }
+        ]
+      }
+    },
+    "str": 16,
+    "dex": 14,
+    "con": 16,
+    "int": 16,
+    "wis": 14,
+    "cha": 16,
+    "save": {
+      "con": "+7",
+      "wis": "+6"
+    },
+    "skill": {
+      "perception": "+10"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 20,
+    "immune": [
+      "fire"
+    ],
+    "conditionImmune": [
+      "prone"
+    ],
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "cr": {
+      "cr": "11",
+      "xpLair": 8400
+    },
+    "trait": [
+      {
+        "name": "Legendary Resistance (2/Day, or 3/Day in Lair)",
+        "entries": [
+          "If the beholder fails a saving throw, it can choose to succeed instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The beholder uses Eye Rays twice."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 7}, reach 5 ft. {@h}13 ({@damage 3d6 + 3}) Piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The beholder randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d3}; reroll if the beholder has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1: Fire Ray",
+                "entries": [
+                  "{@actSave dex} {@dc 15}. {@actSaveFail} 14 ({@damage 4d6}) Fire damage, and the target starts {@hazard burning|XPHB}. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "2: Fear Ray",
+                "entries": [
+                  "{@actSave wis} {@dc 15}. {@actSaveFail} 17 ({@damage 5d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3: Telekinetic Ray",
+                "entries": [
+                  "{@actSave str} {@dc 15} (the target succeeds automatically if it is Gargantuan). {@actSaveFail} The beholder moves the target up to 30 feet in any direction. The target has the {@condition Restrained|XPHB} condition until the start of the beholder's next turn or until the beholder has the {@condition Incapacitated|XPHB} condition. The beholder can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Optic Fire Blast {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 15}, each creature in a 60-foot-long, 5-foot-wide {@variantrule Line [Area of Effect]|XPHB|Line}. {@actSaveFail} 27 ({@damage 6d8}) Fire damage. {@actSaveSuccess} Half damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Fire Vulnerability Cone",
+        "entries": [
+          "The beholder's central eye emits a {@variantrule Vulnerability|XPHB} to Fire damage wave in a 120-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. Until the start of the beholder's next turn, creatures in that area have {@variantrule Vulnerability|XPHB} to Fire damage. Creatures Immune to Fire damage are unaffected."
+        ]
+      }
+    ],
+    "legendaryActionsLair": 4,
+    "legendary": [
+      {
+        "name": "Chomp",
+        "entries": [
+          "The beholder makes two Bite attacks."
+        ]
+      },
+      {
+        "name": "Glare",
+        "entries": [
+          "The beholder uses Eye Rays."
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "DS",
+      "U"
+    ],
+    "damageTags": [
+      "F",
+      "P",
+      "Y"
+    ],
+    "miscTags": [
+      "MA"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "incapacitated",
+      "restrained"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Eye of Flame.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Eye of Flame Beholder"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 28
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 28
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

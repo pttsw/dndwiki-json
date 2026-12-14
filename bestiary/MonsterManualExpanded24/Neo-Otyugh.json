@@ -1,0 +1,245 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Neo-Otyugh|MonsterManualExpanded24",
+  "id": "Neo-Otyugh|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "conditionInflictSpell": [
+    "paralyzed",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "environment": [
+    "underdark",
+    "urban"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Neo-Otyugh|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Neo-Otyugh|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 187,
+      "formula": "15d12 + 90"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+6",
+      "stealth": "+4"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Otyugh; telepathy 120 ft. (doesn't allow the receiving creature to respond telepathically)"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "action": "",
+    "reaction": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Neo-Otyugh",
+    "source": "MonsterManualExpanded24",
+    "page": 218,
+    "size": [
+      "H"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      16
+    ],
+    "hp": {
+      "average": 187,
+      "formula": "15d12 + 90"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 21,
+    "dex": 11,
+    "con": 22,
+    "int": 12,
+    "wis": 14,
+    "cha": 7,
+    "save": {
+      "con": "+10"
+    },
+    "skill": {
+      "perception": "+6",
+      "stealth": "+4"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 16,
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "poisoned"
+    ],
+    "languages": [
+      "Otyugh; telepathy 120 ft. (doesn't allow the receiving creature to respond telepathically)"
+    ],
+    "cr": "9",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The otyugh casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save {@dc 13}):"
+        ],
+        "will": [
+          "{@spell Command|XPHB}",
+          "{@spell Detect Thoughts|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Hold Person|XPHB} (level 3 version)",
+              "{@spell Mind Spike|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The otyugh makes one Bite attack and two Tentacle attacks. It can replace its Bite attack with a use of Spellcasting."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 9}, reach 5 ft. {@h}18 ({@damage 3d8 + 5}) Piercing damage, and the target has the {@condition Poisoned|XPHB} condition. Whenever the {@condition Poisoned|XPHB} target finishes a {@variantrule Long Rest|XPHB}, it is subjected to the following effect. {@actSave con} {@dc 18}. {@actSaveFail} The target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by 5 ({@dice 1d10}) and doesn't return to normal until the {@condition Poisoned|XPHB} condition ends on the target. {@actSaveSuccess} The {@condition Poisoned|XPHB} condition ends."
+        ]
+      },
+      {
+        "name": "Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 9}, reach 15 ft. {@h}18 ({@damage 3d8 + 5}) Piercing damage. If the target is a Large or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 15}) from one of two tentacles."
+        ]
+      },
+      {
+        "name": "Tentacle Slam",
+        "entries": [
+          "{@actSave con} {@dc 17}, each creature {@condition Grappled|XPHB} by the otyugh. {@actSaveFail} 23 ({@damage 4d8 + 5}) Bludgeoning damage, and the target has the {@condition Stunned|XPHB} condition until the start of the otyugh's next turn. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Meat Shield",
+        "entries": [
+          "{@actTrigger} The otyugh is hit by a melee attack roll while it has a creature {@condition Grappled|XPHB} by its tentacle. {@actResponse} The otyugh adds 3 to its {@variantrule Armor Class|XPHB} against the attack if the {@condition Grappled|XPHB} creature is Medium or smaller, or it adds 5 to its {@variantrule Armor Class|XPHB} against the attack if the {@condition Grappled|XPHB} creature is Large, possibly causing the attack roll to miss. If the attack roll misses as a result, the attack roll hits the {@condition Grappled|XPHB} creature instead."
+        ]
+      }
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "OTH",
+      "TP"
+    ],
+    "damageTags": [
+      "B",
+      "P"
+    ],
+    "damageTagsSpell": [
+      "Y"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "HPR",
+      "MA",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "grappled",
+      "poisoned",
+      "stunned"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Neo-Otyugh.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Neo-Otyugh"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 218
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 218
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,426 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gauth|VGM",
+  "id": "Gauth|VGM",
+  "Rules2024": false,
+  "group": [
+    "Beholders"
+  ],
+  "source": "VGM",
+  "page": 125,
+  "displayName": {
+    "zh": "高斯眼魔",
+    "en": "Gauth"
+  },
+  "mainSource": {
+    "source": "VGM",
+    "page": 125
+  },
+  "allSources": [
+    {
+      "source": "VGM",
+      "page": 125
+    },
+    {
+      "source": "MPMM",
+      "page": 133
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "aberration",
+  "str": 10,
+  "dex": 14,
+  "con": 16,
+  "int": 15,
+  "wis": 15,
+  "cha": 13,
+  "save": {
+    "int": "+5",
+    "wis": "+5",
+    "cha": "+4"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": "6",
+  "environment": [
+    "underdark"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/gauth.opus"
+  },
+  "traitTags": [
+    "Death Burst"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "F",
+    "N",
+    "O",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "paralyzed",
+    "stunned",
+    "unconscious"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Gauth|MPMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Gauth|MPMM"
+  ],
+  "zh": {
+    "name": "高斯眼魔",
+    "reprintedAs": [
+      "高斯眼魔|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 67,
+      "formula": "9d8 + 27"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 15,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Stunning Gaze",
+        "name": "震慑凝视",
+        "entries": [
+          "当一个可以看到高斯眼魔主眼的生物在其回合开始时位于高斯眼魔 30 尺内，如果高斯眼魔未处于{@condition 失能}状态且可以看到该生物，则高斯眼魔可以迫使该生物进行一次{@dc 14}的感知豁免。豁免失败的生物将陷入{@condition 震慑}状态，直到其下个回合开始时，届时它可以再次移开视线。如果在此期间该生物看向高斯眼魔，它必须立即进行豁免。"
+        ]
+      },
+      {
+        "ENG_name": "Death Throes",
+        "name": "垂死挣扎",
+        "entries": [
+          "当高斯眼魔死亡时，其体内的魔法能量爆炸，其周边 10 尺范围内的每个生物必须进行一次{@dc 14}的敏捷豁免，豁免失败将受到 13（{@damage 3d8}）点力场伤害，豁免成功则只受一半伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 8}，触及 5 尺，单一目标。{@h}9（{@damage 2d8}）穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "高斯眼魔从下列选项中随机选择发射三束魔法眼波射线（重复则重骰），并指定其身边 120 尺内可以看到的一到三个目标：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Devour Magic Ray",
+                "name": "1. 吞魔射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过一次{@dc 14}的敏捷豁免检定，否则其一件魔法物品将失去所有魔法属性，并持续至高斯眼魔下一回合开始前。如果该物件是一件充能物品，它还会失去{@dice 1d4}次充能。随机选择受影响的物品，并忽略所有一次性物品如药水和卷轴。"
+              },
+              {
+                "ENG_name": "2. Enervation Ray",
+                "name": "2. 衰弱射线",
+                "type": "itemSub",
+                "entry": "目标生物必须进行一次{@dc 14}的体质豁免检定，豁免失败时受到 18（{@damage 4d8}）点暗蚀伤害，豁免成功则伤害减半。"
+              },
+              {
+                "ENG_name": "3. Pushing Ray",
+                "name": "3. 推压射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过{@dc 14}的力量豁免检定，否则将被推离高斯眼魔最多 15 尺且速度减半直到高斯眼魔的下个回合开始。"
+              },
+              {
+                "ENG_name": "4. Fire Ray",
+                "name": "4. 火焰射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过{@dc 14}的敏捷豁免检定否则受到 22（{@damage 4d10}）火焰伤害。"
+              },
+              {
+                "ENG_name": "5. Paralyzing Ray",
+                "name": "5. 麻痹射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 14}的体质豁免，豁免失败者将{@condition 麻痹}1 分钟。该目标可以在每个其自己回合结束时再次进行该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "6. Sleep Ray",
+                "name": "6. 催眠射线",
+                "type": "itemSub",
+                "entry": "目标生物必须成功通过{@dc 14}的感知豁免检定否则陷入睡眠并保持{@condition 昏迷}状态 1 分钟。目标在受到伤害时或另一个生物用一个动作唤醒它时会醒来。该射线对构装体和不死生物无效果。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Gauth"
+  },
+  "en": {
+    "name": "Gauth",
+    "reprintedAs": [
+      "Gauth|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 67,
+      "formula": "9d8 + 27"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 15,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Stunning Gaze",
+        "entries": [
+          "When a creature that can see the gauth's central eye starts its turn within 30 feet of the gauth, the gauth can force it to make a {@dc 14} Wisdom saving throw if the gauth isn't {@condition incapacitated} and can see the creature. A creature that fails the save is {@condition stunned} until the start of its next turn, when it can avert its eyes again. If the creature looks at the gauth in the meantime, it must immediately make the save."
+        ]
+      },
+      {
+        "name": "Death Throes",
+        "entries": [
+          "When the gauth dies, the magical energy within it explodes, and each creature within 10 feet of it must make a {@dc 14} Dexterity saving throw, taking 13 ({@damage 3d8}) force damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one target. {@h}9 ({@damage 2d8}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The gauth shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Devour Magic Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Dexterity saving throw or have one of its magic items lose all magical properties until the start of the gauth's next turn. If the object is a charged item, it also loses {@dice 1d4} charges. Determine the affected item randomly, ignoring single-use items such as potions and scrolls."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Enervation Ray",
+                "entry": "The targeted creature must make a {@dc 14} Constitution saving throw, taking 18 ({@damage 4d8}) necrotic damage on a failed save, or half as much damage on a successful one."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Pushing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Strength saving throw or be pushed up to 15 feet directly away from the gauth and have its speed halved until the start of the gauth's next turn."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Fire Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Dexterity saving throw or take 22 ({@damage 4d10}) fire damage."
+              },
+              {
+                "type": "itemSub",
+                "name": "5. Paralyzing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Constitution saving throw or be {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "6. Sleep Ray",
+                "entry": "The targeted creature must succeed on a {@dc 14} Wisdom saving throw or fall asleep and remain {@condition unconscious} for 1 minute. The target awakens if it takes damage or another creature takes an action to wake it. This ray has no effect on constructs and undead."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "A gauth is a hungry, tyrannical beholder-like creature that eats magic and tries to exact tribute from anything weaker than itself. Its body is about 4 feet in diameter, with six eyestalks, a central eye (sometimes surrounded by multiple smaller eyes), and four small grasping tentacles near its mouth. It has color and texture variations similar to a true beholder.",
+                {
+                  "type": "entries",
+                  "name": "Magical Metabolism",
+                  "entries": [
+                    "A gauth can survive on meat but prefers to sustain itself with power drained from magic objects. If starved of magic for several weeks, it is forced back to its home plane, so it constantly seeks new items to drain. A gauth might employ creatures to serve it by bringing it items that provide it with sustenance."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Accidental Summoning",
+                  "entries": [
+                    "When the ritual to summon a spectator goes wrong, a gauth might push itself through the flawed connection, arriving immediately or several minutes later. It might present itself as a beholder to ignorant creatures in an attempt to intimidate them, or as a spectator to its summoner in order to drain magic items it is expected to guard."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Inferior Tyrant",
+                  "entries": [
+                    "A beholder usually drives away or kills any gauths that enter its territory, but it might choose to enslave them and use them as lieutenants. Gauths are less xenophobic than beholders, so they might form small clusters and work together, though they're just as likely to ignore each other entirely."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/VGM/Gauth.webp"
+          },
+          "width": 833,
+          "height": 1000,
+          "credit": "Scott Murphy"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "高斯眼魔是一种饥渴、残暴的眼魔类生物，以魔法为食并试图从任何比自己弱的生物身上勒索贡品。它的身体直径约 4 尺，拥有六只眼柄、一个主眼（有时主眼周围还会长着多个小眼），以及嘴巴旁的四根小型擒握触手。其颜色和纹理变化与真眼魔相似。",
+                {
+                  "ENG_name": "Magical Metabolism",
+                  "name": "怪诞魔法",
+                  "type": "entries",
+                  "entries": [
+                    "高斯眼魔可以靠肉类维生，但更偏好从魔法物件中汲取法力来维持自身。如果数周未能吸收魔法，它就会被强制遣返家园位面，因此它不断寻找新的物品来汲取。高斯眼魔可能会雇佣生物为它服务，让它们带来能提供维生的物品。"
+                  ]
+                },
+                {
+                  "ENG_name": "Accidental Summoning",
+                  "name": "意外召唤",
+                  "type": "entries",
+                  "entries": [
+                    "当召唤观察者眼魔的仪式出错时，高斯眼魔可能会自己挤进有瑕疵的位面连接处，并立即或延迟几分钟后出现。它可能以真眼魔的身份出现在不知情的生物面前试图恐吓它们，也可能以观察者眼魔的身份出现在召唤者面前，以汲取它本应该看守的魔法物品。"
+                  ]
+                },
+                {
+                  "ENG_name": "Inferior Tyrant",
+                  "name": "低等暴君",
+                  "type": "entries",
+                  "entries": [
+                    "一只眼魔通常会驱赶或杀死任何进入其领地的高斯眼魔，但它也可能选择强迫他们作为副手为自己服务。高斯的排外性没有眼魔那么强，所以它们可能会组成小的集群并一起活动，不过它们也有可能完全忽视对方。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/VGM/Gauth.webp"
+          },
+          "width": 833,
+          "height": 1000,
+          "credit": "Scott Murphy"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Tomb Spider Husk|ConfC",
+  "id": "Tomb Spider Husk|ConfC",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": {
+      "choose": [
+        "monstrosity",
+        "undead"
+      ]
+    }
+  },
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 220,
+      "formula": "21d10 + 105"
+    },
+    "speed": {
+      "walk": 10
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "blindsight 10 ft.",
+      "黑暗视觉 60 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "reaction": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": ""
+  },
+  "en": {
+    "name": "Tomb Spider Husk",
+    "source": "ConfC",
+    "page": 0,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 220,
+      "formula": "21d10 + 105"
+    },
+    "speed": {
+      "walk": 10
+    },
+    "str": 19,
+    "dex": 14,
+    "con": 21,
+    "int": 8,
+    "wis": 16,
+    "cha": 12,
+    "save": {
+      "str": "+8",
+      "con": "+9",
+      "wis": "+7"
+    },
+    "senses": [
+      "blindsight 10 ft.",
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "immune": [
+      "necrotic",
+      "poison"
+    ],
+    "conditionImmune": [
+      "charmed",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "poisoned",
+      "unconscious"
+    ],
+    "cr": "11",
+    "trait": [
+      {
+        "name": "Web-Dweller",
+        "entries": [
+          "The spider can climb difficult surfaces, including upside down on ceilings and across webs, without penalty. While in contact with a web, the spider knows the exact location of any other creature in contact with the same web."
+        ]
+      },
+      {
+        "name": "Swarm-Filled",
+        "entries": [
+          "The husk has advantage on saving throws against effects that target it.",
+          "If the husk fails a saving throw against a damaging effect that did not target it, the effect deals maximum damage to it."
+        ]
+      },
+      {
+        "name": "Husk Marionette",
+        "entries": [
+          "The husk may move up to 10 feet or make an attack with its jerking legs at the end of each enemy creature's turn in combat."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Jerking Legs",
+        "entries": [
+          "{@atk mw} {@hit 8} to hit, reach 5 ft., one creature. Hits: 11 ({@damage 2d6 + 4}) bludgeoning damage, and the target is {@condition grappled} (escape {@dc 16})."
+        ]
+      },
+      {
+        "name": "Infest Host",
+        "entries": [
+          "Innumerable spiders attempt to burrow into and lair within a creature {@condition grappled} by the husk, forcing it to make a {@dc 17} Constituiton saving throw.",
+          "On a failed save, the creature's Constitution score is reduced by {@dice 2d4}, to a miniumum of 1, until it completes a Long Rest. A creature that has its Constitution score reduced to 1 in this way contracts Necrohive Parasitosis."
+        ]
+      },
+      {
+        "name": "Flood of Spiders {@recharge 5}",
+        "entries": [
+          "A wave of spiders flows from every crevice of the husk, carpeting the ground around it.",
+          "The husk loses up to 25 hit points, then each creature within 15 feet of it must succeed on a {@dc 17} Constitution saving throw or take an amount of poison damage equal to the hit points lost, or half that much on a success."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Scuttling Young",
+        "entries": [
+          "As a reaction when the husk takes piercing or slashing damage, a torrent of angry spiders spill forth from the wound, producing one of the following effects:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "Web Repair",
+                "entries": [
+                  "The husk gains 15 temporary hit points."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "Chittering Vengeance",
+                "entries": [
+                  "One creature within 5 feet of the husk must succeed on a {@dc 17} Constitution saving throw or take 7 ({@dice 2d6}) piercing plus 7 ({@damage 2d6}) poison damage."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Abandon Husk (1/Day)",
+        "entries": [
+          "As a reaction when the husk is forced to make a saving throw while it has fewer than 50 hit points, it recharges and immediately uses its Flood of Spiders."
+        ]
+      },
+      {
+        "name": "Necrohive Parasitosis",
+        "entries": [
+          "A colony of spiders, charged with negative energy and sharing a hive mind, has burrowed within the creature, keeping it alive with foul magics as they gradually hollow it out. The infested creature gains immunity to poison and necrotic damage.",
+          "When the creature is infected, the disease has {@dice 2d8} hit points, and gains an additional {@dice 2d8} current and maximum hit points whenever the creature completes a long rest. While the disease has more current hit points than the infected creature, the infected creature acts under the disease's control. If the disease has more maximum hit points than the infected creature, the creature dies and becomes a {@creature web mummy|confc|Web Mummy}.",
+          "The disease is immune to most forms of damage, but any effect which would cure disease instead reduces its current and maximum hit points by {@dice 4d8}."
+        ]
+      }
+    ],
+    "senseTags": [
+      "B",
+      "D"
+    ],
+    "damageTags": [
+      "B",
+      "I"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "grappled"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Tomb Spider Husk"
+  },
+  "mainSource": {
+    "source": "ConfC",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "ConfC",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

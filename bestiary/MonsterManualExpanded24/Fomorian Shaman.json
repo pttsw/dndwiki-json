@@ -1,0 +1,269 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Fomorian Shaman|MonsterManualExpanded24",
+  "id": "Fomorian Shaman|MonsterManualExpanded24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "giant",
+  "initiative": {
+    "initiative": 0
+  },
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "poisoned",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "environment": [
+    "arctic",
+    "forest",
+    "grassland"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Fomorian Shaman|MonsterManualExpanded"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Fomorian Shaman|MonsterManualExpanded"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d12 + 80"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "skill": {
+      "perception": "+12",
+      "stealth": "+4"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 0,
+    "languages": [
+      "Giant",
+      "Undercommon"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "action": "",
+    "attachedItems": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "tokenHref": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Fomorian Shaman",
+    "source": "MonsterManualExpanded24",
+    "page": 101,
+    "size": [
+      "H"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 210,
+      "formula": "20d12 + 80"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "str": 23,
+    "dex": 10,
+    "con": 19,
+    "int": 10,
+    "wis": 19,
+    "cha": 7,
+    "skill": {
+      "perception": "+12",
+      "stealth": "+4"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Giant",
+      "Undercommon"
+    ],
+    "cr": "12",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The fomorian casts one of the following spells, using Wisdom as the spellcasting ability (spell save {@dc 16}):"
+        ],
+        "will": [
+          "{@spell Druidcraft|XPHB}",
+          "{@spell Elementalism|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell Entangle|XPHB}",
+              "{@spell Polymorph|XPHB}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Cloudkill|XPHB}",
+              "{@spell Contagion|XPHB}",
+              "{@spell Spike Growth|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "action"
+      },
+      {
+        "name": "Primal Boon (3/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The fomorian casts {@spell Aid|XPHB}, {@spell Bestow Curse|XPHB}, {@spell Faerie Fire|XPHB}, or {@spell Healing Word|XPHB}, using the same spellcasting ability as Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Aid|XPHB}",
+              "{@spell Bestow Curse|XPHB}",
+              "{@spell Faerie Fire|XPHB}",
+              "{@spell Healing Word|XPHB}"
+            ]
+          }
+        ],
+        "ability": "wis",
+        "displayAs": "bonus",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The fomorian makes two Shortsword attacks. It can replace one attack with a use of Painful Visions, or Warping Hex, if available."
+        ]
+      },
+      {
+        "name": "Shortsword",
+        "entries": [
+          "{@atkr m} {@hit 10}, reach 15 ft. {@h}16 ({@damage 3d6 + 6}) Piercing damage plus 10 ({@damage 3d6}) Psychic damage."
+        ]
+      },
+      {
+        "name": "Painful Visions (1/Day)",
+        "entries": [
+          "{@actSave wis} {@dc 16}, up to three creatures the fomorian can see within 60 feet. {@actSaveFail} 35 ({@damage 10d6}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically. While {@condition Frightened|XPHB} in this way, the creature has the {@condition Incapacitated|XPHB} condition. {@actSaveSuccess} Half damage only."
+        ]
+      },
+      {
+        "name": "Warping Hex {@recharge 4}",
+        "entries": [
+          "{@actSave wis} {@dc 16}, one creature the fomorian can see within 120 feet. {@actSaveFail} 28 ({@damage 8d6}) Psychic damage, and the target gains 1 {@condition Exhaustion|XPHB} level. {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "shortsword|xphb"
+    ],
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "GI",
+      "U"
+    ],
+    "damageTags": [
+      "P",
+      "Y"
+    ],
+    "damageTagsSpell": [
+      "I",
+      "N",
+      "P"
+    ],
+    "spellcastingTags": [
+      "O"
+    ],
+    "miscTags": [
+      "MA",
+      "MLW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "incapacitated"
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonsterManualExpanded24/Fomorian Shaman.webp"
+    },
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Fomorian Shaman"
+  },
+  "mainSource": {
+    "source": "MonsterManualExpanded24",
+    "page": 101
+  },
+  "allSources": [
+    {
+      "source": "MonsterManualExpanded24",
+      "page": 101
+    },
+    {
+      "source": "MonsterManualExpanded",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

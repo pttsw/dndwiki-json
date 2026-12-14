@@ -1,0 +1,541 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Thiliossk|CallfromtheDeep",
+  "id": "Thiliossk|CallfromtheDeep",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "aberration",
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "actionTags": [
+    "Tentacles"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "isNpc": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "{@item breastplate|phb}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "15d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "arcana": "+7",
+      "insight": "+7",
+      "intimidation": "+4",
+      "nature": "+7",
+      "perception": "+7",
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 ft."
+    ],
+    "passive": 0,
+    "languages": [
+      "Common",
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 120 ft."
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "footer": "",
+    "tokenHref": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Thiliossk",
+    "isNpc": true,
+    "source": "CallfromtheDeep",
+    "page": 208,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "{@item breastplate|phb}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 97,
+      "formula": "15d8 + 30"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 12,
+    "dex": 15,
+    "con": 14,
+    "int": 19,
+    "wis": 18,
+    "cha": 12,
+    "save": {
+      "int": "+7",
+      "wis": "+7",
+      "cha": "+4"
+    },
+    "skill": {
+      "arcana": "+7",
+      "insight": "+7",
+      "intimidation": "+4",
+      "nature": "+7",
+      "perception": "+7",
+      "stealth": "+5"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 17,
+    "languages": [
+      "Common",
+      "Deep Speech",
+      "Undercommon",
+      "telepathy 120 ft."
+    ],
+    "cr": "10",
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting (Psionics)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Thiliossk's innate spellcasting ability is Intelligence (spell save {@dc 15}). It can innately cast the following spells, requiring no components:"
+        ],
+        "will": [
+          "{@spell detect thoughts}",
+          "{@spell levitate}"
+        ],
+        "daily": [
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell dominate monster}",
+              "{@spell plane shift} (self only)"
+            ]
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "Tharcereli has advantage on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Virulent Host",
+        "entries": [
+          "A creature that touches Thiliossk or hits it with a melee attack while within 5 feet of it must succeed on a {@dc 15} Constitution saving throw or contract a disease. Until the disease is cured, the target can't regain hit points, and the target's hit point maximum decreases by 5 ({@dice 1d10}) at the start of that creature's turns. If the target drops to 0 hit points as a result of this disease, the target dies and is reanimated as a {@filter mutant|bestiary|search=mutant|source=CallfromtheDeep} {@dice 1d4} rounds later."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Gas Canister",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one creature. {@h}27 ({@damage 5d10}) poison damage, and the target must succeed on a {@dc 20} Constitution saving throw or suffer one of the following effects:",
+          {
+            "type": "list",
+            "items": [
+              "{@i Poison.} The target is {@condition poisoned} for 1 minute. It can repeat the saving throw at the end of each of its turns, ending the effect of a success.",
+              "{@i Madness (3/day).} The target deveops a {@table short-term madness|dmg} (see \"{@variantrule Madness}\" in chapter 8 of the {@i Dungeon Master's Guide}).",
+              "{@i Mutate (3/day).} The target is {@condition stunned} until the end of the next turn. Roll a {@dice d100|percentile dice} and consult the {@table Mutations Table|CallfromtheDeep}.",
+              "{@i Exhaust (3/day).} The target gains a level of {@condition exhaustion}. If the saving throw fails by 5 or more, the target gains 2 levels of {@condition exhaustion}."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one creature. {@h}15 ({@damage 2d10 + 4}) psychic damage. If the target is Medium or smaller, it is {@condition grappled} (escape {@dc 15}) and must succeed on a {@dc 15} Intelligence saving throw or be {@condition stunned} until this grapple ends."
+        ]
+      },
+      {
+        "name": "Extract Brain",
+        "entries": [
+          "{@atk mw} {@hit 7} to hit, reach 5 ft., one {@condition incapacitated} humanoid {@condition grappled} by Thiliossk. {@h} The target takes 55 ({@damage 10d10}) piercing damage. If this damage reduces the target to 0 hit points, Thiliossk kills the target by extracting and devouring its brain."
+        ]
+      },
+      {
+        "name": "Mind Blast {@recharge 5}",
+        "entries": [
+          "Thiliossk magically emits psychic energy in a 60-foot cone. Each creature in that area must succeed on a {@dc 15} Intelligence saving throw or take 22 ({@damage 4d8 + 4}) psychic damage and be {@condition stunned} for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      }
+    ],
+    "footer": [
+      {
+        "type": "table",
+        "caption": "Mutations Table",
+        "colLabels": [
+          "{@dice d100}",
+          "Effect"
+        ],
+        "colStyles": [
+          "col-2 text-center",
+          "col-10"
+        ],
+        "rows": [
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 1,
+                "max": 5,
+                "pad": true
+              }
+            },
+            "The colour of the target's hair, eyes, and skin become blue, purple, pink, or patterned."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 6,
+                "max": 10,
+                "pad": true
+              }
+            },
+            "The target's eyes push out of its head at the end of stalks"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 11,
+                "max": 15
+              }
+            },
+            "The target's hands grow claws, which can be used as {@item dagger|phb|daggers}."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 16,
+                "max": 20
+              }
+            },
+            "One of the target's legs grows longer than the other, reducing its walking speed by 10 feet"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 21,
+                "max": 25
+              }
+            },
+            "The target's eyes become beacons, filling a 15-foot cone with dim light when they are open."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 26,
+                "max": 30
+              }
+            },
+            "A pair of leathery wings sprout from the target's back, granting it a flying speed of 30 feet"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 31,
+                "max": 35
+              }
+            },
+            "The target's ears tear free from its head and scurry away; the target is {@condition deafened}."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 36,
+                "max": 40
+              }
+            },
+            "Two of the target's teeth turn into oversized, blunt tusks."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 41,
+                "max": 45
+              }
+            },
+            "The target's skin becomes scabby, granting it a +1 bonus to AC but reducing its Charisma by 2 (to a minimum of 1)"
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 46,
+                "max": 50
+              }
+            },
+            "The target's arms and legs swap, preventing the target from moving unless it crawls."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 51,
+                "max": 55
+              }
+            },
+            "The target's arms become tentacles with fingers on the ends, increasing its reach by 5 feet."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 56,
+                "max": 60
+              }
+            },
+            "The target's legs grow incredibly long and springy, increasing its walking speed by 10 feet."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 61,
+                "max": 65
+              }
+            },
+            "The target grows a whip-like tail, which it can use as a {@item whip|phb}."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 66,
+                "max": 70
+              }
+            },
+            "The target's eyes turn black, and it gains {@sense darkvision} out to a range of 120 feet."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 71,
+                "max": 75
+              }
+            },
+            "The target swells, tripling its weight."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 76,
+                "max": 80
+              }
+            },
+            "The target becomes skeletal, halving its weight."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 81,
+                "max": 85
+              }
+            },
+            "The target's head doubles in size."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 86,
+                "max": 90
+              }
+            },
+            "The target's ears become wings, giving it a flying speed of 5 feet."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 91,
+                "max": 95
+              }
+            },
+            "The target's body becomes unusually brittle, causing the target to have vulnerability to bludgeoning, piercing, and slashing damage."
+          ],
+          [
+            {
+              "type": "cell",
+              "roll": {
+                "min": 96,
+                "max": 0,
+                "pad": true
+              }
+            },
+            "The target grows another head, causing it to have advantage on saving throws against being {@condition charmed}, {@condition frightened}, or {@condition stunned}."
+          ]
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/CallfromtheDeep/bestiary/tokens/Thiliossk.webp"
+    },
+    "senseTags": [
+      "SD"
+    ],
+    "languageTags": [
+      "DS",
+      "TP",
+      "U"
+    ],
+    "damageTags": [
+      "I",
+      "P",
+      "Y"
+    ],
+    "spellcastingTags": [
+      "I",
+      "P"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "exhaustion",
+      "grappled",
+      "poisoned",
+      "stunned"
+    ],
+    "fluff": {
+      "entries": [
+        "Arrogant and unfeeling, Thiliossk is a biological mastermind. They delight in zoological experimentation, capturing new species of humanoid and subjecting them to torturous trials, testing their thresholds for pain, strength and psionic ability. Most of the other illithid avoided Thiliossk's laboratory aboard the nautiloid, but the information they gathered in this abattoir is indispensable in the eyes of Zellix'Phor.",
+        "Illithid are never warm to each other, but Thiliossk brings this lack of empathy to new levels, never showing the slightest emotion, and savouring the brains of subjects that have been entirely broken through psychological and pshysical torture. On top of this, Thiliossk went first to protect their research after the crash, rather than the elder brain, which has pushed them to the bottom of the remaining hierarchy.",
+        "Thiliossk's responsibilities lie in the preservation of brains and other organs, specifically those of spellcasters, that can in turn protect Zellix'Phor from those who would do it harm. In addition, their biological research assists Luzgrigaul's psionic infusion technology, leading to better equipped thralls and slaves.",
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "name": "Tharcereli's Traits",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Ideal",
+                  "entries": [
+                    "'Thiliossk does their best work when given the freedom to experiment.'"
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Bond",
+                  "entries": [
+                    "'Thiliossk has important research that must be protected at all costs.'"
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Flaw",
+                  "entries": [
+                    "'Thiliossk has no empathy. Emotions are chemical and hormonal. They belong to prey, not predator.'"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "Mind Flayer Attendants",
+          "entries": [
+            "The colony of Zellix'Phor consists of many mind flayers, but some of the most notable of the community have been promoted to the rank of attendant—illithds who unique strengths make them most useful to the elder brain, and who act as its council."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/CallfromtheDeep/creature/Thiliossk.jpg"
+          }
+        }
+      ]
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Thiliossk"
+  },
+  "mainSource": {
+    "source": "CallfromtheDeep",
+    "page": 208
+  },
+  "allSources": [
+    {
+      "source": "CallfromtheDeep",
+      "page": 208
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

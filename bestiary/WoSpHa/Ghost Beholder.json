@@ -1,0 +1,1023 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Ghost Beholder|WoSpHa",
+  "id": "Ghost Beholder|WoSpHa",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Ghost"
+  ],
+  "type": "undead",
+  "environment": [
+    "Any"
+  ],
+  "treasure": [
+    "Any"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "Natural Armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d10+80"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "darkvison 120 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Common plus one other language"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "variant": "",
+    "token": "",
+    "hasToken": "",
+    "hasFluff": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Ghost Beholder",
+    "source": "WoSpHa",
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "ac": 20,
+        "from": [
+          "Natural Armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 190,
+      "formula": "20d10+80"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 40,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "str": 16,
+    "dex": 13,
+    "con": 12,
+    "int": 2,
+    "wis": 11,
+    "cha": 7,
+    "save": {
+      "con": "+7",
+      "wis": "+5"
+    },
+    "skill": {
+      "perception": "+8"
+    },
+    "senses": [
+      "darkvison 120 ft."
+    ],
+    "passive": 18,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "cold",
+          "piercing",
+          "slashing",
+          "thunder"
+        ]
+      }
+    ],
+    "immune": [
+      {
+        "immune": [
+          "necrotic",
+          "poison"
+        ]
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "grappled",
+      "frightened",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained"
+    ],
+    "languages": [
+      "Common plus one other language"
+    ],
+    "cr": "8",
+    "spellcasting": [
+      {
+        "name": "Etherealness",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The ghost casts the {@spell Etherealness|XPHB} spell, requiring no spell components and using Charisma as the spellcasting ability. When used in this manner the ghost steps into the Material Plane instead of the Border Ethereal."
+        ],
+        "will": [
+          "{@spell Etherealness|XPHB}"
+        ],
+        "ability": "cha",
+        "displayAs": "action",
+        "hidden": [
+          "will"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Ethereal Sight",
+        "entries": [
+          "The ghost can see 60 feet into the Ethereal Plane when it is on the Material Plane."
+        ]
+      },
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The ghosts can move through other creatures and objects as if it is {@variantrule Difficult Terrain|XPHB}. It takes 5 ({@damage 1d10}) Force damage if it ends its turn inside an object or creature."
+        ]
+      },
+      {
+        "name": "Spectral Form",
+        "entries": [
+          "The ghost cannot move or pick up objects or creatures."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The ghost uses Eye Rays three times."
+        ]
+      },
+      {
+        "name": "Withering Bite",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+        ]
+      },
+      {
+        "name": "Horrifying Presence",
+        "entries": [
+          "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+        ]
+      },
+      {
+        "name": "Eye rays",
+        "entries": [
+          "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d6}; reroll if the ghost has already used that ray during this turn):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "1: Charm Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "name": "2: Fear Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "name": "3: Slowing Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "name": "4: Withering Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                ]
+              },
+              {
+                "name": "5: Sleep Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                ]
+              },
+              {
+                "name": "6: Death Ray",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Chilling Ghost Beholder",
+        "entries": [
+          "A Chilling Ghost Beholder Variant gets the following changes to its statblock:",
+          {
+            "name": "Damage Immunity",
+            "type": "entries",
+            "entries": [
+              "Cold"
+            ]
+          },
+          {
+            "name": "Eye Rays",
+            "type": "entries",
+            "entries": [
+              "Eye Rays now uses a {@dice 1d8} to decide the ray that is used and gets the following two added:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "7: Freeze Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail 1} The target has the {@condition Restrained|XPHB} condition and repeats the save at the end of its next turn, if it is still {@condition Restrained|XPHB}, ending the effect on itself on a success. {@actSaveFail 2}: The target has the {@condition Petrified|XPHB} condition instead of the {@condition Restrained|XPHB} condition."
+                    ]
+                  },
+                  {
+                    "name": "8: Icy Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 27 ({@damage 6d8}) Cold damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is reduced to 0 {@variantrule Hit Points|XPHB} they get the {@actSaveSuccessOrFail} condition."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "variant",
+        "name": "Energised Ghost Beholder",
+        "entries": [
+          "A Energised Ghost Beholder Variant gets the following changes to its statblock:",
+          {
+            "name": "Damage Resistance",
+            "type": "entries",
+            "entries": [
+              "Lightning"
+            ]
+          },
+          {
+            "name": "Eye Rays",
+            "type": "entries",
+            "entries": [
+              "Eye Rays now uses a {@dice 1d8} to decide the ray that is used and gets the following two added:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "7: Paralysing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                    ]
+                  },
+                  {
+                    "name": "8: Lightning Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. Failure: 10 ({@damage 3d6}) Lightning damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If one of the damage dice rolled was a 6, the lightning jumps to another creature within 30 feet of the original target. That creature also makes a Dexterity Saving Throw and the ghost rolls new damage. If another 6 is rolled the lightning jumps in a similar manner, until no 6 is rolled or until no creature, that hasn't been affected already, is within range."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "variant",
+        "name": "Hateful Ghost Beholder",
+        "entries": [
+          "A Hateful Ghost Beholder Variant gets the following changes to its statblock:",
+          {
+            "name": "Damage Resistance",
+            "type": "entries",
+            "entries": [
+              "Fire"
+            ]
+          },
+          {
+            "name": "Eye Rays",
+            "type": "entries",
+            "entries": [
+              "Eye Rays now uses a {@dice 1d8} to decide the ray that is used and gets the following two added:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "7: Burning Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. Failure: 27 ({@damage 6d8}) Fire damage and the target is set on fire, until it or another creature uses its action to douse them. While on fire the target takes {@damage 1d10} Fire damage at the start of each of their turns. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "8: Explosive Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}, the target and all creatures within 20 feet of it. {@actSaveFail} 14 ({@damage 4d6}) Fire damage. {@actSaveSuccess} Half damage."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "variant",
+        "name": "Poltergeist Ghost Beholder",
+        "entries": [
+          "A Poltergeist Ghost Beholder Variant gets the following changes to its statblock:",
+          {
+            "name": "Damage Resistance",
+            "type": "entries",
+            "entries": [
+              "Force"
+            ]
+          },
+          {
+            "name": "Eye Rays",
+            "type": "entries",
+            "entries": [
+              "Eye Rays now uses a {@dice 1d8} to decide the ray that is used and gets the following two added:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "7: Telekinetic Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave str} {@dc 14} (the target succeeds automatically if it is Gargantuan). {@actSaveFail} The ghost moves the target up to 30 feet in any direction. The target has the {@condition Restrained|XPHB} condition until the start of the beholder's next turn or until the beholder has the {@condition Incapacitated|XPHB} condition. The ghost can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container."
+                    ]
+                  },
+                  {
+                    "name": "8: Disintegration Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. {@actSaveFail} 27 ({@damage 6d8}) Force damage. If the target is a non-magical object or a creation of magical force, a 10-foot Cube of it disintegrates into dust. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is a creature and this damage reduces it to 0 {@variantrule Hit Points|XPHB}, it disintegrates into dust."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "variant",
+        "name": "Possession Ghost Beholder",
+        "entries": [
+          "A Possession Ghost Beholder Variant gets the following changes to its statblock:",
+          {
+            "name": "Damage Resistance",
+            "type": "entries",
+            "entries": [
+              "Psychic"
+            ]
+          },
+          {
+            "name": "Eye Rays",
+            "type": "entries",
+            "entries": [
+              "Eye Rays now uses a {@dice 1d8} to decide the ray that is used and gets the following two added:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "7: Domination Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} The target gets the {@condition Charmed|XPHB} condition and is under the effect of the {@spell Dominate Monster|XPHB} spell until the end of its next turn."
+                    ]
+                  },
+                  {
+                    "name": "8: Commanding Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} The target drops their held item and uses their {@variantrule Reaction|XPHB} to use all their movement to move away from the ghost."
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "token": {
+      "name": "Death Tyrant",
+      "source": "XMM"
+    },
+    "hasToken": true,
+    "hasFluff": true,
+    "_versions": [
+      {
+        "name": "Chilling Ghost Beholder",
+        "source": "WoSpHa",
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "piercing",
+              "slashing",
+              "thunder"
+            ]
+          }
+        ],
+        "immune": [
+          {
+            "immune": [
+              "cold",
+              "necrotic",
+              "poison"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Eye rays",
+            "entries": [
+              "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d8}; reroll if the ghost has already used that ray during this turn):",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "1: Charm Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "2: Fear Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "3: Slowing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "4: Withering Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                    ]
+                  },
+                  {
+                    "name": "5: Sleep Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                    ]
+                  },
+                  {
+                    "name": "6: Death Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                    ]
+                  },
+                  {
+                    "name": "7: Freeze Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail 1} The target has the {@condition Restrained|XPHB} condition and repeats the save at the end of its next turn, if it is still {@condition Restrained|XPHB}, ending the effect on itself on a success. {@actSaveFail 2}: The target has the {@condition Petrified|XPHB} condition instead of the {@condition Restrained|XPHB} condition."
+                    ]
+                  },
+                  {
+                    "name": "8: Icy Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 27 ({@damage 6d8}) Cold damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is reduced to 0 {@variantrule Hit Points|XPHB} they get the {@actSaveSuccessOrFail} condition."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ghost uses Eye Rays three times."
+            ]
+          },
+          {
+            "name": "Withering Bite",
+            "entries": [
+              "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+            ]
+          },
+          {
+            "name": "Horrifying Presence",
+            "entries": [
+              "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Energised Ghost Beholder",
+        "source": "WoSpHa",
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "cold",
+              "lightning",
+              "piercing",
+              "slashing",
+              "thunder"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Eye rays",
+            "entries": [
+              "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d8}; reroll if the ghost has already used that ray during this turn):",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "1: Charm Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "2: Fear Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "3: Slowing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "4: Withering Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                    ]
+                  },
+                  {
+                    "name": "5: Sleep Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                    ]
+                  },
+                  {
+                    "name": "6: Death Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                    ]
+                  },
+                  {
+                    "name": "7: Paralysing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} The target has the {@condition Paralyzed|XPHB} condition and repeats the save at the end of each of its turns, ending the effect on itself on a success. After 1 minute, it succeeds automatically."
+                    ]
+                  },
+                  {
+                    "name": "8: Lightning Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. Failure: 10 ({@damage 3d6}) Lightning damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If one of the damage dice rolled was a 6, the lightning jumps to another creature within 30 feet of the original target. That creature also makes a Dexterity Saving Throw and the ghost rolls new damage. If another 6 is rolled the lightning jumps in a similar manner, until no 6 is rolled or until no creature, that hasn't been affected already, is within range."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ghost uses Eye Rays three times."
+            ]
+          },
+          {
+            "name": "Withering Bite",
+            "entries": [
+              "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+            ]
+          },
+          {
+            "name": "Horrifying Presence",
+            "entries": [
+              "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hateful Ghost Beholder",
+        "source": "WoSpHa",
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "cold",
+              "fire",
+              "piercing",
+              "slashing",
+              "thunder"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Eye rays",
+            "entries": [
+              "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d8}; reroll if the ghost has already used that ray during this turn):",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "1: Charm Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "2: Fear Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "3: Slowing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "4: Withering Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                    ]
+                  },
+                  {
+                    "name": "5: Sleep Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                    ]
+                  },
+                  {
+                    "name": "6: Death Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                    ]
+                  },
+                  {
+                    "name": "7:",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. Failure: 27 ({@damage 6d8}) Fire damage and the target is set on fire, until it or another creature uses its action to douse them. While on fire the target takes {@damage 1d10} Fire damage at the start of each of their turns. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "8: Explosive Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}, the target and all creatures within 20 feet of it. {@actSaveFail} 14 ({@damage 4d6}) Fire damage. {@actSaveSuccess} Half damage."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ghost uses Eye Rays three times."
+            ]
+          },
+          {
+            "name": "Withering Bite",
+            "entries": [
+              "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+            ]
+          },
+          {
+            "name": "Horrifying Presence",
+            "entries": [
+              "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Poltergeist Ghost Beholder",
+        "source": "WoSpHa",
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "cold",
+              "force",
+              "piercing",
+              "slashing",
+              "thunder"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Eye rays",
+            "entries": [
+              "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d8}; reroll if the ghost has already used that ray during this turn):",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "1: Charm Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "2: Fear Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "3: Slowing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "4: Withering Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                    ]
+                  },
+                  {
+                    "name": "5: Sleep Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                    ]
+                  },
+                  {
+                    "name": "6: Death Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                    ]
+                  },
+                  {
+                    "name": "7: Telekinetic",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave str} {@dc 14} (the target succeeds automatically if it is Gargantuan). {@actSaveFail} The ghost moves the target up to 30 feet in any direction. The target has the {@condition Restrained|XPHB} condition until the start of the beholder's next turn or until the beholder has the {@condition Incapacitated|XPHB} condition. The ghost can also exert fine control on objects with this ray, such as manipulating a tool or opening a door or container."
+                    ]
+                  },
+                  {
+                    "name": "8: Disintegration Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave dex} {@dc 14}. {@actSaveFail} 27 ({@damage 6d8}) Force damage. If the target is a non-magical object or a creation of magical force, a 10-foot Cube of it disintegrates into dust. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} If the target is a creature and this damage reduces it to 0 {@variantrule Hit Points|XPHB}, it disintegrates into dust."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ghost uses Eye Rays three times."
+            ]
+          },
+          {
+            "name": "Withering Bite",
+            "entries": [
+              "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+            ]
+          },
+          {
+            "name": "Horrifying Presence",
+            "entries": [
+              "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Possession Ghost Beholder",
+        "source": "WoSpHa",
+        "resist": [
+          {
+            "resist": [
+              "bludgeoning",
+              "cold",
+              "piercing",
+              "psychic",
+              "slashing",
+              "thunder"
+            ]
+          }
+        ],
+        "action": [
+          {
+            "name": "Eye rays",
+            "entries": [
+              "The ghost randomly shoots one of the following magical rays at a target it can see within 120 feet of itself (roll {@dice 1d8}; reroll if the ghost has already used that ray during this turn):",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "name": "1: Charm Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 13 ({@damage 3d8}) Psychic damage, and the target has the {@condition Charmed|XPHB} condition for 1 hour or until it takes damage. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "2: Fear Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} 14 ({@damage 4d6}) Psychic damage, and the target has the {@damage Frightened|XPHB} condition until the end of its next turn. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "3: Slowing Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage. Until the end of the target's next turn, the target's Speed halved; the target can't take {@variantrule Reaction|XPHB|Reactions}; and it can take either an {@variantrule Action|XPHB} or a {@variantrule Bonus Action|XPHB} on its turn, not both. {@actSaveSuccess} Half damage only."
+                    ]
+                  },
+                  {
+                    "name": "4: Withering Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 18 ({@damage 4d8}) Necrotic damage, and the target can't regain {@variantrule Hit Points|XPHB} until the end of its next turn. {@actSaveSuccess} Only half damage."
+                    ]
+                  },
+                  {
+                    "name": "5: Sleep Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14} (the target succeeds automatically if it is a Construct or an Undead). {@actSaveFail} The target has the {@condition Unconscious|XPHB} condition for 1 minute. The condition ends early if the target takes damage or a creature within 5 feet of it takes an {@variantrule Action|XPHB} to wake it."
+                    ]
+                  },
+                  {
+                    "name": "6: Death Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave con} {@dc 14}. {@actSaveFail} 36 ({@damage 8d8}) Necrotic damage. {@actSaveSuccess} Half damage. {@actSaveSuccessOrFail} The target dies if the ray reduces it to 0 {@variantrule Hit Points|XPHB}. A target that dies in this manner instantly appears as a Common Ghost, which is under the beholder ghost's control."
+                    ]
+                  },
+                  {
+                    "name": "7: Domination Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} The target gets the {@condition Charmed|XPHB} condition and is under the effect of the {@spell Dominate Monster|XPHB} spell until the end of its next turn."
+                    ]
+                  },
+                  {
+                    "name": "8: Commanding Ray",
+                    "type": "item",
+                    "entries": [
+                      "{@actSave wis} {@dc 14}. {@actSaveFail} The target drops their held item and uses their {@variantrule Reaction|XPHB} to use all their movement to move away from the ghost."
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Multiattack",
+            "entries": [
+              "The ghost uses Eye Rays three times."
+            ]
+          },
+          {
+            "name": "Withering Bite",
+            "entries": [
+              "{@atkr m} {@hit 6}, reach 5 ft. {@h}13 ({@damage 3d6+3}) Necrotic damage."
+            ]
+          },
+          {
+            "name": "Horrifying Presence",
+            "entries": [
+              "{@actSave wis} {@dc 14}, each creature in a 60-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} that can hear the ghost and isn't an Undead. {@actSaveFail} 13 ({@damage 3d6+3}) Psychic damage, and the target has the {@condition Frightened|XPHB} condition until the start of the ghost's next turn. {@actSaveSuccess} The target is immune to this ghost's Horrifying Visage for 24 hours."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Ghost Beholder"
+  },
+  "mainSource": {
+    "source": "WoSpHa",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "WoSpHa",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

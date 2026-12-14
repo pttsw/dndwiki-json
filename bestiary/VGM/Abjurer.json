@@ -1,0 +1,392 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Abjurer|VGM",
+  "id": "Abjurer|VGM",
+  "Rules2024": false,
+  "source": "VGM",
+  "page": 209,
+  "displayName": {
+    "zh": "防护师",
+    "en": "Abjurer"
+  },
+  "mainSource": {
+    "source": "VGM",
+    "page": 209
+  },
+  "allSources": [
+    {
+      "source": "VGM",
+      "page": 209
+    },
+    {
+      "source": "MPMM",
+      "page": 260
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "any race"
+    ]
+  },
+  "str": 9,
+  "dex": 14,
+  "con": 14,
+  "int": 18,
+  "wis": 12,
+  "cha": 11,
+  "save": {
+    "int": "+8",
+    "wis": "+5"
+  },
+  "cr": "9",
+  "environment": [
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/abjurer.opus"
+  },
+  "languageTags": [
+    "X"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "damageTagsSpell": [
+    "C",
+    "F",
+    "N",
+    "O"
+  ],
+  "spellcastingTags": [
+    "CW"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "constitution",
+    "dexterity",
+    "intelligence",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Abjurer Wizard|MPMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Abjurer Wizard|MPMM"
+  ],
+  "zh": {
+    "name": "防护师",
+    "reprintedAs": [
+      "防护法师|MPMM"
+    ],
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 84,
+      "formula": "13d8 + 26"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 11,
+    "languages": [
+      "任意四门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "该防护师是一名 13 级施法者。其施法属性为智力（法术豁免{@dc 16}，法术攻击{@hit 8}命中）。该防护师准备了以下法师法术："
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell 剑刃防护}",
+              "{@spell 舞光术}",
+              "{@spell 修复术}",
+              "{@spell 传讯术}",
+              "{@spell 冷冻射线}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell 警报术}*",
+              "{@spell 法师护甲}*",
+              "{@spell 魔法飞弹}",
+              "{@spell 护盾术}*"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 秘法锁}*",
+              "{@spell 隐形术}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 法术反制}*",
+              "{@spell 解除魔法}*",
+              "{@spell 火球术}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell 放逐术}*",
+              "{@spell 石肤术}*"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 2,
+            "spells": [
+              "{@spell 寒冰锥}",
+              "{@spell 力场墙}"
+            ],
+            "level": 5
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell 石化术}",
+              "{@spell 法术无效结界}*"
+            ],
+            "level": 6
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell 徽记术}*",
+              "{@spell 传送术}"
+            ],
+            "level": 7
+          }
+        ],
+        "footerEntries": [
+          "*1 环或更高的防护学派法术"
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Arcane Ward",
+        "name": "奥术守御",
+        "entries": [
+          "防护师拥有一个具有 30 点生命值的魔法守御。每当防护师受到伤害时，该守御会代替承受伤害。如果守御的生命值被降至 0，防护师承受任何剩余伤害。当防护师施放 1 环或更高级别的防护法术时，守御恢复等同于该法术等级两倍数值的生命值。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Quarterstaff",
+        "name": "长棍",
+        "entries": [
+          "{@atk mw} {@hit 3}命中，触及 5 尺，单一目标。{@h}2（{@damage 1d6 - 1}）钝击伤害，或如果使用两只手做一次近战攻击则造成 3（{@damage 1d8 - 1}）钝击伤害。"
+        ]
+      }
+    ],
+    "attachedItems": [
+      "长棍|phb"
+    ],
+    "ENG_name": "Abjurer"
+  },
+  "en": {
+    "name": "Abjurer",
+    "reprintedAs": [
+      "Abjurer Wizard|MPMM"
+    ],
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 84,
+      "formula": "13d8 + 26"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 11,
+    "languages": [
+      "any four languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The abjurer is a 13th-level spellcaster. Its spellcasting ability is Intelligence (spell save {@dc 16}, {@hit 8} to hit with spell attacks). The abjurer has the following wizard spells prepared:"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell blade ward}",
+              "{@spell dancing lights}",
+              "{@spell mending}",
+              "{@spell message}",
+              "{@spell ray of frost}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell alarm}*",
+              "{@spell mage armor}*",
+              "{@spell magic missile}",
+              "{@spell shield}*"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell arcane lock}*",
+              "{@spell invisibility}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell counterspell}*",
+              "{@spell dispel magic}*",
+              "{@spell fireball}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell banishment}*",
+              "{@spell stoneskin}*"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 2,
+            "spells": [
+              "{@spell cone of cold}",
+              "{@spell wall of force}"
+            ],
+            "level": 5
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell flesh to stone}",
+              "{@spell globe of invulnerability}*"
+            ],
+            "level": 6
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell symbol}*",
+              "{@spell teleport}"
+            ],
+            "level": 7
+          }
+        ],
+        "footerEntries": [
+          "*Abjuration spell of 1st level or higher"
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Arcane Ward",
+        "entries": [
+          "The abjurer has a magical ward that has 30 hit points. Whenever the abjurer takes damage, the ward takes the damage instead. If the ward is reduced to 0 hit points, the abjurer takes any remaining damage. When the abjurer casts an abjuration spell of 1st level or higher, the ward regains a number of hit points equal to twice the level of the spell."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Quarterstaff",
+        "entries": [
+          "{@atk mw} {@hit 3} to hit, reach 5 ft., one target. {@h}2 ({@damage 1d6 - 1}) bludgeoning damage, or 3 ({@damage 1d8 - 1}) bludgeoning damage if used with two hands."
+        ]
+      }
+    ],
+    "attachedItems": [
+      "quarterstaff|phb"
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "Abjurers are specialist wizards who feel secure when warded by layers of magical power. Kings, nobles, and other wealthy individuals commonly hire abjurers to cast protective spells on their homes and vaults."
+          ]
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "防护师是专精法师，他们在受层层魔法力量保护时感到安全。国王、贵族们和其他富裕的个体通常会雇佣防护师在他们的住所和宝库上施放防护法术。"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Wraith|FleeMortals",
+  "id": "Wraith|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 248,
+  "displayName": {
+    "zh": "邪灵",
+    "en": "Wraith"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 248
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 248
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "undead",
+    "tags": [
+      "incorporeal",
+      "Controller"
+    ]
+  },
+  "str": 6,
+  "dex": 14,
+  "con": 15,
+  "int": 12,
+  "wis": 14,
+  "cha": 17,
+  "immune": [
+    "poison",
+    "psychic"
+  ],
+  "cr": "5",
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "LF"
+  ],
+  "damageTags": [
+    "O",
+    "Y"
+  ],
+  "miscTags": [
+    "AOE"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "wisdom"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Wraith.webp"
+        },
+        "width": 777,
+        "height": 911
+      }
+    ]
+  },
+  "foundryTokenScale": 2,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "邪灵",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 58,
+      "formula": "9d8 + 18"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 60,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "resist": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "necrotic",
+      "thunder",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自寻常攻击",
+        "cond": true
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "晕眩|FleeMortals",
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "unconscious"
+    ],
+    "languages": [
+      "他们在生命中所知晓的语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Agonizing Phasing",
+        "name": "痛苦相位",
+        "entries": [
+          "邪灵可以像穿过困难地形一样穿过其他生物和物件。如果邪灵在物件内结束其回合，它将受到5（{@damage 1d10}）力场伤害。当一个邪灵在一个回合中第一次穿过一个生物时，该生物将受到5（{@damage 1d10}）心灵伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Throes of Oblivion",
+        "name": "湮灭之痛",
+        "entries": [
+          "当邪灵死亡时，他们会向内坍缩，产生一阵痛苦的心灵能量爆发。邪灵20尺范围内的每个生物必须进行一次{@dc 14}体质豁免检定，豁免失败则受到18（{@damage 4d8}）心灵伤害，豁免成功则只受到一半伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Agonizing Touch",
+        "name": "痛苦接触",
+        "entries": [
+          "{@atk ms} {@hit 6}命中，触及5尺，一个生物。{@h}14（{@damage 4d6}）心灵伤害，且目标必须成功通过{@dc 14}感知豁免检定否则陷入{@condition 晕眩|FleeMortals}状态（豁免在回合结束时结束）。",
+          "每当一个目标以这种方式在豁免检定中失败以结束{@condition 晕眩|FleeMortals}状态时，其生命值上限减半。此效应可叠加，且该减益持续至目标完成一次短休或长休。",
+          "如果一个类人生物在被此攻击命中后的1分钟内死亡，他们的精魄会以恶灵的形式在距离该类人生物死亡地点最近的未占据空间内升起，并受邪灵的控制。"
+        ]
+      },
+      {
+        "ENG_name": "Psychic Enervation",
+        "name": "心灵汲能术",
+        "entries": [
+          "{@atk rs} {@hit 6}命中，范围60尺，一个生物。{@h}10（{@damage 3d6}）心灵伤害，且目标必须成功通过{@dc 14}感知豁免检定否则陷入{@condition 倒地}状态并对邪灵{@condition 恐慌}1分钟（豁免在回合结束时结束）。当以此方式处于{@condition 恐慌}状态时，目标无法站立。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Denied Vitality",
+        "name": "被剥夺的生命力",
+        "entries": [
+          "当一个邪灵能看见的30尺内的生物恢复生命值时，邪灵可以尝试削弱恢复该生物的生命能量。该生物必须成功通过{@dc 14}的体质豁免检定，否则只能恢复原本应恢复生命值数值的一半。"
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Wraith.png"
+    },
+    "conditionInflict": [
+      "晕眩|FleeMortals",
+      "prone"
+    ],
+    "ENG_name": "Wraith"
+  },
+  "en": {
+    "name": "Wraith",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "alignmentPrefix": "typically ",
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 58,
+      "formula": "9d8 + 18"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 60,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "resist": [
+      "acid",
+      "cold",
+      "fire",
+      "lightning",
+      "necrotic",
+      "thunder",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from mundane attacks",
+        "cond": true
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "dazed|fleemortals",
+      "exhaustion",
+      "grappled",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "prone",
+      "restrained",
+      "unconscious"
+    ],
+    "languages": [
+      "the languages they knew in life"
+    ],
+    "trait": [
+      {
+        "name": "Agonizing Phasing",
+        "entries": [
+          "The wraith can move through other creatures and objects as if they were difficult terrain. The wraith takes 5 ({@damage 1d10}) force damage if they end their turn inside an object. A creature takes 5 ({@damage 1d10}) psychic damage the first time a wraith passes through them on a turn."
+        ]
+      },
+      {
+        "name": "Throes of Oblivion",
+        "entries": [
+          "When the wraith dies, they collapse inward, creating a burst of painful psychic energy. Each creature within 20 feet of the wraith must make a {@dc 14} Constitution saving throw, taking 18 ({@damage 4d8}) psychic damage on a failed save, or half as much damage on a successful one."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Agonizing Touch",
+        "entries": [
+          "{@atk ms} {@hit 6} to hit, reach 5 ft., one creature. {@h}14 ({@damage 4d6}) psychic damage, and the target must succeed on a {@dc 14} Wisdom saving throw or be {@condition dazed|FleeMortals} (save ends at end of turn).",
+          "Each time a target {@condition dazed|FleeMortals} in this way fails a saving throw to end the condition, their hit point maximum is halved. This effect is cumulative, and the reduction lasts until the target finishes a short or long rest.",
+          "If a Humanoid dies within 1 minute of being hit by this attack, their spirit rises as a specter under the wraith's control in an unoccupied space nearest to where that Humanoid died."
+        ]
+      },
+      {
+        "name": "Psychic Enervation",
+        "entries": [
+          "{@atk rs} {@hit 6} to hit, range 60 ft., one creature. {@h}10 ({@damage 3d6}) psychic damage, and the target must succeed on a {@dc 14} Wisdom saving throw or fall {@condition prone} and be {@condition frightened} of the wraith for 1 minute (save ends at end of turn). While {@condition frightened} in this way, the target can't stand up."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Denied Vitality",
+        "entries": [
+          "When a creature who the wraith can see within 30 feet of them regains hit points, the wraith can attempt to sap the life energy restoring the creature. The creature must succeed on a {@dc 14} Constitution saving throw or only regain half the number of hit points they otherwise would regain."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Wraith.webp"
+    },
+    "conditionInflict": [
+      "dazed|fleemortals",
+      "prone"
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

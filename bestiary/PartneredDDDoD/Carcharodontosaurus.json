@@ -1,0 +1,305 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Carcharodontosaurus|PartneredDDDoD",
+  "id": "Carcharodontosaurus|PartneredDDDoD",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "PartneredDDDoD",
+  "size": [
+    "H"
+  ],
+  "type": {
+    "type": "beast",
+    "tags": [
+      "theropod"
+    ]
+  },
+  "str": 23,
+  "dex": 14,
+  "con": 20,
+  "int": 4,
+  "wis": 12,
+  "cha": 9,
+  "save": {
+    "str": "+8",
+    "dex": "+4",
+    "con": "+8",
+    "wis": "+4"
+  },
+  "resist": [
+    "slashing"
+  ],
+  "cr": "10",
+  "environment": [
+    "freshwater",
+    "coastal",
+    "forest",
+    "badlands",
+    "desert",
+    "grassland"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/PartneredDDDoD/bestiary/tokens/Carcharodontosaurus.webp"
+  },
+  "traitTags": [
+    "Legendary Resistances"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "MA",
+    "RCH"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "鲨齿龙",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "厚实皮肤与鳞片"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 181,
+      "formula": "18d12 + 73"
+    },
+    "speed": {
+      "walk": 60
+    },
+    "skill": {
+      "intimidation": "+5",
+      "survival": "+5"
+    },
+    "passive": 15,
+    "trait": [
+      {
+        "ENG_name": "Titanic Fighter",
+        "name": "泰坦斗士",
+        "entries": [
+          "鲨齿龙攻击体型为大型、巨型或超巨型的生物时具有{@variantrule 优势|XPHB}。鲨齿龙还对挥砍伤害具有{@variantrule 抗性|XPHB}（已计入上述数值）。"
+        ]
+      },
+      {
+        "ENG_name": "Legendary Resistance (1/Day)",
+        "name": "传奇抗性（1/日）",
+        "entries": [
+          "鲨齿龙{@variantrule 豁免检定|XPHB}失败时，可以改为豁免成功。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "鲨齿龙进行三次撕裂咬击攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Ripping Bite",
+        "name": "撕裂咬击",
+        "entries": [
+          "{@atkr m} {@hit 11}，触及10尺，单一目标。{@h}24（{@damage 4d8 + 6}）点穿刺伤害，并附加\"撕裂\"状态（见下文）。",
+          {
+            "ENG_name": "Condition: Torn",
+            "name": "状态：撕裂",
+            "type": "entries",
+            "entries": [
+              "处于撕裂状态的生物身上被撕掉了大块血肉，正大量出血。",
+              "在战斗中其回合开始时，或在战斗外每分钟，该生物承受以下效应：",
+              "{@actSave str} {@dc 18}。{@actSaveFail} 10（{@damage 3d6}）点挥砍伤害。{@actSaveSuccess} 伤害减半。",
+              "此状态持续存在，直到发生以下任一情形：",
+              {
+                "type": "list",
+                "items": [
+                  "该生物受到至少25{@variantrule 生命值|XPHB}的治疗。",
+                  "该生物完成一次{@variantrule 长休|XPHB}（休息期间不进行豁免，但若休息中断则重新开始）。",
+                  "对该生物成功通过一次{@dc 18}的{@skill 医药|XPHB}检定。",
+                  "对该生物施展了{@spell 次等复原术|XPHB}法术。",
+                  "它死亡。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Carcharodontosaurus (Magical Variant)",
+        "name": "鲨齿龙（魔法变种）",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "Hyper Adaptations",
+                "name": "超适应",
+                "entries": [
+                  "你可以选择或掷骰决定一项主要突变与两项次要突变（见\"你世界中的中生代爬行动物\"）。鲨齿龙获得这些突变。"
+                ]
+              }
+            ]
+          },
+          "legendary": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "ENG_name": "Adapt",
+                "name": "适应",
+                "entries": [
+                  "掷一颗{@dice d20}。掷出10至20时，你可以将鲨齿龙的一项突变替换为同一表格中由你选择的另一项突变；掷出1至9时，你必须将鲨齿龙的一项突变替换为从同一表格中随机决定的另一项突变。"
+                ]
+              }
+            ]
+          }
+        },
+        "cr": "12",
+        "legendaryActions": 1
+      }
+    ],
+    "ENG_name": "Carcharodontosaurus"
+  },
+  "en": {
+    "name": "Carcharodontosaurus",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "thick hide and scales"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 181,
+      "formula": "18d12 + 73"
+    },
+    "speed": {
+      "walk": 60
+    },
+    "skill": {
+      "intimidation": "+5",
+      "survival": "+5"
+    },
+    "passive": 15,
+    "trait": [
+      {
+        "name": "Titanic Fighter",
+        "entries": [
+          "Carcharodontosaurus has {@variantrule Advantage|XPHB} on attacks against creatures with a size category of Large, Huge, or Gargantuan. Carcharodontosaurus also has {@variantrule Resistance|XPHB} to Slashing damage (included above)."
+        ]
+      },
+      {
+        "name": "Legendary Resistance (1/Day)",
+        "entries": [
+          "If Carcharodontosaurus fails a {@variantrule Saving Throw|XPHB}, it can choose to succeed it instead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Carcharodontosaurus makes three Ripping Bite attacks."
+        ]
+      },
+      {
+        "name": "Ripping Bite",
+        "entries": [
+          "{@atkr m} {@hit 11}, reach 10 ft., one target. {@h}24 ({@damage 4d8 + 6}) Piercing damage and the 'Torn' condition (see below).",
+          {
+            "type": "entries",
+            "name": "Condition: Torn",
+            "entries": [
+              "A torn creature has had a large piece of flesh ripped away from its body and is bleeding heavily.",
+              "At the start of its turn in combat or every minute outside of combat, the creature suffers the following effect:",
+              "{@actSave str} {@dc 18}. {@actSaveFail} 10 ({@damage 3d6}) Slashing damage. {@actSaveSuccess} Half damage.",
+              "This condition persists until one of the following occurs:",
+              {
+                "type": "list",
+                "items": [
+                  "The creature is healed by at least 25 {@variantrule Hit Points|XPHB}.",
+                  "The creature completes a {@variantrule Long Rest|XPHB} (do not make saves while resting but begin again if the rest is interrupted).",
+                  "A {@dc 18} {@skill Medicine|XPHB} check is passed on the creature.",
+                  "A {@spell Lesser Restoration|XPHB} spell is cast on the creature.",
+                  "It dies."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Carcharodontosaurus (Magical Variant)",
+        "source": "PartneredDDDoD",
+        "_mod": {
+          "trait": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Hyper Adaptations",
+                "entries": [
+                  "You may choose or roll for one major mutation and two minor mutations (see Mesozoic Reptiles in Your Worlds). Carcharodontosaurus gains these mutations."
+                ]
+              }
+            ]
+          },
+          "legendary": {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Adapt",
+                "entries": [
+                  "Roll a {@dice d20}, on a 10 to 20, you may replace one of Carcharodontosaurus' mutations with another of your choice from the same table. On the roll of a 1 to 9 you must replace one of Carcharodontosaurus' mutations with another randomly determined mutation from the same table."
+                ]
+              }
+            ]
+          }
+        },
+        "cr": "12",
+        "legendaryActions": 1
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "displayName": {
+    "zh": "鲨齿龙",
+    "en": "Carcharodontosaurus"
+  },
+  "mainSource": {
+    "source": "PartneredDDDoD",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredDDDoD",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

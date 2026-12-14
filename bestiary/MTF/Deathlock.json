@@ -1,0 +1,716 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Deathlock|MTF",
+  "id": "Deathlock|MTF",
+  "Rules2024": false,
+  "source": "MTF",
+  "page": 128,
+  "displayName": {
+    "zh": "败契者",
+    "en": "Deathlock"
+  },
+  "mainSource": {
+    "source": "MTF",
+    "page": 128
+  },
+  "allSources": [
+    {
+      "source": "MTF",
+      "page": 128
+    },
+    {
+      "source": "MPMM",
+      "page": 86
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "undead",
+  "str": 11,
+  "dex": 15,
+  "con": 10,
+  "int": 14,
+  "wis": 12,
+  "cha": 16,
+  "save": {
+    "int": "+4",
+    "cha": "+5"
+  },
+  "immune": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "cr": "4",
+  "environment": [
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/deathlock.opus"
+  },
+  "traitTags": [
+    "Turn Resistance"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "LF"
+  ],
+  "damageTags": [
+    "N"
+  ],
+  "damageTagsSpell": [
+    "A",
+    "C",
+    "N",
+    "O"
+  ],
+  "spellcastingTags": [
+    "CL",
+    "I"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "savingThrowForcedSpell": [
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Deathlock|MPMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Deathlock|MPMM"
+  ],
+  "zh": {
+    "name": "败契者",
+    "reprintedAs": [
+      "败契者|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 36,
+      "formula": "8d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "history": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "resist": [
+      "necrotic",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "非银质武器且非魔法攻击的",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "它生前知道的语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Innate Spellcasting",
+        "name": "天生施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "败契者天生的施法能力基于魅力（法术豁免{@dc 13}）。它天生能施放以下法术，且不需要材料成分。"
+        ],
+        "will": [
+          "{@spell 侦测魔法}",
+          "{@spell 易容术}",
+          "{@spell 法师护甲}"
+        ],
+        "ability": "cha"
+      },
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "败契者是一名 5 级施法者，它的施法能力基于魅力（法术豁免{@dc 13}，法术攻击加值{@hit 5}）。每当它完成一次短休或长休，它恢复所有消耗的法术位。它已知以下魔契师法术："
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell 颤栗之触}",
+              "{@spell 魔能爆}",
+              "{@spell 法师之手}"
+            ],
+            "level": 0
+          },
+          {
+            "lower": 1,
+            "slots": 2,
+            "spells": [
+              "{@spell 哈达之臂}",
+              "{@spell 解除魔法}",
+              "{@spell 定身类人}",
+              "{@spell 哈达之欲}",
+              "{@spell 隐形术}",
+              "{@spell 蛛行术}"
+            ],
+            "level": 3
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Turn Resistance",
+        "name": "驱散抗性",
+        "entries": [
+          "败契者在对抗任意驱散亡灵的效果的豁免上获得优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Deathly Claw",
+        "name": "亡者之爪",
+        "entries": [
+          "{@atk mw} 命中{@hit 4}，触及 5 尺，单一目标。{@h}9（{@damage 2d6 + 2}）暗蚀伤害。"
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "ENG_name": "Patron-Specific Spells",
+        "name": "败契者特殊法术",
+        "type": "inset",
+        "entries": [
+          "你可以通过根据不同宗主来更换败契者法术列表中的一些甚至所有法术，从而自定义你的败契者。以下是一些例子。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "至高妖精宗主：{@spell 闪现术}，{@spell 妖火}，{@spell 哈达之欲}，{@spell 催眠图纹}，{@spell 魅影之力}，{@spell 睡眠术}",
+              "邪魔宗主：{@spell 目盲术/耳聋术}，{@spell 燃烧之手}，{@spell 命令术}，{@spell 火球术}，{@spell 炼狱叱喝}，{@spell 灼热射线}",
+              "旧日支配者宗主：{@spell 黯冰狱铠}，{@spell 侦测思想}，{@spell 不谐低语}，{@spell 哈达之欲}，{@spell 塔莎狂笑术}，{@spell 魅影之力}"
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Deathlock (Archfey Patron)",
+        "name": "败契者（至高妖精宗主）",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "施法",
+            "items": {
+              "ENG_name": "Spellcasting",
+              "name": "施法",
+              "headerEntries": [
+                "败契者是一名 5 级施法者，它的施法能力基于魅力（法术豁免{@dc 13}，法术攻击加值{@hit 5}）。每当它完成一次短休或长休，它恢复所有消耗的法术位。它已知以下魔契师法术："
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell 颤栗之触}",
+                    "{@spell 魔能爆}",
+                    "{@spell 法师之手}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell 闪现术}",
+                    "{@spell 妖火}",
+                    "{@spell 哈达之欲}",
+                    "{@spell 催眠图纹}",
+                    "{@spell 魅影之力}",
+                    "{@spell 睡眠术}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "ENG_name": "Deathlock (Fiend Patron)",
+        "name": "败契者（邪魔宗主）",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "施法",
+            "items": {
+              "ENG_name": "Spellcasting",
+              "name": "施法",
+              "headerEntries": [
+                "败契者是一名 5 级施法者，它的施法能力基于魅力（法术豁免{@dc 13}，法术攻击加值{@hit 5}）。每当它完成一次短休或长休，它恢复所有消耗的法术位。它已知以下魔契师法术："
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell 颤栗之触}",
+                    "{@spell 魔能爆}",
+                    "{@spell 法师之手}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell 目盲术/耳聋术}",
+                    "{@spell 燃烧之手}",
+                    "{@spell 命令术}",
+                    "{@spell 火球术}",
+                    "{@spell 炼狱叱喝}",
+                    "{@spell 灼热射线}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "ENG_name": "Deathlock (Great Old One Patron)",
+        "name": "败契者（旧日支配者宗主）",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "施法",
+            "items": {
+              "ENG_name": "Spellcasting",
+              "name": "施法",
+              "headerEntries": [
+                "败契者是一名 5 级施法者，它的施法能力基于魅力（法术豁免{@dc 13}，法术攻击加值{@hit 5}）。每当它完成一次短休或长休，它恢复所有消耗的法术位。它已知以下魔契师法术："
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell 颤栗之触}",
+                    "{@spell 魔能爆}",
+                    "{@spell 法师之手}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell 黯冰狱铠}",
+                    "{@spell 侦测思想}",
+                    "{@spell 不谐低语}",
+                    "{@spell 哈达之欲}",
+                    "{@spell 塔莎狂笑术}",
+                    "{@spell 魅影之力}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      }
+    ],
+    "ENG_name": "Deathlock"
+  },
+  "en": {
+    "name": "Deathlock",
+    "reprintedAs": [
+      "Deathlock|MPMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 36,
+      "formula": "8d8"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+4",
+      "history": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 11,
+    "resist": [
+      "necrotic",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks that aren't silvered",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "the languages it knew in life"
+    ],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The deathlock's innate spellcasting ability is Charisma (spell save {@dc 13}). It can innately cast the following spells, requiring no material components:"
+        ],
+        "will": [
+          "{@spell detect magic}",
+          "{@spell disguise self}",
+          "{@spell mage armor}"
+        ],
+        "ability": "cha"
+      },
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell chill touch}",
+              "{@spell eldritch blast}",
+              "{@spell mage hand}"
+            ],
+            "level": 0
+          },
+          {
+            "lower": 1,
+            "slots": 2,
+            "spells": [
+              "{@spell arms of Hadar}",
+              "{@spell dispel magic}",
+              "{@spell hold person}",
+              "{@spell hunger of Hadar}",
+              "{@spell invisibility}",
+              "{@spell spider climb}"
+            ],
+            "level": 3
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Turn Resistance",
+        "entries": [
+          "The deathlock has advantage on saving throws against any effect that turns undead."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Deathly Claw",
+        "entries": [
+          "{@atk mw} {@hit 4} to hit, reach 5 ft., one target. {@h}9 ({@damage 2d6 + 2}) necrotic damage."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "inset",
+        "name": "Patron-Specific Spells",
+        "entries": [
+          "You can customize a deathlock by replacing some or all of the spells in its Spellcasting trait with spells specific to its patron. Here are examples.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "Archfey patron: {@spell blink}, {@spell faerie fire}, {@spell hunger of Hadar}, {@spell hypnotic pattern}, {@spell phantasmal force}, {@spell sleep}",
+              "Fiend patron: {@spell blindness/deafness}, {@spell burning hands}, {@spell command}, {@spell fireball}, {@spell hellish rebuke}, {@spell scorching ray}",
+              "Great Old One patron: {@spell armor of Agathys}, {@spell detect thoughts}, {@spell dissonant whispers}, {@spell hunger of Hadar}, {@spell Tasha's hideous laughter}, {@spell phantasmal force}"
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Deathlock (Archfey Patron)",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "Spellcasting",
+            "items": {
+              "name": "Spellcasting",
+              "headerEntries": [
+                "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:"
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell chill touch}",
+                    "{@spell eldritch blast}",
+                    "{@spell mage hand}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell blink}",
+                    "{@spell faerie fire}",
+                    "{@spell hunger of Hadar}",
+                    "{@spell hypnotic pattern}",
+                    "{@spell phantasmal force}",
+                    "{@spell sleep}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "name": "Deathlock (Fiend Patron)",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "Spellcasting",
+            "items": {
+              "name": "Spellcasting",
+              "headerEntries": [
+                "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:"
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell chill touch}",
+                    "{@spell eldritch blast}",
+                    "{@spell mage hand}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell blindness/deafness}",
+                    "{@spell burning hands}",
+                    "{@spell command}",
+                    "{@spell fireball}",
+                    "{@spell hellish rebuke}",
+                    "{@spell scorching ray}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      },
+      {
+        "name": "Deathlock (Great Old One Patron)",
+        "source": "MTF",
+        "_mod": {
+          "spellcasting": {
+            "mode": "replaceArr",
+            "replace": "Spellcasting",
+            "items": {
+              "name": "Spellcasting",
+              "headerEntries": [
+                "The deathlock is a 5th-level spellcaster. Its spellcasting ability is Charisma (spell save {@dc 13}, {@hit 5} to hit with spell attacks). It regains its expended spell slots when it finishes a short or long rest. It knows the following warlock spells:"
+              ],
+              "spells": {
+                "0": {
+                  "spells": [
+                    "{@spell chill touch}",
+                    "{@spell eldritch blast}",
+                    "{@spell mage hand}"
+                  ]
+                },
+                "3": {
+                  "lower": 1,
+                  "slots": 2,
+                  "spells": [
+                    "{@spell armor of Agathys}",
+                    "{@spell detect thoughts}",
+                    "{@spell dissonant whispers}",
+                    "{@spell hunger of Hadar}",
+                    "{@spell Tasha's hideous laughter}",
+                    "{@spell phantasmal force}"
+                  ]
+                }
+              },
+              "ability": "cha"
+            }
+          }
+        },
+        "variant": null
+      }
+    ]
+  },
+  "bestiaries": [
+    "Deathlock Mastermind|MTF",
+    "Deathlock Wight|MTF"
+  ],
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "section",
+          "name": "Deathlock",
+          "entries": [
+            "The forging of a pact between a warlock and a patron is no minor occasion—at least not for the warlock. The consequences of breaking that pact can be dire and, in some cases, lethal. A warlock who fails to live up to a bargain with an evil patron runs the risk of rising from the dead as a deathlock, a foul undead driven to serve its otherworldly patron from beyond the grave.",
+            "An extraordinarily powerful necromancer might also discover the dark methods of creating a deathlock and then bind it to service, acting in this respect as the deathlock's patron.",
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    {
+                      "type": "entries",
+                      "name": "Obedient and Obsessed",
+                      "entries": [
+                        "An overpowering urge to serve consumes the mind of a newly awakened deathlock. All goals and ambitions it had in life that don't please its patron fall away as its master's desires become the purpose that drives the deathlock. The creature immediately resumes work on its patron's behalf. Accomplishing a difficult goal might mean the deathlock is forced to serve another powerful creature or might entail in gathering servants of its own.",
+                        "Whatever the goal, it always reflects the patron's interests, ranging from small-scale concerns to matters of cosmic scope. A deathlock in the thrall of a fiend might work to destroy a specific temple dedicated to a good god, while one that serves a Great Old One could be charged with hunting for the materials needed to call forth a horrifying entity into the world."
+                      ]
+                    },
+                    {
+                      "type": "entries",
+                      "name": "Undead Nature",
+                      "entries": [
+                        "A deathlock doesn't require air, food, drink, or sleep."
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MTF/Deathlock.webp"
+          },
+          "width": 526,
+          "height": 800,
+          "credit": "Cory Trego-Erdner"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "ENG_name": "Deathlock",
+          "name": "败契者",
+          "type": "section",
+          "entries": [
+            "魔契师和宗主之间缔造的契约可并不是一件小事——起码对魔契师本身来说不是。打破这一契约可能会引发某些可怖、甚至是致命的后果。一位未能履行他与宗主达成的契约的魔契师可能会面临死去并被转化为败契者的风险——成为肮脏邪恶的亡灵，踏出墓穴继续为他超乎自然的宗主服务。",
+            "一名特别强大的死灵法师也可能会发现创造败契者的黑暗手段，并将自己摆在宗主一般的地位来令这些败契者提供服务。",
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "entries",
+                  "entries": [
+                    {
+                      "ENG_name": "Obedient and Obsessed",
+                      "name": "服从与痴迷",
+                      "type": "entries",
+                      "entries": [
+                        "新近苏醒的败契者的思绪被无法抵挡的服务欲望淹没占据。它全身心的夙愿就是唯宗主是从，彻底为其主人的愿望驱使。这一生物将立即继续为它的宗主工作。完成一个困难的目标可能会意味着败契者需要被迫为其他强大生物服务，或是寻找一些自己的仆役。",
+                        "无论目标是什么，涉及规模或小或大，都反映了宗主的兴趣。受邪魔奴役的败契者可能会为摧毁一座参拜善神的圣殿而努力，而在旧日支配者旗下的败契者也许会被指派寻找将一个可怕实体召入世界所需的材料。"
+                      ]
+                    },
+                    {
+                      "ENG_name": "Undead Nature",
+                      "name": "亡灵本质",
+                      "type": "entries",
+                      "entries": [
+                        "败契者不需要空气、饮食或睡眠。"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MTF/Deathlock.webp"
+          },
+          "width": 526,
+          "height": 800,
+          "credit": "Cory Trego-Erdner"
+        }
+      ]
+    }
+  }
+}

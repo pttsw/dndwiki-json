@@ -1,0 +1,203 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gorgon|XMM",
+  "id": "Gorgon|XMM",
+  "Rules2024": true,
+  "source": "XMM",
+  "page": 148,
+  "displayName": {
+    "zh": "石化铁牛",
+    "en": "Gorgon"
+  },
+  "mainSource": {
+    "source": "XMM",
+    "page": 148
+  },
+  "allSources": [
+    {
+      "source": "XMM",
+      "page": 148
+    },
+    {
+      "source": "MM",
+      "page": 171
+    }
+  ],
+  "translator": "Balduo 等",
+  "srd52": true,
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "str": 20,
+  "dex": 11,
+  "con": 18,
+  "int": 2,
+  "wis": 12,
+  "cha": 7,
+  "conditionImmune": [
+    "exhaustion",
+    "petrified"
+  ],
+  "cr": "5",
+  "environment": [
+    "forest",
+    "grassland",
+    "hill"
+  ],
+  "treasure": [
+    "any"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/gorgon.opus"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Breath Weapon"
+  ],
+  "damageTags": [
+    "B",
+    "P"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflict": [
+    "petrified",
+    "prone",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Gorgon|MM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Gorgon|MM"
+  ],
+  "zh": {
+    "name": "石化铁牛",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 114,
+      "formula": "12d10 + 48"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "perception": "+7"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 17,
+    "action": [
+      {
+        "ENG_name": "Gore",
+        "name": "顶撞",
+        "entries": [
+          "{@atkr m} {@hit 8}，触及 5 尺。{@h}18（{@damage 2d12 + 5}）穿刺伤害。若目标为不超过大型的生物且铁牛在此次攻击前立即向着目标直线移动了 20+尺，则目标陷入{@condition 倒地|XPHB}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Petrifying Breath {@recharge 5}",
+        "name": "石化吐息 {@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 15}，30 尺{@variantrule 锥状 [效应区域]|XPHB|锥状}区域内的每名生物。{@actSaveFail 1} 目标陷入{@condition 束缚|XPHB}状态，在其下个回合结束时若仍处于{@condition 束缚|XPHB}则重复豁免，成功则终止其身上的该效应。{@actSaveFail 2} 目标陷入{@condition 石化|XPHB}状态替代其{@condition 束缚|XPHB}状态。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Trample",
+        "name": "践踏",
+        "entries": [
+          "{@actSave dex} {@dc 16}，单一 5 尺内处于{@condition 倒地|XPHB}状态的生物。{@actSaveFail} 16（{@damage 2d10 + 5}）钝击伤害。{@actSaveSuccess} 半伤。"
+        ]
+      }
+    ],
+    "ENG_name": "Gorgon"
+  },
+  "en": {
+    "name": "Gorgon",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      19
+    ],
+    "hp": {
+      "average": 114,
+      "formula": "12d10 + 48"
+    },
+    "speed": {
+      "walk": 40
+    },
+    "skill": {
+      "perception": "+7"
+    },
+    "senses": [
+      "Darkvision 60 ft."
+    ],
+    "passive": 17,
+    "action": [
+      {
+        "name": "Gore",
+        "entries": [
+          "{@atkr m} {@hit 8}, reach 5 ft. {@h}18 ({@damage 2d12 + 5}) Piercing damage. If the target is a Large or smaller creature and the gorgon moved 20+ feet straight toward it immediately before the hit, the target has the {@condition Prone|XPHB} condition."
+        ]
+      },
+      {
+        "name": "Petrifying Breath {@recharge 5}",
+        "entries": [
+          "{@actSave con} {@dc 15}, each creature in a 30-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail 1} The target has the {@condition Restrained|XPHB} condition and repeats the save at the end of its next turn if it is still {@condition Restrained|XPHB}, ending the effect on itself on a success. {@actSaveFail 2} The target has the {@condition Petrified|XPHB} condition instead of the {@condition Restrained|XPHB} condition."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Trample",
+        "entries": [
+          "{@actSave dex} {@dc 16}, one creature within 5 feet that has the {@condition Prone|XPHB} condition. {@actSaveFail} 16 ({@damage 2d10 + 5}) Bludgeoning damage. {@actSaveSuccess} Half damage."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Gorgons|XMM",
+    "origin": "Gorgons|XMM"
+  },
+  "full": {
+    "zh": {
+      "entries": [
+        {
+          "type": "section",
+          "entries": [
+            "大多数石化铁牛都是被石化气体云环绕的铁牛。它们的金属板光泽和颜色各异，从光滑的银色到坑洼的黑色不等。最古老的石化铁牛可能覆盖着锈红，但这很少影响它们的属性。这些石化铁牛的践踏之地散落着{@condition 石化|XPHB}敌人的破碎残骸。许多石化铁牛比它们的创造者多活几个世纪，误导一些人认为这些造物有自然起源和领地。大多数这样的石化铁牛继续遵循古老的命令，守卫着早已沦为废墟的地点。"
+          ]
+        }
+      ]
+    }
+  }
+}

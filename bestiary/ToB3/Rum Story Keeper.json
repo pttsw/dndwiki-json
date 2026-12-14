@@ -1,0 +1,422 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Rum Story Keeper|ToB3",
+  "id": "Rum Story Keeper|ToB3",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "group": [
+    "Gremlins"
+  ],
+  "source": "ToB3",
+  "page": 220,
+  "displayName": {
+    "zh": "朗姆故事守护者",
+    "en": "Rum Story Keeper"
+  },
+  "mainSource": {
+    "source": "ToB3",
+    "page": 220
+  },
+  "allSources": [
+    {
+      "source": "ToB3",
+      "page": 220
+    }
+  ],
+  "size": [
+    "T"
+  ],
+  "type": "fey",
+  "str": 12,
+  "dex": 16,
+  "con": 16,
+  "int": 12,
+  "wis": 9,
+  "cha": 16,
+  "conditionImmune": [
+    "poisoned"
+  ],
+  "cr": "2",
+  "environment": [
+    "farmland",
+    "urban"
+  ],
+  "traitTags": [
+    "Magic Resistance"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "B",
+    "I"
+  ],
+  "miscTags": [
+    "MW",
+    "RW"
+  ],
+  "conditionInflict": [
+    "incapacitated",
+    "poisoned",
+    "prone"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "朗姆故事守护者",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "formula": "7d4 + 21",
+      "average": 38
+    },
+    "speed": {
+      "walk": 20,
+      "climb": 10,
+      "swim": 10
+    },
+    "skill": {
+      "deception": "+5",
+      "performance": "+5",
+      "persuasion": "+5"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "通用语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "故事守护者施放下列法术之一，无需材料成分并使用魅力作为施法属性（法术豁免{@dc 13}）："
+        ],
+        "ability": "cha",
+        "displayAs": "action",
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell 魅惑类人}",
+              "{@spell 镜影术}"
+            ]
+          }
+        ],
+        "will": [
+          "{@spell 魔法伎俩}"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Aura of Drunkenness",
+        "name": "醉酒光环",
+        "entries": [
+          "朗姆故事守护者散发出 20 尺半径的醉酒光环。每个在该光环内开始其回合的生物必须成功通过{@dc 12}的体质豁免检定否则陷入{@condition 中毒}状态 1 小时。过去 1 小时内摄入过酒精的生物在进行该豁免检定时具有劣势。当处于{@condition 中毒}状态时，若生物试图在一个回合内移动超过其速度的一半则会陷入{@condition 倒地}状态。成功通过豁免检定的生物将在 24 小时内对所有朗姆地精的醉酒光环免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Magic Resistance",
+        "name": "魔法抗性",
+        "entries": [
+          "朗姆故事守护者在对抗法术和其他魔法效应的豁免检定上具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Mug Slap",
+        "name": "杯子拍击",
+        "entries": [
+          "{@atk mw} {@hit 5} 命中，范围 5 尺，单一目标。{@h}6（{@damage 1d6 + 3}）钝击伤害加 7（{@damage 2d6}）毒素伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Rum Splash",
+        "name": "朗姆溅射",
+        "entries": [
+          "{@atk rw} {@hit 5} 命中，范围 40/80 尺，单一目标。{@h}7（{@damage 2d6}）毒素伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Drinking Stories",
+        "name": "饮酒故事",
+        "entries": [
+          "朗姆故事守护者讲述了一个朗姆地精庆典的故事。每个故事都有一个初始效应，如果故事守护者在后续回合中采取一个附赠动作继续讲述故事，则会产生一个额外效应。它可以随时停止讲述故事，如果故事守护者处于{@condition 失能}状态，故事就会结束。故事守护者一次只能讲述一个故事。它可以从以下故事中选择：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Tale of Liquid Courage.",
+                "name": "液态勇气的故事",
+                "type": "item",
+                "entry": "每个位于朗姆故事守护者 30 尺内并能听到其声音的朗姆地精获得 5 点临时生命值，持续 1 分钟。当这个故事持续时，每个在朗姆故事守护者 30 尺内开始其回合的朗姆地精在对抗{@condition 恐慌}状态的豁免检定上具有优势。"
+              },
+              {
+                "ENG_name": "Tale of the Bar Room Rush.",
+                "name": "酒吧房间突进的故事",
+                "type": "item",
+                "entry": "每个位于故事守护者 30 尺内且能听到它的朗姆地精可以使用其反应立即移动至多其速度的距离。当这个故事继续时，每个位于故事守护者 30 尺内的朗姆地精可以在其回合中将{@action 疾走}或{@action 撤离}动作作为附赠动作使用。"
+              },
+              {
+                "ENG_name": "Tale of the Great Shindig.",
+                "name": "伟大狂欢的故事",
+                "type": "item",
+                "entry": "每个在故事守护者 30 尺内并能听到它的朗姆地精可以使用其反应立即推撞一个中等或更小的生物。当这个故事继续时，每个在故事守护者 30 尺内的朗姆地精在力量（{@skill 运动}）检定上具有优势，并且可以{@action 推撞}比它大两个体型的生物。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": "",
+    "altArt": [
+      {
+        "ENG_name": "Red border",
+        "name": "红边框",
+        "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token2/Rum Story Keeper.webp",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "一个穿着肮脏罩袍、污渍斑斑的皱领、破烂斗篷和蓬松马裤的大肚子小妖精，从散发着恶臭的朗姆酒壶中喝了一大口。"
+                  ]
+                },
+                {
+                  "ENG_name": "Drunken Celebrities",
+                  "name": "醉熏名人",
+                  "type": "entries",
+                  "entries": [
+                    "故事守护者在{@creature 朗姆酒地精|ToB|朗姆酒地精}中以总是处于任何主要醉酒狂欢的中心而闻名。他们旅行到地精集会，然后将这些故事讲述给其他地精。这些故事通常包括在饮酒对抗中击败竞争对手和为非地精准备的混乱恶作剧。{@creature 朗姆领主|ToB2|朗姆领主}用朗姆和乐趣的承诺引诱故事守护者到他们的法庭，以寻求增加他们法庭的声望。"
+                  ]
+                },
+                {
+                  "ENG_name": "Solo Artists",
+                  "name": "独奏艺术家",
+                  "type": "entries",
+                  "entries": [
+                    "故事守护者不喜欢在讲故事时分享聚光灯。他们以破坏甚至直接攻击其他演艺者而臭名昭著——即使那些演艺者不是地精。狡猾的朗姆领主们会同时召唤竞争对手的故事守护者到庭院，希望能为庭院的娱乐活动引发一场饮酒或讲故事的决斗。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Rum Story Keeper.webp"
+          }
+        }
+      ]
+    },
+    "ENG_name": "Rum Story Keeper",
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/token/Rum Story Keeper.webp"
+  },
+  "en": {
+    "name": "Rum Story Keeper",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      13
+    ],
+    "hp": {
+      "formula": "7d4 + 21",
+      "average": 38
+    },
+    "speed": {
+      "walk": 20,
+      "climb": 10,
+      "swim": 10
+    },
+    "skill": {
+      "deception": "+5",
+      "performance": "+5",
+      "persuasion": "+5"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "Common"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The story keeper casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 13}):"
+        ],
+        "will": [
+          "{@spell prestidigitation}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell charm person}",
+              "{@spell mirror image}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Aura of Drunkenness",
+        "entries": [
+          "The story keeper radiates an aura of drunkenness to a radius of 20 feet. Each creature that starts its turn in the aura must succeed on a {@dc 12} Constitution saving throw or be {@condition poisoned} for 1 hour. A creature that has consumed alcohol within the past hour has disadvantage on the saving throw. While {@condition poisoned}, a creature falls {@condition prone} if it tries to move more than half its speed during a turn. A creature that succeeds on the saving throw is immune to the Aura of Drunkenness of all rum gremlins for 24 hours."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The story keeper has advantage on saving throws against spells and other magical effects."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Mug Slap",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, range 5 ft., one target. {@h}6 ({@damage 1d6 + 3}) bludgeoning damage plus 7 ({@damage 2d6}) poison damage."
+        ]
+      },
+      {
+        "name": "Rum Splash",
+        "entries": [
+          "{@atk rw} {@hit 5} to hit, range 40/80 ft., one target. {@h}7 ({@damage 2d6}) poison damage."
+        ]
+      },
+      {
+        "name": "Drinking Stories",
+        "entries": [
+          "The story keeper tells a story of a rum gremlin celebration. Each story has an initial effect and an additional effect if the story keeper takes a bonus action on its subsequent turns to continue the story. It can stop telling a story at any time, and the story ends if the story keeper is {@condition incapacitated}. The story keeper can tell only one story at a time. It chooses from the following stories:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Tale of Liquid Courage.",
+                "entry": "Each rum gremlin within 30 feet of the story keeper and that can hear it gains 5 temporary hp for 1 minute. While this tale continues, each rum gremlin that starts its turn within 30 feet of the story keeper has advantage on saving throws against being {@condition frightened}."
+              },
+              {
+                "type": "item",
+                "name": "Tale of the Bar Room Rush.",
+                "entry": "Each rum gremlin within 30 feet of the story keeper and that can hear it can use its reaction to immediately move up to its speed. While this tale continues, each rum gremlin within 30 feet of the story keeper can take the {@action Dash} or {@action Disengage} action as a bonus action on its turn."
+              },
+              {
+                "type": "item",
+                "name": "Tale of the Great Shindig.",
+                "entry": "Each rum gremlin within 30 feet of the story keeper and that can hear it can use its reaction to immediately shove a Medium or smaller creature. While this tale continues, each rum gremlin within 30 feet of the story keeper has advantage on Strength ({@skill Athletics}) checks and can {@action shove} creatures up to two sizes larger than it."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens/Rum Story Keeper.webp"
+    },
+    "altArt": [
+      {
+        "tokenHref": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB3/bestiary/tokens-alt/Rum Story Keeper.webp"
+        },
+        "name": "Red border",
+        "source": "ToB3"
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "A potbellied gremlin dressed in a dirty tabard, stained ruff collar, tattered cloak, and puffy breeches takes a swig from a jug of foulsmelling rum."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Drunken Celebrities",
+                  "entries": [
+                    "Story keepers are renowned among {@creature rum gremlin|ToB|rum gremlins} for always being at the center of any major drunken debauchery. They travel to gremlin gatherings then retell them as stories to other gremlins. The stories often include besting rivals in drinking contests and chaotic hijinks for non-gremlins. {@creature rum lord|ToB2|Rum lords} lure story keepers to their courts with promises of rum and fun when seeking to increase their courts' prestige."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Solo Artists",
+                  "entries": [
+                    "Story keepers don't like to share the spotlight when telling stories. They are notorious for sabotaging and outright attacking other performers—even performers that aren't gremlins. Devious rum lords have been known to summon rival story keepers to court at the same time in hopes of sparking a drinking or storytelling duel for the court's entertainment."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB3/creature/Rum Story Keeper.webp"
+          }
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

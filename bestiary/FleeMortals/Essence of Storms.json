@@ -1,0 +1,286 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Essence of Storms|FleeMortals",
+  "id": "Essence of Storms|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 92,
+  "displayName": {
+    "zh": "风暴之髓",
+    "en": "Essence of Storms"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 92
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 92
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "elemental",
+    "tags": [
+      "air",
+      "Controller"
+    ]
+  },
+  "str": 12,
+  "dex": 17,
+  "con": 14,
+  "int": 9,
+  "wis": 11,
+  "cha": 13,
+  "resist": [
+    "lightning",
+    "poison",
+    "thunder"
+  ],
+  "cr": "5",
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "AU",
+    "C"
+  ],
+  "damageTags": [
+    "L",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "strength"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Essence%20of%20Storms.webp"
+        },
+        "width": 1119,
+        "height": 1083
+      }
+    ]
+  },
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "风暴之髓",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": {
+        "number": 60,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "acrobatics": "+6",
+      "perception": "+6"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 16,
+    "conditionImmune": [
+      "晕眩|FleeMortals",
+      "grappled",
+      "paralyzed",
+      "poisoned",
+      "restrained"
+    ],
+    "languages": [
+      "气族语",
+      "通用语"
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "风暴之髓进行两次风势禽爪攻击。他们可以将其中一次攻击替换为使用咆哮或闪电风暴（如果可用）。"
+        ]
+      },
+      {
+        "ENG_name": "Wind Talons",
+        "name": "风势禽爪",
+        "entries": [
+          "{@atk mw} 命中{@hit 6}，触及5尺，单一目标。{@h}10（{@damage 2d6 + 3}）点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Bluster",
+        "name": "咆哮",
+        "entries": [
+          "风暴之髓释放出一片30英尺锥状的风势。该区域内的每个生物必须成功通过{@dc 14}的力量豁免检定，否则会被朝任意方向移动最多10尺。"
+        ]
+      },
+      {
+        "ENG_name": "Lightning Squall (3/Day)",
+        "name": "闪电风暴（3/天）",
+        "entries": [
+          "风暴之髓向一个它们30尺内能看见的生物投掷一个小型闪电风暴。目标必须进行一次{@dc 14}体质豁免检定。若豁免失败，目标受到28（{@damage 8d6}）闪电伤害且陷入{@condition 晕眩|FleeMortals}状态1分钟（豁免在回合结束时结束）。若豁免成功，它们只受到一半伤害且不会陷入{@condition 晕眩|FleeMortals}状态。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Convocation of Air (1/Day)",
+        "name": "风暴之髓（1/天）",
+        "entries": [
+          "风暴之髓将风之力量注入自身或30尺内一个它们能看见的另一个元素生物，赋予以下由该元素生物选择的一个效应：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "{@b 升腾旋风。}元素生物选择的30尺内的每个生物必须进行一次{@dc 14}力量豁免检定以抵抗狂暴的旋风。豁免失败时，目标上升10尺且陷入{@condition 束缚}状态1分钟（豁免在回合结束时结束）。以此方式被{@condition 束缚}的目标在其每回合开始时额外上升10尺。另一个能触及目标的生物可以用一个动作将其拉出效应，结束该生物的{@condition 束缚}状态。若元素生物死亡或选择结束（无需动作），则旋风终止。",
+              "{@b 涡流地形。} 一个涡流环绕着元素生物。在1分钟内，元素生物周围20尺的区域对敌人来说是困难地形。"
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Essence of Storms.png"
+    },
+    "conditionInflict": [
+      "晕眩|FleeMortals",
+      "restrained"
+    ],
+    "ENG_name": "Essence of Storms"
+  },
+  "en": {
+    "name": "Essence of Storms",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 14,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 20,
+      "fly": {
+        "number": 60,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "acrobatics": "+6",
+      "perception": "+6"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "conditionImmune": [
+      "dazed|fleemortals",
+      "grappled",
+      "paralyzed",
+      "poisoned",
+      "restrained"
+    ],
+    "languages": [
+      "Auran",
+      "Common"
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The essence makes two Wind Talons attacks. They can replace one attack with a use of Bluster or Lightning Squall, if available."
+        ]
+      },
+      {
+        "name": "Wind Talons",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}10 ({@damage 2d6 + 3}) piercing damage."
+        ]
+      },
+      {
+        "name": "Bluster",
+        "entries": [
+          "The essence unleashes a 30-foot cone of wind. Each creature in that area must succeed on a {@dc 14} Strength saving throw or be moved up to 10 feet in any direction."
+        ]
+      },
+      {
+        "name": "Lightning Squall (3/Day)",
+        "entries": [
+          "The essence hurls a small lightning storm at a creature they can see within 30 feet of them. The target must make a {@dc 14} Constitution saving throw. On a failed save, the target takes 28 ({@damage 8d6}) lightning damage and is {@condition dazed|FleeMortals} for 1 minute (save ends at end of turn). On a successful save, they take half as much damage and aren't {@condition dazed|FleeMortals}."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Convocation of Air (1/Day)",
+        "entries": [
+          "The essence imbues the power of air in themself or another Elemental they can see within 30 feet of them, granting one of the following effects of that Elemental's choice:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              "{@b Rising Whirlwind.} Each creature of the Elemental's choice within 30 feet of them must make a {@dc 14} Strength saving throw against a violent whirlwind. On a failed save, the target rises 10 feet upward and is {@condition restrained} for 1 minute (save ends at end of turn). A target {@condition restrained} in this way rises an additional 10 feet at the start of each of their turns. Another creature who can reach the target can use an action to pull them free of the effect, ending the {@condition restrained} condition for that creature. The whirlwind ends if the Elemental dies or chooses to end it (no action required).",
+              "{@b Vortex Terrain.} A vortex swirls around the Elemental. For 1 minute, the area within 20 feet of the Elemental is difficult terrain for enemies."
+            ]
+          }
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Essence of Storms.webp"
+    },
+    "conditionInflict": [
+      "dazed|fleemortals",
+      "restrained"
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

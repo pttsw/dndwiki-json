@@ -1,0 +1,386 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Gazer|MPMM",
+  "id": "Gazer|MPMM",
+  "Rules2024": false,
+  "source": "MPMM",
+  "page": 134,
+  "displayName": {
+    "zh": "凝视者眼魔",
+    "en": "Gazer"
+  },
+  "mainSource": {
+    "source": "MPMM",
+    "page": 134
+  },
+  "allSources": [
+    {
+      "source": "MPMM",
+      "page": 134
+    },
+    {
+      "source": "VGM",
+      "page": 126
+    }
+  ],
+  "otherSources": [
+    {
+      "source": "VGM",
+      "page": 126
+    }
+  ],
+  "referenceSources": [
+    {
+      "source": "VGM",
+      "page": 126
+    }
+  ],
+  "size": [
+    "T"
+  ],
+  "type": {
+    "type": "aberration",
+    "tags": [
+      "beholder"
+    ]
+  },
+  "str": 3,
+  "dex": 17,
+  "con": 14,
+  "int": 3,
+  "wis": 10,
+  "cha": 7,
+  "save": {
+    "wis": "+2"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": "1/2",
+  "environment": [
+    "underdark"
+  ],
+  "familiar": true,
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/gazer.opus"
+  },
+  "traitTags": [
+    "Mimicry"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "damageTags": [
+    "C",
+    "P"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Gazer|VGM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Gazer|VGM"
+  ],
+  "zh": {
+    "name": "凝视者眼魔",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 13,
+      "formula": "3d4 + 6"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+5"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 14,
+    "trait": [
+      {
+        "ENG_name": "Mimicry",
+        "name": "拟声",
+        "entries": [
+          "凝视者眼魔能以任何语言模仿它听过的简单声音。听到该声音的生物可以进行一次{@dc 10}的感知（{@skill 洞悉}）检定，以辨别出声音是否只是拟声。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 5}，触及 5 尺，单一目标。{@h}1 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "凝视者眼魔从下列选项中随机选择发射两束魔法眼波射线（投掷两枚{@dice d4}，重复则重骰），并指定其 60 尺内它可见的一或两个目标：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1: Dazing Ray",
+                "name": "1：眩晕射线",
+                "type": "item",
+                "entries": [
+                  "目标生物必须成功通过{@dc 12}的感知豁免否则被{@condition 魅惑}直到凝视者眼魔的下个回合开始。当目标以此方式被{@condition 魅惑}时，其速度减半，且攻击检定具有劣势。"
+                ]
+              },
+              {
+                "ENG_name": "2: Fear Ray",
+                "name": "2: 恐惧射线",
+                "type": "item",
+                "entries": [
+                  "目标生物必须成功通过一次{@dc 12}的感知豁免，否则陷入{@condition 恐慌}状态直到凝视者眼魔的下个回合开始。"
+                ]
+              },
+              {
+                "ENG_name": "3: Frost Ray",
+                "name": "3: 冷冻射线",
+                "type": "item",
+                "entries": [
+                  "目标必须成功通过{@dc 12}的敏捷豁免否则受到 10（{@damage 3d6}）点寒冷伤害。"
+                ]
+              },
+              {
+                "ENG_name": "4: Telekinetic Ray",
+                "name": "4：念力射线",
+                "type": "item",
+                "entries": [
+                  "如果目标是一个中型或更小的生物，它必须成功通过{@dc 12}的力量豁免，否则将被直接推离凝视者眼魔至多 30 尺。如果目标是一个没有被穿戴或携带的微型物体，凝视者眼魔可以将其向任意方向移动至多 30 尺。凝视者眼魔也可以用此射线精确地控制物件，比如操控一件简单的工具或打开一个容器。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Aggressive",
+        "name": "好斗",
+        "entries": [
+          "凝视者眼魔向一个它可见的敌对生物移动至多等于其速度的距离。"
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "ENG_name": "Gazer Familiar",
+        "name": "凝视者魔宠",
+        "type": "variant",
+        "entries": [
+          "有些施法者对与众不同的魔宠特别感兴趣，他们发现凝视者眼魔会渴望跟随掌握魔法力量的人。除非主人严厉管教，否则凝视者魔宠可能会变得难以管束，对其他微型生物展现攻击性。作为魔宠的凝视者眼魔拥有以下特性：",
+          {
+            "ENG_name": "Familiar",
+            "name": "魔宠",
+            "type": "entries",
+            "entries": [
+              "凝视者眼魔可以作为魔宠为另一生物服务，并与其认定的主人建立一个心灵感应的链接，前提是其主人的施法者等级至少为 3 级。链接完成后，其主人可以在与其相距不超过 1 里时，分享凝视者眼魔的各种感官。而一旦主人伤害凝视者眼魔的身体，它就将结束其魔宠服务，并中断相应的心灵感应链接。"
+            ]
+          }
+        ],
+        "_version": {
+          "addHeadersAs": "特质"
+        }
+      }
+    ],
+    "ENG_name": "Gazer"
+  },
+  "en": {
+    "name": "Gazer",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 13,
+      "formula": "3d4 + 6"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+4",
+      "stealth": "+5"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 14,
+    "trait": [
+      {
+        "name": "Mimicry",
+        "entries": [
+          "The gazer can mimic simple sounds of speech it has heard, in any language. A creature that hears the sounds can tell they are imitations with a successful {@dc 10} Wisdom ({@skill Insight}) check."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}1 piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The gazer shoots two of the following magical eye rays at random (roll two {@dice d4}s, and reroll duplicates), choosing one or two targets it can see within 60 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "name": "1: Dazing Ray",
+                "entries": [
+                  "The targeted creature must succeed on a {@dc 12} Wisdom saving throw or be {@condition charmed} until the start of the gazer's next turn. While the target is {@condition charmed} in this way, its speed is halved, and it has disadvantage on attack rolls."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "2: Fear Ray",
+                "entries": [
+                  "The targeted creature must succeed on a {@dc 12} Wisdom saving throw or be {@condition frightened} until the start of the gazer's next turn."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "3: Frost Ray",
+                "entries": [
+                  "The target must succeed on a {@dc 12} Dexterity saving throw or take 10 ({@damage 3d6}) cold damage."
+                ],
+                "type": "item"
+              },
+              {
+                "name": "4: Telekinetic Ray",
+                "entries": [
+                  "If the target is a creature that is Medium or smaller, it must succeed on a {@dc 12} Strength saving throw or be moved up to 30 feet directly away from the gazer. If the target is a Tiny object that isn't being worn or carried, the gazer moves it up to 30 feet in any direction. The gazer can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a container."
+                ],
+                "type": "item"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Aggressive",
+        "entries": [
+          "The gazer moves up to its speed toward a hostile creature that it can see."
+        ]
+      }
+    ],
+    "variant": [
+      {
+        "type": "variant",
+        "name": "Gazer Familiar",
+        "entries": [
+          "Spellcasters who are interested in unusual familiars find that gazers are eager to serve someone who has magical power. Unless its master is strict, a gazer familiar can be unruly, behaving aggressively toward other Tiny creatures. A gazer serving as a familiar has the following trait:",
+          {
+            "type": "entries",
+            "name": "Familiar",
+            "entries": [
+              "The gazer can serve another creature as a familiar, forming a telepathic bond with its willing master, provided that the master is at least a 3rd-level spellcaster. While the two are bonded, the master can sense what the gazer senses as long as they are within 1 mile of each other. If its master causes it physical harm, the gazer will end its service as a familiar, breaking the telepathic bond."
+            ]
+          }
+        ],
+        "_version": {
+          "addHeadersAs": "trait"
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        "A gazer is a tiny manifestation of the dreams of a beholder. It resembles the beholder who dreamed it into existence, but its body is only 8 inches wide and it has only four eyestalks. It follows its creator like a devoted, aggressive puppy, and sometimes small packs of these creatures patrol their master's lair for vermin to kill and lone creatures to harass.",
+        "A gazer can't speak any languages but can approximate words and sentences it hears, mimicking them in a high-pitched, mocking manner. Beholders find gazers amusing and tolerate their presence like spoiled pets. Some beholders with wizard minions insist they take a gazer as a familiar because the beholders can see through the eyes of these creatures.",
+        "A wild gazer (one living separately from a beholder) is territorial, eats bugs and little animals, and is known for playing with its food. A lone wild gazer avoids picking fights with creatures that are Medium or larger, but a pack of them might take on larger prey. A gazer might follow the folk in its territory, noisily mimicking their speech and generally being a nuisance, until they leave the area, but it flees if confronted by something it can't kill."
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Gazer.webp"
+          },
+          "width": 868,
+          "height": 1000,
+          "credit": "Christopher Burdett"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        "凝视者眼魔是眼魔梦境一种微型的显现。它与其做梦的本体长得十分相似，只是身体只有 8 寸宽，且只有四支眼柄。它会像忠心的好斗恶犬一样跟随其创造者，有时这些小型生物还会成群结队地在其主人巢穴内巡逻，并四处清理害虫或骚扰落单的生物。",
+        "凝视者眼魔不懂任何语言，但却可以用尖锐讽刺的声调模仿一些它听到的单词或语句。眼魔觉得凝视者有趣，并容许它们作为娇惯的宠物待在身边。某些有法师仆从的眼魔会要求他们以凝视者作为魔宠，因为眼魔可以通过这些生物的眼睛进行观察。",
+        "野生的凝视者眼魔（即离开眼魔独立生活的个体）有着领地意识，它们以虫子和小动物为食，还会玩弄自己的猎物。单独行动的凝视者眼魔会避免与中型或更大体型的生物发生战斗，但成群结队时却会主动捕猎更大的猎物。凝视者眼魔会尾随其领地内的类人生物，烦人地模仿他们的话语并纠缠不休，直至对方离开该区域为止。不过，当它们遇到自己无法杀害的目标时就会直接选择逃跑。"
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Gazer.webp"
+          },
+          "width": 868,
+          "height": 1000,
+          "credit": "Christopher Burdett"
+        }
+      ]
+    }
+  }
+}

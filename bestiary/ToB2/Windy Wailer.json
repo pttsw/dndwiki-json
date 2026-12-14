@@ -1,0 +1,391 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Windy Wailer|ToB2",
+  "id": "Windy Wailer|ToB2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB2",
+  "page": 370,
+  "displayName": {
+    "zh": "风之哀嚎者",
+    "en": "Windy Wailer"
+  },
+  "mainSource": {
+    "source": "ToB2",
+    "page": 370
+  },
+  "allSources": [
+    {
+      "source": "ToB2",
+      "page": 370
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "undead",
+  "str": 10,
+  "dex": 18,
+  "con": 15,
+  "int": 11,
+  "wis": 14,
+  "cha": 16,
+  "save": {
+    "dex": "+7"
+  },
+  "immune": [
+    "cold",
+    "necrotic",
+    "poison"
+  ],
+  "conditionImmune": [
+    "exhaustion",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "poisoned",
+    "prone",
+    "restrained"
+  ],
+  "cr": "5",
+  "environment": [
+    "coastal"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/token/Windy%20Wailer%20%28Token%29.png"
+  },
+  "traitTags": [
+    "Incorporeal Movement"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "C"
+  ],
+  "damageTags": [
+    "C",
+    "N",
+    "O"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW",
+    "RW"
+  ],
+  "conditionInflict": [
+    "frightened",
+    "incapacitated",
+    "prone"
+  ],
+  "savingThrowForced": [
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "风之哀嚎者",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "canHover": true,
+      "fly": {
+        "number": 60,
+        "condition": "(悬浮)"
+      },
+      "walk": 0
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 15,
+    "resist": [
+      "acid",
+      "fire",
+      "lightning",
+      "thunder",
+      {
+        "note": "来自非魔法攻击",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "cond": true
+      }
+    ],
+    "languages": [
+      "通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Ghostlight",
+        "name": "幽灵之光",
+        "entries": [
+          "当一个能看到风之哀嚎者的生物在其 30 尺内开始回合时，如果风之哀嚎者没有处于{@condition 失能}状态且能看到该生物，它可以强迫该生物进行一次{@dc 15}感知豁免检定。失败时，该生物会陷入{@condition 失能}状态且速度降为 0，因为它被风之哀嚎者迷住了。",
+          "除非被突袭，否则一个生物可以在其回合开始时移开视线以避免豁免检定。如果该生物这样做，它将看不见风之哀嚎者直到其下个回合开始时，届时它可以再次移开视线。如果该生物在此期间看向风之哀嚎者，它必须立即进行豁免检定。"
+        ]
+      },
+      {
+        "ENG_name": "Incorporeal Movement",
+        "name": "虚体移动",
+        "entries": [
+          "风之哀嚎者可以像穿过困难地形一样穿过其他生物和物件。如果它在物件内结束回合，将受到 5（{@damage 1d10}）力场伤害。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Chilling Touch",
+        "name": "寒冷之触",
+        "entries": [
+          "{@atk mw} {@hit +7} 命中，触及范围 5 尺，单一目标。{@h}8（{@damage 1d8 + 4}）暗蚀伤害加 3（{@damage 1d6}）寒冷伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Wind Blast",
+        "name": "风之冲击",
+        "entries": [
+          "{@atk rw} {@hit +7} 命中，范围 120 尺，单一目标。{@h}14（{@damage 4d6}）寒冷伤害，且目标必须成功通过{@dc 15}力量豁免检定，否则被推离风之哀嚎者最多 10 尺并被击倒{@condition 倒地}。"
+        ]
+      },
+      {
+        "ENG_name": "Frightful Gale {@recharge 5}",
+        "name": "恐怖飓风{@recharge 5}",
+        "entries": [
+          "风之哀嚎者释放出充满恐惧哀嚎的冻结风势，形成一个 30 英尺锥状区域。区域内的每个生物必须进行一次{@dc 15}敏捷豁免检定。失败时，生物受到 14（{@damage 4d6}）寒冷伤害并陷入{@condition 恐慌}状态 1 分钟。成功时，生物受到一半伤害且不会陷入{@condition 恐慌}状态。生物可以在每个自己回合结束时重复豁免检定，成功时终止自身效应。",
+          "一个生物被风之哀嚎者的恐怖飓风缩小至 0 点生命值并在后文复活时，其身体某处会永久留下一簇白色毛发作为标记。"
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "一个幽体的、月亮形状的彗星飞越水面，一团云雾和灵体间谍的灯光尾随其后。"
+                  ]
+                },
+                {
+                  "ENG_name": "Spirits of Violence",
+                  "name": "暴力之魂",
+                  "type": "entries",
+                  "entries": [
+                    "当水手们在海上遭遇暴力之魂的终结，在海岸视线范围内且没有留下可供埋葬的尸体时，他们有时会以被称为风之哀嚎者的可怕亡灵形态复活。永远被困在夺走其生命的最后时刻，风之哀嚎者试图将它的痛苦传播给他人，唤起元素来倾覆船只并使水手们水溺。"
+                  ]
+                },
+                {
+                  "ENG_name": "Found in Storms",
+                  "name": "可在风暴中发现",
+                  "type": "entries",
+                  "entries": [
+                    "风之哀嚎者通常出现在猛烈暴风或其他恶劣天气中，他们可以隐藏在风势和雨幕中，然后发动攻击。他们经常在水手们最脆弱的时候发动打击，比如当船舶靠近礁石、索具受损或有人被敲击术击落水时。"
+                  ]
+                },
+                {
+                  "ENG_name": "Unusual Allies",
+                  "name": "不寻常的盟友",
+                  "type": "entries",
+                  "entries": [
+                    "水生亡灵、{@creature 鬼火|mm|鬼火}和{@creature 邪灵|mm|邪灵}都会被风之哀嚎者的非自然法力所吸引，协助这个生物进行邪恶活动或在它身后觅食。"
+                  ]
+                },
+                {
+                  "ENG_name": "Undead Nature",
+                  "name": "不死本质",
+                  "type": "entries",
+                  "entries": [
+                    "风之哀嚎者不需要空气、食物、饮水或睡眠。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Windy%20Wailer.webp"
+          },
+          "width": 1258,
+          "height": 910
+        }
+      ]
+    },
+    "ENG_name": "Windy Wailer"
+  },
+  "en": {
+    "name": "Windy Wailer",
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      14
+    ],
+    "hp": {
+      "average": 75,
+      "formula": "10d10 + 20"
+    },
+    "speed": {
+      "canHover": true,
+      "fly": {
+        "number": 60,
+        "condition": "(hover)"
+      },
+      "walk": 0
+    },
+    "skill": {
+      "perception": "+5"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 15,
+    "resist": [
+      "acid",
+      "fire",
+      "lightning",
+      "thunder",
+      {
+        "note": "from nonmagical attacks",
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "cond": true
+      }
+    ],
+    "languages": [
+      "Common"
+    ],
+    "trait": [
+      {
+        "name": "Ghostlight",
+        "entries": [
+          "When a creature that can see the windy wailer starts its turn within 30 feet of the wailer, the wailer can force it to make a {@dc 15} Wisdom saving throw if the wailer isn't {@condition incapacitated} and can see the creature. On a failure, a creature is {@condition incapacitated} and its speed is reduced to 0 as it is mesmerized by the windy wailer.",
+          "Unless surprised, a creature can avert its eyes to avoid the saving throw at the start of its turn. If the creature does so, it can't see the windy wailer until the start of its next turn, when it can avert its eyes again. If the creature looks at the windy wailer in the meantime, it must immediately make the save."
+        ]
+      },
+      {
+        "name": "Incorporeal Movement",
+        "entries": [
+          "The windy wailer can move through other creatures and objects as if they were difficult terrain. It takes 5 ({@damage 1d10}) force damage if it ends its turn inside an object."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Chilling Touch",
+        "entries": [
+          "{@atk mw} {@hit +7} to hit, reach 5 ft., one target. {@h}8 ({@damage 1d8 + 4}) necrotic damage plus 3 ({@damage 1d6}) cold damage."
+        ]
+      },
+      {
+        "name": "Wind Blast",
+        "entries": [
+          "{@atk rw} {@hit +7} to hit, range 120 ft., one target. {@h}14 ({@damage 4d6}) cold damage, and the target must succeed on a {@dc 15} Strength saving throw or be pushed up to 10 feet away from the windy wailer and knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Frightful Gale {@recharge 5}",
+        "entries": [
+          "The windy wailer unleashes freezing wind filled with fearful wailing in a 30-foot cone. Each creature in the area must make a {@dc 15} Dexterity saving throw. On a failure, a creature takes 14 ({@damage 4d6}) cold damage and is {@condition frightened} for 1 minute. On a success, a creature takes half the damage and isn't {@condition frightened}. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+          "A creature reduced to 0 hp by the windy wailer's Frightful Gale and later revived is permanently marked by a shock of white hair somewhere on its body."
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "A ghostly, moon-shaped comet flies above the water, a cloud of vapor and spectral lights trailing behind it."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Spirits of Violence",
+                  "entries": [
+                    "When sailors meet a violent end at sea within sight of the shore and leave no bodies behind to be buried, they sometimes arise as terrible undead known as windy wailers. Caught eternally in the last moments that took its life, the windy wailer seeks to spread its misery to others, raising the elements to overturn ships and drown sailors."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Found in Storms",
+                  "entries": [
+                    "Windy wailers are normally encountered in the midst of a great storm or other turbulent weather where they can hide amid the wind and rain before launching their attacks. They often strike when a group of sailors are at their most vulnerable, such as when the ship is close to rocks, the rigging has been damaged, or someone has been knocked overboard."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Unusual Allies",
+                  "entries": [
+                    "Aquatic undead, {@creature will-o'-wisp|mm|will-o'-wisps}, and {@creature wraith|mm|wraiths} are all drawn to the windy wailer's unnatural power, aiding the creature in its malefic activities or feeding in its wake."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Undead Nature",
+                  "entries": [
+                    "A windy wailer doesn't require air, food, drink, or sleep."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Windy%20Wailer.webp"
+          },
+          "width": 1258,
+          "height": 910
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 4,
+    "average": 14
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

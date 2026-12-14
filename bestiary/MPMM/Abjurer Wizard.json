@@ -1,0 +1,342 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Abjurer Wizard|MPMM",
+  "id": "Abjurer Wizard|MPMM",
+  "Rules2024": false,
+  "source": "MPMM",
+  "page": 260,
+  "displayName": {
+    "zh": "防护法师",
+    "en": "Abjurer Wizard"
+  },
+  "mainSource": {
+    "source": "MPMM",
+    "page": 260
+  },
+  "allSources": [
+    {
+      "source": "MPMM",
+      "page": 260
+    },
+    {
+      "source": "VGM",
+      "page": 209
+    }
+  ],
+  "otherSources": [
+    {
+      "source": "VGM",
+      "page": 209
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid"
+  },
+  "str": 9,
+  "dex": 14,
+  "con": 14,
+  "int": 18,
+  "wis": 12,
+  "cha": 11,
+  "save": {
+    "int": "+8",
+    "wis": "+5"
+  },
+  "cr": "9",
+  "environment": [
+    "urban"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/abjurer.opus"
+  },
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "X"
+  ],
+  "damageTags": [
+    "O"
+  ],
+  "damageTagsSpell": [
+    "L"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "AOE"
+  ],
+  "conditionInflictSpell": [
+    "incapacitated",
+    "invisible"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "charisma",
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [
+    {
+      "source": "VGM",
+      "page": 209
+    }
+  ],
+  "relatedVersions": [
+    "Abjurer|VGM"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Abjurer|VGM"
+  ],
+  "zh": {
+    "name": "防护法师",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "有{@spell 法师护甲}时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 104,
+      "formula": "16d8 + 32"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 11,
+    "languages": [
+      "任意四门语言"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "防护法师施展下列的一个法术，其施法属性为智力（法术豁免{@dc 16}）："
+        ],
+        "will": [
+          "{@spell 舞光术}",
+          "{@spell 法师之手}",
+          "{@spell 传讯术}",
+          "{@spell 魔法伎俩}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell 解除魔法}",
+              "{@spell 闪电束}",
+              "{@spell 法师护甲}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 秘法锁}",
+              "{@spell 放逐术}",
+              "{@spell 法术无效结界}",
+              "{@spell 隐形术}",
+              "{@spell 力场墙}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "防护法师进行三次奥能爆发攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Arcane Burst",
+        "name": "奥能爆发",
+        "entries": [
+          "{@atk ms,rs} {@hit 8} 命中，触及 5 尺或射程 120 尺，单一目标。{@h}20（{@damage 3d10 + 4}）力场伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Force Blast",
+        "name": "原力怒涛",
+        "entries": [
+          "以防护师为中心 20 尺立方范围内的每个生物都必须进行一次{@dc 16}的体质豁免。豁免失败时，生物受到 36（{@damage 8d8}）的力场伤害并被推离防护师 10 尺。豁免成功时，生物受到一半伤害且不会被推离。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Arcane Ward {@recharge 4}",
+        "name": "奥术守御{@recharge 4}",
+        "entries": [
+          "当防护师或一个它在 30 尺内能看见的生物受到伤害时，防护师以魔法在自己或其他生物周围创造一个保护屏障。屏障使被保护生物受到的伤害降低 26（{@damage 4d10 + 4}），最小值为 0，然后屏障消失。"
+        ]
+      }
+    ],
+    "ENG_name": "Abjurer Wizard"
+  },
+  "en": {
+    "name": "Abjurer Wizard",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      12,
+      {
+        "ac": 15,
+        "condition": "with {@spell mage armor}",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "average": 104,
+      "formula": "16d8 + 32"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 11,
+    "languages": [
+      "any four languages"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The abjurer casts one of the following spells, using Intelligence as the spellcasting ability (spell save {@dc 16}):"
+        ],
+        "will": [
+          "{@spell dancing lights}",
+          "{@spell mage hand}",
+          "{@spell message}",
+          "{@spell prestidigitation}"
+        ],
+        "daily": [
+          {
+            "times": "2e",
+            "spells": [
+              "{@spell dispel magic}",
+              "{@spell lightning bolt}",
+              "{@spell mage armor}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell arcane lock}",
+              "{@spell banishment}",
+              "{@spell globe of invulnerability}",
+              "{@spell invisibility}",
+              "{@spell wall of force}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The abjurer makes three Arcane Burst attacks."
+        ]
+      },
+      {
+        "name": "Arcane Burst",
+        "entries": [
+          "{@atk ms,rs} {@hit 8} to hit, reach 5 ft. or range 120 ft., one target. {@h}20 ({@damage 3d10 + 4}) force damage."
+        ]
+      },
+      {
+        "name": "Force Blast",
+        "entries": [
+          "Each creature in a 20-foot cube originating from the abjurer must make a {@dc 16} Constitution saving throw. On a failed save, a creature takes 36 ({@damage 8d8}) force damage and is pushed up to 10 feet away from the abjurer. On a successful save, a creature takes half as much damage and isn't pushed."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Arcane Ward {@recharge 4}",
+        "entries": [
+          "When the abjurer or a creature it can see within 30 feet of it takes damage, the abjurer magically creates a protective barrier around itself or the other creature. The barrier reduces the damage to the protected creature by 26 ({@damage 4d10 + 4}), to a minimum of 0, and then vanishes."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 1,
+    "superior": "Wizards|MPMM",
+    "origin": "Wizards|MPMM"
+  },
+  "full": {
+    "en": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Abjurer Wizard.webp"
+          },
+          "width": 849,
+          "height": 545,
+          "credit": "Zoltan Boros"
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "防护师善于制造保护性的魔法阵。君主、贵族和其他富豪通常会雇佣防护师来提供保护。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Abjurer Wizard.webp"
+          },
+          "width": 849,
+          "height": 545,
+          "credit": "Zoltan Boros"
+        }
+      ]
+    }
+  }
+}

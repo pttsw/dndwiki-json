@@ -1,0 +1,522 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Vestige Companion|AU",
+  "id": "Vestige Companion|AU",
+  "Rules2024": true,
+  "source": "AU",
+  "page": 14,
+  "displayName": {
+    "zh": "契灵伙伴",
+    "en": "Vestige Companion"
+  },
+  "mainSource": {
+    "source": "AU",
+    "page": 14
+  },
+  "allSources": [
+    {
+      "source": "AU",
+      "page": 14
+    }
+  ],
+  "size": [
+    "S"
+  ],
+  "type": {
+    "type": {
+      "choose": [
+        "celestial",
+        "fiend",
+        "undead"
+      ]
+    }
+  },
+  "str": 1,
+  "dex": 14,
+  "con": 10,
+  "int": 15,
+  "wis": 15,
+  "cha": 16,
+  "conditionImmune": [
+    "charmed",
+    "frightened",
+    "prone"
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "damageTags": [
+    "F",
+    "N",
+    "R"
+  ],
+  "miscTags": [
+    "MA",
+    "RA"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "契灵伙伴",
+    "summonedByClass": "魔契师|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "13 + 你的魅力调整值"
+      }
+    ],
+    "hp": {
+      "special": "4 + 你的魔契师等级×4（契灵的生命骰[d6]数量等于你的魔契师等级）"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "fire"
+        ],
+        "note": "（仅邪魔）",
+        "cond": true
+      },
+      {
+        "resist": [
+          "necrotic"
+        ],
+        "note": "（仅亡灵）",
+        "cond": true
+      },
+      {
+        "resist": [
+          "radiant"
+        ],
+        "note": "（仅天族）",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "会说你知晓的语言"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "trait": [
+      {
+        "ENG_name": "Pact Bond",
+        "name": "契约连结",
+        "entries": [
+          "将你的{@variantrule 熟练|XPHB|熟练加值}加到契灵进行的任意属性检定和豁免检定中。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Vestige's Strike",
+        "name": "契灵打击",
+        "entries": [
+          "{@atkr m,r} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺或射程 60 尺。{@h}{@damage 1d6 + 3}外加等于你魅力调整值的火焰（邪魔）、暗蚀（亡灵）或光耀（天族）伤害。"
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "ENG_name": "Divine Power (1/Day)",
+        "name": "神圣之力（1/日）",
+        "entries": [
+          "你的契灵依其形态以下列方式之一展现其神力的残余：",
+          {
+            "ENG_name": "Cursed Invocation (Undead Only)",
+            "name": "诅咒祈唤（仅亡灵）",
+            "type": "entries",
+            "entries": [
+              "契灵对其 30 尺内你可见的一名生物施加诅咒，持续 1 分钟。被诅咒期间，目标针对你和契灵的攻击检定具有{@variantrule 劣势|XPHB}。"
+            ]
+          },
+          {
+            "ENG_name": "Fiendish Swap (Fiend Only)",
+            "name": "邪魔易位（仅邪魔）",
+            "type": "entries",
+            "entries": [
+              "若你和契灵相距不超过 60 尺，则你二人传送并互换位置。"
+            ]
+          },
+          {
+            "ENG_name": "Healing Touch (Celestial Only)",
+            "name": "治愈之触（仅天族）",
+            "type": "entries",
+            "entries": [
+              "契灵触碰另一名生物。目标恢复等于{@dice 2d8}外加你的魅力调整值的{@variantrule 生命值|XPHB}，并终止其身上的一种状态：{@condition 目盲|XPHB}、{@condition 耳聋|XPHB}或{@condition 中毒|XPHB}。"
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Vestige Companion (Celestial)",
+        "name": "Vestige Companion (Celestial)",
+        "type": "celestial",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "契灵打击",
+            "items": {
+              "ENG_name": "Vestige's Strike",
+              "name": "契灵打击",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺或射程 60 尺。{@h}{@damage 1d6 + 3}外加等于你魅力调整值的光耀伤害。"
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "神圣之力（1/日）",
+            "items": {
+              "ENG_name": "Divine Power (1/Day)",
+              "name": "神圣之力（1/日）",
+              "entries": [
+                {
+                  "ENG_name": "Healing Touch",
+                  "name": "治愈之触",
+                  "type": "entries",
+                  "entries": [
+                    "契灵触碰另一名生物。目标恢复等于{@dice 2d8}外加你的魅力调整值的{@variantrule 生命值|XPHB}，并终止其身上的一种状态：{@condition 目盲|XPHB}、{@condition 耳聋|XPHB}或{@condition 中毒|XPHB}。"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "resist": [
+          "radiant"
+        ],
+        "damageTags": [
+          "R"
+        ]
+      },
+      {
+        "ENG_name": "Vestige Companion (Fiend)",
+        "name": "Vestige Companion (Fiend)",
+        "type": "fiend",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "契灵打击",
+            "items": {
+              "ENG_name": "Vestige's Strike",
+              "name": "契灵打击",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺或射程 60 尺。{@h}{@damage 1d6 + 3}外加等于你魅力调整值的火焰伤害。"
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "神圣之力（1/日）",
+            "items": {
+              "ENG_name": "Divine Power (1/Day)",
+              "name": "神圣之力（1/日）",
+              "entries": [
+                {
+                  "ENG_name": "Fiendish Swap",
+                  "name": "邪魔易位",
+                  "type": "entries",
+                  "entries": [
+                    "若你和契灵相距不超过 60 尺，则你二人传送并互换位置。"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "resist": [
+          "fire"
+        ],
+        "damageTags": [
+          "F"
+        ]
+      },
+      {
+        "ENG_name": "Vestige Companion (Undead)",
+        "name": "Vestige Companion (Undead)",
+        "type": "undead",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "契灵打击",
+            "items": {
+              "ENG_name": "Vestige's Strike",
+              "name": "契灵打击",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack 加值等于你的法术攻击加值}，触及 5 尺或射程 60 尺。{@h}{@damage 1d6 + 3}外加等于你魅力调整值的暗蚀伤害。"
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "神圣之力（1/日）",
+            "items": {
+              "ENG_name": "Divine Power (1/Day)",
+              "name": "神圣之力（1/日）",
+              "entries": [
+                {
+                  "ENG_name": "Cursed Invocation",
+                  "name": "诅咒祈唤",
+                  "type": "entries",
+                  "entries": [
+                    "契灵对其 30 尺内你可见的一名生物施加诅咒，持续 1 分钟。被诅咒期间，目标针对你和契灵的攻击检定具有{@variantrule 劣势|XPHB}。"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "resist": [
+          "necrotic"
+        ],
+        "damageTags": [
+          "N"
+        ]
+      }
+    ],
+    "ENG_name": "Vestige Companion"
+  },
+  "en": {
+    "name": "Vestige Companion",
+    "summonedByClass": "Warlock|XPHB",
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "13 + your Charisma modifier"
+      }
+    ],
+    "hp": {
+      "special": "4 + four times your Warlock level (the vestige has a number of Hit Dice [d6s] equal to your Warlock level)"
+    },
+    "speed": {
+      "walk": 5,
+      "fly": {
+        "number": 30,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "fire"
+        ],
+        "note": "(Fiend only)",
+        "cond": true
+      },
+      {
+        "resist": [
+          "necrotic"
+        ],
+        "note": "(Undead only)",
+        "cond": true
+      },
+      {
+        "resist": [
+          "radiant"
+        ],
+        "note": "(Celestial only)",
+        "cond": true
+      }
+    ],
+    "languages": [
+      "speaks the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Pact Bond",
+        "entries": [
+          "Add your {@variantrule Proficiency|XPHB|Proficiency Bonus} to any ability check or saving throw the vestige makes."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Vestige's Strike",
+        "entries": [
+          "{@atkr m,r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. or range 60 ft. {@h}{@damage 1d6 + 3} plus your Charisma modifier Fire (Fiend), Necrotic (Undead), or Radiant (Celestial) damage."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Divine Power (1/Day)",
+        "entries": [
+          "Your vestige manifests a remnant of its divine power in one of the following ways, based on its form:",
+          {
+            "type": "entries",
+            "name": "Cursed Invocation (Undead Only)",
+            "entries": [
+              "The vestige places a curse on a creature you can see within 30 feet of the vestige for 1 minute. While cursed, the target has {@variantrule Disadvantage|XPHB} on attack rolls against you and the vestige."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Fiendish Swap (Fiend Only)",
+            "entries": [
+              "If you and the vestige are within 60 feet of each other, you both teleport, swapping places."
+            ]
+          },
+          {
+            "type": "entries",
+            "name": "Healing Touch (Celestial Only)",
+            "entries": [
+              "The vestige touches another creature. The target regains {@variantrule Hit Points|XPHB} equal to {@dice 2d8} plus your Charisma modifier and ends one condition on it: {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, or {@condition Poisoned|XPHB}."
+            ]
+          }
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Vestige Companion (Celestial)",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Vestige's Strike",
+            "items": {
+              "name": "Vestige's Strike",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. or range 60 ft. {@h}{@damage 1d6 + 3} plus your Charisma modifier Radiant damage."
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "Divine Power (1/Day)",
+            "items": {
+              "name": "Divine Power (1/Day)",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Healing Touch",
+                  "entries": [
+                    "The vestige touches another creature. The target regains {@variantrule Hit Points|XPHB} equal to {@dice 2d8} plus your Charisma modifier and ends one condition on it: {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, or {@condition Poisoned|XPHB}."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "type": "celestial",
+        "resist": [
+          "radiant"
+        ],
+        "damageTags": [
+          "R"
+        ]
+      },
+      {
+        "name": "Vestige Companion (Fiend)",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Vestige's Strike",
+            "items": {
+              "name": "Vestige's Strike",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. or range 60 ft. {@h}{@damage 1d6 + 3} plus your Charisma modifier Fire damage."
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "Divine Power (1/Day)",
+            "items": {
+              "name": "Divine Power (1/Day)",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Fiendish Swap",
+                  "entries": [
+                    "If you and the vestige are within 60 feet of each other, you both teleport, swapping places."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "type": "fiend",
+        "resist": [
+          "fire"
+        ],
+        "damageTags": [
+          "F"
+        ]
+      },
+      {
+        "name": "Vestige Companion (Undead)",
+        "source": "AU",
+        "_mod": {
+          "action": {
+            "mode": "replaceArr",
+            "replace": "Vestige's Strike",
+            "items": {
+              "name": "Vestige's Strike",
+              "entries": [
+                "{@atkr m,r} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. or range 60 ft. {@h}{@damage 1d6 + 3} plus your Charisma modifier Necrotic damage."
+              ]
+            }
+          },
+          "bonus": {
+            "mode": "replaceArr",
+            "replace": "Divine Power (1/Day)",
+            "items": {
+              "name": "Divine Power (1/Day)",
+              "entries": [
+                {
+                  "type": "entries",
+                  "name": "Cursed Invocation",
+                  "entries": [
+                    "The vestige places a curse on a creature you can see within 30 feet of the vestige for 1 minute. While cursed, the target has {@variantrule Disadvantage|XPHB} on attack rolls against you and the vestige."
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "type": "undead",
+        "resist": [
+          "necrotic"
+        ],
+        "damageTags": [
+          "N"
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

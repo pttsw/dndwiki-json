@@ -1,0 +1,723 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Beholder|MM",
+  "id": "Beholder|MM",
+  "Rules2024": false,
+  "group": [
+    "Beholders"
+  ],
+  "source": "MM",
+  "page": 28,
+  "displayName": {
+    "zh": "眼魔",
+    "en": "Beholder"
+  },
+  "mainSource": {
+    "source": "MM",
+    "page": 28
+  },
+  "allSources": [
+    {
+      "source": "MM",
+      "page": 28
+    },
+    {
+      "source": "XMM",
+      "page": 36
+    }
+  ],
+  "translator": "不全书",
+  "referenceSources": [],
+  "size": [
+    "L"
+  ],
+  "type": "aberration",
+  "str": 10,
+  "dex": 14,
+  "con": 18,
+  "int": 17,
+  "wis": 15,
+  "cha": 17,
+  "save": {
+    "int": "+8",
+    "wis": "+7",
+    "cha": "+8"
+  },
+  "conditionImmune": [
+    "prone"
+  ],
+  "cr": {
+    "cr": "13",
+    "lair": "14"
+  },
+  "environment": [
+    "underdark"
+  ],
+  "soundClip": {
+    "type": "internal",
+    "path": "bestiary/beholder.opus"
+  },
+  "senseTags": [
+    "SD"
+  ],
+  "languageTags": [
+    "DS",
+    "U"
+  ],
+  "damageTags": [
+    "N",
+    "O",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "MW"
+  ],
+  "conditionInflict": [
+    "charmed",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "restrained",
+    "unconscious"
+  ],
+  "conditionInflictLegendary": [
+    "grappled"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedLegendary": [
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "relatedVersions": [
+    "Beholder|XMM"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Beholder|XMM"
+  ],
+  "zh": {
+    "name": "眼魔",
+    "reprintedAs": [
+      "眼魔|XMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(悬浮)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 22,
+    "languages": [
+      "深潜语",
+      "地底通用语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Antimagic Cone",
+        "name": "反魔法锥域",
+        "entries": [
+          "眼魔的主眼创造出一个 150 尺锥状区域的反魔法场域，区域内效应如同法术{@spell 反魔法场}。眼魔在每个其自己回合开始时决定该锥状范围的方向以及该力场是否激活。该区域对该眼魔自己的眼波射线同样生效。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 5}，触及 5 尺，单一目标。{@h}14 ({@damage 4d6}) 点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Eye Rays",
+        "name": "眼波射线",
+        "entries": [
+          "眼魔从下列选项中随机选择发射三束魔法眼波射线（重复则重骰），并指定身边 120 尺内它可以看到的一到三个目标：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "1. Charm Ray",
+                "name": "1. 魅惑射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的感知豁免，豁免失败者将在 1 小时内受眼魔{@condition 魅惑}，或是直至其受到来自眼魔的伤害。"
+              },
+              {
+                "ENG_name": "2. Paralyzing Ray",
+                "name": "2. 麻痹射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的体质豁免，豁免失败者将陷入 1 分钟的{@condition 麻痹}状态。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "3. Fear Ray",
+                "name": "3. 恐惧射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的感知豁免，豁免失败者将陷入 1 分钟的{@condition 恐慌}状态。该目标可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "4. Slowing Ray",
+                "name": "4. 缓慢射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的敏捷豁免，豁免失败者将在 1 分钟内速度减半。此外该生物无法执行反应，也无法在其回合里同时执行一个动作与一个附赠动作，而只能两者选其一。该生物可以在每个其自己回合结束时再进行一次该豁免，豁免成功则终止该效应。"
+              },
+              {
+                "ENG_name": "5. Enervation Ray",
+                "name": "5. 弱能射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的体质豁免，豁免失败者将受到 36（{@damage 8d8}）点暗蚀伤害，豁免成功则伤害减半。"
+              },
+              {
+                "ENG_name": "6. Telekinetic Ray",
+                "name": "6. 念力射线",
+                "type": "itemSub",
+                "entries": [
+                  "如果目标是一个生物，它必须进行一次{@dc 16}的力量豁免，豁免失败者将被眼魔抓起并向任意方向移动至多 30 尺。目标被眼魔射线的念力抓住并陷入{@condition 束缚}，直至眼魔的下一回合开始时，或直至该眼魔陷入{@condition 失能}。",
+                  "如果目标是一个未被着装或携带，且不超过 300 磅重的物件，则眼魔可以直接将它向任意方向移动至多 30 尺。该眼魔也可以使用该射线精确控制物件，比如操作简单的工具或是打开一扇门或一个容器。"
+                ]
+              },
+              {
+                "ENG_name": "7. Sleep Ray",
+                "name": "7. 睡眠射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的感知豁免，豁免失败者将沉睡 1 分钟并在此期间陷入{@condition 昏迷}，直至其受到伤害或由其他生物用一个动作唤醒。该射线对对构装生物和不死生物无效。"
+              },
+              {
+                "ENG_name": "8. Petrification Ray",
+                "name": "8. 石化射线",
+                "type": "itemSub",
+                "entry": "目标生物必须进行一次{@dc 16}的敏捷豁免。豁免失败，该生物开始石化并被{@condition 束缚}。它必须在其下一回合结束时重复进行该豁免。豁免成功，该效果结束。豁免失败，该生物将被{@condition 石化}，直到被{@spell 高等复原术}法术或其他魔法解救。"
+              },
+              {
+                "ENG_name": "9. Disintegration Ray",
+                "name": "9. 解离射线",
+                "type": "itemSub",
+                "entries": [
+                  "目标必须进行一次{@dc 16}的敏捷豁免，豁免失败者将受到 45（{@damage 10d8}）点力场伤害，如果该伤害将目标的生命值降至 0，则其身体将化为一堆灰尘。",
+                  "如果目标是一个大型或更小体型的非魔法或者魔法物件，则它的豁免直接失败。如果目标是巨型或更大体型的非魔法或者魔法物件，则解离射线可以分解其中 10 尺立方状区域的部分。"
+                ]
+              },
+              {
+                "ENG_name": "10. Death Ray",
+                "name": "10. 致死射线",
+                "type": "itemSub",
+                "entry": "目标必须进行一次{@dc 16}的敏捷豁免，豁免失败者将受到 55（{@damage 10d10}）点暗蚀伤害，如果目标因此生命降至 0，则其直接死亡。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "眼魔拥有 3 传奇动作，用来选择执行下列动作项。它每次只可选择执行一个传奇动作项，且必须在另一生物回合结束时执行。眼魔在其回合开始时恢复所有消耗的传奇动作数。"
+    ],
+    "legendary": [
+      {
+        "ENG_name": "Eye Ray",
+        "name": "眼波射线",
+        "entries": [
+          "眼魔随机使用一种眼波射线。"
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "ENG_name": "Beholder",
+      "name": "眼魔",
+      "source": "MM",
+      "translator": "不全书"
+    },
+    "variant": [
+      {
+        "ENG_name": "Variant Abilities",
+        "name": "变体能力",
+        "type": "inset",
+        "source": "VGM",
+        "page": 12,
+        "entries": [
+          "当眼魔的梦境幻想失控时，会产出一个能力组合独特的不寻常后代。其主眼和眼柄的力量跟普通眼魔有所不同，这个生物将具有一项或更多的变体能力——保证可以让自以为了解眼魔的任何敌人感到意外。",
+          "该栏目提供了一些对应眼魔眼波的可替换的法术效应。每种效应都设计为与其替换者具有相等的强度等级，以让你创作一个自定义的眼魔而不需要改变该怪物的原挑战等级。作为另一种选择，你可以替换《{@book 怪物图鉴|MM}》中提及的任意伤害性眼波射线的伤害类型，比如你可以将衰弱射线替换为烧灼射线，即以火焰伤害代替原来的暗蚀伤害。",
+          "除非特意说明，每项替换能力都与原眼波射线拥有相同的射程，并且其效应每发只能作用于一个生物（哪怕该能力基于一个区域效应或多目标法术）。替换能力引起的豁免检定其 DC 与对应属性均与眼波射线的基础法术相同。",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Antimagic Cone:",
+                "name": "反魔法锥域：",
+                "type": "item",
+                "entry": "{@spell 海市蜃楼}，{@spell 律令震慑}（每轮对锥区内最弱的未被{@condition 震慑}目标生效）"
+              },
+              {
+                "ENG_name": "Charm Ray:",
+                "name": "魅惑射线：",
+                "type": "item",
+                "entry": "{@spell 放逐术} (1 分钟), {@spell 困惑术} (1 分钟)"
+              },
+              {
+                "ENG_name": "Death Ray:",
+                "name": "致死射线：",
+                "type": "item",
+                "entry": "{@spell 死亡法阵}（10 尺半径球体；区域内所有生物受到 4d6 暗蚀伤害），{@spell 弱智术}"
+              },
+              {
+                "ENG_name": "Disintegration Ray:",
+                "name": "解离射线：",
+                "type": "item",
+                "entry": "{@spell 连锁闪电}主目标受 6d8 的闪电伤害，主目标 30 尺范围内的两个附目标每人受 3d8 的闪电伤害），{@spell 摄心目光}（患病效应，1 分钟）"
+              },
+              {
+                "ENG_name": "Enervation Ray:",
+                "name": "弱能射线：",
+                "type": "item",
+                "entry": "{@spell 唤起死灵}（ 白天也可以使用），{@spell 变形术}（1 分钟）"
+              },
+              {
+                "ENG_name": "Fear Ray:",
+                "name": "恐惧射线：",
+                "type": "item",
+                "entry": "{@spell 气化形体} (仅限自己或愿意的生物), {@spell 月华之光}"
+              },
+              {
+                "ENG_name": "Paralyzing Ray:",
+                "name": "麻痹射线：",
+                "type": "item",
+                "entry": "{@spell 篡改记忆}，{@spell 沉默术}（1 分钟）"
+              },
+              {
+                "ENG_name": "Petrification Ray:",
+                "name": "石化射线：",
+                "type": "item",
+                "entry": "{@spell 奥图迷舞}（1 分钟），{@spell 冰墙术}（1 分钟，一堵 10 尺的方形板墙）"
+              },
+              {
+                "ENG_name": "Sleep Ray:",
+                "name": "睡眠射线：",
+                "type": "item",
+                "entry": "{@spell 目盲术/耳聋术}，{@spell 迷踪步}（只对自身或自愿的生物生效）"
+              },
+              {
+                "ENG_name": "Slowing Ray:",
+                "name": "缓慢射线：",
+                "type": "item",
+                "entry": "{@spell 降咒}（1 分钟），{@spell 雪雨暴}（一个 10 尺的立方状区域）"
+              },
+              {
+                "ENG_name": "Telekinesis Ray:",
+                "name": "念力射线：",
+                "type": "item",
+                "entry": "{@spell 指使术}（1 小时），{@spell 力场墙}（1 分钟，一堵 10 尺的方形板墙）"
+              }
+            ]
+          }
+        ],
+        "_version": {
+          "ENG_name": "Beholder (Variant Abilities)",
+          "name": "眼魔（变体能力）",
+          "addAs": "trait"
+        }
+      }
+    ],
+    "ENG_name": "Beholder"
+  },
+  "en": {
+    "name": "Beholder",
+    "reprintedAs": [
+      "Beholder|XMM"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 180,
+      "formula": "19d10 + 76"
+    },
+    "speed": {
+      "walk": 0,
+      "fly": {
+        "number": 20,
+        "condition": "(hover)"
+      },
+      "canHover": true
+    },
+    "skill": {
+      "perception": "+12"
+    },
+    "senses": [
+      "darkvision 120 ft."
+    ],
+    "passive": 22,
+    "languages": [
+      "Deep Speech",
+      "Undercommon"
+    ],
+    "trait": [
+      {
+        "name": "Antimagic Cone",
+        "entries": [
+          "The beholder's central eye creates an area of antimagic, as in the {@spell antimagic field} spell, in a 150-foot cone. At the start of each of its turns, the beholder decides which way the cone faces and whether the cone is active. The area works against the beholder's own eye rays."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}14 ({@damage 4d6}) piercing damage."
+        ]
+      },
+      {
+        "name": "Eye Rays",
+        "entries": [
+          "The beholder shoots three of the following magical eye rays at random (reroll duplicates), choosing one to three targets it can see within 120 feet of it:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "itemSub",
+                "name": "1. Charm Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or be {@condition charmed} by the beholder for 1 hour, or until the beholder harms the creature."
+              },
+              {
+                "type": "itemSub",
+                "name": "2. Paralyzing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Constitution saving throw or be {@condition paralyzed} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "3. Fear Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or be {@condition frightened} for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "4. Slowing Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Dexterity saving throw. On a failed save, the target's speed is halved for 1 minute. In addition, the creature can't take reactions, and it can take either an action or a bonus action on its turn, not both. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+              },
+              {
+                "type": "itemSub",
+                "name": "5. Enervation Ray",
+                "entry": "The targeted creature must make a {@dc 16} Constitution saving throw, taking 36 ({@damage 8d8}) necrotic damage on a failed save, or half as much damage on a successful one."
+              },
+              {
+                "type": "itemSub",
+                "name": "6. Telekinetic Ray",
+                "entries": [
+                  "If the target is a creature, it must succeed on a {@dc 16} Strength saving throw or the beholder moves it up to 30 feet in any direction. It is {@condition restrained} by the ray's telekinetic grip until the start of the beholder's next turn or until the beholder is {@condition incapacitated}.",
+                  "If the target is an object weighing 300 pounds or less that isn't being worn or carried, it is moved up to 30 feet in any direction. The beholder can also exert fine control on objects with this ray, such as manipulating a simple tool or opening a door or a container."
+                ]
+              },
+              {
+                "type": "itemSub",
+                "name": "7. Sleep Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Wisdom saving throw or fall asleep and remain {@condition unconscious} for 1 minute. The target awakens if it takes damage or another creature takes an action to wake it. This ray has no effect on constructs and undead."
+              },
+              {
+                "type": "itemSub",
+                "name": "8. Petrification Ray",
+                "entry": "The targeted creature must make a {@dc 16} Dexterity saving throw. On a failed save, the creature begins to turn to stone and is {@condition restrained}. It must repeat the saving throw at the end of its next turn. On a success, the effect ends. On a failure, the creature is {@condition petrified} until freed by the {@spell greater restoration} spell or other magic."
+              },
+              {
+                "type": "itemSub",
+                "name": "9. Disintegration Ray",
+                "entries": [
+                  "If the target is a creature, it must succeed on a {@dc 16} Dexterity saving throw or take 45 ({@damage 10d8}) force damage. If this damage reduces the creature to 0 hit points, its body becomes a pile of fine gray dust.",
+                  "If the target is a Large or smaller nonmagical object or creation of magical force, it is disintegrated without a saving throw. If the target is a Huge or larger object or creation of magical force, this ray disintegrates a 10-foot cube of it."
+                ]
+              },
+              {
+                "type": "itemSub",
+                "name": "10. Death Ray",
+                "entry": "The targeted creature must succeed on a {@dc 16} Dexterity saving throw or take 55 ({@damage 10d10}) necrotic damage. The target dies if the ray reduces it to 0 hit points."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "The beholder can take 3 legendary actions, using the Eye Ray option below. It can take only one legendary action at a time and only at the end of another creature's turn. The beholder regains spent legendary actions at the start of its turn."
+    ],
+    "legendary": [
+      {
+        "name": "Eye Ray",
+        "entries": [
+          "The beholder uses one random eye ray."
+        ]
+      }
+    ],
+    "legendaryGroup": {
+      "name": "Beholder",
+      "source": "MM"
+    },
+    "variant": [
+      {
+        "type": "inset",
+        "name": "Variant Abilities",
+        "source": "VGM",
+        "page": 12,
+        "entries": [
+          "When a beholder's dream-imagination runs wild, the result can be an offspring that has an unusual or unique set of abilities. Rather than the standard powers of a beholder's central eye and eyestalks, the creature has one or more variant abilities—guaranteed to surprise any enemies who thought they knew what they were getting themselves into.",
+          "This section provides several alternative spell effects for a beholder's eye. Each of these effects is designed to be of the same power level as the one it replaces, enabling you to create a custom beholder without altering the monster's challenge rating. As another option, you can switch any of the damaging eye rays in the {@book Monster Manual|MM} to an effect with a different damage type, such as replacing the enervation ray with a combustion ray that deals fire damage instead of necrotic damage.",
+          "Unless otherwise indicated, an alternative ability has the same range as the eye ray it is replacing, and it affects only one creature per use (even if the ability is based on a spell that normally affects an area or multiple targets). The saving throw for an alternative ability uses the same DC and the same ability score as the spell the eye ray is based on.",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Antimagic Cone:",
+                "entry": "{@spell mirage arcane}, {@spell power word stun} (affecting the weakest non-{@condition stunned} target in the cone each round)"
+              },
+              {
+                "type": "item",
+                "name": "Charm Ray:",
+                "entry": "{@spell banishment} (1 minute), {@spell confusion} (1 minute)"
+              },
+              {
+                "type": "item",
+                "name": "Death Ray:",
+                "entry": "{@spell circle of death} (10-foot-radius sphere; 4d6 necrotic damage to all creatures in the area), {@spell feeblemind}"
+              },
+              {
+                "type": "item",
+                "name": "Disintegration Ray:",
+                "entry": "{@spell chain lightning} (primary target takes 6d8 lightning damage; two secondary targets within 30 feet of the primary target take 3d8 lightning damage each), {@spell eyebite} (sickened effect; 1 minute)"
+              },
+              {
+                "type": "item",
+                "name": "Enervation Ray:",
+                "entry": "{@spell create undead} (usable regardless of the time of day), {@spell polymorph} (1 minute)"
+              },
+              {
+                "type": "item",
+                "name": "Fear Ray:",
+                "entry": "{@spell gaseous form} (self or willing creature only), {@spell moonbeam}"
+              },
+              {
+                "type": "item",
+                "name": "Paralyzing Ray:",
+                "entry": "{@spell modify memory}, {@spell silence} (1 minute)"
+              },
+              {
+                "type": "item",
+                "name": "Petrification Ray:",
+                "entry": "{@spell Otto's irresistible dance} (1 minute), {@spell wall of ice} (1 minute; one 10-foot-square panel)"
+              },
+              {
+                "type": "item",
+                "name": "Sleep Ray:",
+                "entry": "{@spell blindness/deafness}, {@spell misty step} (self or willing creature only)"
+              },
+              {
+                "type": "item",
+                "name": "Slowing Ray:",
+                "entry": "{@spell bestow curse} (1 minute), {@spell sleet storm} (one 10-foot-cube)"
+              },
+              {
+                "type": "item",
+                "name": "Telekinesis Ray:",
+                "entry": "{@spell geas} (1 hour), {@spell wall of force} (1 minute; one 10-foot-square panel)"
+              }
+            ]
+          }
+        ],
+        "_version": {
+          "name": "Beholder (Variant Abilities)",
+          "addAs": "trait"
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  },
+  "full": {
+    "en": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "One glance at a beholder is enough to assess its foul and otherworldly nature. Aggressive, hateful, and greedy, these aberrations dismiss all other creatures as lesser beings, toying with them or destroying them as they choose.",
+                "A beholder's spheroid body levitates at all times, and its great bulging eye sits above a wide, toothy maw, while the smaller eyestalks that crown its body twist and turn to keep its foes in sight. When a beholder sleeps, it closes its central eye but leaves its smaller eyes open and alert.",
+                {
+                  "type": "entries",
+                  "name": "Xenophobic Isolationists",
+                  "entries": [
+                    "Enemies abound, or so every beholder believes. Beholders are convinced that other creatures resent them for their brilliance and magical power, even as they dismiss those lesser creatures as crude and disgusting. Beholders always suspect others of plotting against them, even when no other creatures are around.",
+                    "The disdain a beholder has for other creatures extends to other beholders. Each beholder believes its form to be an ideal, and that any deviation from that form is a flaw in the racial purity of its kind. Beholders vary greatly in their physical forms, making conflict between them inevitable. Some beholders are protected by overlapping chitinous plates. Some have smooth hides. Some have eyestalks that writhe like tentacles, while others' stalks bear crustacean-like joints. Even slight differences of coloration in hide can turn two beholders into lifelong enemies."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Eye Tyrant",
+                  "entries": [
+                    "Some beholders manage to channel their xenophobic tendencies into a terrible despotism. Rather than live in isolation, the aptly named eye tyrants enslave those other creatures, founding and controlling vast empires. An eye tyrant sometimes carves out a domain within or under a major city, commanding networks of agents that operate on their master's behalf."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Alien Lairs",
+                  "entries": [
+                    "Because they refuse to share territory with others, most beholders withdraw to frigid hills, abandoned ruins, and deep caverns to scheme. A beholder's lair is carved out by its disintegration eye ray, emphasizing vertical passages connecting chambers stacked on top of each other. Such an environment allows a beholder to move freely, even as it prevents intruders from easily creeping about. When intruders do break in, the height of its open ceilings allows a beholder to float up and harry foes on the floor.",
+                    "As alien as their creator, the rooms in a beholder's lair reflect the creature's arrogance. It festoons its chambers with trophies from the battles it has won, including {@condition petrified} adventurers standing frozen in their horrified final moments, pieces of other beholders, and magic items wrested from powerful foes. A beholder judges its own worth by its acquisitions, and it never willingly parts with its treasures."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "insetReadaloud",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "Every beholder thinks it is the epitome of beholderkind, and the only thing it fears is that it might be wrong."
+              ],
+              "by": "Valkara Ironfeel, dwarf sage"
+            }
+          ]
+        },
+        {
+          "type": "entries",
+          "name": "A Beholder's Lair",
+          "entries": [
+            "A beholder's central lair is typically a large, spacious cavern with high ceilings, where it can attack without fear of closing to melee range. A beholder encountered in its lair has a challenge rating of 14 (11,500 XP)."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Beholder.webp"
+          },
+          "width": 1000,
+          "height": 800
+        }
+      ]
+    },
+    "zh": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                "只需一瞥，就足以评估到眼魔的邪恶和异世界本质。这些异怪具有侵略性、仇恨和贪婪，它们将所有其他生物视为低等存在，随意玩弄或毁灭它们。",
+                "眼魔的球形身体始终悬浮着，它巨大的凸起眼睛位于宽阔的、长满牙齿的大口上方，而它身体顶端的较小眼睛触手则扭动和转动，以保持对敌人的视线。当眼魔睡觉时，它会闭上中央的眼睛，但会保持较小的眼睛睁开并保持警觉。",
+                {
+                  "ENG_name": "Xenophobic Isolationists",
+                  "name": "独立而排外",
+                  "type": "entries",
+                  "entries": [
+                    "敌人无处不在，至少每个眼魔都这么认为。眼魔深信其他生物因为他们的聪明才智和魔法力量而嫉妒他们，同时却将那些低等生物视为粗俗和令人作呕。眼魔总是怀疑别人在密谋反对他们，即使周围没有其他生物。",
+                    "眼魔对其他生物的蔑视也延伸到了对其他眼魔的身上。每个眼魔都认为自己的形态是理想的，任何偏离那种形态都被认为是其种族纯度的缺陷。眼魔在身体形态上差异很大，这使得它们之间的冲突变得不可避免。一些眼魔被相互重叠的甲壳板保护着。有些则有光滑的皮肤。有些眼魔的眼睛触手像触角一样扭动，而其他眼魔的触手则带有类似甲壳类动物的关节。即使是皮肤颜色上的微小差异也能使两个眼魔成为终身的敌人。"
+                  ]
+                },
+                {
+                  "ENG_name": "Eye Tyrant",
+                  "name": "巨眼暴君",
+                  "type": "entries",
+                  "entries": [
+                    "一些巨眼魔设法将自己的排外倾向转化为可怕的专制统治。与其孤立生活，这些恰当地被称为眼睛暴君的生物会奴役其他生物，建立并控制庞大的帝国。眼睛暴君有时会在主要城市内部或下方开辟一个领域，指挥着代表其主人行事的代理人网络。"
+                  ]
+                },
+                {
+                  "ENG_name": "Alien Lairs",
+                  "name": "异形巢穴",
+                  "type": "entries",
+                  "entries": [
+                    "由于拒绝与他人共享领地，大多数眼魔撤退到寒冷的山丘、废弃的废墟和深邃的洞穴中进行策划。眼魔的巢穴是由其解离射线雕刻而成，强调垂直通道连接彼此堆叠的房间。这样的环境允许眼魔自由移动，同时防止入侵者轻易潜行。当入侵者确实闯入时，其开放天花板的高度允许眼魔上升并骚扰地面上的敌人。",
+                    "如同它们的创造者一样怪异，眼魔巢穴中的房间反映了这种生物的自大。它用从胜利战斗中获得的战利品装饰它的房间，包括{@condition 石化}的冒险者，他们惊恐地凝固在最后的瞬间，其他眼魔的碎片，以及从强大敌人手中夺取的魔法物品。眼魔通过其拥有的物品来判断自己的价值，并且它绝不会自愿放弃它的宝藏。"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "insetReadaloud",
+          "entries": [
+            {
+              "type": "quote",
+              "entries": [
+                "每个眼魔都认为自己是眼魔族的典范，它唯一害怕的事情就是自己可能错了。"
+              ],
+              "by": "瓦卡拉·铁感，矮人智者"
+            }
+          ]
+        },
+        {
+          "ENG_name": "A Beholder's Lair",
+          "name": "眼魔的巢穴",
+          "type": "entries",
+          "entries": [
+            "眼魔的中心巢穴通常是一个宽敞、天花板高的大型洞穴，在这里它可以毫无近战风险地发动攻击。在其巢穴中遇到的眼魔的挑战等级为 14（11,500 经验值）。"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MM/Beholder.webp"
+          },
+          "width": 1000,
+          "height": 800
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Koptourok|FleeMortals",
+  "id": "Koptourok|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 295,
+  "displayName": {
+    "zh": "科普托洛克",
+    "en": "Koptourok"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 295
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 295
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "undead",
+    "tags": [
+      "Controller"
+    ]
+  },
+  "str": 9,
+  "dex": 16,
+  "con": 16,
+  "int": 10,
+  "wis": 12,
+  "cha": 8,
+  "save": {
+    "dex": "+6",
+    "con": "+6"
+  },
+  "cr": "5",
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "CS",
+    "LF"
+  ],
+  "damageTags": [
+    "B",
+    "T"
+  ],
+  "miscTags": [
+    "AOE",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "deafened",
+    "grappled",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Koptourok.webp"
+        },
+        "width": 1055,
+        "height": 750
+      }
+    ]
+  },
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "科普托洛克",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "alignmentPrefix": "通常",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 90,
+      "formula": "12d8 + 36"
+    },
+    "speed": {
+      "walk": {
+        "number": 30,
+        "condition": "（见飞翼之息）"
+      }
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "盲视 120 尺"
+    ],
+    "passive": 14,
+    "resist": [
+      "necrotic",
+      "poison",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自寻常攻击",
+        "cond": true
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "晕眩|FleeMortals",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "languages": [
+      "理解他们生前知晓的语言但无法说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Breathless Aura",
+        "name": "窒息灵光",
+        "entries": [
+          "科普托洛克30尺内的敌人无法说话，且如果他们是一个需要呼吸的生物，他们在体质豁免检定上也有劣势。"
+        ]
+      },
+      {
+        "ENG_name": "Wings of Breath",
+        "name": "飞翼之息",
+        "entries": [
+          "科普托洛克若30尺内至少有一个仇敌，则获得等于其步行速度的飞行速度。若科普托洛克在风中的回合开始时没有飞行速度，则它们坠落。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "科普托洛克进行两次窒息攫取攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Choking Grasp",
+        "name": "窒息攫取",
+        "entries": [
+          "{@atk ms} {@hit 6}命中，触及30尺，一个生物。{@h}14（{@damage 4d6}）钝击伤害，且目标被拉拽至科普托洛克5尺内的一个未占据空间并{@condition 受擒}（逃脱{@dc 14}）。当以此方式{@condition 受擒}时，目标处于{@condition 束缚}状态且科普托洛克的速度不会因擒抱而减半。"
+        ]
+      },
+      {
+        "ENG_name": "Last Gasp",
+        "name": "临终诅咒",
+        "entries": [
+          "科普托洛克试图从每个被他们擒抱的生物那里窃取气息。每个目标必须进行一次{@dc 14}体质豁免检定，豁免失败则受到14（{@damage 4d6}）钝击伤害，豁免成功则只受到一半伤害。科普托洛克获得相当于5倍于豁免失败的生物数量的临时生命值。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Thunderous Deflation",
+        "name": "雷鸣放气",
+        "entries": [
+          "当科普托洛克的生命值降至30或更低时，他们会释放一声尖啸。科普托洛克30尺范围内的每个生物必须进行一次{@dc 14}体质豁免检定。豁免失败时，该生物受到16（{@damage 3d10}）雷鸣伤害且陷入{@condition 耳聋}状态直到其下个回合结束。豁免成功时，该生物受到一半伤害且不会陷入{@condition 耳聋}状态。随后科普托洛克会释放所有被其擒抱的生物并飞行至多等同于其速度的距离。"
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Koptourok.png"
+    },
+    "ENG_name": "Koptourok"
+  },
+  "en": {
+    "name": "Koptourok",
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "alignmentPrefix": "typically ",
+    "ac": [
+      13
+    ],
+    "hp": {
+      "average": 90,
+      "formula": "12d8 + 36"
+    },
+    "speed": {
+      "walk": {
+        "number": 30,
+        "condition": "(see wings of breath)"
+      }
+    },
+    "skill": {
+      "perception": "+4"
+    },
+    "senses": [
+      "blindsight 120 ft."
+    ],
+    "passive": 14,
+    "resist": [
+      "necrotic",
+      "poison",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from mundane attacks",
+        "cond": true
+      }
+    ],
+    "conditionImmune": [
+      "charmed",
+      "dazed|fleemortals",
+      "exhaustion",
+      "frightened",
+      "paralyzed",
+      "petrified",
+      "poisoned"
+    ],
+    "languages": [
+      "understands the languages they knew in life but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Breathless Aura",
+        "entries": [
+          "Enemies within 30 feet of the koptourok can't speak, and if they are a creature who needs to breathe, they also have disadvantage on Constitution saving throws."
+        ]
+      },
+      {
+        "name": "Wings of Breath",
+        "entries": [
+          "The koptourok gains a flying speed equal to their walking speed if they have at least one enemy within 30 feet of them. If the koptourok starts their turn in the air and doesn't have a flying speed, they fall."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The koptourok makes two Choking Grasp attacks."
+        ]
+      },
+      {
+        "name": "Choking Grasp",
+        "entries": [
+          "{@atk ms} {@hit 6} to hit, reach 30 ft., one creature. {@h}14 ({@damage 4d6}) bludgeoning damage, and the target is pulled to an unoccupied space within 5 feet of the koptourok and {@condition grappled} (escape {@dc 14}). While {@condition grappled} in this way, the target is {@condition restrained} and the koptourok's speed isn't halved by the grapple."
+        ]
+      },
+      {
+        "name": "Last Gasp",
+        "entries": [
+          "The koptourok attempts to steal the breath from each creature they are grappling. Each target must make a {@dc 14} Constitution saving throw, taking 14 ({@damage 4d6}) bludgeoning damage on a failed save, or half as much damage on a successful one. The koptourok gains temporary hit points equal to 5 times the number of creatures who failed their save."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Thunderous Deflation",
+        "entries": [
+          "When the koptourok drops to 30 hit points or fewer, they unleash a shrieking wail. Each creature within 30 feet of the koptourok must make a {@dc 14} Constitution saving throw. On a failed save, a creature takes 16 ({@damage 3d10}) thunder damage and is {@condition deafened} until the end of their next turn. On a successful save, a creature takes half as much damage and isn't {@condition deafened}. The koptourok then releases all creatures they are grappling and flies up to their speed."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Koptourok.webp"
+    }
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

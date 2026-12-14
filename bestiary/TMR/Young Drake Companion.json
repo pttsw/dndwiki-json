@@ -1,0 +1,631 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Young Drake Companion|TMR",
+  "id": "Young Drake Companion|TMR",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "TMR",
+  "page": 35,
+  "displayName": {
+    "zh": "幼龙兽伴侣",
+    "en": "Young Drake Companion"
+  },
+  "mainSource": {
+    "source": "TMR",
+    "page": 35
+  },
+  "allSources": [
+    {
+      "source": "TMR",
+      "page": 35
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "dragon",
+  "str": 18,
+  "dex": 15,
+  "con": 16,
+  "int": 12,
+  "wis": 15,
+  "cha": 17,
+  "save": {
+    "dex": "PB+2",
+    "con": "PB+3",
+    "wis": "PB+2",
+    "cha": "PB+3"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Breath Weapon"
+  ],
+  "languageTags": [
+    "C",
+    "DR"
+  ],
+  "damageTags": [
+    "P",
+    "S"
+  ],
+  "spellcastingTags": [
+    "CC",
+    "CS"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "幼龙兽伴侣",
+    "summonedByClass": "武艺游侠|TMR",
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "天生护甲"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "6 + 每游侠等级 6（龙兽的生命骰[d10]数量等同于你的游侠等级）"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 50,
+      "choose": {
+        "amount": 35,
+        "from": [
+          "swim",
+          "climb"
+        ],
+        "note": "或掘地 20 尺。"
+      }
+    },
+    "skill": {
+      "perception": "PB+1",
+      "stealth": "PB+2",
+      "other": [
+        {
+          "oneOf": {
+            "acrobatics": "PB+2",
+            "athletics": "PB+4",
+            "deception": "PB+3",
+            "insight": "PB+2",
+            "intimidation": "PB+3",
+            "persuasion": "PB+3",
+            "survival": "PB+2"
+          }
+        }
+      ]
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": "12+PB",
+    "immune": [
+      {
+        "special": "由龙族精粹类型决定。"
+      }
+    ],
+    "languages": [
+      "龙语",
+      "通用语"
+    ],
+    "pbNote": "等于你的熟练加值",
+    "spellcasting": [
+      {
+        "ENG_name": "Draconic Magic",
+        "name": "龙族魔法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "你的龙兽学会{@spell 奇术}戏法，以及来自术士或牧师法术列表的两个 1 环法术。",
+          "它在第 11 级再学会一个 2 环法术。",
+          "施展过其中一个法术后，它必须完成一次{@quickref 休息|PHB|2|0|长休}才能再次施展。"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell 奇术}"
+            ],
+            "level": 0
+          }
+        ],
+        "footerEntries": [
+          "魅力是它施展这些法术的施法属性。"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Draconic Essence",
+        "name": "龙族精粹",
+        "entries": [
+          "依据{@table 龙族精粹|TMR}表，根据龙兽的颜色选择一种伤害类型。所选类型决定龙兽的伤害抗性与吐息武器。",
+          {
+            "ENG_name": "Draconic Essence",
+            "type": "statblock",
+            "tag": "table",
+            "name": "龙族精粹",
+            "source": "TMR",
+            "page": 34,
+            "style": "inset"
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Bite",
+        "name": "啃咬",
+        "entries": [
+          "{@atk mw} 命中{@hit 4+PB}，触及 5 尺，单一目标。{@h}{@damage 1d10 + 4}点穿刺伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Claw",
+        "name": "爪击",
+        "entries": [
+          "{@atk mw} 命中{@hit 4+PB}，触及 5 尺，单一目标。{@h}{@damage 1d8 + 4}点挥砍伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Expanded Breath Weapon {@recharge 5}",
+        "name": "扩展吐息武器 {@recharge 5}",
+        "entries": [
+          "幼龙兽呼出一股能量爆发。特定区域内的所有生物必须通过一次 DC {@dice PB+8+3}的豁免，豁免失败受{@damage 5d6}点伤害，成功则减半。伤害类型、区域与豁免类型由你的龙兽的{@table 龙族精粹|TMR}与你的扩展吐息武器特性决定。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "name": "幼龙兽伴侣（{{color}}）",
+          "source": "TMR",
+          "_mod": {
+            "immune": [
+              {
+                "mode": "replaceArr",
+                "replace": {
+                  "index": 0
+                },
+                "items": [
+                  "{{damageType}}"
+                ]
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "扩展吐息武器 {@recharge 5}",
+                "items": {
+                  "ENG_name": "Expanded Breath Weapon {@recharge 5}",
+                  "name": "扩展吐息武器 {@recharge 5}",
+                  "entries": [
+                    "幼龙兽呼出一股能量爆发。{{aoe}}内的所有生物必须通过 DC {@dice PB+8+3}的{{save}}豁免，豁免失败受{@damage 5d6}点{{damageType}}伤害，成功则减半。"
+                  ]
+                }
+              }
+            ],
+            "trait": [
+              {
+                "mode": "removeArr",
+                "names": "龙族精粹"
+              }
+            ]
+          }
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "color": "金",
+              "damageType": "火焰",
+              "aoe": "30 尺锥形",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "红",
+              "damageType": "火焰",
+              "aoe": "30 尺锥形",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黄铜",
+              "damageType": "火焰",
+              "aoe": "5 尺×60 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "银",
+              "damageType": "寒冷",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "白",
+              "damageType": "寒冷",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "青铜",
+              "damageType": "闪电",
+              "aoe": "5 尺×60 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "蓝",
+              "damageType": "闪电",
+              "aoe": "5 尺×60 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "铜",
+              "damageType": "强酸",
+              "aoe": "5 尺×60 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黑",
+              "damageType": "强酸",
+              "aoe": "5 尺×60 尺直线",
+              "save": "敏捷"
+            }
+          },
+          {
+            "_variables": {
+              "color": "绿",
+              "damageType": "毒素",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "紫水晶",
+              "damageType": "力场",
+              "aoe": "30 尺锥形",
+              "save": "力量"
+            }
+          },
+          {
+            "_variables": {
+              "color": "水晶",
+              "damageType": "光耀",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "绿宝石",
+              "damageType": "心灵",
+              "aoe": "30 尺锥形",
+              "save": "智力"
+            }
+          },
+          {
+            "_variables": {
+              "color": "蓝宝石",
+              "damageType": "雷鸣",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          },
+          {
+            "_variables": {
+              "color": "黄玉",
+              "damageType": "暗蚀",
+              "aoe": "30 尺锥形",
+              "save": "体质"
+            }
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Young Drake Companion"
+  },
+  "en": {
+    "name": "Young Drake Companion",
+    "summonedByClass": "Martial Ranger|TMR",
+    "ac": [
+      {
+        "ac": 18,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "special": "6 + six times your ranger level (the drake has a number of Hit Dice [d10s] equal to your ranger level)"
+    },
+    "speed": {
+      "walk": 40,
+      "fly": 50,
+      "choose": {
+        "amount": 35,
+        "from": [
+          "swim",
+          "climb"
+        ],
+        "note": "or burrow 20ft."
+      }
+    },
+    "skill": {
+      "perception": "PB+1",
+      "stealth": "PB+2",
+      "other": [
+        {
+          "oneOf": {
+            "acrobatics": "PB+2",
+            "athletics": "PB+4",
+            "deception": "PB+3",
+            "insight": "PB+2",
+            "intimidation": "PB+3",
+            "persuasion": "PB+3",
+            "survival": "PB+2"
+          }
+        }
+      ]
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": "12+PB",
+    "immune": [
+      {
+        "special": "determined by draconic essence type."
+      }
+    ],
+    "languages": [
+      "Draconic",
+      "Common"
+    ],
+    "pbNote": "equals your bonus",
+    "spellcasting": [
+      {
+        "name": "Draconic Magic",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Your drake learns the {@spell thaumaturgy} cantrip and two 1st-level spells from the sorcerer or cleric spell lists.",
+          "It learns one additional 2nd-level spell at 11th level.",
+          "After casting one of these spells, it must complete a {@quickref resting|PHB|2|0|long rest} before doing so again."
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell thaumaturgy}"
+            ],
+            "level": 0
+          }
+        ],
+        "footerEntries": [
+          "Charisma is its spellcasting ability for these spells."
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Draconic Essence",
+        "entries": [
+          "Choose a damage type based on the drake's color, according to the {@table Draconic Essence|TMR} Table. The chosen type determines the drake's damage resistance and breath weapon.",
+          {
+            "type": "statblock",
+            "tag": "table",
+            "name": "Draconic Essence",
+            "source": "TMR",
+            "page": 34,
+            "style": "inset"
+          }
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 4+PB}, 5 ft., one target. {@h}{@damage 1d10 + 4} piercing damage."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 4+PB}, 5 ft., one target. {@h}{@damage 1d8 + 4} slashing damage."
+        ]
+      },
+      {
+        "name": "Expanded Breath Weapon {@recharge 5}",
+        "entries": [
+          "The young drake exhales a blast of energy. All creatures in a certain area must succeed at a DC {@dice PB+8+3} saving throw, taking {@damage 5d6} damage on a failed save or half as much on a successful save. The damage type, area, and type of saving throw are determined by your drake's {@table Draconic Essence|TMR} and your Expanded Breath Weapon feature."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "_abstract": {
+          "name": "Young Drake Companion ({{color}})",
+          "source": "TMR",
+          "_mod": {
+            "immune": [
+              {
+                "mode": "replaceArr",
+                "replace": {
+                  "index": 0
+                },
+                "items": [
+                  "{{damageType}}"
+                ]
+              }
+            ],
+            "action": [
+              {
+                "mode": "replaceArr",
+                "replace": "Expanded Breath Weapon {@recharge 5}",
+                "items": {
+                  "name": "Expanded Breath Weapon {@recharge 5}",
+                  "entries": [
+                    "The young drake exhales a blast of energy. All creatures in a {{aoe}} must succeed at a DC {@dice PB+8+3} {{save}} saving throw, taking {@damage 5d6} {{damageType}} damage on a failed save or half as much on a successful save."
+                  ]
+                }
+              }
+            ],
+            "trait": [
+              {
+                "mode": "removeArr",
+                "names": "Draconic Essence"
+              }
+            ]
+          }
+        },
+        "_implementations": [
+          {
+            "_variables": {
+              "color": "Gold",
+              "damageType": "fire",
+              "aoe": "30 ft. cone",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Red",
+              "damageType": "fire",
+              "aoe": "30 ft. cone",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Brass",
+              "damageType": "fire",
+              "aoe": "5 ft. by 60 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Silver",
+              "damageType": "cold",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "White",
+              "damageType": "cold",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Bronze",
+              "damageType": "lightning",
+              "aoe": "5 ft. by 60 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Blue",
+              "damageType": "lightning",
+              "aoe": "5 ft. by 60 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Copper",
+              "damageType": "acid",
+              "aoe": "5 ft. by 60 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Black",
+              "damageType": "acid",
+              "aoe": "5 ft. by 60 ft. line",
+              "save": "Dexterity"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Green",
+              "damageType": "poison",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Amethyst",
+              "damageType": "force",
+              "aoe": "30 ft. cone",
+              "save": "Strength"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Crystal",
+              "damageType": "radiant",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Emerald",
+              "damageType": "psychic",
+              "aoe": "30 ft. cone",
+              "save": "Intelligence"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Sapphire",
+              "damageType": "thunder",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          },
+          {
+            "_variables": {
+              "color": "Topaz",
+              "damageType": "necrotic",
+              "aoe": "30 ft. cone",
+              "save": "Constitution"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

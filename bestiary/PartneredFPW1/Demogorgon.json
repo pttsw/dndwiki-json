@@ -1,0 +1,213 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Demogorgon|PartneredFPW1",
+  "id": "Demogorgon|PartneredFPW1",
+  "ispartnered": true,
+  "Rules2024": false,
+  "conditionInflictSpell": [
+    "frightened",
+    "restrained"
+  ],
+  "savingThrowForcedSpell": [
+    "intelligence",
+    "strength",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "isNpc": "",
+    "isNamedCreature": "",
+    "source": "",
+    "_copy": "",
+    "ac": [
+      22
+    ],
+    "senses": [
+      "Truesight 120 ft."
+    ],
+    "immune": "",
+    "languages": [
+      "all; telepathy 120 ft."
+    ],
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "legendary": "",
+    "token": "",
+    "miscTags": "",
+    "hasFluff": ""
+  },
+  "en": {
+    "name": "Demogorgon",
+    "isNpc": true,
+    "isNamedCreature": true,
+    "source": "PartneredFPW1",
+    "_copy": {
+      "name": "Demogorgon",
+      "source": "MPMM"
+    },
+    "ac": [
+      22
+    ],
+    "senses": [
+      "Truesight 120 ft."
+    ],
+    "immune": [
+      "poison",
+      "bludgeoning",
+      "piercing",
+      "slashing"
+    ],
+    "languages": [
+      "all; telepathy 120 ft."
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "Demogorgon casts one of the following spells, requiring no material components and using Charisma as the spellcasting ability (spell save {@dc 23}):"
+        ],
+        "will": [
+          "{@spell Detect Magic|XPHB}",
+          "{@spell Major Image|XPHB}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell Dispel Magic|XPHB}",
+              "{@spell Fear|XPHB}",
+              "{@spell Telekinesis|XPHB}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell Feeblemind}",
+              "{@spell Project Image|XPHB}"
+            ]
+          }
+        ],
+        "ability": "cha",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If Demogorgon fails a saving throw, he can choose to succeed instead."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "Demogorgon has {@variantrule Advantage|XPHB} on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Two Heads",
+        "entries": [
+          "Demogorgon has {@variantrule Advantage|XPHB} on saving throws against being {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, {@condition Stunned|XPHB}, or knocked {@condition Unconscious|XPHB}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "Demogorgon makes two Tentacle attacks. He can replace one attack with a use of Gaze."
+        ]
+      },
+      {
+        "name": "Tentacle",
+        "entries": [
+          "{@atkr m} {@hit 17} to hit, reach 10 ft., one target. {@h}28 ({@damage 3d12 + 9}) Force damage. {@actSave con} {@dc 23}, if the target is a creature. {@actSaveFail} The target's {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced by an amount equal to the damage taken. This reduction lasts until the target finishes a {@variantrule Long Rest|XPHB}. The target dies if its {@variantrule Hit Points|XPHB|Hit Point} maximum is reduced to 0."
+        ]
+      },
+      {
+        "name": "Gaze",
+        "entries": [
+          "Demogorgon turns his magical gaze toward one creature he can see within 120 feet of him. {@actSave wis} {@dc 23}. {@actSaveFail} The target suffers one of the following effects (choose one or roll a {@dice d6}):",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "1–2: Beguiling Gaze",
+                "entries": [
+                  "The target is {@condition Stunned|XPHB} until the start of Demogorgon's next turn or until Demogorgon is no longer within line of sight."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "3–4: Confusing Gaze",
+                "entries": [
+                  "The target suffers the effect of the {@spell Confusion|XPHB} spell without making a saving throw. The effect lasts until the start of Demogorgon's next turn. Demogorgon doesn't need to {@status Concentration|XPHB|Concentrate} on the spell."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "5–6: Hypnotic Gaze",
+                "entries": [
+                  "The target is {@condition Charmed|XPHB} by Demogorgon until the start of Demogorgon's next turn. Demogorgon chooses how the {@condition Charmed|XPHB} target uses its action, {@variantrule Reaction|XPHB}, and movement."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Gaze",
+        "entries": [
+          "Demogorgon uses Gaze and must use either Beguiling Gaze or Confusing Gaze."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atkr m} {@hit 17} to hit, reach 15 ft., one target. {@h}20 ({@damage 2d10 + 9}) Bludgeoning damage plus 11 ({@damage 2d10}) Necrotic damage."
+        ]
+      },
+      {
+        "name": "Cast a Spell (Costs 2 Uses)",
+        "entries": [
+          "Demogorgon uses Spellcasting."
+        ]
+      }
+    ],
+    "token": {
+      "name": "Demogorgon",
+      "source": "MPMM"
+    },
+    "miscTags": [
+      "HPR",
+      "MA",
+      "RCH"
+    ],
+    "hasFluff": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Demogorgon"
+  },
+  "mainSource": {
+    "source": "PartneredFPW1",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "PartneredFPW1",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

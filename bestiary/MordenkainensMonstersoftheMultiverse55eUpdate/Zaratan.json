@@ -1,0 +1,298 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Zaratan|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "id": "Zaratan|MordenkainensMonstersoftheMultiverse55eUpdate",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "elemental",
+  "environment": [
+    "desert",
+    "forest",
+    "grassland",
+    "hill",
+    "mountain",
+    "underdark"
+  ],
+  "traitTags": [
+    "Legendary Resistances",
+    "Siege Monster"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "alignmentPrefix": "",
+    "ac": [
+      21
+    ],
+    "hp": {
+      "average": 307,
+      "formula": "15d20 + 150"
+    },
+    "speed": {
+      "walk": 40,
+      "swim": 40
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "黑暗视觉 60 ft.",
+      "tremorsense 60 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "cr": "",
+    "trait": "",
+    "action": "",
+    "bonus": "",
+    "legendary": "",
+    "senseTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "hasFluff": "",
+    "hasFluffImages": "",
+    "token": "",
+    "fluff": "",
+    "damageTags": ""
+  },
+  "en": {
+    "name": "Zaratan",
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 278,
+    "size": [
+      "G"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "alignmentPrefix": "Typically ",
+    "ac": [
+      21
+    ],
+    "hp": {
+      "average": 307,
+      "formula": "15d20 + 150"
+    },
+    "speed": {
+      "walk": 40,
+      "swim": 40
+    },
+    "str": 30,
+    "dex": 10,
+    "con": 30,
+    "int": 2,
+    "wis": 21,
+    "cha": 18,
+    "save": {
+      "wis": "+12",
+      "cha": "+11"
+    },
+    "senses": [
+      "darkvision 60 ft.",
+      "tremorsense 60 ft."
+    ],
+    "passive": 15,
+    "resist": [
+      "cold",
+      "fire",
+      "lightning",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "exhaustion",
+      "paralyzed",
+      "petrified",
+      "poisoned",
+      "stunned"
+    ],
+    "cr": "22",
+    "trait": [
+      {
+        "name": "Legendary Resistance (3/Day)",
+        "entries": [
+          "If the zaratan fails a saving throw, it can choose to succeed instead."
+        ]
+      },
+      {
+        "name": "Siege Monster",
+        "entries": [
+          "The elemental deals double damage to objects and structures (included in Earth-Shaking Movement)."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The zaratan makes one Bite attack and one Stomp attack."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atkr m} {@hit 17} to hit, reach 20 ft. {@h}28 ({@damage 4d8 + 10}) Force damage."
+        ]
+      },
+      {
+        "name": "Stomp",
+        "entries": [
+          "{@atkr m} {@hit 17} to hit, reach 20 ft. {@h}26 ({@damage 3d10 + 10}) Thunder damage."
+        ]
+      },
+      {
+        "name": "Spit Rock",
+        "entries": [
+          "{@atkr r} {@hit 17} to hit, range 120 ft./240 ft. {@h}31 ({@damage 6d8 + 10}) Force damage."
+        ]
+      },
+      {
+        "name": "Spew Debris {@recharge 5}",
+        "entries": [
+          "{@actSave dex} {@dc 25}, each creature in a 90-foot {@variantrule Cube [Area of Effect]|XPHB|Cube} centered on the zaratan. {@actSaveFail} 33 ({@damage 6d10}) Bludgeoning damage. {@actSaveFailBy 5} 33 ({@damage 6d10}) Bludgeoning damage, and the target has the {@condition Prone|XPHB} condition. {@actSaveSuccess} half damage only."
+        ]
+      }
+    ],
+    "bonus": [
+      {
+        "name": "Earth-Shaking Movement",
+        "entries": [
+          "After moving at least 10 feet on the ground, the zaratan sends a shock wave through the ground. {@actSave con} {@dc 25}, each creature on the ground in a 120-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} centered on the zaratan. {@actSaveFail} the target's {@status Concentration|XPHB} ends.",
+          "{@actSaveSuccessOrFail} The {@variantrule Emanation [Area of Effect]|XPHB|Emanation} becomes {@variantrule difficult terrain|xphb} for 1 minute. The shock wave deals 100 Thunder damage to all structures in contact with the ground in the {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. If a creature is near a structure that collapses, the creature might be buried; a creature within half the distance of the structure's height is subjected to the following effect.",
+          "{@actSave dex} {@dc 25}. {@actSaveFail} 17 ({@damage 5d6}) Bludgeoning damage, and the target has the {@condition prone} condition and is trapped in the rubble. While trapped, the target has the {@condition restrained} condition, requiring a successful {@dc 20} Strength ({@skill Athletics}) check as an {@variantrule action|xphb} to escape. Another creature within 5 feet of the buried creature can use its {@variantrule action|xphb} to clear rubble and grant {@variantrule advantage|xphb} on the check. If three creatures use their {@variantrule actions|xphb|actions} in this way, the check succeeds automatically. {@actSaveSuccess} half damage only."
+        ]
+      }
+    ],
+    "legendary": [
+      {
+        "name": "Stomp",
+        "entries": [
+          "The zaratan makes one Stomp attack."
+        ]
+      },
+      {
+        "name": "Move",
+        "entries": [
+          "The zaratan moves up to its {@variantrule speed|xphb}."
+        ]
+      },
+      {
+        "name": "Spit (Costs 2 Actions)",
+        "entries": [
+          "The zaratan makes one Spit Rock attack."
+        ]
+      },
+      {
+        "name": "Retract (Costs 2 Actions)",
+        "entries": [
+          "The zaratan retracts into its shell. Until it takes its Emerge action, it has {@variantrule resistance|xphb} to all damage, and it has the {@condition restrained} condition. The next time it takes a Legendary Action, it must take its Revitalize or Emerge action."
+        ]
+      },
+      {
+        "name": "Revitalize (Costs 2 Actions)",
+        "entries": [
+          "The zaratan can use this option only if it is retracted in its shell. It regains 52 ({@dice 5d20}) {@variantrule hit points|xphb}. The next time it takes a Legendary Action, it must take its Emerge action."
+        ]
+      },
+      {
+        "name": "Emerge (Costs 2 Actions)",
+        "entries": [
+          "The zaratan emerges from its shell and makes one Spit Rock attack. It can use this option only if it is retracted in its shell."
+        ]
+      }
+    ],
+    "senseTags": [
+      "D",
+      "T"
+    ],
+    "miscTags": [
+      "MA",
+      "RCH",
+      "RA"
+    ],
+    "conditionInflict": [
+      "prone",
+      "restrained"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true,
+    "token": {
+      "name": "Zaratan",
+      "source": "MPMM"
+    },
+    "fluff": {
+      "name": "Zaratan",
+      "source": "MPMM",
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            "When a zaratan is summoned from the Elemental Plane of Earth, the ground rises up to take the shape of a hulking, armored reptile. A zaratan's steps trigger shock waves severe enough to level structures. It expresses its rage through trumpeting calls and the occasional boulder or blast of debris it spews from its cavernous maw. If seriously injured, a zaratan retracts its appendages to gain shelter beneath its impervious shell, biding its time until it recovers and can resume its march."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "internal",
+            "path": "bestiary/MPMM/Zaratan.webp"
+          },
+          "credit": "Brynn Metheney",
+          "width": 1000,
+          "height": 720
+        }
+      ]
+    },
+    "damageTags": [
+      "B",
+      "O",
+      "T"
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Zaratan"
+  },
+  "mainSource": {
+    "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+    "page": 278
+  },
+  "allSources": [
+    {
+      "source": "MordenkainensMonstersoftheMultiverse55eUpdate",
+      "page": 278
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

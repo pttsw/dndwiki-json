@@ -1,0 +1,381 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Mutated Spawn|BHBB",
+  "id": "Mutated Spawn|BHBB",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "BHBB",
+  "size": [
+    "L"
+  ],
+  "type": "monstrosity",
+  "str": 22,
+  "dex": 16,
+  "con": 22,
+  "int": 2,
+  "wis": 14,
+  "cha": 6,
+  "save": {
+    "con": "+10",
+    "str": "+10"
+  },
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "10",
+  "traitTags": [
+    "Aggressive"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack",
+    "Tentacles"
+  ],
+  "damageTags": [
+    "B",
+    "I",
+    "P",
+    "S"
+  ],
+  "miscTags": [
+    "MW",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "grappled",
+    "poisoned",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "变异衍生体",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      13,
+      {
+        "ac": 18,
+        "condition": "皮下装甲时",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "formula": "11d10 + 66",
+      "average": 126
+    },
+    "speed": {
+      "walk": 45
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "来自非魔法攻击"
+      }
+    ],
+    "languages": [
+      "不能言语，但能理解它先前掌握的语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Mutated Beyond Reason",
+        "name": "超乎常理的变异",
+        "entries": [
+          "在变异衍生体的每个回合开始时掷{@dice d6}，变异衍生体获得下表对应效应，直到其下回合开始：",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d6}",
+              "结果"
+            ],
+            "colStyles": [
+              "col-1 text-center no-wrap",
+              "col-11"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 1,
+                    "max": 2
+                  }
+                },
+                {
+                  "ENG_name": "Subcutaneous Armour",
+                  "type": "entries",
+                  "name": "皮下装甲",
+                  "entries": [
+                    "变异衍生体皮下的血肉硬化为厚重的装甲板。其 AC 提升至 18。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "ENG_name": "Grasping Pseudopods",
+                  "type": "entries",
+                  "name": "擒抱伪足",
+                  "entries": [
+                    "变异衍生体的肢体熔化为擒抱用的触手；当其使用多重攻击动作时，所有近战攻击改用触手而非异变爪击。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 5,
+                    "max": 6
+                  }
+                },
+                {
+                  "ENG_name": "Toxic Haemorrhage",
+                  "type": "entries",
+                  "name": "毒血迸发",
+                  "entries": [
+                    "变异衍生体的肢体自皮肤的尖锐倒钩滴渗致命毒液；当其使用多重攻击动作时，所有近战攻击改用毒刺而非异变爪击。"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Aggressive",
+        "name": "好斗",
+        "entries": [
+          "变异衍生体可以用附赠动作向一个它能看见的敌对生物移动，移动距离最多为其速度。"
+        ]
+      },
+      {
+        "ENG_name": "Mostly Mindless",
+        "name": "几近无智",
+        "entries": [
+          "由于躯体不稳定且心性癫狂，变异衍生体无法使用物品。",
+          "此外，若变异衍生体自其上个回合结束以来受到过伤害，则在其回合开始时必须进行一次感知豁免。DC 为 10，或其自上个回合结束以来所受总伤害的一半，取两者中较高者。豁免失败时，变异衍生体必须径直移向离它最近的生物，并对该生物使用多重攻击动作。若有多个可选目标，则随机攻击其一。此后变异衍生体恢复对自身的掌控，直至本回合结束。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "变异衍生体用其异变爪击进行{@dice 1d6}次攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Unnatural Claws",
+        "name": "异变爪击",
+        "entries": [
+          "{@atk mw}命中{@hit 10}，触及 10 尺，单一目标。{@h}9（{@damage 1d6 + 6}）点挥砍伤害。此攻击无视挥砍伤害的抗性与免疫"
+        ]
+      },
+      {
+        "ENG_name": "Tentacles",
+        "name": "触手",
+        "entries": [
+          "{@atk mw}命中{@hit 10}，触及 15 尺，单一目标。{@h}10（{@damage 1d8 + 6}）点钝击伤害，且目标被{@condition 受擒}（逃脱{@dc 18}）。擒抱结束前，目标处于{@condition 束缚}状态，且力量检定与力量豁免具有劣势；即使变异衍生体的肢体发生变化，目标仍保持{@condition 受擒}状态。"
+        ]
+      },
+      {
+        "ENG_name": "Venom Barbs",
+        "name": "毒刺",
+        "entries": [
+          "{@atk mw}命中{@hit 10}，触及 10 尺，单一目标。{@h}8（{@damage 1d4 + 6}）点穿刺伤害，外加 3（{@damage 1d6}）点毒素伤害，且目标必须通过一次{@dc 18}的体质豁免，否则陷入{@condition 中毒}状态 1 分钟。"
+        ]
+      }
+    ],
+    "ENG_name": "Mutated Spawn"
+  },
+  "en": {
+    "name": "Mutated Spawn",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      13,
+      {
+        "ac": 18,
+        "condition": "with subcutaneous armour",
+        "braces": true
+      }
+    ],
+    "hp": {
+      "formula": "11d10 + 66",
+      "average": 126
+    },
+    "speed": {
+      "walk": 45
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "resist": [
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical attacks"
+      }
+    ],
+    "languages": [
+      "Can't speak but understands the languages it knew previously"
+    ],
+    "trait": [
+      {
+        "name": "Mutated Beyond Reason",
+        "entries": [
+          "At the start of each of the mutated spawn's turns roll a {@dice d6}, the mutated spawn gains the corresponding effect from the following table until the start of its next turn:",
+          {
+            "type": "table",
+            "colLabels": [
+              "{@dice d6}",
+              "Result"
+            ],
+            "colStyles": [
+              "col-1 text-center no-wrap",
+              "col-11"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 1,
+                    "max": 2
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Subcutaneous Armour",
+                  "entries": [
+                    "The mutated spawn's flesh under its skin hardens into thick armoured plates. Its AC increases to 18."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 3,
+                    "max": 4
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Grasping Pseudopods",
+                  "entries": [
+                    "The mutated spawn's limbs melt into grasping tentacles; it makes all its melee attacks with its tentacles instead of its unnatural claws when it takes the multiattack action."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "min": 5,
+                    "max": 6
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Toxic Haemorrhage",
+                  "entries": [
+                    "The mutated spawn's limbs drip deadly venom from sharp barbs in its skin; it makes all its melee attacks with its venom barbs instead of its unnatural claws when it takes the multiattack action."
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Aggressive",
+        "entries": [
+          "As a bonus action, the mutated spawn can move up to its speed toward a hostile creature that it can see."
+        ]
+      },
+      {
+        "name": "Mostly Mindless",
+        "entries": [
+          "Due to the mutated spawn's physical instability and maddened nature it is incapable of using objects.",
+          "Additionally if the mutated spawn has taken damage since the end of its last turn, it must make a Wisdom saving throw at the start of its turn. The DC equals 10, or half of the total damage its taken since the end of its previous turn, whichever number is higher. On a failed save, the mutated spawn must move directly towards the nearest creature and use the multiattack action against that creature. If there is more than one possible target, it attacks one at random. The mutated spawn then regains control of itself for the remainder of its turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The mutated spawn makes {@dice 1d6} attacks with its unnatural claws."
+        ]
+      },
+      {
+        "name": "Unnatural Claws",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}9 ({@damage 1d6 + 6}) slashing damage. This attack ignores both resistance & immunity to slashing damage"
+        ]
+      },
+      {
+        "name": "Tentacles",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 15 ft., one target. {@h}10 ({@damage 1d8 + 6}) bludgeoning damage and the target is {@condition grappled} (escape {@dc 18}). Until the grapple ends, the target is {@condition restrained} and has disadvantage on Strength checks and Strength saving throws; the target remains {@condition grappled} even if the mutated spawn's limbs change."
+        ]
+      },
+      {
+        "name": "Venom Barbs",
+        "entries": [
+          "{@atk mw} {@hit 10} to hit, reach 10 ft., one target. {@h}8 ({@damage 1d4 + 6}) piercing damage, plus 3 ({@damage 1d6}) poison damage, and the target must succeed on a {@dc 18} Constitution saving throw or be {@condition poisoned} for 1 minute."
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 3,
+    "average": 13
+  },
+  "displayName": {
+    "zh": "变异衍生体",
+    "en": "Mutated Spawn"
+  },
+  "mainSource": {
+    "source": "BHBB",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "BHBB",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

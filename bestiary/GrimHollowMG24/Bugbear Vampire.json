@@ -1,0 +1,159 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Bugbear Vampire|GrimHollowMG24",
+  "id": "Bugbear Vampire|GrimHollowMG24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "traitTags": [
+    "Rampage",
+    "Reckless",
+    "Regeneration",
+    "Spider Climb",
+    "Sunlight Sensitivity"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "_copy": "",
+    "hp": {
+      "average": 153,
+      "formula": "18d8 + 72"
+    },
+    "str": "",
+    "int": "",
+    "cha": "",
+    "bonus": "",
+    "legendaryHeader": "",
+    "legendaryActions": "",
+    "tokenHref": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Bugbear Vampire",
+    "source": "GrimHollowMG24",
+    "page": 385,
+    "_copy": {
+      "name": "Young Vampire",
+      "source": "GrimHollowMG24",
+      "_mod": {
+        "trait": {
+          "mode": "prependArr",
+          "items": [
+            {
+              "name": "Clawing Lunge (1/Turn)",
+              "entries": [
+                "As part of a Claw attack, the vampire extends its reach by 5 feet."
+              ]
+            },
+            {
+              "name": "Reckless",
+              "entries": [
+                "At the start of its turn, the vampire can gain {@variantrule Advantage|XPHB} on melee attack rolls until the start of its next turn, but attack rolls against it have {@variantrule Advantage|XPHB} until then."
+              ]
+            }
+          ]
+        },
+        "action": [
+          {
+            "mode": "replaceArr",
+            "replace": "Multiattack",
+            "items": {
+              "name": "Multiattack",
+              "entries": [
+                "The vampire makes two Claw attacks. It can replace one attack with a use of Bite."
+              ]
+            }
+          },
+          {
+            "mode": "replaceArr",
+            "replace": "Claw",
+            "items": {
+              "name": "Claw",
+              "entries": [
+                "{@atkr m} {@hit 8} to hit, reach 5 ft. {@h}18 ({@damage 4d6 + 4}) Slashing damage, and if the target is a Medium or smaller creature, it has the {@condition Grappled|XPHB} condition (escape {@dc 16}) from one of two claws."
+              ]
+            }
+          },
+          {
+            "mode": "replaceArr",
+            "replace": "Bite",
+            "items": {
+              "name": "Bite",
+              "entries": [
+                "{@actSave con} {@dc 16}, one creature within 5 feet that is willing or that has the {@condition Grappled|XPHB}, {@condition Incapacitated|XPHB}, or {@condition Restrained|XPHB} condition. {@actSaveFail} 9 ({@damage 2d4 + 4}) Piercing damage plus 10 (3d6) Necrotic damage. The target's {@variantrule Hit Points|XPHB|Hit Point} maximum decreases by an amount equal to the Necrotic damage taken, and the vampire regains {@variantrule Hit Points|XPHB} equal to that amount"
+              ]
+            }
+          }
+        ]
+      },
+      "_preserve": {
+        "legendaryGroup": true
+      }
+    },
+    "hp": {
+      "average": 153,
+      "formula": "18d8 + 72"
+    },
+    "str": 18,
+    "int": 10,
+    "cha": 11,
+    "bonus": [
+      {
+        "name": "Rampage",
+        "entries": [
+          "When the vampire reduces a creature to 0 {@variantrule Hit Points|XPHB} with a melee attack, it can move up to half its {@variantrule Speed|XPHB} and make a Claw attack or use Bite."
+        ]
+      }
+    ],
+    "legendaryHeader": [
+      "Legendary Action Uses: 2 (3 in Lair). Immediately after another creature's turn, the vampire can expend a use to take one of the following actions. The vampire regains all expended uses at the start of each of its turns."
+    ],
+    "legendaryActions": 2,
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/GrimHollowMG24/Tokens/BugbearVampire.webp"
+    },
+    "senseTags": [
+      "SD"
+    ],
+    "damageTags": [
+      "N",
+      "P",
+      "R",
+      "S"
+    ],
+    "miscTags": [
+      "HPR",
+      "MW"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Bugbear Vampire"
+  },
+  "mainSource": {
+    "source": "GrimHollowMG24",
+    "page": 385
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowMG24",
+      "page": 385
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

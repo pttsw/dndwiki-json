@@ -1,0 +1,285 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Voidwracked Mage|CCodex",
+  "id": "Voidwracked Mage|CCodex",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "any race"
+    ]
+  },
+  "environment": [
+    "any"
+  ],
+  "conditionInflictSpell": [
+    "frightened",
+    "poisoned",
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "dexterity",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 0,
+    "resist": "",
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "tokenHref": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Voidwracked Mage",
+    "source": "CCodex",
+    "page": 409,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "C",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 78,
+      "formula": "12d8 + 24"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 10,
+    "dex": 16,
+    "con": 14,
+    "int": 20,
+    "wis": 8,
+    "cha": 11,
+    "save": {
+      "int": "+8",
+      "wis": "+2"
+    },
+    "skill": {
+      "arcana": "+8",
+      "history": "+8"
+    },
+    "passive": 9,
+    "resist": [
+      "cold",
+      "necrotic",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical weapons",
+        "cond": true
+      }
+    ],
+    "cr": "8",
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The voidwracked mage is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save {@dc 16}, {@hit 8} to hit with spell attacks). The voidwracked mage has the following wizard spells prepared:"
+        ],
+        "spells": [
+          {
+            "spells": [
+              "{@spell chill touch}",
+              "{@spell mage hand}",
+              "{@spell prestidigitation}",
+              "{@spell ray of frost}"
+            ],
+            "level": 0
+          },
+          {
+            "slots": 4,
+            "spells": [
+              "{@spell cause fear|XGE}",
+              "{@spell magic missile}",
+              "{@spell ray of sickness}",
+              "{@spell shield}"
+            ],
+            "level": 1
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell darkness}",
+              "{@spell misty step}",
+              "{@spell scorching ray}"
+            ],
+            "level": 2
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell counterspell}",
+              "{@spell dispel magic}",
+              "{@spell fireball}"
+            ],
+            "level": 3
+          },
+          {
+            "slots": 3,
+            "spells": [
+              "{@spell black tentacles}",
+              "{@spell blight}"
+            ],
+            "level": 4
+          },
+          {
+            "slots": 1,
+            "spells": [
+              "{@spell cone of cold}"
+            ],
+            "level": 5
+          }
+        ],
+        "ability": "int"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Event Horizon",
+        "entries": [
+          "Creatures pulled through the event horizon via the voidwracked mage's Accretion ability or that pass through it willingly become trapped in the void. A trapped creature is unable to breathe and can't cast spells with verbal components. At the end of its turn, the trapped creature takes 14 ({@damage 4d6}) necrotic damage and 9 ({@damage 2d8}) cold damage. A trapped creature that is not {@condition incapacitated} can escape if a rope or long pole is passed to it from the outside. Either the creature itself or an ally outside of the event horizon must succeed on a {@dc 15} Strength ({@skill Athletics}) check to pull the creature out. The voidwracked mage can also release a trapped creature as an action."
+        ]
+      },
+      {
+        "name": "Horizon Collapse",
+        "entries": [
+          "When the voidwracked mage is reduced to 0 hp, its event horizon collapses after 1 minute. Creatures trapped in the void when the event horizon collapses are lost and can only be restored by a {@spell wish} or {@spell true resurrection} spell."
+        ]
+      },
+      {
+        "name": "Insane",
+        "entries": [
+          "The voidwracked mage has advantage on saving throws against being {@condition charmed} or {@condition frightened}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Void Touch",
+        "entries": [
+          "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}14 ({@damage 4d6}) necrotic damage."
+        ]
+      },
+      {
+        "name": "Accretion {@recharge 5}",
+        "entries": [
+          "The voidwracked mage creates a strong gravitational pull in a 20-foot cone. Each creature in that area must make a {@dc 15} Strength saving throw. On a failure, the creature takes 28 ({@damage 8d6}) force damage and is pulled through the voidwracked mage's event horizon. On a success, the creature takes half the damage and is knocked {@condition prone} but isn't pulled into the event horizon."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/CCodex/tokens/Voidwracked Mage.webp"
+    },
+    "damageTags": [
+      "C",
+      "N",
+      "O"
+    ],
+    "damageTagsSpell": [
+      "B",
+      "C",
+      "F",
+      "I",
+      "N",
+      "O"
+    ],
+    "miscTags": [
+      "AOE",
+      "MW"
+    ],
+    "conditionInflict": [
+      "prone"
+    ],
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/CCodex/Voidwrackedmage.webp"
+          }
+        }
+      ],
+      "entries": [
+        "Dabbling in void magic often leads to unexpected and horrific results. A voidwracked mage is a spellcaster whose reckless experimentation has accidentally fused it with a portal to the Void itself. The driving purpose of a voidwracked mage is to increase the total entropy of the multiverse by consuming creatures with the event horizon to which it is fused. A voidwracked mage often serves more powerful void-touched creatures."
+      ]
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Voidwracked Mage"
+  },
+  "mainSource": {
+    "source": "CCodex",
+    "page": 409
+  },
+  "allSources": [
+    {
+      "source": "CCodex",
+      "page": 409
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

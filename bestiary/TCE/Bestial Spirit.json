@@ -1,0 +1,426 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Bestial Spirit|TCE",
+  "id": "Bestial Spirit|TCE",
+  "Rules2024": false,
+  "source": "TCE",
+  "page": 109,
+  "displayName": {
+    "zh": "野兽灵魄",
+    "en": "Bestial Spirit"
+  },
+  "mainSource": {
+    "source": "TCE",
+    "page": 109
+  },
+  "allSources": [
+    {
+      "source": "TCE",
+      "page": 109
+    },
+    {
+      "source": "XPHB",
+      "page": 323
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 2,
+  "size": [
+    "S"
+  ],
+  "type": "beast",
+  "str": 18,
+  "dex": 11,
+  "con": 16,
+  "int": 4,
+  "wis": 14,
+  "cha": 5,
+  "tokenCustom": true,
+  "traitTags": [
+    "Flyby",
+    "Pack Tactics",
+    "Water Breathing"
+  ],
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "P"
+  ],
+  "miscTags": [
+    "MLW",
+    "MW"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Bestial Spirit|XPHB"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Bestial Spirit|XPHB"
+  ],
+  "zh": {
+    "name": "野兽灵魄",
+    "reprintedAs": [
+      "野兽灵魄|XPHB"
+    ],
+    "summonedBySpell": "野兽召唤术|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "11 + 法术环阶（天生护甲）"
+      }
+    ],
+    "hp": {
+      "special": "20（仅限空）或 30（仅限陆与水），外加高于二环的每环阶 5 点"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "（仅陆地）"
+      },
+      "fly": {
+        "number": 60,
+        "condition": "（仅空中）"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "（仅水中）"
+      }
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 12,
+    "languages": [
+      "理解你所说的语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Water Breathing (Water Only)",
+        "name": "水下呼吸（仅海洋）",
+        "entries": [
+          "该野兽只能在水下呼吸。"
+        ]
+      },
+      {
+        "ENG_name": "Flyby (Air Only)",
+        "name": "飞掠（仅天空）",
+        "entries": [
+          "野兽以飞行离开敌人的触及范围时不会引发对方的借机攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Pack Tactics (Land and Water Only)",
+        "name": "集群战术（仅大地与海洋）",
+        "entries": [
+          "该野兽至少有一个未处于{@condition 失能}的盟友在目标生物 5 尺内时，它对该生物发动的攻击检定有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "野兽发动等同于法术环阶半数（向下取整）次数的攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Maul",
+        "name": "巨锤",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单个目标。{@h}{@damage 1d8 + 4} + {@summonSpellLevel} 穿刺伤害。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Bestial Spirit (Air)",
+        "name": "野兽灵魄（天空）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "水下呼吸（仅海洋）",
+                "集群战术（仅大地与海洋）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "飞掠（仅天空）",
+                "with": "飞掠"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 + 5×每比 2 环高的法术等级"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "traitTags": [
+          "Flyby"
+        ]
+      },
+      {
+        "ENG_name": "Bestial Spirit (Land)",
+        "name": "野兽灵魄（大地）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "水下呼吸（仅海洋）",
+                "飞掠（仅天空）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "集群战术（仅大地与海洋）",
+                "with": "集群战术"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5×每比 2 环高的法术等级"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "traitTags": [
+          "Pack Tactics"
+        ]
+      },
+      {
+        "ENG_name": "Bestial Spirit (Water)",
+        "name": "野兽灵魄（海洋）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "飞掠（仅天空）"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "集群战术（仅大地与海洋）",
+                "with": "集群战术"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5×每比 2 环高的法术等级"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "traitTags": [
+          "Pack Tactics",
+          "Water Breathing"
+        ]
+      }
+    ],
+    "ENG_name": "Bestial Spirit"
+  },
+  "en": {
+    "name": "Bestial Spirit",
+    "reprintedAs": [
+      "Bestial Spirit|XPHB"
+    ],
+    "summonedBySpell": "Summon Beast|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "11 + the level of the spell (natural armor)"
+      }
+    ],
+    "hp": {
+      "special": "20 (Air only) or 30 (Land and Water only) + 5 for each spell level above 2nd"
+    },
+    "speed": {
+      "walk": 30,
+      "climb": {
+        "number": 30,
+        "condition": "(land only)"
+      },
+      "fly": {
+        "number": 60,
+        "condition": "(air only)"
+      },
+      "swim": {
+        "number": 30,
+        "condition": "(water only)"
+      }
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 12,
+    "languages": [
+      "understands the languages you speak"
+    ],
+    "trait": [
+      {
+        "name": "Water Breathing (Water Only)",
+        "entries": [
+          "The beast can breathe only underwater."
+        ]
+      },
+      {
+        "name": "Flyby (Air Only)",
+        "entries": [
+          "The beast doesn't provoke opportunity attacks when it flies out of an enemy's reach."
+        ]
+      },
+      {
+        "name": "Pack Tactics (Land and Water Only)",
+        "entries": [
+          "The beast has advantage on an attack roll against a creature if at least one of the beast's allies is within 5 feet of the creature and the ally isn't {@condition incapacitated}."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The beast makes a number of attacks equal to half this spell's level (rounded down)."
+        ]
+      },
+      {
+        "name": "Maul",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d8 + 4} + {@summonSpellLevel} piercing damage."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Bestial Spirit (Air)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Water Breathing (Water Only)",
+                "Pack Tactics (Land and Water Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Flyby (Air Only)",
+                "with": "Flyby"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "20 + 5 for each spell level above 2nd"
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 60
+        },
+        "traitTags": [
+          "Flyby"
+        ]
+      },
+      {
+        "name": "Bestial Spirit (Land)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Water Breathing (Water Only)",
+                "Flyby (Air Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Pack Tactics (Land and Water Only)",
+                "with": "Pack Tactics"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5 for each spell level above 2nd"
+        },
+        "speed": {
+          "walk": 30,
+          "climb": 30
+        },
+        "traitTags": [
+          "Pack Tactics"
+        ]
+      },
+      {
+        "name": "Bestial Spirit (Water)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Flyby (Air Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Pack Tactics (Land and Water Only)",
+                "with": "Pack Tactics"
+              }
+            }
+          ]
+        },
+        "hp": {
+          "special": "30 + 5 for each spell level above 2nd"
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "traitTags": [
+          "Pack Tactics",
+          "Water Breathing"
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

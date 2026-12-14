@@ -1,0 +1,282 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Aberrant Host|MonstersOfDrakkenheim",
+  "id": "Aberrant Host|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 217,
+  "displayName": {
+    "zh": "畸变宿主",
+    "en": "Aberrant Host"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 217
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 217
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": "aberration",
+  "initiative": {
+    "proficiency": 1,
+    "initiative": 6,
+    "average": 16
+  },
+  "str": 13,
+  "dex": 14,
+  "con": 18,
+  "int": 20,
+  "wis": 17,
+  "cha": 16,
+  "save": {
+    "int": "+9",
+    "wis": "+7",
+    "cha": "+7"
+  },
+  "resist": [
+    "psychic"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "frightened"
+  ],
+  "cr": "9",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Aberrant%20Host.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Aberrant%20Host.webp"
+      },
+      "name": "Roll20",
+      "source": "MonstersOfDrakkenheim"
+    },
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Aberrant%20Host.webp"
+      },
+      "name": "Roll20",
+      "source": "MonstersOfDrakkenheim"
+    }
+  ],
+  "senseTags": [
+    "SD"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "TP"
+  ],
+  "damageTags": [
+    "Y"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MA"
+  ],
+  "conditionInflictSpell": [
+    "charmed"
+  ],
+  "savingThrowForced": [
+    "intelligence"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution",
+    "wisdom"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "畸变宿主",
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 110,
+      "formula": "13d8 + 52"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "deception": "+7",
+      "insight": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "黑暗视觉 120 尺"
+    ],
+    "passive": 17,
+    "languages": [
+      "通用语；心灵感应 120 尺"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "畸变宿主施放下列法术之一，无需材料成分并使用智力作为施法属性（法术豁免{@dc 17}，法术攻击+9）："
+        ],
+        "will": [
+          "{@spell 侦测思想|XPHB}",
+          "{@spell 法师之手|XPHB}（手是隐形的）"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell 浮空术|XPHB}",
+              "{@spell 暗示术|XPHB}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 支配类人|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "畸变宿主进行两次心灵尖刺攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Mind Spike",
+        "name": "心灵尖刺",
+        "entries": [
+          "{@atkr m} {@hit 6}，触及5尺。{@h}11（{@damage 2d8 + 2}）心灵伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Psychic Barrage {@recharge 5}",
+        "name": "心灵轰击{@recharge 5}",
+        "entries": [
+          "{@actSave int} {@dc 17}，畸变宿主60尺内可见的最多三个生物。{@actSaveFail} 28（{@damage 8d6}）心灵伤害，且目标获得{@condition 厄运|MonstersOfDrakkenheim}状态（{@dice 1d8}；豁免终止）。{@actSaveSuccess} 仅伤害减半。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Thought Shield",
+        "name": "思维之盾",
+        "entries": [
+          "{@actTrigger} 宿主或其可见的一个生物豁免检定失败或受到攻击命中。{@actResponse} 目标掷出{@dice 1d6}并将结果加至其AC或豁免检定，可能将命中转为未命中或将失败转为成功。"
+        ]
+      }
+    ],
+    "ENG_name": "Aberrant Host"
+  },
+  "en": {
+    "name": "Aberrant Host",
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 110,
+      "formula": "13d8 + 52"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "deception": "+7",
+      "insight": "+7",
+      "perception": "+7"
+    },
+    "senses": [
+      "Darkvision 120 ft."
+    ],
+    "passive": 17,
+    "languages": [
+      "Common; telepathy 120 ft."
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The host casts one of the following spells, requiring no Material components and using Intelligence as the spellcasting ability (spell save {@dc 17}, +9 to spell attacks):"
+        ],
+        "will": [
+          "{@spell Detect Thoughts|XPHB}",
+          "{@spell Mage Hand|XPHB} (the hand is invisible)"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Levitate|XPHB}",
+              "{@spell Suggestion|XPHB}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Dominate Person|XPHB}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The host makes two Mind Spike attacks."
+        ]
+      },
+      {
+        "name": "Mind Spike",
+        "entries": [
+          "{@atkr m} {@hit 6}, reach 5 ft. {@h}11 ({@damage 2d8 + 2}) Psychic damage."
+        ]
+      },
+      {
+        "name": "Psychic Barrage {@recharge 5}",
+        "entries": [
+          "{@actSave int} {@dc 17}, up to three creatures the host can see within 60 feet. {@actSaveFail} 28 ({@damage 8d6}) Psychic damage, and the target has the {@condition Jinxed|MonstersOfDrakkenheim} condition ({@dice 1d8}; save ends). {@actSaveSuccess} Half damage only."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Thought Shield",
+        "entries": [
+          "{@actTrigger} The host or a creature it can see fails a saving throw or is hit by an attack. {@actResponse} The target rolls {@dice 1d6} and adds the result to its AC or saving throw, potentially turning a hit into a miss or a failure into a success."
+        ]
+      }
+    ]
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

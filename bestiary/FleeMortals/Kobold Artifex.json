@@ -1,0 +1,265 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Kobold Artifex|FleeMortals",
+  "id": "Kobold Artifex|FleeMortals",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "FleeMortals",
+  "page": 172,
+  "displayName": {
+    "zh": "狗头人工匠",
+    "en": "Kobold Artifex"
+  },
+  "mainSource": {
+    "source": "FleeMortals",
+    "page": 172
+  },
+  "allSources": [
+    {
+      "source": "FleeMortals",
+      "page": 172
+    }
+  ],
+  "size": [
+    "S"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "kobold",
+      "Controller"
+    ]
+  },
+  "str": 14,
+  "dex": 10,
+  "con": 10,
+  "int": 15,
+  "wis": 10,
+  "cha": 11,
+  "cr": "2",
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "DR"
+  ],
+  "damageTags": [
+    "B",
+    "F",
+    "I",
+    "P"
+  ],
+  "miscTags": [
+    "AOE",
+    "RW"
+  ],
+  "conditionInflict": [
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength"
+  ],
+  "fluff": {
+    "images": [
+      {
+        "type": "image",
+        "href": {
+          "type": "external",
+          "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/Fluff/Kobold%20Artifex.webp"
+        },
+        "width": 965,
+        "height": 786
+      }
+    ]
+  },
+  "foundryTokenScale": 1.5,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "狗头人工匠",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "{@item 链甲衫|PHB}",
+          "{@item 盾牌|PHB}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 49,
+      "formula": "14d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "athletics": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "languages": [
+      "通用语",
+      "龙语"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Shield? Shield!",
+        "name": "护盾？护盾！",
+        "entries": [
+          "当工匠5尺范围内至少有一名同样拥有此特质、正持用盾牌且未处于{@condition 失能}或{@condition 倒地}状态的盟友时，AC获得+1加值。要获得此特质增益，工匠必须持用盾牌。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "工匠进行一次链击钩爪攻击且如果可用则使用激活陷阱。"
+        ]
+      },
+      {
+        "ENG_name": "Chain Hook",
+        "name": "链击钩爪",
+        "entries": [
+          "{@atk rw} {@hit 4}命中，范围15/30尺，单一目标。{@h}4（{@damage 1d4 + 2}）穿刺伤害，且如果目标是大型或更小的生物，他们必须成功通过{@dc 12}力量豁免检定否则被拉拽最多15尺朝向工匠。"
+        ]
+      },
+      {
+        "ENG_name": "Activate Trap (3/Day)",
+        "name": "激活陷阱（3次/天）",
+        "entries": [
+          "工匠激活以下一个隐藏陷阱；工匠不能连续两回合使用同一个陷阱："
+        ]
+      },
+      {
+        "ENG_name": "Spiky Pit Trap",
+        "name": "尖刺陷坑陷阱",
+        "entries": [
+          "工匠选择一个他们60尺内能看见的地面点，打开一个以该点为中心的15尺见方的隐蔽活板门，露出一个10尺深的布满长铁钉的陷坑陷阱。位于活板门区域内的地面生物必须进行一次{@dc 12}敏捷豁免检定。豁免失败时，生物会掉入坑陷且受到3（{@damage 1d6}）穿刺伤害（来自长铁钉）和3（{@damage 1d6}）钝击伤害（来自坠落）。豁免成功时，生物会移动到该区域外最近的未占据空间。"
+        ]
+      },
+      {
+        "ENG_name": "Swarm of Bees Trap",
+        "name": "集群蜜蜂陷阱",
+        "entries": [
+          "工匠选择一个他们能看见的60尺内的地面点，导致一个埋藏的罐子爆发并释放出一个半径15尺、高10尺的蜜蜂集群柱状区域。当一个生物在回合中第一次进入集群的区域或在那里开始他们的回合时，它们必须进行一次{@dc 12}体质豁免检定。豁免失败时，生物受到5（{@damage 2d4}）毒素伤害且处于{@condition 中毒}状态直到它们的下一个回合结束。豁免成功时，生物受到一半伤害且不处于{@condition 中毒}状态。在工匠的每个回合开始时，集群以直线远离工匠移动10尺。集群在1分钟后或工匠死亡时消散。"
+        ]
+      },
+      {
+        "ENG_name": "Wall of Fire Trap",
+        "name": "火墙术陷阱",
+        "entries": [
+          "工匠选择一个他们能看见的60尺内的地面上的点，点燃一条隐蔽的燃油海沟并创造出一道20尺长、15尺高和1尺厚的火墙术。当火墙出现时，区域内的每个生物必须进行一次{@dc 12}敏捷豁免检定，豁免失败则受到7（{@damage 2d6}）火焰伤害，豁免成功则受到一半伤害。生物在回合中第一次进入火墙或在其中结束回合时受到7（{@damage 2d6}）火焰伤害。火墙不透明且持续1分钟。"
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/FleeMortals/token/Kobold Artifex.png"
+    },
+    "ENG_name": "Kobold Artifex"
+  },
+  "en": {
+    "name": "Kobold Artifex",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 15,
+        "from": [
+          "{@item chain shirt|phb}",
+          "{@item shield|PHB}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 49,
+      "formula": "14d6"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "athletics": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 10,
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "trait": [
+      {
+        "name": "Shield? Shield!",
+        "entries": [
+          "The artifex gains a +1 bonus to AC while within 5 feet of at least one ally who also has this trait, is wielding a shield, and isn't {@condition incapacitated} or {@condition prone}. To benefit from this trait, the artifex must be wielding a shield."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The artifex makes one Chain Hook attack and uses Activate Trap, if available."
+        ]
+      },
+      {
+        "name": "Chain Hook",
+        "entries": [
+          "{@atk rw} {@hit 4} to hit, range 15/30 ft., one target. {@h}4 ({@damage 1d4 + 2}) piercing damage, and if the target is a Large or smaller creature, they must succeed on a {@dc 12} Strength saving throw or be pulled up to 15 feet toward the artifex."
+        ]
+      },
+      {
+        "name": "Activate Trap (3/Day)",
+        "entries": [
+          "The artifex activates one of the following hidden traps; the artifex can't use the same trap two rounds in a row:"
+        ]
+      },
+      {
+        "name": "Spiky Pit Trap",
+        "entries": [
+          "The artifex chooses a point on the ground that they can see within 60 feet of them, opening a concealed 15-foot-square trapdoor on the ground centered on that point to reveal a 10-foot-deep pit trap lined with spikes. Creatures on the ground in the trapdoor's area must make a {@dc 12} Dexterity saving throw. On a failed save, a creature falls into the pit and takes 3 ({@damage 1d6}) piercing damage from the spikes and 3 ({@damage 1d6}) bludgeoning damage from the fall. On a successful save, a creature moves to the nearest unoccupied space outside that area."
+        ]
+      },
+      {
+        "name": "Swarm of Bees Trap",
+        "entries": [
+          "The artifex chooses a point on the ground that they can see within 60 feet of them, causing a buried canister to erupt and release a 15-foot-radius, 10-foot-high cylinder of swarming bees. When a creature enters the swarm's area for the first time on a turn or starts their turn there, they must make a {@dc 12} Constitution saving throw. On a failed save, a creature takes 5 ({@damage 2d4}) poison damage and is {@condition poisoned} until the end of their next turn. On a successful save, a creature takes half as much damage and isn't {@condition poisoned}. At the start of each of the artifex's turns, the swarm moves 10 feet away from the artifex in a straight line. The swarm disperses after 1 minute or when the artifex dies."
+        ]
+      },
+      {
+        "name": "Wall of Fire Trap",
+        "entries": [
+          "The artifex chooses a point on the ground that they can see within 60 feet of them, igniting a concealed trench of oil and creating a 20-foot long, 15-foot high, and 1-foot-thick wall of fire. When the wall appears, each creature within its area must make a {@dc 12} Dexterity saving throw, taking 7 ({@damage 2d6}) fire damage on a failed save, or half as much damage on a successful one. A creature who enters the wall for the first time on a turn or ends their turn there takes 7 ({@damage 2d6}) fire damage. The wall is opaque and lasts for 1 minute."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/FleeMortals/monsterToken/Kobold Artifex.webp"
+    }
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

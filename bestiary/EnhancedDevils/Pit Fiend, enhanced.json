@@ -1,0 +1,317 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Pit Fiend, enhanced|EnhancedDevils",
+  "id": "Pit Fiend, enhanced|EnhancedDevils",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "fiend",
+    "tags": [
+      "devil"
+    ]
+  },
+  "traitTags": [
+    "Magic Resistance",
+    "Magic Weapons"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "conditionInflictSpell": [
+    "paralyzed"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity",
+    "strength",
+    "wisdom"
+  ],
+  "savingThrowForcedSpell": [
+    "dexterity",
+    "wisdom"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 300,
+      "formula": "24d10 + 168"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "truesight 120 ft."
+    ],
+    "passive": 0,
+    "resist": "",
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "Infernal",
+      "telepathy 120 ft."
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "tokenUrl": "",
+    "attachedItems": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "fluff": ""
+  },
+  "en": {
+    "name": "Pit Fiend, enhanced",
+    "source": "EnhancedDevils",
+    "page": 0,
+    "size": [
+      "L"
+    ],
+    "alignment": [
+      "L",
+      "E"
+    ],
+    "ac": [
+      {
+        "ac": 19,
+        "from": [
+          "natural armor"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 300,
+      "formula": "24d10 + 168"
+    },
+    "speed": {
+      "walk": 30,
+      "fly": 60
+    },
+    "str": 26,
+    "dex": 14,
+    "con": 24,
+    "int": 22,
+    "wis": 18,
+    "cha": 24,
+    "save": {
+      "dex": "+8",
+      "con": "+13",
+      "wis": "+10"
+    },
+    "senses": [
+      "truesight 120 ft."
+    ],
+    "passive": 14,
+    "resist": [
+      "cold",
+      {
+        "resist": [
+          "bludgeoning",
+          "piercing",
+          "slashing"
+        ],
+        "note": "from nonmagical weapons that aren't silvered",
+        "cond": true
+      }
+    ],
+    "immune": [
+      "fire",
+      "poison"
+    ],
+    "conditionImmune": [
+      "poisoned"
+    ],
+    "languages": [
+      "Infernal",
+      "telepathy 120 ft."
+    ],
+    "cr": "20",
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The pit fiend's spellcasting ability is Charisma (spell save {@dc 21}). The pit fiend can innately cast the following spells, requiring no material components:"
+        ],
+        "will": [
+          "{@spell detect magic}",
+          "{@spell fireball} (as a 7th-level spell)"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell hold monster} (as a 7th-level spell)",
+              "{@spell wall of fire} (as a 7th-level spell)"
+            ]
+          }
+        ],
+        "ability": "cha"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Fear Aura",
+        "entries": [
+          "Any creature hostile to the pit fiend that starts its turn within 20 feet of the pit fiend must make a {@dc 21} Wisdom saving throw, unless the pit fiend is {@condition incapacitated}.",
+          "On a failed save, the creature is {@condition frightened} until the start of its next turn. If a creature's saving throw is successful, the creature is immune to the pit fiend's Fear Aura for the next 24 hours."
+        ]
+      },
+      {
+        "name": "Magic Resistance",
+        "entries": [
+          "The pit fiend has advantage on saving throws against spells and other magical effects."
+        ]
+      },
+      {
+        "name": "Magic Weapons",
+        "entries": [
+          "The pit fiend's weapon attacks are magical."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The pit fiend makes three attacks, choosing from its bite, claw, mace or tail attacks, only two of which can be the same attack."
+        ]
+      },
+      {
+        "name": "Bite",
+        "entries": [
+          "{@atk mw} {@hit 14} to hit, reach 5 ft. {@h}22 ({@damage 4d6 + 8}) piercing damage. The target must succeed on a",
+          "{@dc 21} Constitution saving throw or become {@condition poisoned}. While {@condition poisoned} in this way, the target can't regain hit points, and it takes 21 ({@damage 6d6}) poison damage at the start of each of its turns.",
+          "The {@condition poisoned} target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+        ]
+      },
+      {
+        "name": "Claw",
+        "entries": [
+          "{@atk mw} {@hit 14} to hit, reach 10 ft. {@h}17 ({@damage 2d8 + 8}) slashing damage and the pit fiend regains hit points equal to the damage dealt by the attack."
+        ]
+      },
+      {
+        "name": "Mace",
+        "entries": [
+          "{@atk mw} {@hit 14} to hit, reach 10ft. {@h}15 ({@damage 2d6 + 8}) bludgeoning damage plus 21 ({@damage 6d6}) fire damage."
+        ]
+      },
+      {
+        "name": "Tail",
+        "entries": [
+          "{@atk mw} {@hit 14} to hit, reach 10ft. {@h}24 ({@damage 3d10 + 8}) bludgeoning damage. If the target is medium or smaller, it must succeed on a {@dc 21} Strength saving throw or be knocked {@condition prone}."
+        ]
+      },
+      {
+        "name": "Fireball",
+        "entries": [
+          "The pit fiend throws a fireball at a point within 150 ft. Each creature. Each creature in a 20-foot-radius sphere centered on that point must make a {@dc 21} Dexterity saving throw. A target takes 42 ({@damage 12d6}) fire damage on a failed save, or half as much damage on a successful one. The fire spreads around corners. It ignites flammable objects in the area that aren't being worn or carried."
+        ]
+      },
+      {
+        "name": "Hold Monster (3/Day)",
+        "entries": [
+          "Up to three creatures of the pit fiend's choice within 30 ft. of each other and within 90 ft. of it must succeed on a {@dc 21} Wisdom saving throw or be {@condition paralyzed} for 1 minute or until the pit fiend loses its concentration.",
+          "This spell has no effect on undead. At the end of each of its turns, the target can make another Wisdom saving throw. On a success, the spell ends on the target."
+        ]
+      },
+      {
+        "name": "Wall of Fire (3/Day)",
+        "entries": [
+          "The pit fiend creates a wall of fire on a solid surface within range. The wall is up to 60 feet long, 20 feet high, and 1 foot thick, or a ringed wall up to 20 feet in diameter, 20 feet high, and 1 foot thick. The wall is opaque and lasts for 1 minute or until the pit fiend loses its concentration. When the wall appears, each creature within its area must make a {@dc 21} Dexterity saving throw. On a failed save, a creature takes 36 ({@damage 8d8}) fire damage, or half as much damage on a successful save. One side of the wall, selected by the pit fiend when creating the wall, deals 36 ({@damage 8d8}) fire damage to each creature that ends its turn within 10 feet of that side or inside the wall. A creature takes the same damage when it enters the wall for the first time on a turn or ends its turn there. The other side deals no damage."
+        ]
+      }
+    ],
+    "tokenUrl": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/EDevils/tokens/pit_fiend-token.png",
+    "attachedItems": [
+      "mace|phb"
+    ],
+    "senseTags": [
+      "U"
+    ],
+    "languageTags": [
+      "I",
+      "TP"
+    ],
+    "damageTags": [
+      "B",
+      "F",
+      "I",
+      "P",
+      "S"
+    ],
+    "damageTagsSpell": [
+      "F"
+    ],
+    "spellcastingTags": [
+      "I"
+    ],
+    "miscTags": [
+      "AOE",
+      "MLW",
+      "MW",
+      "RCH"
+    ],
+    "conditionInflict": [
+      "frightened",
+      "incapacitated",
+      "prone"
+    ],
+    "fluff": {
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/EDevils/pit_fiend-portrait.webp"
+          }
+        }
+      ]
+    }
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Pit Fiend, enhanced"
+  },
+  "mainSource": {
+    "source": "EnhancedDevils",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "EnhancedDevils",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Weeping Lord|GrimHollowMG24",
+  "id": "Weeping Lord|GrimHollowMG24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "undead",
+  "traitTags": [
+    "Undead Fortitude"
+  ],
+  "conditionInflictSpell": [
+    "blinded",
+    "deafened",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "relatedVersions": [
+    "Weeping Lord|GHMG"
+  ],
+  "isReprinted": false,
+  "reprintedFrom": [
+    "Weeping Lord|GHMG",
+    "Weeping Lord|GHMG",
+    "Weeping Lord|GHMG",
+    "Weeping Lord|GHMG",
+    "Weeping Lord|GHMG"
+  ],
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      10
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "save": "",
+    "senses": [
+      "blindsight 120 ft."
+    ],
+    "passive": 0,
+    "immune": "",
+    "conditionImmune": "",
+    "languages": [
+      "understands the languages it spoke in life but can't speak"
+    ],
+    "cr": "",
+    "spellcasting": "",
+    "trait": "",
+    "action": "",
+    "tokenHref": "",
+    "senseTags": "",
+    "languageTags": "",
+    "damageTags": "",
+    "damageTagsSpell": "",
+    "spellcastingTags": "",
+    "miscTags": "",
+    "hasFluff": "",
+    "hasFluffImages": ""
+  },
+  "en": {
+    "name": "Weeping Lord",
+    "source": "GrimHollowMG24",
+    "page": 361,
+    "size": [
+      "M"
+    ],
+    "alignment": [
+      "N",
+      "E"
+    ],
+    "ac": [
+      10
+    ],
+    "hp": {
+      "average": 52,
+      "formula": "7d8 + 21"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 14,
+    "dex": 11,
+    "con": 17,
+    "int": 9,
+    "wis": 10,
+    "cha": 5,
+    "save": {
+      "con": "+5",
+      "wis": "+2"
+    },
+    "senses": [
+      "blindsight 120 ft."
+    ],
+    "passive": 10,
+    "immune": [
+      "poison"
+    ],
+    "conditionImmune": [
+      "exhaustion",
+      "poisoned"
+    ],
+    "languages": [
+      "understands the languages it spoke in life but can't speak"
+    ],
+    "cr": "2",
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The weeping lord casts one of the following spells, requiring no Material components and using Constitution as the spellcasting ability (spell save {@dc 13}, {@hit 5} to spell attacks):"
+        ],
+        "will": [
+          "{@spell Chill Touch|XPHB} (5th level)"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Ray of Sickness|XPHB}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell Blindness/Deafness|XPHB}"
+            ]
+          }
+        ],
+        "ability": "con",
+        "displayAs": "action"
+      },
+      {
+        "name": "Shield (3/Day)",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The weeping lord casts {@spell Shield|XPHB} in response to that spell's trigger, using the spellcasting ability from Innate Spellcasting."
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell Shield|XPHB}"
+            ]
+          }
+        ],
+        "ability": "con",
+        "displayAs": "reaction",
+        "hidden": [
+          "daily"
+        ]
+      }
+    ],
+    "trait": [
+      {
+        "name": "Command Weeping Zombies",
+        "entries": [
+          "The weeping lord directs weeping zombies within 120 feet of it using a form of limited telepathy."
+        ]
+      },
+      {
+        "name": "Undead Fortitude",
+        "entries": [
+          "If damage reduces the weeping zombie to 0 {@variantrule Hit Points|XPHB}, it makes a Constitution saving throw (DC 5 plus the damage taken), unless the damage is Radiant or from a {@variantrule Critical Hit|XPHB}. On a success, the weeping zombie drops to 1 {@variantrule Hit Points|XPHB|Hit Point} instead."
+        ]
+      },
+      {
+        "name": "Weeping Pox",
+        "entries": [
+          "{@actSave con} {@dc 15}, a Humanoid that comes within 5 feet of the weeping zombie. {@actSaveSuccess} The target is immune to {@disease Weeping Pox|GrimHollowCG24} for 24 hours. {@actSaveFail} The target contracts {@disease Weeping Pox|GrimHollowCG24}. The target repeats the save every 24 hours, suffering an {@condition Exhaustion|XPHB} level on a failure. This {@condition Exhaustion|XPHB} can't be removed until the disease is cured with magic.",
+          "Until the first {@condition Exhaustion|XPHB} level sets in, the target has sharpened senses. Whenever the target makes an ability check or saving throw against anything other than the disease, it rolls a {@dice d4} and adds the result to its roll."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hit 4}, reach 5 ft. {@h}9 ({@damage 2d6 + 2}) Bludgeoning damage, and the target is subjected to Weeping Pox."
+        ]
+      },
+      {
+        "name": "Grave Miasma",
+        "entries": [
+          "{@atkr r} {@hit 5}, reach 50 ft. {@h}9 ({@damage 2d8}) Necrotic damage. The target is subjected to Weeping Pox and can't regain {@variantrule Hit Points|XPHB} until the start of the weeping lord's next turn."
+        ]
+      }
+    ],
+    "tokenHref": {
+      "type": "external",
+      "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/GHMG/Tokens/WeepingLord.webp"
+    },
+    "senseTags": [
+      "B"
+    ],
+    "languageTags": [
+      "CS",
+      "LF"
+    ],
+    "damageTags": [
+      "B"
+    ],
+    "damageTagsSpell": [
+      "I",
+      "N"
+    ],
+    "spellcastingTags": [
+      "I"
+    ],
+    "miscTags": [
+      "MW"
+    ],
+    "hasFluff": true,
+    "hasFluffImages": true
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Weeping Lord"
+  },
+  "mainSource": {
+    "source": "GrimHollowMG24",
+    "page": 361
+  },
+  "allSources": [
+    {
+      "source": "GrimHollowMG24",
+      "page": 361
+    },
+    {
+      "source": "GHMG",
+      "page": 361
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Elemental Eidolon|SummonerClass24",
+  "id": "Elemental Eidolon|SummonerClass24",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": {
+    "type": "elemental",
+    "tags": [
+      "Eidolon"
+    ]
+  },
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "_copy": "",
+    "str": "",
+    "dex": "",
+    "con": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Elemental Eidolon",
+    "source": "SummonerClass24",
+    "_copy": {
+      "name": "Eidolon",
+      "source": "SummonerClass24",
+      "_mod": {
+        "trait": [
+          {
+            "mode": "appendArr",
+            "items": [
+              {
+                "name": "Amorphous",
+                "entries": [
+                  "The Eidolon can squeeze through a gap as small as one square inch."
+                ]
+              },
+              {
+                "name": "Elemental Type",
+                "entries": [
+                  "It gains the following benefits depending on its elemental type, shown in the Elemental Types table. The Eidolon gains {@variantrule Resistance|XPHB} to the damage type in the Damage column, and its Conjured Strike can deal damage of that type, instead of its normal damage type.",
+                  {
+                    "type": "table",
+                    "caption": "Elemental Types",
+                    "colLabels": [
+                      "Element",
+                      "Damage",
+                      "Other"
+                    ],
+                    "colStyles": [
+                      "col-1 text-center",
+                      "col-1 text-center",
+                      "col-7"
+                    ],
+                    "rows": [
+                      [
+                        "Air",
+                        "Thunder",
+                        "The Eidolon has a {@variantrule Fly Speed|XPHB} equal to its {@variantrule Speed|XPHB}, though it cannot fly while Grappling a creature or while mounted."
+                      ],
+                      [
+                        "Earth",
+                        "Bludgeoning",
+                        "The Eidolon gains a +2 bonus to its AC."
+                      ],
+                      [
+                        "Fire",
+                        "Fire",
+                        "A creature hit by the Eidolon's Conjured Strike begins {@hazard Burning|XPHB}. The Eidolon instantly dissipates if it is submerged in water."
+                      ],
+                      [
+                        "Water",
+                        "Cold",
+                        "The Eidolon has a {@variantrule Swim Speed|XPHB} equal to its {@variantrule Speed|XPHB} and can breathe underwater."
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "str": 14,
+    "dex": 13,
+    "con": 16,
+    "_versions": [
+      {
+        "name": "Elemental Eidolon (Air)",
+        "source": "SummonerClass24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "replaceArr",
+              "replace": "Elemental Type",
+              "items": {
+                "name": "Elemental Type (Air)",
+                "entries": [
+                  "The Eidolon has a {@variantrule Fly Speed|XPHB} equal to its {@variantrule Speed|XPHB}, though it cannot fly while Grappling a creature or while mounted."
+                ]
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "replaceArr",
+              "replace": "Conjured Strike (Cost: 1+ AP)",
+              "items": {
+                "name": "Conjured Strike (Cost: 1+ AP)",
+                "entries": [
+                  "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d6} plus your Charisma modifier Bludgeoning, Piercing, Slashing (you choose when you Manifest the Eidolon), or Thunder damage. On a hit, you can increase the damage roll by spending AP, adding {@dice 1d6} for each AP spent."
+                ]
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30,
+          "fly": 30
+        },
+        "resist": [
+          "thunder"
+        ]
+      },
+      {
+        "name": "Elemental Eidolon (Earth)",
+        "source": "SummonerClass24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "replaceArr",
+              "replace": "Elemental Type",
+              "items": {
+                "name": "Elemental Type (Earth)",
+                "entries": [
+                  "The Eidolon gains a +2 bonus to its AC."
+                ]
+              }
+            }
+          ]
+        },
+        "resist": [
+          "bludgeoning"
+        ],
+        "ac": [
+          {
+            "special": "15 + your Charisma Modifier"
+          }
+        ]
+      },
+      {
+        "name": "Elemental Eidolon (Fire)",
+        "source": "SummonerClass24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "replaceArr",
+              "replace": "Elemental Type",
+              "items": {
+                "name": "Elemental Type (Fire)",
+                "entries": [
+                  "A creature hit by the Eidolon's Conjured Strike begins {@hazard Burning|XPHB}. The Eidolon instantly dissipates if it is submerged in water."
+                ]
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "replaceArr",
+              "replace": "Conjured Strike (Cost: 1+ AP)",
+              "items": {
+                "name": "Conjured Strike (Cost: 1+ AP)",
+                "entries": [
+                  "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d6} plus your Charisma modifier Bludgeoning, Piercing, Slashing (you choose when you Manifest the Eidolon), or Fire damage. On a hit, you can increase the damage roll by spending AP, adding {@dice 1d6} for each AP spent."
+                ]
+              }
+            }
+          ]
+        },
+        "resist": [
+          "fire"
+        ]
+      },
+      {
+        "name": "Elemental Eidolon (Water)",
+        "source": "SummonerClass24",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "replaceArr",
+              "replace": "Elemental Type",
+              "items": {
+                "name": "Elemental Type (Water)",
+                "entries": [
+                  "The Eidolon has a {@variantrule Swim Speed|XPHB} equal to its {@variantrule Speed|XPHB} and can breathe underwater."
+                ]
+              }
+            }
+          ],
+          "action": [
+            {
+              "mode": "replaceArr",
+              "replace": "Conjured Strike (Cost: 1+ AP)",
+              "items": {
+                "name": "Conjured Strike (Cost: 1+ AP)",
+                "entries": [
+                  "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d6} plus your Charisma modifier Bludgeoning, Piercing, Slashing (you choose when you Manifest the Eidolon), or Cold damage. On a hit, you can increase the damage roll by spending AP, adding {@dice 1d6} for each AP spent."
+                ]
+              }
+            }
+          ]
+        },
+        "speed": {
+          "walk": 30,
+          "swim": 30
+        },
+        "resist": [
+          "cold"
+        ]
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Elemental Eidolon"
+  },
+  "mainSource": {
+    "source": "SummonerClass24",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "SummonerClass24",
+      "page": 0
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

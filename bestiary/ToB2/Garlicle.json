@@ -1,0 +1,570 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Garlicle|ToB2",
+  "id": "Garlicle|ToB2",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB2",
+  "page": 162,
+  "displayName": {
+    "zh": "蒜粒",
+    "en": "Garlicle"
+  },
+  "mainSource": {
+    "source": "ToB2",
+    "page": 162
+  },
+  "allSources": [
+    {
+      "source": "ToB2",
+      "page": 162
+    }
+  ],
+  "size": [
+    "S"
+  ],
+  "type": "plant",
+  "str": 6,
+  "dex": 14,
+  "con": 12,
+  "int": 12,
+  "wis": 18,
+  "cha": 12,
+  "cr": "1",
+  "environment": [
+    "farmland",
+    "forest",
+    "grassland"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/token/Garlicle%20%28Token%29.png"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "languageTags": [
+    "S"
+  ],
+  "damageTags": [
+    "B",
+    "I"
+  ],
+  "spellcastingTags": [
+    "I"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "poisoned",
+    "prone"
+  ],
+  "conditionInflictSpell": [
+    "restrained"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "savingThrowForcedSpell": [
+    "strength"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "蒜粒",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 31,
+      "formula": "7d6 + 7"
+    },
+    "speed": {
+      "walk": 20,
+      "burrow": 20
+    },
+    "skill": {
+      "insight": "+6",
+      "perception": "+6",
+      "persuasion": "+3",
+      "stealth": "+4"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 16,
+    "languages": [
+      "木族语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Innate Spellcasting",
+        "name": "天生施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "蒜粒的天生施法属性是感知（法术豁免{@dc 14}）。它可以天生施放以下法术，不需要材料成分："
+        ],
+        "will": [
+          "{@spell 神导术}",
+          "{@spell 橡棍术}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell 卜筮术}",
+              "{@spell 通晓语言}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell 预言术}",
+              "{@spell 纠缠术}"
+            ]
+          }
+        ],
+        "ability": "wis"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Plant Camouflage",
+        "name": "植被伪装",
+        "entries": [
+          "蒜粒在任何有大量遮蔽植物的地形中进行敏捷（{@skill 隐匿}）检定时具有优势。"
+        ]
+      },
+      {
+        "ENG_name": "Tearful Stench",
+        "name": "泪眼恶臭",
+        "entries": [
+          "每个非{@creature 蒜粒|ccodex}（{@loader 生物图鉴|collection/Kobold Press; Creature Codex.json}）或蒜粒的生物在蒜粒受到伤害时若处于其 5 尺范围内，必须成功通过{@dc 14}体质豁免检定否则将陷入{@condition 目盲}状态直至该生物的下个回合开始。若豁免成功，该生物将在 1 分钟内对所有{@creature 蒜粒|ccodex|蒜粒}和蒜粒的泪眼恶臭免疫。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Walking Staff",
+        "name": "行走手杖",
+        "entries": [
+          "{@atk mw} {@hit +0} 命中（使用{@spell 橡棍术}时为{@hit 6}），触及范围 5 尺，单一目标。{@h}1（{@damage 1d6 - 2}）钝击伤害，若双手持握则为 2（{@damage 1d8 - 2}）钝击伤害，或使用{@spell 橡棍术}时为 8（{@damage 1d8 + 4}）钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Cloves of Fate {@recharge 4}",
+        "name": "命运蒜瓣 {@recharge 4}",
+        "entries": [
+          "蒜粒从其头部拔出蒜瓣并向其 30 尺内能看见的最多三个生物投掷。为每个生物掷一个{@dice d4}。蒜粒的盟友在掷骰时获得+1 加值，而其敌人则获得−1 减值。确定结果并查阅以下表格。",
+          {
+            "type": "table",
+            "colStyles": [
+              "col-4 text-center",
+              "col-6"
+            ],
+            "colLabels": [
+              "{@dice d4 + 1; d4 - 1|d4 + 1 / d4 - 1|命运蒜瓣（盟友）/命运蒜瓣（敌人）}",
+              "命运"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 0
+                  }
+                },
+                {
+                  "ENG_name": "Worst Fortune",
+                  "name": "最差运势",
+                  "type": "entries",
+                  "entries": [
+                    "无论目标持有什么，都会从其攫取中滑落到目标 5 尺内的一个随机空间，并且目标会因为绊到岩石、雨湿的草地、鞋带或类似物而陷入{@condition 倒地}状态。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1
+                  }
+                },
+                {
+                  "ENG_name": "Bad Fortune",
+                  "name": "厄运",
+                  "type": "entries",
+                  "entries": [
+                    "目标受到 10（{@damage 3d6}）毒素伤害并且必须成功通过{@dc 14}的体质豁免检定否则陷入{@condition 中毒}状态直到其下个回合结束。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 2
+                  }
+                },
+                {
+                  "ENG_name": "Adverse Fortune",
+                  "name": "厄运",
+                  "type": "entries",
+                  "entries": [
+                    "目标的下一次攻击检定具有劣势。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 3
+                  }
+                },
+                {
+                  "ENG_name": "Favorable Fortune",
+                  "name": "幸运眷顾",
+                  "type": "entries",
+                  "entries": [
+                    "目标在其下一次攻击检定中具有优势。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 4
+                  }
+                },
+                {
+                  "ENG_name": "Good Fortune",
+                  "name": "好运",
+                  "type": "entries",
+                  "entries": [
+                    "目标恢复 5（{@dice 2d4}）生命值。"
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 5
+                  }
+                },
+                {
+                  "ENG_name": "Best Fortune",
+                  "name": "最佳运势",
+                  "type": "entries",
+                  "entries": [
+                    "目标的下一次成功命中为重击。"
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "这个叶状生物一边吟唱一边解读着一柱翻滚的刺鼻烟雾中的预兆。这个小生物高喊着\"凶兆！\"同时伸出一根粗糙的手指，示意其他叶状生物拿起武器起身。"
+                  ]
+                },
+                {
+                  "ENG_name": "Trusted Seers",
+                  "name": "可信的先知",
+                  "type": "entries",
+                  "entries": [
+                    "在{@creature 蒜粒|ccodex|蒜粒}（{@loader 生物图鉴|collection/Kobold Press; Creature Codex.json}）的花园中，上古蒜粒们练习预言术魔法来引导和保护他们的社区。这些被社区称为\"蒜粒\"的长老们使用从自己正面摘下的丁香来预测未来，像占卜者的骰子一样投掷丁香。注入所有蒜粒的残余妖精魔法有时会导致蒜粒的预言出现奇特的结果。"
+                  ]
+                },
+                {
+                  "ENG_name": "Wisdom Sought, Rarely Given",
+                  "name": "智慧易求，难得施予",
+                  "type": "entries",
+                  "entries": [
+                    "绝望的民众常常搜索蒜粒，寻求诸如天气预报、迷失圣物和隐藏命运等问题的答案。这些努力往往是徒劳的，因为蒜粒会拒绝大多数祈并者。只有那些获得\"花园之友\"称号的人才能获准进入接见室。愤怒者常因被拒绝而反击，但明智的蒜粒会迅速协商和平，若失败则准备适当的防御。"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Garlicle.webp"
+          },
+          "width": 599,
+          "height": 1083
+        }
+      ]
+    },
+    "ENG_name": "Garlicle"
+  },
+  "en": {
+    "name": "Garlicle",
+    "alignment": [
+      "C",
+      "N"
+    ],
+    "ac": [
+      12
+    ],
+    "hp": {
+      "average": 31,
+      "formula": "7d6 + 7"
+    },
+    "speed": {
+      "walk": 20,
+      "burrow": 20
+    },
+    "skill": {
+      "insight": "+6",
+      "perception": "+6",
+      "persuasion": "+3",
+      "stealth": "+4"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 16,
+    "languages": [
+      "Sylvan"
+    ],
+    "spellcasting": [
+      {
+        "name": "Innate Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The garlicle's innate spellcasting ability is Wisdom (spell save {@dc 14}). It can innately cast the following spells, requiring no material components:"
+        ],
+        "will": [
+          "{@spell guidance}",
+          "{@spell shillelagh}"
+        ],
+        "daily": [
+          {
+            "times": "3",
+            "spells": [
+              "{@spell augury}",
+              "{@spell comprehend languages}"
+            ]
+          },
+          {
+            "times": "1",
+            "spells": [
+              "{@spell divination}",
+              "{@spell entangle}"
+            ]
+          }
+        ],
+        "ability": "wis"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Plant Camouflage",
+        "entries": [
+          "The garlicle has advantage on Dexterity ({@skill Stealth}) checks it makes in any terrain with ample obscuring plant life."
+        ]
+      },
+      {
+        "name": "Tearful Stench",
+        "entries": [
+          "Each creature other than an {@creature alliumite|CCodex} ({@loader Creature Codex|collection/Kobold Press; Creature Codex.json}) or garlicle within 5 feet of the garlicle when it takes damage must succeed on a {@dc 14} Constitution saving throw or be {@condition blinded} until the start of the creature's next turn. On a successful saving throw, the creature is immune to the Tearful Stench of all {@creature alliumite|CCodex|alliumites} and garlicles for 1 minute."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Walking Staff",
+        "entries": [
+          "{@atk mw} {@hit +0} to hit ({@hit 6} to hit with {@spell shillelagh}), reach 5 ft., one target. {@h}1 ({@damage 1d6 - 2}) bludgeoning damage, 2 ({@damage 1d8 - 2}) bludgeoning damage if wielded with two hands, or 8 ({@damage 1d8 + 4}) bludgeoning damage with {@spell shillelagh}."
+        ]
+      },
+      {
+        "name": "Cloves of Fate {@recharge 4}",
+        "entries": [
+          "The garlicle plucks cloves from its head and throws them at up to three creatures it can see within 30 feet of it. Roll a {@dice d4} for each creature. The garlicles allies have +1 on the roll while its enemies have a −1 on the roll. Determine the result and consult the following table.",
+          {
+            "type": "table",
+            "colStyles": [
+              "col-4 text-center",
+              "col-6"
+            ],
+            "colLabels": [
+              "{@dice d4 + 1|d4 + 1|Cloves of Fate (Ally)} / {@dice d4 - 1|d4 - 1|Cloves of Fate (Enemies)}",
+              "Fate"
+            ],
+            "rows": [
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 0
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Worst Fortune",
+                  "entries": [
+                    "Whatever the target is holding slips from its grasp into a random space within 5 feet of the target, and the target falls {@condition prone} as it trips over a rock, rain-dampened grass, its shoelaces, or similar."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 1
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Bad Fortune",
+                  "entries": [
+                    "The target takes 10 ({@damage 3d6}) poison damage and must succeed on a {@dc 14} Constitution saving throw or be {@condition poisoned} until the end of its next turn."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 2
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Adverse Fortune",
+                  "entries": [
+                    "The target has disadvantage on its next attack roll."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 3
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Favorable Fortune",
+                  "entries": [
+                    "The target has advantage on its next attack roll."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 4
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Good Fortune",
+                  "entries": [
+                    "The target regains 5 ({@dice 2d4}) hp."
+                  ]
+                }
+              ],
+              [
+                {
+                  "type": "cell",
+                  "roll": {
+                    "exact": 5
+                  }
+                },
+                {
+                  "type": "entries",
+                  "name": "Best Fortune",
+                  "entries": [
+                    "The target's next successful hit is critical."
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "fluff": {
+      "entries": [
+        {
+          "type": "entries",
+          "entries": [
+            {
+              "type": "entries",
+              "entries": [
+                {
+                  "type": "quote",
+                  "entries": [
+                    "The leafy creature chants as it interprets a portent in a column of roiling, acrid smoke. The little creature shouts \"Woe!\" while pointing a gnarled finger, signaling the other leafy creatures to rise with readied weapons."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Trusted Seers",
+                  "entries": [
+                    "In the gardens of the {@creature alliumite|CCodex|alliumites} ({@loader Creature Codex|collection/Kobold Press; Creature Codex.json}), alliumite elders practice divination magic to guide and protect their communities. Named \"garlicles\" by their communities, these elders use cloves plucked from their own heads to predict the future, casting the cloves like an augur's knucklebones. The residual fey magic that infuses all alliumites sometimes causes peculiar results in a garlicle's predictions."
+                  ]
+                },
+                {
+                  "type": "entries",
+                  "name": "Wisdom Sought, Rarely Given",
+                  "entries": [
+                    "Desperate folk often search for garlicles, seeking answers for such things as weather forecasts, lost relics, and hidden fates. These efforts are often in vain, as alliumites turn away most petitioners. Only those who earn the title \"Gardenfriend\" are allowed an audience. Often, the wrathful retaliate for being rejected, but the wise garlicles are quick to negotiate peace or, failing that, prepare an apt defense."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "type": "image",
+          "href": {
+            "type": "external",
+            "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew/master/_img/ToB2/creature/Garlicle.webp"
+          },
+          "width": 599,
+          "height": 1083
+        }
+      ]
+    }
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

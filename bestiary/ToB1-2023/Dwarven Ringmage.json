@@ -1,0 +1,362 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Dwarven Ringmage|ToB1-2023",
+  "id": "Dwarven Ringmage|ToB1-2023",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "source": "ToB1-2023",
+  "page": 409,
+  "displayName": {
+    "zh": "矮人法环术师",
+    "en": "Dwarven Ringmage"
+  },
+  "mainSource": {
+    "source": "ToB1-2023",
+    "page": 409
+  },
+  "allSources": [
+    {
+      "source": "ToB1-2023",
+      "page": 409
+    }
+  ],
+  "size": [
+    "M"
+  ],
+  "type": {
+    "type": "humanoid",
+    "tags": [
+      "dwarf"
+    ]
+  },
+  "str": 10,
+  "dex": 14,
+  "con": 15,
+  "int": 18,
+  "wis": 12,
+  "cha": 9,
+  "save": {
+    "con": "+5",
+    "int": "+7",
+    "wis": "+4"
+  },
+  "resist": [
+    "poison"
+  ],
+  "cr": "7",
+  "environment": [
+    "arctic",
+    "urban"
+  ],
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/main/img/ToB1-2023/bestiary/tokens/Dwarven Ringmage.webp"
+  },
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "C",
+    "D"
+  ],
+  "damageTags": [
+    "B"
+  ],
+  "spellcastingTags": [
+    "O"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "conditionInflict": [
+    "restrained"
+  ],
+  "conditionInflictSpell": [
+    "blinded",
+    "invisible"
+  ],
+  "savingThrowForced": [
+    "strength"
+  ],
+  "savingThrowForcedSpell": [
+    "dexterity"
+  ],
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "矮人法环术师",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "{@item 胸甲|PHB}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 136,
+      "formula": "21d8 + 42"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "history": "+7"
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 11,
+    "languages": [
+      "通用语",
+      "矮人语"
+    ],
+    "spellcasting": [
+      {
+        "ENG_name": "Spellcasting",
+        "name": "施法",
+        "type": "spellcasting",
+        "headerEntries": [
+          "矮人法环术师施放以下任意一个法术，无需材料成分，并使用智力作为施法能力（法术豁免{@dc 15}）："
+        ],
+        "will": [
+          "{@spell 七彩喷射}",
+          "{@spell 法师之手}",
+          "{@spell 克敌先击}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell 脚底抹油}",
+              "{@spell 飞行术}",
+              "{@spell 加速术}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell 高等隐形术}",
+              "{@spell 石墙术}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "ENG_name": "Dwarven Resilience",
+        "name": "矮人体魄",
+        "entries": [
+          "矮人法环术师对毒素豁免检定具有优势。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "矮人法环术师可以使用其环之魔法。然后它进行三次环法师之杖攻击。它可以用施法替换一次攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Ring Staff",
+        "name": "环法师之杖",
+        "entries": [
+          "{@atk mw} 命中{@hit 5}，触及5尺，单一目标。{@h}5 ({@damage 1d6 + 2}) 钝击伤害加上10 ({@damage 3d6}) 酸、冷、火、闪电或雷鸣伤害（环法师选择）。"
+        ]
+      },
+      {
+        "ENG_name": "Ring Magic",
+        "name": "环魔法",
+        "entries": [
+          "矮人法环术师在空中画出魔法圈，并向它能看到的30尺范围内的一个生物发送，造成以下效果之一：",
+          {
+            "type": "list",
+            "items": [
+              {
+                "ENG_name": "Rings of Binding",
+                "name": "缠绕之环",
+                "type": "item",
+                "entries": [
+                  "目标必须成功通过一个{@dc 15}的力量豁免检定，否则将被魔法圆环{@condition 束缚}，直到其下一回合结束。"
+                ]
+              },
+              {
+                "ENG_name": "Rings of Bravery",
+                "name": "勇敢之环",
+                "type": "item",
+                "entries": [
+                  "目标在下一个回合结束前不会处于{@condition 恐慌}状态，并且在近战武器攻击检定上具有优势。"
+                ]
+              },
+              {
+                "ENG_name": "Rings of Protection",
+                "name": "保护之环",
+                "type": "item",
+                "entries": [
+                  "目标在其下一个回合结束前获得+2的护甲等级加值。"
+                ]
+              },
+              {
+                "ENG_name": "Rings of Retribution",
+                "name": "惩戒之戒",
+                "type": "item",
+                "entries": [
+                  "在环法师下一个回合开始前，任何击中目标的生物将受到4 ({@damage 1d8}) 酸、冷、火、闪电或雷鸣伤害（环法师选择）。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Dwarven Ringmage"
+  },
+  "en": {
+    "name": "Dwarven Ringmage",
+    "alignment": [
+      "A"
+    ],
+    "ac": [
+      {
+        "ac": 16,
+        "from": [
+          "{@item breastplate|PHB}"
+        ]
+      }
+    ],
+    "hp": {
+      "average": 136,
+      "formula": "21d8 + 42"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "skill": {
+      "arcana": "+7",
+      "history": "+7"
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 11,
+    "languages": [
+      "Common",
+      "Dwarvish"
+    ],
+    "spellcasting": [
+      {
+        "name": "Spellcasting",
+        "type": "spellcasting",
+        "headerEntries": [
+          "The dwarven ringmage casts one of the following spells, requiring no material components and using Intelligence as the spellcasting ability (spell save {@dc 15}):"
+        ],
+        "will": [
+          "{@spell color spray}",
+          "{@spell mage hand}",
+          "{@spell true strike}"
+        ],
+        "daily": [
+          {
+            "times": "3e",
+            "spells": [
+              "{@spell expeditious retreat}",
+              "{@spell fly}",
+              "{@spell haste}"
+            ]
+          },
+          {
+            "times": "1e",
+            "spells": [
+              "{@spell greater invisibility}",
+              "{@spell wall of stone}"
+            ]
+          }
+        ],
+        "ability": "int",
+        "displayAs": "action"
+      }
+    ],
+    "trait": [
+      {
+        "name": "Dwarven Resilience",
+        "entries": [
+          "The dwarven ringmage has advantage on saving throws against poison."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The dwarven ringmage can use its Ring Magic. It then makes three Ring Staff attacks. It can replace one attack with a use of Spellcasting."
+        ]
+      },
+      {
+        "name": "Ring Staff",
+        "entries": [
+          "{@atk mw} {@hit 5} to hit, reach 5 ft., one target. {@h}5 ({@damage 1d6 + 2}) bludgeoning damage plus 10 ({@damage 3d6}) acid, cold, fire, lightning, or thunder damage (the ringmage's choice)."
+        ]
+      },
+      {
+        "name": "Ring Magic",
+        "entries": [
+          "The dwarven ringmage draws circles of magic in the air and sends them toward one creature it can see within 30 feet of it, causing one of the following effects:",
+          {
+            "type": "list",
+            "items": [
+              {
+                "type": "item",
+                "name": "Rings of Binding",
+                "entries": [
+                  "The target must succeed on a {@dc 15} Strength saving throw or be {@condition restrained} by magical rings until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Rings of Bravery",
+                "entries": [
+                  "The target can't be {@condition frightened} and has advantage on melee weapon attack rolls until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Rings of Protection",
+                "entries": [
+                  "The target has a +2 bonus to its Armor Class until the end of its next turn."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Rings of Retribution",
+                "entries": [
+                  "When any creature hits the target before the start of the ringmage's next turn, the creature takes 4 ({@damage 1d8}) acid, cold, fire, lightning, or thunder damage (the ringmage's choice)."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 2,
+    "average": 12
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

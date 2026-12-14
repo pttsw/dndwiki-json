@@ -1,0 +1,257 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Botanical Spirit|HFN2025",
+  "id": "Botanical Spirit|HFN2025",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "plant",
+  "actionTags": [
+    "Multiattack"
+  ],
+  "savingThrowForced": [
+    "constitution"
+  ],
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "page": "",
+    "summonedBySpell": "",
+    "summonedBySpellLevel": "",
+    "size": "",
+    "alignment": [],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "35 (Arboreal only) or 25 (Floral or Herbal only) + 5 for each spell slot level above 2"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": "",
+    "dex": "",
+    "con": "",
+    "int": "",
+    "wis": "",
+    "cha": "",
+    "senses": [
+      "blindsight 30 ft."
+    ],
+    "conditionImmune": "",
+    "passive": 0,
+    "languages": [
+      "Understands the languages you know"
+    ],
+    "pbNote": "",
+    "trait": "",
+    "action": "",
+    "senseTags": "",
+    "damageTags": "",
+    "miscTags": "",
+    "conditionInflict": "",
+    "_versions": ""
+  },
+  "en": {
+    "name": "Botanical Spirit",
+    "source": "HFN2025",
+    "page": 322,
+    "summonedBySpell": "Summon Plant|HFN2025",
+    "summonedBySpellLevel": 2,
+    "size": [
+      "S"
+    ],
+    "alignment": [
+      "N"
+    ],
+    "ac": [
+      {
+        "special": "11 + the spell's level"
+      }
+    ],
+    "hp": {
+      "special": "35 (Arboreal only) or 25 (Floral or Herbal only) + 5 for each spell slot level above 2"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "str": 16,
+    "dex": 8,
+    "con": 18,
+    "int": 6,
+    "wis": 16,
+    "cha": 6,
+    "senses": [
+      "blindsight 30 ft."
+    ],
+    "conditionImmune": [
+      {
+        "conditionImmune": [
+          "Charmed",
+          "Frightened",
+          "Poisoned"
+        ],
+        "cond": true,
+        "note": "(Herbal Only)"
+      }
+    ],
+    "passive": 13,
+    "languages": [
+      "Understands the languages you know"
+    ],
+    "pbNote": "equals your Proficiency Bonus",
+    "trait": [
+      {
+        "name": "Remedy (Herbal Only)",
+        "entries": [
+          "Creatures within 5 feet of the spirit have {@variantrule Advantage|XPHB} on saving throws against the {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, and {@condition Poisoned|XPHB} conditions."
+        ]
+      },
+      {
+        "name": "Rooted Fortification (Arboreal Only)",
+        "entries": [
+          "If the spirit ends its turn without using any movement, it gains a +2 bonus to AC until the start of its next turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The spirit makes a number of attacks equal to half this spell's level (rounded down)."
+        ]
+      },
+      {
+        "name": "Lash",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@{@{@summonSpellLevel}}} Slashing damage."
+        ]
+      },
+      {
+        "name": "Poison Thorns (Floral Only)",
+        "entries": [
+          "{@atkr m} {@hitYourSpellAttack Bonus equals your spell attack modifier}, reach 5 ft. {@h}{@damage 1d8 + 3} + {@{@{@summonSpellLevel}}} Piercing damage. {@actSave con} DC equals your spell save DC, a creature hit by this attack. {@actSaveFail}The target is {@condition Poisoned|XPHB} for 1 minute. {@actSaveSuccess} The target automatically succeeds on saves against this spirit's Poison Thorns for 24 hours."
+        ]
+      }
+    ],
+    "senseTags": [
+      "B"
+    ],
+    "damageTags": [
+      "S",
+      "P"
+    ],
+    "miscTags": [
+      "MA"
+    ],
+    "conditionInflict": [
+      "poisoned"
+    ],
+    "_versions": [
+      {
+        "name": "Botanical Spirit (Herbal)",
+        "source": "HFN2025",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Poison Thorns (Floral Only)"
+              ]
+            }
+          ],
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Rooted Fortification (Arboreal Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Remedy (Herbal Only)",
+                "with": "Remedy"
+              }
+            }
+          ]
+        },
+        "conditionImmune": [
+          "Charmed",
+          "Frightened",
+          "Poisoned"
+        ],
+        "hp": {
+          "special": "25 + 5 for each spell slot level above 2"
+        }
+      },
+      {
+        "name": "Botanical Spirit (Arboreal)",
+        "source": "HFN2025",
+        "_mod": {
+          "action": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Poison Thorns (Floral Only)"
+              ]
+            }
+          ],
+          "trait": [
+            {
+              "mode": "removeArr",
+              "names": [
+                "Remedy (Herbal Only)"
+              ]
+            },
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Rooted Fortification (Arboreal Only)",
+                "with": "Rooted Fortification"
+              }
+            }
+          ]
+        },
+        "conditionImmune": [
+          "Charmed",
+          "Frightened",
+          "Poisoned"
+        ],
+        "hp": {
+          "special": "35 + 5 for each spell slot level above 2"
+        }
+      },
+      {
+        "name": "Botanical Spirit (Floral)",
+        "source": "HFN2025",
+        "trait": null,
+        "traitTags": null,
+        "conditionImmune": null,
+        "hp": {
+          "special": "25 + 5 for each spell slot level above 2"
+        }
+      }
+    ]
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Botanical Spirit"
+  },
+  "mainSource": {
+    "source": "HFN2025",
+    "page": 322
+  },
+  "allSources": [
+    {
+      "source": "HFN2025",
+      "page": 322
+    }
+  ],
+  "superiorfork": {
+    "fork": 0
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Tanker|MonstersOfDrakkenheim",
+  "id": "Tanker|MonstersOfDrakkenheim",
+  "ispartnered": true,
+  "Rules2024": false,
+  "source": "MonstersOfDrakkenheim",
+  "page": 220,
+  "displayName": {
+    "zh": "坦克",
+    "en": "Tanker"
+  },
+  "mainSource": {
+    "source": "MonstersOfDrakkenheim",
+    "page": 220
+  },
+  "allSources": [
+    {
+      "source": "MonstersOfDrakkenheim",
+      "page": 220
+    }
+  ],
+  "size": [
+    "L"
+  ],
+  "type": "construct",
+  "str": 19,
+  "dex": 8,
+  "con": 18,
+  "int": 6,
+  "wis": 10,
+  "cha": 5,
+  "immune": [
+    "acid",
+    "poison"
+  ],
+  "cr": "5",
+  "tokenHref": {
+    "type": "external",
+    "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Drakkenheim/Tanker.webp"
+  },
+  "altArt": [
+    {
+      "tokenHref": {
+        "type": "external",
+        "url": "https://raw.githubusercontent.com/TheGiddyLimit/homebrew-img/refs/heads/main/img/MonstersOfDrakkenheim/Tokens/Tanker.webp"
+      },
+      "name": "Roll20",
+      "source": "MonstersOfDrakkenheim"
+    }
+  ],
+  "senseTags": [
+    "B"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "languageTags": [
+    "CS"
+  ],
+  "damageTags": [
+    "A",
+    "B",
+    "C",
+    "I"
+  ],
+  "miscTags": [
+    "MA",
+    "RA",
+    "RCH"
+  ],
+  "conditionInflict": [
+    "blinded",
+    "poisoned"
+  ],
+  "savingThrowForced": [
+    "constitution",
+    "dexterity"
+  ],
+  "hasToken": true,
+  "hasFluff": true,
+  "hasFluffImages": true,
+  "foundryTokenScale": 1.1,
+  "referenceSources": [],
+  "isReprinted": false,
+  "zh": {
+    "name": "坦克",
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "senses": [
+      "盲视 30 尺"
+    ],
+    "passive": 10,
+    "conditionImmune": [
+      "frightened",
+      "poisoned",
+      "燃烧|MonstersOfDrakkenheim"
+    ],
+    "languages": [
+      "能理解其创造者的语言但无法说话"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Chemical Stench",
+        "name": "化学恶臭",
+        "entries": [
+          "一个非构装体或亡灵的生物若在其回合开始时处于坦克10尺范围内，将受到以下效应影响。{@actSave con} {@dc 15}。{@actSaveFail} 目标获得{@condition 患病|MonstersOfDrakkenheim}状态，直到其下一回合开始。{@actSaveSuccess} 目标在1小时内对所有坦克的化学恶臭免疫。"
+        ]
+      },
+      {
+        "ENG_name": "Special Immunities",
+        "name": "特殊免疫",
+        "entries": [
+          "坦克免疫{@condition 燃烧|MonstersOfDrakkenheim}状态（仅限强酸）。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "坦克进行两次猛击或化学球体攻击。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atkr m} {@hit 7}，触及范围10尺。{@h}13（{@damage 2d8 + 4}）钝击伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Chemical Glob",
+        "name": "化学球体",
+        "entries": [
+          "{@atkr r} {@hit 7}, 范围 60/120 尺. {@h}14 ({@damage 4d6}) 强酸、寒冷或毒素伤害（坦克的选择）."
+        ]
+      },
+      {
+        "ENG_name": "Chemical Spray {@recharge 5}",
+        "name": "化学喷雾 {@recharge 5}",
+        "entries": [
+          "30尺{@variantrule 锥状 [效应区域]|XPHB|锥状}效应区域内的每个生物会受到坦克选择的以下效应之一：",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "ENG_name": "Sulfuric Acid",
+                "name": "硫酸",
+                "type": "item",
+                "entries": [
+                  "{@actSave dex} {@dc 15}。{@actSaveFail} 25（{@damage 10d4}）强酸伤害，且目标获得{@condition 燃烧|MonstersOfDrakkenheim}状态（{@dice 4d4}强酸）。{@actSaveSuccess} 仅伤害减半。"
+                ]
+              },
+              {
+                "ENG_name": "Liquid Nitrogen",
+                "name": "液氮",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 15}。{@actSaveFail} 18（{@damage 4d8}）寒冷伤害，且目标获得{@condition 冻结|MonstersOfDrakkenheim}状态（{@dc 14}）。{@actSaveSuccess} 仅伤害减半。"
+                ]
+              },
+              {
+                "ENG_name": "Chlorine Gas",
+                "name": "氯气",
+                "type": "item",
+                "entries": [
+                  "{@actSave con} {@dc 15}。{@actSaveFail} 14（{@damage 4d6}）毒素伤害，且目标获得{@condition 中毒|XPHB}状态（豁免终止）。当处于{@condition 中毒|XPHB}状态时，目标获得{@condition 目盲|XPHB}状态。{@actSaveSuccess} 仅伤害减半。"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ENG_name": "Tanker"
+  },
+  "en": {
+    "name": "Tanker",
+    "ac": [
+      17
+    ],
+    "hp": {
+      "average": 95,
+      "formula": "10d10 + 40"
+    },
+    "speed": {
+      "walk": 20
+    },
+    "senses": [
+      "Blindsight 30 ft."
+    ],
+    "passive": 10,
+    "conditionImmune": [
+      "frightened",
+      "poisoned",
+      "burning|MonstersOfDrakkenheim"
+    ],
+    "languages": [
+      "understands the languages of its creator but can't speak"
+    ],
+    "trait": [
+      {
+        "name": "Chemical Stench",
+        "entries": [
+          "A creature other than a Construct or Undead that starts its turn within 10 feet of the tanker is subjected to the following effect. {@actSave con} {@dc 15}. {@actSaveFail} The target has the {@condition Sickened|MonstersOfDrakkenheim} condition until the start of its next turn. {@actSaveSuccess} The target is immune to the Chemical Stench of all tankers for 1 hour."
+        ]
+      },
+      {
+        "name": "Special Immunities",
+        "entries": [
+          "The tanker is immune to the {@condition Burning|MonstersOfDrakkenheim} condition (Acid only)."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The tanker makes two Slam or Chemical Glob attacks."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atkr m} {@hit 7}, reach 10 ft. {@h}13 ({@damage 2d8 + 4}) Bludgeoning damage."
+        ]
+      },
+      {
+        "name": "Chemical Glob",
+        "entries": [
+          "{@atkr r} {@hit 7}, range 60/120 ft. {@h}14 ({@damage 4d6}) Acid, Cold, or Poison damage (tanker's choice)."
+        ]
+      },
+      {
+        "name": "Chemical Spray {@recharge 5}",
+        "entries": [
+          "Each creature in a 30-foot {@variantrule Cone [Area of Effect]|XPHB|Cone} is subjected to one of the following effects of the tanker's choice:",
+          {
+            "type": "list",
+            "style": "list-hang-notitle",
+            "items": [
+              {
+                "type": "item",
+                "name": "Sulfuric Acid",
+                "entries": [
+                  "{@actSave dex} {@dc 15}. {@actSaveFail} 25 ({@damage 10d4}) Acid damage, and the target has the {@condition Burning|MonstersOfDrakkenheim} condition ({@dice 4d4} Acid). {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Liquid Nitrogen",
+                "entries": [
+                  "{@actSave con} {@dc 15}. {@actSaveFail} 18 ({@damage 4d8}) Cold damage, and the target has the {@condition Frozen|MonstersOfDrakkenheim} condition ({@dc 14}). {@actSaveSuccess} Half damage only."
+                ]
+              },
+              {
+                "type": "item",
+                "name": "Chlorine Gas",
+                "entries": [
+                  "{@actSave con} {@dc 15}. {@actSaveFail} 14 ({@damage 4d6}) Poison damage, and the target has the {@condition Poisoned|XPHB} condition (save ends). While {@condition Poisoned|XPHB}, the target has the {@condition Blinded|XPHB} condition. {@actSaveSuccess} Half damage only."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": -1,
+    "average": 9
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}

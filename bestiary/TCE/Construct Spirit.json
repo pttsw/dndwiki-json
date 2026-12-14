@@ -1,0 +1,345 @@
+{
+  "dataType": "bestiary",
+  "uid": "bestiary_Construct Spirit|TCE",
+  "id": "Construct Spirit|TCE",
+  "Rules2024": false,
+  "source": "TCE",
+  "page": 111,
+  "displayName": {
+    "zh": "构装灵魄",
+    "en": "Construct Spirit"
+  },
+  "mainSource": {
+    "source": "TCE",
+    "page": 111
+  },
+  "allSources": [
+    {
+      "source": "TCE",
+      "page": 111
+    },
+    {
+      "source": "XPHB",
+      "page": 324
+    }
+  ],
+  "translator": "不全书",
+  "summonedBySpellLevel": 4,
+  "size": [
+    "M"
+  ],
+  "type": "construct",
+  "str": 18,
+  "dex": 10,
+  "con": 18,
+  "int": 14,
+  "wis": 11,
+  "cha": 5,
+  "resist": [
+    "poison"
+  ],
+  "conditionImmune": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "incapacitated",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "tokenCustom": true,
+  "senseTags": [
+    "D"
+  ],
+  "actionTags": [
+    "Multiattack"
+  ],
+  "damageTags": [
+    "B",
+    "F"
+  ],
+  "miscTags": [
+    "MW"
+  ],
+  "hasToken": true,
+  "referenceSources": [],
+  "relatedVersions": [
+    "Construct Spirit|XPHB"
+  ],
+  "isReprinted": true,
+  "reprintedAs": [
+    "Construct Spirit|XPHB"
+  ],
+  "zh": {
+    "name": "构装灵魄",
+    "reprintedAs": [
+      "构装灵魄|XPHB"
+    ],
+    "summonedBySpell": "构装召唤术|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "13 + 法术环阶（天生护甲）"
+      }
+    ],
+    "hp": {
+      "special": "40 +每比 4 环高的法术环阶 15 点"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "黑暗视觉 60 尺"
+    ],
+    "passive": 10,
+    "languages": [
+      "理解你所说的语言"
+    ],
+    "trait": [
+      {
+        "ENG_name": "Heated Body (Metal Only)",
+        "name": "灼热之躯（仅金属）",
+        "entries": [
+          "当一个生物在构装生物周边 5 尺范围内触碰或对其发动近战攻击命中时，将受 {@damage 1d10} 火焰伤害。"
+        ]
+      },
+      {
+        "ENG_name": "Stony Lethargy (Stone Only)",
+        "name": "石迷昏眠（仅岩石）",
+        "entries": [
+          "当一个构装生物可见的生物在其 10 尺距离内开始回合时，构装生物可以强迫其进行一次感知豁免对抗你的法术豁免 DC，豁免失败则其直到其下个回合开始前不能使用反应，且速度减半。"
+        ]
+      }
+    ],
+    "action": [
+      {
+        "ENG_name": "Multiattack",
+        "name": "多重攻击",
+        "entries": [
+          "构装生物发动等同于法术环数一半的次数的攻击（向下取整）。"
+        ]
+      },
+      {
+        "ENG_name": "Slam",
+        "name": "猛击",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} 命中，触及 5 尺，单一目标。{@h}{@damage 1d8 + 4} + {@summonSpellLevel} 钝击伤害。"
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "ENG_name": "Berserk Lashing (Clay Only)",
+        "name": "狂怒乱击（仅粘土）",
+        "entries": [
+          "当构装生物受到伤害时，对其 5 尺内的随机一个生物进行一次猛击攻击。如果在其触及范围内没有生物，则该构装生物会以其一半的速度朝着其可见的一个敌人移动，且不会引发借机攻击。"
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "ENG_name": "Construct Spirit (Clay)",
+        "name": "构装灵魄（粘土）",
+        "source": "TCE",
+        "_mod": {
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "狂怒乱击（仅粘土）",
+                "with": "狂怒乱击"
+              }
+            }
+          ]
+        },
+        "trait": null,
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "ENG_name": "Construct Spirit (Metal)",
+        "name": "构装灵魄（金属）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "灼热之躯（仅金属）",
+                "with": "灼热之躯"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "石迷昏眠（仅岩石）"
+            }
+          ]
+        },
+        "reaction": null
+      },
+      {
+        "ENG_name": "Construct Spirit (Stone)",
+        "name": "构装灵魄（岩石）",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "石迷昏眠（仅岩石）",
+                "with": "石迷昏眠"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "灼热之躯（仅金属）"
+            }
+          ]
+        },
+        "reaction": null,
+        "damageTags": [
+          "B"
+        ]
+      }
+    ],
+    "ENG_name": "Construct Spirit"
+  },
+  "en": {
+    "name": "Construct Spirit",
+    "reprintedAs": [
+      "Construct Spirit|XPHB"
+    ],
+    "summonedBySpell": "Summon Construct|TCE",
+    "alignment": [
+      "U"
+    ],
+    "ac": [
+      {
+        "special": "13 + the level of the spell (natural armor)"
+      }
+    ],
+    "hp": {
+      "special": "40 + 15 for each spell level above 4th"
+    },
+    "speed": {
+      "walk": 30
+    },
+    "senses": [
+      "darkvision 60 ft."
+    ],
+    "passive": 10,
+    "languages": [
+      "understands the languages you speak"
+    ],
+    "trait": [
+      {
+        "name": "Heated Body (Metal Only)",
+        "entries": [
+          "A creature that touches the construct or hits it with a melee attack while within 5 feet of it takes {@damage 1d10} fire damage."
+        ]
+      },
+      {
+        "name": "Stony Lethargy (Stone Only)",
+        "entries": [
+          "When a creature the construct can see starts its turn within 10 feet of the construct, the construct can force it to make a Wisdom saving throw against your spell save DC. On a failed save, the target can't use reactions and its speed is halved until the start of its next turn."
+        ]
+      }
+    ],
+    "action": [
+      {
+        "name": "Multiattack",
+        "entries": [
+          "The construct makes a number of attacks equal to half this spell's level (rounded down)."
+        ]
+      },
+      {
+        "name": "Slam",
+        "entries": [
+          "{@atk mw} {@hitYourSpellAttack} to hit, reach 5 ft., one target. {@h}{@damage 1d8 + 4} + {@summonSpellLevel} bludgeoning damage."
+        ]
+      }
+    ],
+    "reaction": [
+      {
+        "name": "Berserk Lashing (Clay Only)",
+        "entries": [
+          "When the construct takes damage, it makes a slam attack against a random creature within 5 feet of it. If no creature is within reach, the construct moves up to half its speed toward an enemy it can see, without provoking opportunity attacks."
+        ]
+      }
+    ],
+    "_versions": [
+      {
+        "name": "Construct Spirit (Clay)",
+        "source": "TCE",
+        "_mod": {
+          "reaction": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Berserk Lashing (Clay Only)",
+                "with": "Berserk Lashing"
+              }
+            }
+          ]
+        },
+        "trait": null,
+        "damageTags": [
+          "B"
+        ]
+      },
+      {
+        "name": "Construct Spirit (Metal)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Heated Body (Metal Only)",
+                "with": "Heated Body"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Stony Lethargy (Stone Only)"
+            }
+          ]
+        },
+        "reaction": null
+      },
+      {
+        "name": "Construct Spirit (Stone)",
+        "source": "TCE",
+        "_mod": {
+          "trait": [
+            {
+              "mode": "renameArr",
+              "renames": {
+                "rename": "Stony Lethargy (Stone Only)",
+                "with": "Stony Lethargy"
+              }
+            },
+            {
+              "mode": "removeArr",
+              "names": "Heated Body (Metal Only)"
+            }
+          ]
+        },
+        "reaction": null,
+        "damageTags": [
+          "B"
+        ]
+      }
+    ]
+  },
+  "initiative": {
+    "initiative": 0,
+    "average": 10
+  },
+  "superiorfork": {
+    "fork": 0
+  }
+}
