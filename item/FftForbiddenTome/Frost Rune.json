@@ -1,0 +1,151 @@
+{
+  "dataType": "item",
+  "uid": "item_Frost Rune|FftForbiddenTome ",
+  "id": "Frost Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "very rare",
+  "value": 2000000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Frost Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Frost Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i Cold gathers wherever the rune is carved.}",
+      "{@i Flame recoils from the weapon it marks.}",
+      "{@i Winter follows every wound.}",
+      "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.",
+      "Whenever the weapon hits a creature, it deals an extra {@damage 2d6} Cold damage.",
+      "While holding the weapon, you have Resistance to Fire damage.",
+      "In freezing temperatures, the weapon sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.",
+      "When you draw the weapon, you can extinguish all nonmagical flames within 30 feet of yourself. Once this property is used, it can't be used again for 1 hour."
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it. Whenever the weapon hits a creature, it deals an extra [[/r 2d6]] Cold damage."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "281163a612226e87",
+        "name": "Frost Rune — Resistance",
+        "descriptionEntries": [
+          "While holding the weapon, you have Resistance to Fire damage."
+        ],
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "mode": 2,
+            "value": "fire",
+            "priority": 20
+          }
+        ]
+      },
+      {
+        "foundryId": "58e8144a4cf1e695",
+        "name": "Frost Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +3 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"2d6\",\"cold\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "b774e100c42903c5",
+        "name": "Affix Frost Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "58e8144a4cf1e695"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i Cold gathers wherever the rune is carved.}\n{@i Flame recoils from the weapon it marks.}\n{@i Winter follows every wound.}\nDuring a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.\nWhenever the weapon hits a creature, it deals an extra {@damage 2d6} Cold damage.\nWhile holding the weapon, you have Resistance to Fire damage.\nIn freezing temperatures, the weapon sheds Bright Light in a 10-foot radius and Dim Light for an additional 10 feet.\nWhen you draw the weapon, you can extinguish all nonmagical flames within 30 feet of yourself. Once this property is used, it can't be used again for 1 hour."
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

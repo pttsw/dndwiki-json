@@ -1,0 +1,351 @@
+{
+  "dataType": "item",
+  "uid": "item_Necronomicon Ex Corvis|HumblewoodCampaignSetting ",
+  "id": "Necronomicon Ex Corvis|HumblewoodCampaignSetting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "rarity": "artifact",
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": "亡灵之书：古鸦禁咒",
+    "en": "Necronomicon Ex Corvis"
+  },
+  "mainSource": {
+    "source": "HumblewoodCampaignSetting",
+    "page": 213
+  },
+  "allSources": [
+    {
+      "source": "HumblewoodCampaignSetting",
+      "page": 213
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "亡灵之书：古鸦禁咒",
+    "source": "HumblewoodCampaignSetting",
+    "page": 213,
+    "reqAttune": "由法师",
+    "reqAttuneTags": [
+      {
+        "class": "法师"
+      }
+    ],
+    "wondrous": true,
+    "ability": {
+      "int": 2,
+      "wis": -1
+    },
+    "focus": [
+      "法师"
+    ],
+    "entries": [
+      "这部黑暗死灵法术的传奇典籍，出自疯狂的鸦族死灵法师、\"夜之呼唤\"的拉瑟斯之手。此书独一无二，藏有可怖的死灵奥秘。",
+      "《{@i 亡灵之书：古鸦禁咒}》是一本{@item 法术书|phb}，因此只有法师才能真正从研读其中的黑暗奥秘中获益。",
+      {
+        "ENG_name": "Abyssal Secrets",
+        "name": "深渊隐秘",
+        "type": "entries",
+        "entries": [
+          "花费整整一周研读此典籍中的黑暗奥秘，你的智力值提高2。但这些秘密会啃噬你的心智，你的感知值随之降低1。"
+        ]
+      },
+      {
+        "ENG_name": "Grasp of Shadows",
+        "name": "掌控幽影",
+        "type": "entries",
+        "entries": [
+          "花费至少一分钟诵读书中所列的一条仪式，你可以召唤出{@dice 1d4 + 2}只{@creature 幽影|mm|幽影}。这些生物对你忠心耿耿，能理解你下达的任何指令，并会尽力执行。此特性每周只能使用一次。"
+        ]
+      },
+      {
+        "ENG_name": "Knowledge Beyond Reason",
+        "name": "超越理性的知识",
+        "type": "entries",
+        "entries": [
+          "你可以将下列法术加入你的法术书。这部典籍还解除了\"你必须先能准备和施放这些法术\"的限制。实际上，你现在就可以将这些法术抄入法术书，但只有当你达到能够施放它们的等级后才能准备。",
+          "此外，将任何法术抄入法术书时，你可以不支付金币，而是对自己造成1点伤害并承受1级{@condition 力竭}，以自己的血抄写该法术。",
+          {
+            "type": "table",
+            "colLabels": [
+              "等级",
+              "法术"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "3环",
+                "{@spell 活化死尸}, {@spell 降咒}, {@spell 吸血鬼之触}"
+              ],
+              [
+                "4环",
+                "{@spell 枯萎术}"
+              ],
+              [
+                "6环",
+                "{@spell 死亡法阵}, {@spell 魔魂壶}"
+              ],
+              [
+                "7环",
+                "{@spell 死亡一指}"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "The Corvum's Curse",
+        "name": "鸦族诅咒",
+        "type": "entries",
+        "entries": [
+          "从此典籍中抄录至少一个法术后，你必须通过{@dc 16}感知豁免，否则受到诅咒（如同{@spell 降咒}），诅咒的效应由GM裁定。",
+          "诅咒持续{@dice 2d4}天，但每当你从书中抄录一个法术，其持续时间就会重置。除此之外，只有以5环或更高法术位施放的{@spell 移除诅咒}才能解除此效应。"
+        ]
+      },
+      {
+        "ENG_name": "Destroying the Book",
+        "name": "摧毁此书",
+        "type": "entries",
+        "entries": [
+          "与其他神器不同，这本书并不免疫伤害。从书上取下的书页会在一天内失去魔力。此外，将书置于直射阳光下至少8小时，会使书中的黑暗魔法消散，令其彻底失效。"
+        ]
+      }
+    ],
+    "attachedSpells": {
+      "other": [
+        "活化死尸",
+        "降咒",
+        "枯萎术",
+        "死亡法阵",
+        "死亡一指",
+        "魔魂壶",
+        "吸血鬼之触"
+      ]
+    },
+    "hasFluffImages": true,
+    "foundryActivities": [
+      {
+        "ENG_name": "Grasp of Shadows",
+        "name": "掌控幽影",
+        "activation": {
+          "value": 1,
+          "type": "minute"
+        },
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": "@activity.uses.max"
+          }
+        ],
+        "profiles": [
+          {
+            "count": "1d4+2",
+            "uuid": "@creature[幽影]"
+          }
+        ],
+        "type": "summon",
+        "uses": {
+          "max": 7,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "formula",
+              "formula": 1
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "The Corvum's Curse",
+        "name": "鸦族诅咒",
+        "activation": {
+          "type": "",
+          "condition": "从此典籍中抄录至少一个法术进入你的法术书之后"
+        },
+        "duration": {
+          "units": "spec",
+          "special": "2d4 天"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": 16
+          }
+        },
+        "type": "save"
+      }
+    ],
+    "ENG_name": "Necronomicon Ex Corvis",
+    "html": "这部黑暗死灵法术的传奇典籍，出自疯狂的鸦族死灵法师、\"夜之呼唤\"的拉瑟斯之手。此书独一无二，藏有可怖的死灵奥秘。\n《{@i 亡灵之书：古鸦禁咒}》是一本{@item 法术书|phb}，因此只有法师才能真正从研读其中的黑暗奥秘中获益。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">深渊隐秘</div><div class=\"parser-entries-eng-name\">Abyssal Secrets</div><div class=\"parser-entries-content\">花费整整一周研读此典籍中的黑暗奥秘，你的智力值提高2。但这些秘密会啃噬你的心智，你的感知值随之降低1。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">掌控幽影</div><div class=\"parser-entries-eng-name\">Grasp of Shadows</div><div class=\"parser-entries-content\">花费至少一分钟诵读书中所列的一条仪式，你可以召唤出{@dice 1d4 + 2}只{@creature 幽影|mm|幽影}。这些生物对你忠心耿耿，能理解你下达的任何指令，并会尽力执行。此特性每周只能使用一次。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">超越理性的知识</div><div class=\"parser-entries-eng-name\">Knowledge Beyond Reason</div><div class=\"parser-entries-content\">你可以将下列法术加入你的法术书。这部典籍还解除了\"你必须先能准备和施放这些法术\"的限制。实际上，你现在就可以将这些法术抄入法术书，但只有当你达到能够施放它们的等级后才能准备。此外，将任何法术抄入法术书时，你可以不支付金币，而是对自己造成1点伤害并承受1级{@condition 力竭|PHB}，以自己的血抄写该法术。<table class=\"wiki-table\"><tr><th class=\"parser-col-1\">等级</th><th class=\"parser-col-11\">法术</th></tr><tr><td class=\"parser-col-1\">3环</td><td class=\"parser-col-11\">{@spell 活化死尸|PHB}, {@spell 降咒|PHB}, {@spell 吸血鬼之触|PHB}</td></tr><tr><td class=\"parser-col-1\">4环</td><td class=\"parser-col-11\">{@spell 枯萎术|PHB}</td></tr><tr><td class=\"parser-col-1\">6环</td><td class=\"parser-col-11\">{@spell 死亡法阵|PHB}, {@spell 魔魂壶|PHB}</td></tr><tr><td class=\"parser-col-1\">7环</td><td class=\"parser-col-11\">{@spell 死亡一指|PHB}</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">鸦族诅咒</div><div class=\"parser-entries-eng-name\">The Corvum's Curse</div><div class=\"parser-entries-content\">从此典籍中抄录至少一个法术后，你必须通过{@dc 16}感知豁免，否则受到诅咒（如同{@spell 降咒|PHB}），诅咒的效应由GM裁定。诅咒持续{@dice 2d4}天，但每当你从书中抄录一个法术，其持续时间就会重置。除此之外，只有以5环或更高法术位施放的{@spell 移除诅咒|PHB}才能解除此效应。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">摧毁此书</div><div class=\"parser-entries-eng-name\">Destroying the Book</div><div class=\"parser-entries-content\">与其他神器不同，这本书并不免疫伤害。从书上取下的书页会在一天内失去魔力。此外，将书置于直射阳光下至少8小时，会使书中的黑暗魔法消散，令其彻底失效。</div></div>"
+  },
+  "en": {
+    "name": "Necronomicon Ex Corvis",
+    "source": "HumblewoodCampaignSetting",
+    "page": 213,
+    "reqAttune": "by a wizard",
+    "reqAttuneTags": [
+      {
+        "class": "wizard"
+      }
+    ],
+    "wondrous": true,
+    "ability": {
+      "int": 2,
+      "wis": -1
+    },
+    "focus": [
+      "Wizard"
+    ],
+    "entries": [
+      "This legendary tome of dark necromancy was penned by the mad corvum necromancer Lathrus, of the Night's Call. The book is one of a kind and contains terrible necromantic secrets.",
+      "The {@i Necronomicon Ex Corvis} is a {@item spellbook|phb}, and as such only wizards can truly benefit from studying the dark secrets within.",
+      {
+        "type": "entries",
+        "name": "Abyssal Secrets",
+        "entries": [
+          "By spending a full week studying the dark secrets in this tome, your Intelligence score increases by 2. These secrets gnaw at your mind, however, and your Wisdom score decreases by 1."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Grasp of Shadows",
+        "entries": [
+          "By spending at least a minute reciting a ritual listed in this book, you can summon forth {@dice 1d4 + 2} {@creature shadow|mm|shadows}. These creatures are loyal to you and can understand any instructions you give them. They will carry out these instructions to the best of their ability. This property can only be used once per week."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Knowledge Beyond Reason",
+        "entries": [
+          "You may add the spells listed below into your spellbook. However, the tome removes the restriction that requires you to be able to prepare and cast these spells. In effect, you can copy these spells to your spellbook now, though they will only be available to prepare once you reach a level at which you can cast them.",
+          "Additionally, rather than pay gold pieces to copy any spell within into your spellbook, you may deal one point of damage to yourself and take one level of {@condition exhaustion} to scribe the spell in your own blood.",
+          {
+            "type": "table",
+            "colLabels": [
+              "Level",
+              "Spell"
+            ],
+            "colStyles": [
+              "col-1",
+              "col-11"
+            ],
+            "rows": [
+              [
+                "3rd",
+                "{@spell animate dead}, {@spell bestow curse}, {@spell vampiric touch}"
+              ],
+              [
+                "4th",
+                "{@spell blight}"
+              ],
+              [
+                "6th",
+                "{@spell circle of death}, {@spell magic jar}"
+              ],
+              [
+                "7th",
+                "{@spell finger of death}"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "The Corvum's Curse",
+        "entries": [
+          "After copying at least one spell from this tome into your spellbook, you must succeed on a {@dc 16} Wisdom saving throw or become cursed (as {@spell bestow curse}), with the effect of the curse being decided by the GM.",
+          "The curse persists for {@dice 2d4} days, but its duration resets anytime you copy a spell from this book. Otherwise, only a {@spell remove curse} spell cast using a 5th level or higher spell slot can rid you of this effect."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Destroying the Book",
+        "entries": [
+          "Unlike other artifacts, the book is not immune to damage. Pages removed from the book will lose their magic within a day. Additionally, exposing the book to direct sunlight for at least 8 hours will cause the dark magic within to dissipate, rendering it useless."
+        ]
+      }
+    ],
+    "attachedSpells": {
+      "other": [
+        "animate dead",
+        "bestow curse",
+        "blight",
+        "circle of death",
+        "finger of death",
+        "magic jar",
+        "vampiric touch"
+      ]
+    },
+    "hasFluffImages": true,
+    "foundryActivities": [
+      {
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": "@activity.uses.max"
+          }
+        ],
+        "name": "Grasp of Shadows",
+        "type": "summon",
+        "activation": {
+          "value": 1,
+          "type": "minute"
+        },
+        "uses": {
+          "max": 7,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "formula",
+              "formula": 1
+            }
+          ]
+        },
+        "profiles": [
+          {
+            "count": "1d4+2",
+            "uuid": "@creature[shadow]"
+          }
+        ]
+      },
+      {
+        "name": "The Corvum's Curse",
+        "type": "save",
+        "activation": {
+          "type": "",
+          "condition": "After copying at least one spell from this tome into your spellbook"
+        },
+        "duration": {
+          "units": "spec",
+          "special": "2d4 days"
+        },
+        "save": {
+          "ability": [
+            "wis"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": 16
+          }
+        }
+      }
+    ],
+    "html": "This legendary tome of dark necromancy was penned by the mad corvum necromancer Lathrus, of the Night's Call. The book is one of a kind and contains terrible necromantic secrets.\nThe {@i Necronomicon Ex Corvis} is a {@item spellbook|phb}, and as such only wizards can truly benefit from studying the dark secrets within.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Abyssal Secrets</div><div class=\"parser-entries-content\">By spending a full week studying the dark secrets in this tome, your Intelligence score increases by 2. These secrets gnaw at your mind, however, and your Wisdom score decreases by 1.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Grasp of Shadows</div><div class=\"parser-entries-content\">By spending at least a minute reciting a ritual listed in this book, you can summon forth {@dice 1d4 + 2} {@creature shadow|mm|shadows}. These creatures are loyal to you and can understand any instructions you give them. They will carry out these instructions to the best of their ability. This property can only be used once per week.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Knowledge Beyond Reason</div><div class=\"parser-entries-content\">You may add the spells listed below into your spellbook. However, the tome removes the restriction that requires you to be able to prepare and cast these spells. In effect, you can copy these spells to your spellbook now, though they will only be available to prepare once you reach a level at which you can cast them.Additionally, rather than pay gold pieces to copy any spell within into your spellbook, you may deal one point of damage to yourself and take one level of {@condition exhaustion|PHB} to scribe the spell in your own blood.<table class=\"wiki-table\"><tr><th class=\"parser-col-1\">Level</th><th class=\"parser-col-11\">Spell</th></tr><tr><td class=\"parser-col-1\">3rd</td><td class=\"parser-col-11\">{@spell animate dead|PHB}, {@spell bestow curse|PHB}, {@spell vampiric touch|PHB}</td></tr><tr><td class=\"parser-col-1\">4th</td><td class=\"parser-col-11\">{@spell blight|PHB}</td></tr><tr><td class=\"parser-col-1\">6th</td><td class=\"parser-col-11\">{@spell circle of death|PHB}, {@spell magic jar|PHB}</td></tr><tr><td class=\"parser-col-1\">7th</td><td class=\"parser-col-11\">{@spell finger of death|PHB}</td></tr></table></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">The Corvum's Curse</div><div class=\"parser-entries-content\">After copying at least one spell from this tome into your spellbook, you must succeed on a {@dc 16} Wisdom saving throw or become cursed (as {@spell bestow curse|PHB}), with the effect of the curse being decided by the GM.The curse persists for {@dice 2d4} days, but its duration resets anytime you copy a spell from this book. Otherwise, only a {@spell remove curse|PHB} spell cast using a 5th level or higher spell slot can rid you of this effect.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Destroying the Book</div><div class=\"parser-entries-content\">Unlike other artifacts, the book is not immune to damage. Pages removed from the book will lose their magic within a day. Additionally, exposing the book to direct sunlight for at least 8 hours will cause the dark magic within to dissipate, rendering it useless.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

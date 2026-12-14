@@ -1,0 +1,379 @@
+{
+  "dataType": "item",
+  "uid": "item_Borealus|HumblewoodCampaignSetting ",
+  "id": "Borealus|HumblewoodCampaignSetting",
+  "ispartnered": true,
+  "Rules2024": false,
+  "rarity": "artifact",
+  "weapon": {
+    "weaponCategory": "simple",
+    "dmg1": "1d6",
+    "dmg2": "1d8",
+    "dmgType": "B",
+    "property": [
+      "V"
+    ],
+    "staff": true,
+    "category": "simple",
+    "dmgs": [
+      "1d6",
+      "1d8"
+    ]
+  },
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": "北极天光",
+    "en": "Borealus"
+  },
+  "mainSource": {
+    "source": "HumblewoodCampaignSetting",
+    "page": 213
+  },
+  "allSources": [
+    {
+      "source": "HumblewoodCampaignSetting",
+      "page": 213
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "北极天光",
+    "source": "HumblewoodCampaignSetting",
+    "page": 213,
+    "immune": [
+      "cold"
+    ],
+    "resist": [
+      "fire"
+    ],
+    "tier": "major",
+    "reqAttune": true,
+    "entries": [
+      "这件传奇神器由一位强大的法师所造，取材自一位高耸太古的冰霜之相的一根手指。它触感极寒，任何碰到它的皮肤都会麻木，但与之同调的角色免疫此效应。",
+      {
+        "ENG_name": "Gifts of the Rime",
+        "name": "白霜之赠",
+        "type": "entries",
+        "entries": [
+          "只要你与北极天光同调，就能获得以下益处：",
+          {
+            "type": "list",
+            "items": [
+              "你对火焰伤害具有抗性",
+              "你对寒冷伤害免疫",
+              "你习得{@spell 冷冻射线}戏法"
+            ]
+          }
+        ]
+      },
+      {
+        "ENG_name": "Breath of Winter",
+        "name": "凛冬之息",
+        "type": "entries",
+        "entries": [
+          "持握法杖时，你可以用动作从张开的口中释放出酷寒的暴风雪。一股100尺的霜白锥形寒流朝你选择的方向喷薄而出，锥形范围内的所有生物必须进行{@dc 18}体质豁免，豁免失败者受到{@damage 9d8}点寒冷伤害，成功者伤害减半。直到次日黎明，你才能再次使用此特性。"
+        ]
+      },
+      {
+        "ENG_name": "Glacial Prison",
+        "name": "冰川监牢",
+        "type": "entries",
+        "entries": [
+          "你可以用动作将法杖抵在一处表面上，使一道冰之屏障从该表面上你可见的200尺内一点拔地而起。此效应在其他方面与以6环施放的{@spell 冰墙术}法术相同，所有与此效应相关的豁免DC均为{@dc 18}。此后3日内你不能再使用此特性。"
+        ]
+      },
+      {
+        "ENG_name": "Cruel Winds",
+        "name": "严酷寒风",
+        "type": "entries",
+        "entries": [
+          "法杖所到之处，总有一股刺骨的北方寒风随行。狂风在与法杖同调的角色周围30尺内间歇性呼啸，吹灭它触及的一切非魔法火焰。"
+        ]
+      },
+      {
+        "ENG_name": "Destroying the Staff",
+        "name": "摧毁法杖",
+        "type": "entries",
+        "entries": [
+          "将法杖置于与铸杖之源力量相当的火元素的火焰中炙烤，便可将其摧毁。历经数百年的灼烧，它终将熔化殆尽，化为乌有。"
+        ]
+      }
+    ],
+    "attachedSpells": {
+      "will": [
+        "冷冻射线#c"
+      ],
+      "other": [
+        "冰墙术#6"
+      ]
+    },
+    "hasFluffImages": true,
+    "foundryActivities": [
+      {
+        "damage.includeBase": true,
+        "type": "attack"
+      },
+      {
+        "ENG_name": "Ray of Frost",
+        "name": "冷冻射线",
+        "spell": {
+          "properties": [],
+          "uuid": "@spell[冷冻射线]"
+        },
+        "type": "cast"
+      },
+      {
+        "ENG_name": "Breath of Winter",
+        "name": "凛冬之息",
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": 1
+          }
+        ],
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 9,
+              "denomination": 8,
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": 18
+          }
+        },
+        "target.template": {
+          "size": 100,
+          "units": "ft",
+          "type": "cone"
+        },
+        "type": "save",
+        "uses": {
+          "max": 1,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        }
+      },
+      {
+        "ENG_name": "Glacial Prison",
+        "name": "冰川监牢",
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": 3
+          }
+        ],
+        "range": {
+          "override": true,
+          "value": 200,
+          "units": "ft"
+        },
+        "spell": {
+          "challenge": {
+            "override": true,
+            "save": 18
+          },
+          "level": 6,
+          "uuid": "@spell[冰墙术]"
+        },
+        "type": "cast",
+        "uses": {
+          "max": 3,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "formula",
+              "formula": 1
+            }
+          ]
+        }
+      }
+    ],
+    "ENG_name": "Borealus",
+    "html": "这件传奇神器由一位强大的法师所造，取材自一位高耸太古的冰霜之相的一根手指。它触感极寒，任何碰到它的皮肤都会麻木，但与之同调的角色免疫此效应。\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">白霜之赠</div><div class=\"parser-entries-eng-name\">Gifts of the Rime</div><div class=\"parser-entries-content\">只要你与北极天光同调，就能获得以下益处：<ul class=\"parser-list parser-list-default\"><li>你对火焰伤害具有抗性</li><li>你对寒冷伤害免疫</li><li>你习得{@spell 冷冻射线|PHB}戏法</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">凛冬之息</div><div class=\"parser-entries-eng-name\">Breath of Winter</div><div class=\"parser-entries-content\">持握法杖时，你可以用动作从张开的口中释放出酷寒的暴风雪。一股100尺的霜白锥形寒流朝你选择的方向喷薄而出，锥形范围内的所有生物必须进行{@dc 18}体质豁免，豁免失败者受到{@damage 9d8}点寒冷伤害，成功者伤害减半。直到次日黎明，你才能再次使用此特性。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">冰川监牢</div><div class=\"parser-entries-eng-name\">Glacial Prison</div><div class=\"parser-entries-content\">你可以用动作将法杖抵在一处表面上，使一道冰之屏障从该表面上你可见的200尺内一点拔地而起。此效应在其他方面与以6环施放的{@spell 冰墙术|PHB}法术相同，所有与此效应相关的豁免DC均为{@dc 18}。此后3日内你不能再使用此特性。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">严酷寒风</div><div class=\"parser-entries-eng-name\">Cruel Winds</div><div class=\"parser-entries-content\">法杖所到之处，总有一股刺骨的北方寒风随行。狂风在与法杖同调的角色周围30尺内间歇性呼啸，吹灭它触及的一切非魔法火焰。</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">摧毁法杖</div><div class=\"parser-entries-eng-name\">Destroying the Staff</div><div class=\"parser-entries-content\">将法杖置于与铸杖之源力量相当的火元素的火焰中炙烤，便可将其摧毁。历经数百年的灼烧，它终将熔化殆尽，化为乌有。</div></div>"
+  },
+  "en": {
+    "name": "Borealus",
+    "source": "HumblewoodCampaignSetting",
+    "page": 213,
+    "immune": [
+      "cold"
+    ],
+    "resist": [
+      "fire"
+    ],
+    "tier": "major",
+    "reqAttune": true,
+    "entries": [
+      "This legendary artifact was created by a powerful wizard, crafted from the finger of a towering, ancient elemental aspect of frost. It is so cold to the touch that it numbs any skin it comes into contact with, although an attuned character is immune to this effect.",
+      {
+        "type": "entries",
+        "name": "Gifts of the Rime",
+        "entries": [
+          "As long as you are attuned to the Borealus, you gain the following benefits:",
+          {
+            "type": "list",
+            "items": [
+              "You are resistant to fire damage",
+              "You are immune to cold damage",
+              "You learn the {@spell ray of frost} cantrip"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Breath of Winter",
+        "entries": [
+          "While holding the staff you can use your action to unleash an icy-cold blizzard from your open mouth. A 100-foot-cone of hoarfrost blasts forth in a direction of your choice, dealing {@damage 9d8} cold damage to all creatures within the cone if they fail a {@dc 18} Constitution saving throw, or half as much on a success. You can't use this property again until the next dawn."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Glacial Prison",
+        "entries": [
+          "By using your action to touch the staff to a surface, you can cause a barrier of ice to spring into existence from a point you can see along this surface within 200 feet of you. This effect is otherwise identical to a {@spell wall of ice} spell cast at 6th level, with a {@dc 18} for all saving throws related to the effect. You can't use this property again until 3 days have passed."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Cruel Winds",
+        "entries": [
+          "Wherever the staff goes, a bitterly cold boreal wind accompanies it. The wind gusts intermittently within 30 feet of the attuned character and extinguishes all non-magical flames it comes into contact with."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Destroying the Staff",
+        "entries": [
+          "The staff can be destroyed through exposure to flames from a fire elemental of equal power to the being it was crafted from. After centuries of exposure, it will melt away into nothing."
+        ]
+      }
+    ],
+    "attachedSpells": {
+      "will": [
+        "ray of frost#c"
+      ],
+      "other": [
+        "wall of ice#6"
+      ]
+    },
+    "hasFluffImages": true,
+    "foundryActivities": [
+      {
+        "damage.includeBase": true,
+        "type": "attack"
+      },
+      {
+        "name": "Ray of Frost",
+        "type": "cast",
+        "spell": {
+          "properties": [],
+          "uuid": "@spell[ray of frost]"
+        }
+      },
+      {
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": 1
+          }
+        ],
+        "target.template": {
+          "size": 100,
+          "units": "ft",
+          "type": "cone"
+        },
+        "name": "Breath of Winter",
+        "type": "save",
+        "uses": {
+          "max": 1,
+          "recovery": [
+            {
+              "period": "dawn",
+              "type": "recoverAll"
+            }
+          ]
+        },
+        "damage": {
+          "onSave": "half",
+          "parts": [
+            {
+              "number": 9,
+              "denomination": 8,
+              "types": [
+                "cold"
+              ]
+            }
+          ]
+        },
+        "save": {
+          "ability": [
+            "con"
+          ],
+          "dc": {
+            "calculation": "",
+            "formula": 18
+          }
+        }
+      },
+      {
+        "consumption.targets": [
+          {
+            "type": "activityUses",
+            "value": 3
+          }
+        ],
+        "name": "Glacial Prison",
+        "type": "cast",
+        "uses": {
+          "max": 3,
+          "recovery": [
+            {
+              "period": "day",
+              "type": "formula",
+              "formula": 1
+            }
+          ]
+        },
+        "range": {
+          "override": true,
+          "value": 200,
+          "units": "ft"
+        },
+        "spell": {
+          "challenge": {
+            "override": true,
+            "save": 18
+          },
+          "level": 6,
+          "uuid": "@spell[wall of ice]"
+        }
+      }
+    ],
+    "html": "This legendary artifact was created by a powerful wizard, crafted from the finger of a towering, ancient elemental aspect of frost. It is so cold to the touch that it numbs any skin it comes into contact with, although an attuned character is immune to this effect.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Gifts of the Rime</div><div class=\"parser-entries-content\">As long as you are attuned to the Borealus, you gain the following benefits:<ul class=\"parser-list parser-list-default\"><li>You are resistant to fire damage</li><li>You are immune to cold damage</li><li>You learn the {@spell ray of frost|PHB} cantrip</li></ul></div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Breath of Winter</div><div class=\"parser-entries-content\">While holding the staff you can use your action to unleash an icy-cold blizzard from your open mouth. A 100-foot-cone of hoarfrost blasts forth in a direction of your choice, dealing {@damage 9d8} cold damage to all creatures within the cone if they fail a {@dc 18} Constitution saving throw, or half as much on a success. You can't use this property again until the next dawn.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Glacial Prison</div><div class=\"parser-entries-content\">By using your action to touch the staff to a surface, you can cause a barrier of ice to spring into existence from a point you can see along this surface within 200 feet of you. This effect is otherwise identical to a {@spell wall of ice|PHB} spell cast at 6th level, with a {@dc 18} for all saving throws related to the effect. You can't use this property again until 3 days have passed.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Cruel Winds</div><div class=\"parser-entries-content\">Wherever the staff goes, a bitterly cold boreal wind accompanies it. The wind gusts intermittently within 30 feet of the attuned character and extinguishes all non-magical flames it comes into contact with.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Destroying the Staff</div><div class=\"parser-entries-content\">The staff can be destroyed through exposure to flames from a fire elemental of equal power to the being it was crafted from. After centuries of exposure, it will melt away into nothing.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

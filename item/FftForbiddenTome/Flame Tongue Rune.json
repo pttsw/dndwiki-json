@@ -1,0 +1,179 @@
+{
+  "dataType": "item",
+  "uid": "item_Flame Tongue Rune|FftForbiddenTome ",
+  "id": "Flame Tongue Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "rare",
+  "value": 200000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Flame Tongue Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Flame Tongue Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i The rune sleeps beneath cold steel.}",
+      "{@i Speak, and the weapon answers in flame.}",
+      "{@i Every strike leaves fire behind.}",
+      "During a Short or Long Rest, you can affix this rune to one melee weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While the rune is attached, the weapon is magical and gains the properties of a Flame Tongue.",
+      "You gain a +2 bonus to attack and damage rolls made with the weapon.",
+      "While holding the weapon, you can take a Bonus Action and speak its command word to ignite it. While ignited:",
+      "The weapon deals an extra {@damage 2d6} Fire damage on a hit.",
+      "It sheds Bright Light in a 40-foot radius and Dim Light for an additional 40 feet.",
+      "You can extinguish the flames with another Bonus Action. They also extinguish if you drop, stow, or sheathe the weapon."
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one melee weapon you touch. While the rune is attached, the weapon is magical and gains the properties of a Flame Tongue. You gain a +2 bonus to attack and damage rolls made with the weapon. While holding the weapon, you can take a Bonus Action and speak its command word to ignite it."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "b46ad24ebd99a900",
+        "name": "Flame Tongue Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +2 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "2",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "2",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      },
+      {
+        "foundryId": "a05eb47631e79e8e",
+        "name": "Flame Tongue — Ignited",
+        "descriptionEntries": [
+          "While ignited, the weapon deals an extra 2d6 Fire damage on every hit. Extinguish when dropped, stowed, sheathed, or dismissed."
+        ],
+        "changes": [
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"2d6\",\"fire\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "7070c03a08b3dc3c",
+        "name": "Affix Flame Tongue Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "b46ad24ebd99a900"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      },
+      {
+        "foundryId": "2511aaf9e8e24798",
+        "name": "Ignite Flame Tongue",
+        "type": "enchant",
+        "activation": {
+          "type": "bonus",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "a05eb47631e79e8e"
+          }
+        ],
+        "descriptionEntries": [
+          "Bonus Action while holding the rune-bearing weapon: speak its command word to ignite it."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i The rune sleeps beneath cold steel.}\n{@i Speak, and the weapon answers in flame.}\n{@i Every strike leaves fire behind.}\nDuring a Short or Long Rest, you can affix this rune to one melee weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile the rune is attached, the weapon is magical and gains the properties of a Flame Tongue.\nYou gain a +2 bonus to attack and damage rolls made with the weapon.\nWhile holding the weapon, you can take a Bonus Action and speak its command word to ignite it. While ignited:\nThe weapon deals an extra {@damage 2d6} Fire damage on a hit.\nIt sheds Bright Light in a 40-foot radius and Dim Light for an additional 40 feet.\nYou can extinguish the flames with another Bonus Action. They also extinguish if you drop, stow, or sheathe the weapon."
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

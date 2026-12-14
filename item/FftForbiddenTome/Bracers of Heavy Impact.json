@@ -1,0 +1,203 @@
+{
+  "dataType": "item",
+  "uid": "item_Bracers of Heavy Impact|FftForbiddenTome ",
+  "id": "Bracers of Heavy Impact|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "type": "M",
+  "rarity": "rare",
+  "value": 200000,
+  "weapon": {
+    "weaponCategory": "simple",
+    "category": "simple"
+  },
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Bracers of Heavy Impact"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "entries": "",
+    "foundryActivities": "",
+    "foundryEffects": "",
+    "foundrySystem": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Bracers of Heavy Impact",
+    "source": "FftForbiddenTome",
+    "entries": [
+      "These bracers become crushingly heavy on impact. While worn, your Unarmed Strikes deal an extra 1d6 Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you.",
+      "If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes 2d6, and the creature is also knocked Prone if it is Large or smaller. The benefits apply to every Unarmed Strike you make, regardless of which part of your body you use."
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "858d609b1d21c47e",
+        "name": "Heavy Impact",
+        "type": "damage",
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntries": [
+          "These bracers become crushingly heavy on impact. While worn, your Unarmed Strikes deal an extra {@dice 1d6} Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you.",
+          "If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes {@dice 2d6}, and the creature is also knocked Prone if it is Large or smaller. The benefits apply to every Unarmed Strike you make, regardless of which part of your body you use."
+        ],
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "1d6"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "While worn, your Unarmed Strikes deal an extra [[/r 1d6]] Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you. If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes [[/r 2d6]], and the creature is also knocked Prone if it is Large or smaller."
+        ]
+      },
+      {
+        "foundryId": "7df755539da2f80e",
+        "name": "Heavy Impact — Critical Hit",
+        "type": "damage",
+        "activation": {
+          "type": "special",
+          "override": true,
+          "value": 1
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "descriptionEntries": [
+          "These bracers become crushingly heavy on impact. While worn, your Unarmed Strikes deal an extra {@dice 1d6} Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you.",
+          "If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes {@dice 2d6}, and the creature is also knocked Prone if it is Large or smaller. The benefits apply to every Unarmed Strike you make, regardless of which part of your body you use."
+        ],
+        "damage": {
+          "critical": {
+            "allow": false
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d6"
+              },
+              "types": [
+                "force"
+              ],
+              "scaling": {
+                "mode": "",
+                "number": 0
+              }
+            }
+          ]
+        },
+        "descriptionEntriesChat": [
+          "While worn, your Unarmed Strikes deal an extra [[/r 1d6]] Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you. If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes [[/r 2d6]], and the creature is also knocked Prone if it is Large or smaller."
+        ]
+      },
+      {
+        "foundryId": "2767c829be757ff5",
+        "name": "Critical Hit — Prone",
+        "type": "utility",
+        "descriptionEntries": [
+          "After a Critical Hit with an Unarmed Strike, apply Prone only if the target is Large or smaller."
+        ],
+        "activation": {
+          "type": "",
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "target": {
+          "affects": {
+            "type": "creature",
+            "count": "1",
+            "choice": false
+          },
+          "template": {
+            "type": "",
+            "units": "ft"
+          },
+          "override": true,
+          "prompt": false
+        },
+        "effects": [
+          {
+            "foundryId": "4bc4425c1063d6fa"
+          }
+        ],
+        "descriptionEntriesChat": [
+          "After a Critical Hit with an Unarmed Strike, apply Prone only if the target is Large or smaller."
+        ]
+      }
+    ],
+    "foundryEffects": [
+      {
+        "foundryId": "4bc4425c1063d6fa",
+        "name": "Prone",
+        "statuses": [
+          "prone"
+        ],
+        "descriptionEntries": [
+          "After a Critical Hit with an Unarmed Strike, apply Prone only if the target is Large or smaller."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "While worn, your Unarmed Strikes deal an extra 1d6 Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you. If you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes 2d6, and the creature is also knocked Prone if it is Large or smaller."
+      }
+    },
+    "html": "These bracers become crushingly heavy on impact. While worn, your Unarmed Strikes deal an extra 1d6 Force damage on a hit. Each hit can also push the target up to 10 feet directly away if it is no more than one Size larger than you.\nIf you score a Critical Hit with an Unarmed Strike, the extra Force damage becomes 2d6, and the creature is also knocked Prone if it is Large or smaller. The benefits apply to every Unarmed Strike you make, regardless of which part of your body you use."
+  },
+  "bonus": {},
+  "itemtype": "M",
+  "simpletype": "武器",
+  "MItype": "武器",
+  "MagicItem": true
+}

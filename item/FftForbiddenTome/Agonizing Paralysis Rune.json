@@ -1,0 +1,146 @@
+{
+  "dataType": "item",
+  "uid": "item_Agonizing Paralysis Rune|FftForbiddenTome ",
+  "id": "Agonizing Paralysis Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "very rare",
+  "value": 2000000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Agonizing Paralysis Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Agonizing Paralysis Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i The rune refuses to grant the mercy of death.}",
+      "{@i Instead, it carves agony directly into the fallen.}",
+      "{@i Survival becomes the punishment.}",
+      "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.",
+      "Whenever the weapon hits a creature, it deals an extra {@damage 2d6} Psychic damage.",
+      {
+        "type": "entries",
+        "name": "Agonizing Paralysis",
+        "entries": [
+          "When the weapon reduces a creature to 0 Hit Points, the creature doesn't die. Instead, infernal runes appear carved into its flesh, and it regains 1 Hit Point.",
+          "The creature is {@condition Paralyzed|XPHB} until that condition is removed by {@spell Lesser Restoration|XPHB} or similar magic. When the condition ends, the infernal runes disappear.",
+          "At the start of each of the creature's turns while it is {@condition Paralyzed|XPHB} this way, it gains 1 level of Exhaustion."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. While attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it. Whenever the weapon hits a creature, it deals an extra [[/r 2d6]] Psychic damage. When the weapon reduces a creature to 0 Hit Points, the creature doesn't die."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "672b26fdde2e3845",
+        "name": "Paralyzed",
+        "descriptionEntries": [
+          "The creature is {@condition Paralyzed|XPHB} until that condition is removed by {@spell Lesser Restoration|XPHB} or similar magic. When the condition ends, the infernal runes disappear."
+        ],
+        "statuses": [
+          "paralyzed"
+        ]
+      },
+      {
+        "foundryId": "425a6f4085c7b611",
+        "name": "Agonizing Paralysis Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +3 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "a450ba61ce4328f2",
+        "name": "Affix Agonizing Paralysis Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "425a6f4085c7b611"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i The rune refuses to grant the mercy of death.}\n{@i Instead, it carves agony directly into the fallen.}\n{@i Survival becomes the punishment.}\nDuring a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.\nWhenever the weapon hits a creature, it deals an extra {@damage 2d6} Psychic damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Agonizing Paralysis</div><div class=\"parser-entries-content\">When the weapon reduces a creature to 0 Hit Points, the creature doesn't die. Instead, infernal runes appear carved into its flesh, and it regains 1 Hit Point.The creature is {@condition Paralyzed|XPHB} until that condition is removed by {@spell Lesser Restoration|XPHB} or similar magic. When the condition ends, the infernal runes disappear.At the start of each of the creature's turns while it is {@condition Paralyzed|XPHB} this way, it gains 1 level of Exhaustion.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

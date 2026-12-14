@@ -1,0 +1,136 @@
+{
+  "dataType": "item",
+  "uid": "item_Dancing Rune|FftForbiddenTome ",
+  "id": "Dancing Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "very rare",
+  "value": 2000000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Dancing Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Dancing Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i The rune teaches steel to move without a hand.}",
+      "{@i One gesture sends it hunting through the air.}",
+      "{@i The weapon remembers who called it home.}",
+      "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.",
+      "Whenever the weapon hits a creature, it deals an extra {@damage 2d6} Force damage.",
+      {
+        "type": "entries",
+        "name": "Dancing Weapon",
+        "entries": [
+          "As a Bonus Action, you can release the weapon. It flies up to 30 feet to an unoccupied space you can see and makes one attack against a creature within its normal reach, using your attack roll and ability modifier.",
+          "While the weapon is dancing, you can use a Bonus Action to move it up to 30 feet to another space within 30 feet of you and make one attack with it.",
+          "After the weapon makes its fourth attack while dancing, it immediately flies back to you and returns to your hand. It also returns immediately if you grasp it or if it ends a turn more than 30 feet from you."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it. Whenever the weapon hits a creature, it deals an extra [[/r 2d6]] Force damage."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "55f0d1357c2c1784",
+        "name": "Dancing Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +3 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "165764c22638b92c",
+        "name": "Affix Dancing Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "55f0d1357c2c1784"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i The rune teaches steel to move without a hand.}\n{@i One gesture sends it hunting through the air.}\n{@i The weapon remembers who called it home.}\nDuring a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.\nWhenever the weapon hits a creature, it deals an extra {@damage 2d6} Force damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Dancing Weapon</div><div class=\"parser-entries-content\">As a Bonus Action, you can release the weapon. It flies up to 30 feet to an unoccupied space you can see and makes one attack against a creature within its normal reach, using your attack roll and ability modifier.While the weapon is dancing, you can use a Bonus Action to move it up to 30 feet to another space within 30 feet of you and make one attack with it.After the weapon makes its fourth attack while dancing, it immediately flies back to you and returns to your hand. It also returns immediately if you grasp it or if it ends a turn more than 30 feet from you.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

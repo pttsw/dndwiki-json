@@ -1,0 +1,142 @@
+{
+  "dataType": "item",
+  "uid": "item_Nine Lives Stealer Rune|FftForbiddenTome ",
+  "id": "Nine Lives Stealer Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "very rare",
+  "value": 2000000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Nine Lives Stealer Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Nine Lives Stealer Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i The rune does not wound the body alone.}",
+      "{@i Every strike loosens the soul from its place.}",
+      "{@i Sooner or later, something gives way.}",
+      "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.",
+      "Whenever the weapon hits a creature, it deals an extra {@damage 2d6} Necrotic damage.",
+      {
+        "type": "entries",
+        "name": "Nine Lives",
+        "entries": [
+          "The rune has {@dice 1d8 + 1} charges when found. It regains {@dice 1d4 + 1} expended charges daily at dawn, up to its original maximum.",
+          "When you hit with the weapon, you can expend 1 charge to tear at the target's life force. The attack deals an additional {@damage 4d6} Necrotic damage, and the target can't regain Hit Points until the start of your next turn. You regain Hit Points equal to half the Necrotic damage dealt by this additional damage."
+        ]
+      },
+      {
+        "type": "entries",
+        "name": "Life Stealing",
+        "entries": [
+          "When you roll a 20 on the d20 for an attack against a creature that has fewer than 100 Hit Points, you can expend 1 charge to slay the creature instantly."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. While the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it. Whenever the weapon hits a creature, it deals an extra [[/r 2d6]] Necrotic damage."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "b505398210727411",
+        "name": "Nine Lives Stealer Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +3 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "3",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "0d3fa5ba9c2ea4c1",
+        "name": "Affix Nine Lives Stealer Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "b505398210727411"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i The rune does not wound the body alone.}\n{@i Every strike loosens the soul from its place.}\n{@i Sooner or later, something gives way.}\nDuring a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile the rune is attached, the weapon is magical, and you gain a +3 bonus to attack and damage rolls made with it.\nWhenever the weapon hits a creature, it deals an extra {@damage 2d6} Necrotic damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Nine Lives</div><div class=\"parser-entries-content\">The rune has {@dice 1d8 + 1} charges when found. It regains {@dice 1d4 + 1} expended charges daily at dawn, up to its original maximum.When you hit with the weapon, you can expend 1 charge to tear at the target's life force. The attack deals an additional {@damage 4d6} Necrotic damage, and the target can't regain Hit Points until the start of your next turn. You regain Hit Points equal to half the Necrotic damage dealt by this additional damage.</div></div>\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Life Stealing</div><div class=\"parser-entries-content\">When you roll a 20 on the d20 for an attack against a creature that has fewer than 100 Hit Points, you can expend 1 charge to slay the creature instantly.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

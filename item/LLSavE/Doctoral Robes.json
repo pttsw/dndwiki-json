@@ -1,0 +1,160 @@
+{
+  "dataType": "item",
+  "uid": "item_Doctoral Robes|LLSavE ",
+  "id": "Doctoral Robes|LLSavE",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "legendary",
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": "博士长袍",
+    "en": "Doctoral Robes"
+  },
+  "mainSource": {
+    "source": "LLSavE",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "LLSavE",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "博士长袍",
+    "source": "LLSavE",
+    "reqAttune": "由博学者",
+    "reqAttuneTags": [
+      {
+        "class": "博学者|llsav"
+      }
+    ],
+    "wondrous": true,
+    "entries": [
+      "这套华贵的长袍出自一个久被遗忘的帝国之手，是为一座高等学府的校长所制。",
+      "在与长袍同调期间，你获得下列益处：",
+      {
+        "type": "list",
+        "items": [
+          "只要你没有穿着任何护甲，你的护甲等级等于 15+你的智力调整值。",
+          "当你被迫进行豁免检定时，你的掷骰获得等同于你智力调整值的加值。",
+          "当 30 尺内另一个能听见你的生物进行属性检定时，你可以用你的反应将你的智力调整值加入其掷骰结果。"
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "activation": {
+        "cost": 1,
+        "type": "reaction",
+        "condition": "When another creature that can hear you within 30 feet makes an ability check"
+      },
+      "formula": "@abilities.int.mod"
+    },
+    "foundryEffects": [
+      {
+        "ENG_name": "Armor Class",
+        "name": "护甲等级",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "system.attributes.ac.formula",
+            "mode": "OVERRIDE",
+            "value": "15 + @abilities.int.mod"
+          },
+          {
+            "key": "system.attributes.ac.calc",
+            "mode": "OVERRIDE",
+            "value": "custom"
+          }
+        ]
+      },
+      {
+        "ENG_name": "Saving Throw Bonus",
+        "name": "豁免检定加值",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "system.bonuses.abilities.save",
+            "mode": "ADD",
+            "value": "+ @abilities.int.mod"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/equipment/chest/robe-layered-teal.webp",
+    "ENG_name": "Doctoral Robes",
+    "html": "这套华贵的长袍出自一个久被遗忘的帝国之手，是为一座高等学府的校长所制。\n在与长袍同调期间，你获得下列益处：\n<ul class=\"parser-list parser-list-default\"><li>只要你没有穿着任何护甲，你的护甲等级等于 15+你的智力调整值。</li><li>当你被迫进行豁免检定时，你的掷骰获得等同于你智力调整值的加值。</li><li>当 30 尺内另一个能听见你的生物进行属性检定时，你可以用你的反应将你的智力调整值加入其掷骰结果。</li></ul>"
+  },
+  "en": {
+    "name": "Doctoral Robes",
+    "source": "LLSavE",
+    "reqAttune": "by a Savant",
+    "reqAttuneTags": [
+      {
+        "class": "savant|llsav"
+      }
+    ],
+    "wondrous": true,
+    "entries": [
+      "These luxurious robes were fashioned by a long-forgotten empire for the headmaster of an academy of higher learning.",
+      "While attuned to the robes you gain the following benefits:",
+      {
+        "type": "list",
+        "items": [
+          "So long as you are not wearing any armor, your Armor Class is equal to 15 + your Intelligence modifier.",
+          "When you are forced to make a saving throw you gain a bonus to your roll equal to your Intelligence modifier.",
+          "When another creature that can hear you within 30 feet makes an ability check, you can use your reaction to add your Intelligence modifier to the result of its roll."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "activation": {
+        "cost": 1,
+        "type": "reaction",
+        "condition": "When another creature that can hear you within 30 feet makes an ability check"
+      },
+      "formula": "@abilities.int.mod"
+    },
+    "foundryEffects": [
+      {
+        "name": "Armor Class",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "system.attributes.ac.formula",
+            "mode": "OVERRIDE",
+            "value": "15 + @abilities.int.mod"
+          },
+          {
+            "key": "system.attributes.ac.calc",
+            "mode": "OVERRIDE",
+            "value": "custom"
+          }
+        ]
+      },
+      {
+        "name": "Saving Throw Bonus",
+        "transfer": true,
+        "changes": [
+          {
+            "key": "system.bonuses.abilities.save",
+            "mode": "ADD",
+            "value": "+ @abilities.int.mod"
+          }
+        ]
+      }
+    ],
+    "foundryImg": "icons/equipment/chest/robe-layered-teal.webp",
+    "html": "These luxurious robes were fashioned by a long-forgotten empire for the headmaster of an academy of higher learning.\nWhile attuned to the robes you gain the following benefits:\n<ul class=\"parser-list parser-list-default\"><li>So long as you are not wearing any armor, your Armor Class is equal to 15 + your Intelligence modifier.</li><li>When you are forced to make a saving throw you gain a bonus to your roll equal to your Intelligence modifier.</li><li>When another creature that can hear you within 30 feet makes an ability check, you can use your reaction to add your Intelligence modifier to the result of its roll.</li></ul>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}

@@ -1,0 +1,155 @@
+{
+  "dataType": "item",
+  "uid": "item_Sun Rune|FftForbiddenTome ",
+  "id": "Sun Rune|FftForbiddenTome",
+  "ishomebrew": true,
+  "Rules2024": false,
+  "rarity": "rare",
+  "value": 200000,
+  "isBaseItem": false,
+  "superiorfork": {
+    "fork": 0
+  },
+  "displayName": {
+    "zh": null,
+    "en": "Sun Rune"
+  },
+  "mainSource": {
+    "source": "FftForbiddenTome",
+    "page": 0
+  },
+  "allSources": [
+    {
+      "source": "FftForbiddenTome",
+      "page": 0
+    }
+  ],
+  "isReprinted": false,
+  "zh": {
+    "name": "",
+    "source": "",
+    "wondrous": "",
+    "entries": "",
+    "foundrySystem": "",
+    "foundryEffects": "",
+    "foundryActivities": "",
+    "html": ""
+  },
+  "en": {
+    "name": "Sun Rune",
+    "source": "FftForbiddenTome",
+    "wondrous": true,
+    "entries": [
+      "{@i Daylight sleeps within the carved gold.}",
+      "{@i Steel becomes a fragment of the sun.}",
+      "{@i The unholy remember why they feared dawn.}",
+      "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.",
+      "While the rune is attached, the weapon is magical and gains the Finesse property.",
+      "You gain a +2 bonus to attack and damage rolls made with the weapon, and its normal damage becomes Radiant damage.",
+      "Whenever the weapon hits a creature, it deals an extra {@damage 2d6} Radiant damage.",
+      "If the target is an Undead or Fiend, the attack deals an additional {@damage 2d6} Radiant damage.",
+      {
+        "type": "entries",
+        "name": "Sunlight",
+        "entries": [
+          "The weapon sheds Bright Light in a 15-foot radius and Dim Light for an additional 15 feet. This light is sunlight.",
+          "As a Magic action, you can increase or decrease both radii by 5 feet, to a maximum of 30 feet each or a minimum of 10 feet each."
+        ]
+      }
+    ],
+    "foundrySystem": {
+      "description": {
+        "chat": "During a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. While the rune is attached, the weapon is magical and gains the Finesse property. You gain a +2 bonus to attack and damage rolls made with the weapon, and its normal damage becomes Radiant damage. Whenever the weapon hits a creature, it deals an extra [[/r 2d6]] Radiant damage."
+      }
+    },
+    "foundryEffects": [
+      {
+        "foundryId": "38d9333173b6de7f",
+        "name": "Sun Rune — Attached",
+        "descriptionEntries": [
+          "While this rune is attached to its eligible weapon, it is magical and gains +2 to attack and damage rolls. The rune's other requirements and abilities remain unchanged."
+        ],
+        "changes": [
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "mgc",
+            "priority": 20
+          },
+          {
+            "key": "system.attack.bonus",
+            "mode": 2,
+            "value": "2",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.bonus",
+            "mode": 2,
+            "value": "2",
+            "priority": 20
+          },
+          {
+            "key": "system.properties",
+            "mode": 2,
+            "value": "fin",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.base.types",
+            "mode": 5,
+            "value": "radiant",
+            "priority": 20
+          },
+          {
+            "key": "system.damage.parts",
+            "mode": 2,
+            "value": "[[\"2d6\",\"radiant\"]]",
+            "priority": 20
+          }
+        ],
+        "type": "enchantment"
+      }
+    ],
+    "foundryActivities": [
+      {
+        "foundryId": "b625c0fcaaf76ffd",
+        "name": "Affix Sun Rune",
+        "type": "enchant",
+        "activation": {
+          "type": "special",
+          "value": 1,
+          "override": true
+        },
+        "consumption": {
+          "spellSlot": false,
+          "targets": [],
+          "scaling": {
+            "allowed": false
+          }
+        },
+        "restrictions": {
+          "type": "weapon",
+          "allowMagical": true
+        },
+        "effects": [
+          {
+            "foundryId": "38d9333173b6de7f"
+          }
+        ],
+        "descriptionEntries": [
+          "During a Short or Long Rest, affix the rune to one eligible weapon. Remove its previous enchantment when moving the rune; one weapon at a time."
+        ],
+        "descriptionEntriesChat": [
+          "Enhance one eligible weapon."
+        ]
+      }
+    ],
+    "html": "{@i Daylight sleeps within the carved gold.}\n{@i Steel becomes a fragment of the sun.}\n{@i The unholy remember why they feared dawn.}\nDuring a Short or Long Rest, you can affix this rune to one Simple or Martial weapon you touch. It remains attached until you remove it during another Short or Long Rest or attach it to another weapon.\nWhile the rune is attached, the weapon is magical and gains the Finesse property.\nYou gain a +2 bonus to attack and damage rolls made with the weapon, and its normal damage becomes Radiant damage.\nWhenever the weapon hits a creature, it deals an extra {@damage 2d6} Radiant damage.\nIf the target is an Undead or Fiend, the attack deals an additional {@damage 2d6} Radiant damage.\n<div class=\"parser-entries\"><div class=\"parser-entries-name\">Sunlight</div><div class=\"parser-entries-content\">The weapon sheds Bright Light in a 15-foot radius and Dim Light for an additional 15 feet. This light is sunlight.As a Magic action, you can increase or decrease both radii by 5 feet, to a maximum of 30 feet each or a minimum of 10 feet each.</div></div>"
+  },
+  "bonus": {},
+  "type": "WI|XDMG",
+  "itemtype": "WI",
+  "simpletype": "奇物",
+  "MItype": "奇物",
+  "MagicItem": true
+}
