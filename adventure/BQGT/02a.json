@@ -1,0 +1,695 @@
+{
+  "dataType": "text",
+  "uid": "adventure_02a|BQGT",
+  "id": "02a|BQGT",
+  "textid": "02a",
+  "source": "BQGT",
+  "page": 0,
+  "type": "text",
+  "identifier": 0,
+  "ordinal": {
+    "type": "text",
+    "identifier": 0
+  },
+  "displayName": {
+    "zh": "碗贼帮",
+    "en": "Bowl Bandits"
+  },
+  "zh": {
+    "ENG_name": "Bowl Bandits",
+    "name": "碗贼帮",
+    "type": "section",
+    "id": "02a",
+    "entries": [
+      "通道继续向前，带角色们向北行进一段，再折回向南。这一带的洞穴空空荡荡，只有洞顶挂着些陈年的蛛网。",
+      "最终，角色们来到地图的东南侧，靠近一段石阶，石阶通向一个有地下溪流流过的洞窟。最初参与偷碗的两名{@creature 匪徒|XMM}就在那个洞窟里。",
+      {
+        "ENG_name": "Preparing for a Fight",
+        "name": "战斗准备",
+        "type": "inset",
+        "id": "02b",
+        "entries": [
+          "在这个场景中，角色会遇到两名可能与之交战的非玩家角色（NPC）。若角色们一头扎进战斗，你应有所准备。",
+          {
+            "ENG_name": "Combat",
+            "name": "战斗",
+            "type": "entries",
+            "id": "02c",
+            "entries": [
+              "如果角色们想和匪徒开战，战斗就开始了！流程如下：",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "ENG_name": "Describe the Scene",
+                    "name": "描述场景",
+                    "type": "item",
+                    "entry": "确定战斗开始时每个人的站位。描述场景中其他重要的细节。"
+                  },
+                  {
+                    "ENG_name": "Roll Initiative",
+                    "name": "投掷先攻",
+                    "type": "item",
+                    "entry": "每位玩家掷一枚{@dice d20}，加上自己的{@variantrule 先攻|XPHB}调整值。结果最高的角色最先行动，其余角色按结果由高到低依次行动。两名匪徒的先攻为 11。"
+                  },
+                  {
+                    "ENG_name": "Take Turns",
+                    "name": "执行回合",
+                    "type": "item",
+                    "entry": "角色和匪徒在各自的回合里，可以移动至多等于其{@variantrule 速度|XPHB}的距离。在移动之前、之后或移动途中，他们可以用自己的动作采取{@action 攻击|XPHB}动作、采取其他动作，或者再移动至多等于其速度的距离。"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "这一带的洞壁因旁边溪流的水汽而湿漉漉的。当角色接近那段弯曲的通道，但尚未走到通往洞窟的石阶时，朗读或转述以下文字。",
+      {
+        "type": "insetReadaloud",
+        "id": "02d",
+        "entries": [
+          "通道延续向前，石阶一路向上。台阶之外，压低的低语声在石壁间回荡，听不清内容，却听得到声音。想听清他们在说什么，你们可以试着靠近；但若不悄悄行事，靠得太近时，对方也可能听见你们。你们要做什么？"
+        ]
+      },
+      {
+        "type": "image",
+        "href": {
+          "type": "internal",
+          "path": "adventure/BQGT/004-00-004.bandit.webp"
+        },
+        "width": 850,
+        "height": 1577,
+        "credit": "Matias Tapia"
+      },
+      "前方的洞窟里是那两名{@creature 匪徒|XMM}——冯内特和迪莉（一名兽人女性和一名人类女性）。这两个人把碗卖给了地精，随后又悄悄尾随它们回到这处巢穴。她们盼着把碗偷回去、归还边陲堡换取赏金，这样就能拿两份钱。",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          "{@b 潜行}。由于通道曲折，又有台阶遮挡，角色看不见匪徒，匪徒也看不见角色。若有角色想靠近偷听，必须采取{@action 躲藏|XPHB}动作并通过一次{@dc 10}敏捷（{@skill 隐匿|XPHB}）检定。成功者可摸到阶梯底部，在不被察觉的情况下听见匪徒的谈论。若有角色检定失败，匪徒就会听到他们靠近的动静。",
+          "{@b 聆听}。角色可以不向前移动，通过采取{@action 搜索|XPHB}动作并尝试一次{@dc 15}感知（{@skill 察觉|XPHB}）检定，来分辨那段低语。检定成功的角色可获知下文\"{@area 匪徒计划|032|x}\"一节中的信息；检定失败的话，声音仍旧无法辨认。"
+        ]
+      },
+      {
+        "ENG_name": "Can Everyone Sneak?",
+        "name": "任何人都能潜行吗？",
+        "type": "inset",
+        "id": "02e",
+        "entries": [
+          "有时不止一人可以尝试同一次检定。这种情况按\"团体检定\"处理：所有人都可以参与检定，若半数或更多的角色成功，则整组成功。",
+          "但团体检定并不适用于上述两种情况。只要有一名角色{@skill 隐匿|XPHB}检定失败，匪徒就会听到此人的动静，警觉起来。反过来，只要有一名角色{@skill 察觉|XPHB}检定成功，听清了话音，那么无论其他角色成败，此人都算成功。"
+        ]
+      },
+      {
+        "type": "entries",
+        "id": "02f",
+        "entries": [
+          "当角色向洞窟内望去时，朗读或转述以下文字。",
+          {
+            "type": "insetReadaloud",
+            "id": "030",
+            "entries": [
+              "一名人类和一名兽人身着轻甲，蜷缩在此处的一个凹室里。在一条向北的通道西侧，湍急的溪流向南流淌。两人中的人类个子较小，少了一只靴子，正刻意不让缠着绷带的那只脚承受重量。"
+            ]
+          },
+          {
+            "ENG_name": "Surprise",
+            "name": "突袭",
+            "type": "inset",
+            "id": "031",
+            "entries": [
+              "若战斗开始时匪徒毫无防备，她们便处于{@status 突袭|XPHB}状态。这意味着她们的{@variantrule 先攻|XPHB}掷骰具有劣势：掷两次{@dice d20}，且必须取较低的一点。"
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "ENG_title": "The Cavern",
+        "title": "洞窟"
+      },
+      {
+        "type": "entries",
+        "id": "032",
+        "entries": [
+          "若角色听到了匪徒的低语交谈，即可获知下面第一条要点；其余内容则可以通过与匪徒交谈得知。",
+          {
+            "type": "list",
+            "items": [
+              "冯内特和迪莉正试图鼓起勇气，探头看看拐角处地精们在搞什么鬼。她们正在掂量：万一被发现，自己能不能在一场打斗中活下来。",
+              "迪莉少了一只靴子；先前与蜘蛛交战时，她的脚上被咬出了伤口。她们用弩射杀了蜘蛛。她现在少了 4 点生命值。",
+              "当他们以 50 金币的价格将碗卖给地精时，只有三个地精在场，但现在可能更多了。"
+            ]
+          },
+          {
+            "ENG_name": "Giving Clues when Roleplaying",
+            "name": "在角色扮演中提供线索",
+            "type": "inset",
+            "id": "033",
+            "entries": [
+              "匪徒迪莉正是被巨狼蛛所伤，而玩家们可能已经捡到了她那只靴子。向玩家描述场景时，务必突出迪莉的跛行与伤势。这可能促使玩家把靴子还给她，甚至用魔法为她治疗。若玩家这样做了，之后她就更可能不去算计角色、带着碗逃走了。"
+            ]
+          },
+          {
+            "type": "entries",
+            "id": "034",
+            "entries": [
+              "除非角色先动手，冯内特和迪莉不会主动攻击。两名匪徒中任一人受到伤害，她们就会逃出洞穴。",
+              "若角色选择交谈，冯内特和迪莉会提议联手夺回银碗，并平分酬金。通过{@dc 15}感知（{@skill 洞悉|XPHB}）检定的角色会意识到：这两人此刻看似诚恳，实则未必可信。",
+              "宝藏。若角色与两名匪徒战斗并击败她们，可在每名匪徒身上发现 60 金币。",
+              {
+                "ENG_name": "Roleplaying the Bandits",
+                "name": "扮演匪徒",
+                "type": "inset",
+                "id": "035",
+                "entries": [
+                  "冯内特和迪莉是一对只认金钱的窃贼。无论她们自己做出决定，还是你替她们做决定，都应紧扣她们的目标。可她们的外貌特征和性格又是怎样的呢？",
+                  "这就由你决定了！她们相似还是迥异？一个当家、一个跟班？她们彼此要好，还是彼此之间正酝酿着某种敌意？你想往故事里加多少关于她们的细节，都随你。",
+                  "此前的朗读文本中，迪莉被描述为人类女性、两人中较矮小的一个，而冯内特是兽人女性。这是你唯一需要记住的设定。除此之外，你可以随意按自己的方式区分她们。",
+                  "有时，先静观角色如何与她们互动才是上策，因为你可以随后调整她们的性格与行动，讲出最精彩的故事。比如，若有玩家向其他玩家打听能否离间操纵这两人，你就可以设定她们之间{@i 确实}正酝酿着敌意，好让她们更容易被操纵。又或者，其中一名匪徒竟是某位角色失散多年的旧识！若时间充裕，细细演绎这层与角色之间的渊源，完全可能成就一段令人难忘的故事！"
+                ]
+              }
+            ],
+            "title_fork": 2,
+            "ENG_title": "Attack or Talk?",
+            "title": "攻击还是交谈？"
+          },
+          {
+            "type": "entries",
+            "id": "036",
+            "entries": [
+              "地精们设下的陷阱守卫着它们的巢穴。",
+              {
+                "ENG_name": "Introducing a Trap",
+                "name": "介绍陷阱",
+                "type": "inset",
+                "id": "037",
+                "entries": [
+                  "你必须决定如何呈现信息，或是否允许进行检定来发现陷阱：要不要给角色一点线索，提示绊线的存在？要不要允许他们在触发绊线陷阱之前先做一次检定？",
+                  "这与其说是一门科学，不如说是一门艺术。如果玩家说自己的角色快速穿过这片区域，或者在战斗中因分心而如此行动，你可以直接触发陷阱——因为角色并未停留查看。而如果玩家说自己在仔细检查房门有无可疑之处，你就可以让他们进行相应的检定，以寻找陷阱的线索。"
+                ]
+              },
+              {
+                "type": "entries",
+                "id": "038",
+                "entries": [
+                  "溪流旁蘑菇丛中有一根绊线，连着机关，会把沉重的石块拉落下来，砸向穿过此区域的任何人。",
+                  {
+                    "ENG_name": "Search and Study Actions",
+                    "name": "搜索与研究动作",
+                    "type": "inset",
+                    "id": "039",
+                    "entries": [
+                      "角色可以采取的两种动作是{@action 搜索|XPHB}和{@action 研究|XPHB}。搜索是设法注意到什么，比如在杂乱的房间里寻找任何要紧的东西；研究通常要运用知识或逻辑来回忆或解读信息。注意到绊线属于搜索动作，而推断出这根线会拉落石块则属于研究动作。在这里，你不希望要求两个动作都用上才能了解全貌，因此通常最好允许任一动作都能揭示绊线和陷阱的存在。"
+                    ]
+                  },
+                  {
+                    "type": "list",
+                    "style": "list-hang-notitle",
+                    "items": [
+                      {
+                        "ENG_name": "Detecting the Trap",
+                        "name": "侦测陷阱",
+                        "type": "item",
+                        "entry": "若角色采取搜索或研究动作检视此区域的碎石，并通过{@dc 15}感知（{@skill 察觉|XPHB}）或智力（{@skill 调查|XPHB}）检定，他们就会注意到那根绊线。发现陷阱的角色可以轻松跨过绊线。"
+                      },
+                      {
+                        "ENG_name": "Triggering the Trap",
+                        "name": "触发陷阱",
+                        "type": "item",
+                        "entries": [
+                          "若有人触动了绊线，蘑菇丛东侧墙壁上的松石便会落下，乱石砸进蘑菇丛中。陷阱触发时处于该区域的每个角色须进行一次{@dc 12}敏捷豁免检定，豁免失败者受到{@damage 1d6}点钝击伤害，成功者则因那阵乱石受到一半伤害。",
+                          "若陷阱被触发，或角色们因其他原因弄出了声响，隔壁房间里的地精便会察觉入侵，也就无法被突袭了。",
+                          "若角色们悄无声息又避开了陷阱，那么当角色推开门时，地精就会遭到突袭。"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "ENG_name": "Saving Throws and Trap Damage",
+                    "name": "豁免检定与陷阱伤害",
+                    "type": "inset",
+                    "id": "03a",
+                    "entries": [
+                      "若角色处在乱石坠落的区域，就要进行一次豁免检定。就这个陷阱而言，他们掷一枚{@dice d20}，加上\"豁免检定\"栏中敏捷旁标注的数值。然后，把玩家们的结果与 DC 12 比较。",
+                      "再掷一枚{@damage d6}。豁免检定总值等于或低于 11 的人，失去与骰点相等的生命值；总值达到 12 或更高的人，只受一半伤害（向下取整）。因此，如果{@damage d6}掷出 5 点，豁免失败的角色就受到 5 点钝击伤害，豁免成功的角色则受到 2 点钝击伤害。"
+                    ]
+                  }
+                ],
+                "title_fork": 3,
+                "ENG_title": "Rubble Trap",
+                "title": "碎石陷阱"
+              }
+            ],
+            "title_fork": 2,
+            "ENG_title": "Trap",
+            "title": "陷阱"
+          },
+          {
+            "type": "entries",
+            "id": "03b",
+            "entries": [
+              "东面洞壁上有一扇通往地精最后巢穴区域的密门，其设计与石壁浑然一体。若角色采取研究动作检视墙壁，并通过{@dc 10}智力（{@skill 调查|XPHB}）检定，便能找到这扇密门。",
+              "若陷阱曾被触发，房间的震动会让密门裂开一条缝，角色无需任何检定即可注意到它。",
+              "这扇密门既无陷阱也没上锁，轻轻一推就开。门后便是地精的巢穴，它们正沉浸在新购得的宝物带来的荣光之中：丰饶之碗。"
+            ],
+            "title_fork": 2,
+            "ENG_title": "Secret Door",
+            "title": "暗门"
+          }
+        ],
+        "title_fork": 1,
+        "ENG_title": "Bandit Plans",
+        "title": "匪徒计划"
+      },
+      {
+        "type": "entries",
+        "id": "03c",
+        "entries": [
+          {
+            "type": "image",
+            "href": {
+              "type": "internal",
+              "path": "adventure/BQGT/005-00-005.goblins.webp"
+            },
+            "width": 1700,
+            "height": 1100,
+            "credit": "Taras Susak"
+          },
+          "当角色进入房间时，根据地精是否遭到突袭来调整这段文本。若地精被突袭，它们正围在碗边，没有留意入口，你可以照原样读出下面的朗读文本；若未被突袭，它们已摆出防御阵形，武器出鞘，蜈蚣位于阵形最前。你可以调整第一、二段的最后几句，体现地精已做好战斗准备。",
+          {
+            "type": "insetReadaloud",
+            "id": "03d",
+            "entries": [
+              "这两间相连的房间之间敞着一扇门，第二间房的后部有一座临时搭起的熔炉，此刻正烧得白热。一只约一英尺宽的银碗架在炉火中。四只地精分散站在房间里，欣赏着这只碗。",
+              "其中一只地精佩戴着黄玉首饰，手里牵着一条皮带，皮带另一头拴着一只巨蜈蚣。你们一进来，这只装扮华丽的地精便大喊：\"杀了这些入侵者！\"随即松开了皮带。"
+            ]
+          },
+          "五名{@creature 地精武者|XMM}中，有一只格外凶悍狡诈的地精，名叫斯普莉卡。她驯养并训练了一只{@creature 巨蜈蚣|XMM}充当保镖。她拄着一根散发病态绿光的扭曲木杖，自称那是她的\"魔法棒\"。她虚张声势，让其他地精以为她是施法者；其实那根杖只是带有魔法光辉，效果如同被施放了{@spell 不灭明焰|XPHB}法术。战斗中，斯普莉卡会不停吆喝，命令其他地精守住银碗，不许角色靠近——那是献给混沌洞穴中一位强大\"主人\"的礼物。",
+          {
+            "type": "entries",
+            "id": "03e",
+            "entries": [
+              {
+                "type": "entries",
+                "id": "03f",
+                "entries": [
+                  "第一回合，除斯普莉卡外的地精会用短弓放箭，随后再上前近战。斯普莉卡偏向躲在队伍后方发号施令，收起\"魔法棒\"，继续使用短弓，除非近身受到威胁。巨蜈蚣则冲向最近的角色发起攻击。",
+                  "斯普莉卡拒绝投降。她一旦被杀，其余地精便会逃出洞穴；而那只巨蜈蚣则会战斗到死。",
+                  "{@b 冯内特和迪莉}。若角色已与两名匪徒达成交易，她们会假装投入战斗，但并不出手，而是躲在后面，直到看起来有机会抢到银碗。不幸的是，碗烫得根本没法拿，所以她们一意识到这点，就只想着逃跑了。"
+                ],
+                "title_fork": 3,
+                "ENG_title": "Tactics",
+                "title": "战术"
+              },
+              {
+                "type": "entries",
+                "id": "040",
+                "entries": [
+                  "4a 区域的临时熔炉位于第二间房的后部。每当有生物被推入熔炉，或在熔炉中开始其回合，它就受到{@damage 2d6}点火焰伤害。地精和蜈蚣不会利用这一战术。"
+                ],
+                "title_fork": 3,
+                "ENG_title": "The Forge",
+                "title": "熔炉"
+              },
+              {
+                "type": "entries",
+                "id": "041",
+                "entries": [
+                  "斯普莉卡的\"魔法棒\"泛着不灭明焰的病态绿光。她的黄玉首饰可以卖到 50 金币。",
+                  {
+                    "ENG_name": "Adjusting Encounter Difficulty",
+                    "name": "调整遭遇难度",
+                    "type": "inset",
+                    "id": "042",
+                    "entries": [
+                      "本冒险面向四到六名玩家，每人扮演一个随冒险提供的角色。若玩家少于四人或多于六人，内容可能过难或过易。就这次遭遇而言，做如下调整。",
+                      {
+                        "type": "list",
+                        "items": [
+                          "若角色少于四个，则移除一名{@creature 地精武者|XMM}和那只{@creature 巨蜈蚣|XMM}。",
+                          "若角色超过六个，则增加一名{@creature 地精武者|XMM}和一只{@creature 巨蜈蚣|XMM}。"
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "title_fork": 3,
+                "ENG_title": "Treasure",
+                "title": "宝藏"
+              }
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "ENG_title": "The Prize",
+        "title": "宝物"
+      },
+      {
+        "type": "entries",
+        "id": "043",
+        "entries": [
+          "击败地精及其宠物后，角色就能取得丰饶之碗。但在此之前，他们必须把碗从炉火中取出，晾上几分钟。",
+          "然而，当丰饶之碗冷却下来时，还有最后的惊喜等着角色们。",
+          {
+            "ENG_name": "Cooling the Bowl",
+            "name": "冷却银碗",
+            "type": "inset",
+            "id": "044",
+            "entries": [
+              "若角色询问如何把碗从火中取出，告诉他们可以检查装备，或在房间里搜索可用的东西。从{@item 水袋|XPHB|水袋}或外面的溪流里取水浇上去，都能让碗迅速冷却。他们也可能要求搜索房间；告诉他们房里有一根长长的金属杆，可以用来把银碗从熔炉里挑出来。是否需要{@variantrule D20 检定|XPHB|D20 检定}由你决定，但如果失败并无任何后果，通常就不必强求玩家检定。"
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "ENG_title": "Conclusion",
+        "title": "结局"
+      }
+    ]
+  },
+  "en": {
+    "type": "section",
+    "name": "Bowl Bandits",
+    "id": "02a",
+    "entries": [
+      "The passage continues onwards, taking the characters north for a while, and then switching back to the south. The caves here are empty, save for some old cobwebs on the ceiling.",
+      "Eventually, the characters find themselves on the southeastern side of the map, near some stone steps that lead into a cavern with an underground stream flowing in it. The two {@creature Bandit|XMM|bandits} who originally helped steal the bowl are in that cavern.",
+      {
+        "type": "inset",
+        "name": "Preparing for a Fight",
+        "id": "02b",
+        "entries": [
+          "In this scene, the characters encounter two nonplayer characters (NPCs) who could engage the characters in combat. You should be ready in case the characters dive into a fight.",
+          {
+            "type": "entries",
+            "name": "Combat",
+            "id": "02c",
+            "entries": [
+              "If the characters want to fight the bandits, combat begins! Here's how that plays out:",
+              {
+                "type": "list",
+                "style": "list-hang-notitle",
+                "items": [
+                  {
+                    "type": "item",
+                    "name": "Describe the Scene",
+                    "entry": "Determine where everyone is standing at the start of the combat. Describe any other important details within the scene."
+                  },
+                  {
+                    "type": "item",
+                    "name": "Roll Initiative",
+                    "entry": "The players each roll a {@dice d20} and add their {@variantrule Initiative|XPHB} modifier. The character with the highest result goes first, and the characters act in descending order. The bandits act on Initiative 11."
+                  },
+                  {
+                    "type": "item",
+                    "name": "Take Turns",
+                    "entry": "On each of their turns, the characters and bandits can move up to a distance equal to their Speed. Before, after, or during any movement, the characters or the bandits can use their action to take the {@action Attack|XPHB} action, take another action, or move up to their {@variantrule Speed|XPHB} again."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "The cave walls around this area are damp with moisture from the nearby stream. Read or paraphrase the following text as the characters near the curving passage, but before they reach the steps leading into the cavern.",
+      {
+        "type": "insetReadaloud",
+        "id": "02d",
+        "entries": [
+          "The passageway continues, stone steps leading upward. Beyond the steps, the sound of hushed, whispered voices echoes off the stone, incomprehensible but audible. You can try to get closer if you want to hear clearly and make out the words. But if you get too close without being quiet, they may also hear you. What do you do?"
+        ]
+      },
+      {
+        "type": "image",
+        "href": {
+          "type": "internal",
+          "path": "adventure/BQGT/004-00-004.bandit.webp"
+        },
+        "width": 850,
+        "height": 1577,
+        "credit": "Matias Tapia"
+      },
+      "The two {@creature Bandit|XMM|Bandits}, Vonnet and Dilly (an orc woman and a human woman), are in the cavern ahead. The pair sold the bowl to the goblins, then stealthily followed them back to this lair. They hope to steal the bowl back and return it to the keep for a reward so they can get paid twice.",
+      {
+        "type": "list",
+        "style": "list-hang-notitle",
+        "items": [
+          "{@b Sneaking}. Because of the curving passage and steps, the characters can't see the bandits, and the bandits can't see them. If any characters want to move closer to hear, they must take the {@action Hide|XPHB} action and succeed on a {@dc 10} Dexterity ({@skill Stealth|XPHB}) check. Those who succeed get to the bottom of the stairs and can hear what the bandits are discussing without being heard. If a character fails the check, the bandits hear them approach.",
+          "{@b Listening}. Characters can attempt to understand the whispered conversation without moving forward by taking the {@action Search|XPHB} action and attempting a {@dc 15} Wisdom ({@skill Perception|XPHB}) check. On a success, a character learns the information in the \"{@area Bandit Plans|032|x}\" section below. On a failure, the sound is still indecipherable."
+        ]
+      },
+      {
+        "type": "inset",
+        "name": "Can Everyone Sneak?",
+        "id": "02e",
+        "entries": [
+          "Sometimes more than one person can attempt the same check. This is handled in a \"group check,\" which means that everyone can participate in the check, and if half or more of the characters succeed, the whole group succeeds.",
+          "However, that does not apply in either of these cases. If even one character fails the {@skill Stealth|XPHB} check, the bandits hear that person and are alerted. Conversely, if even one character succeeds on the {@skill Perception|XPHB} check to hear the voices clearly, then that person succeeds even if the other characters fail."
+        ]
+      },
+      {
+        "type": "entries",
+        "id": "02f",
+        "entries": [
+          "When the characters look into the chamber, read or paraphrase the following text.",
+          {
+            "type": "insetReadaloud",
+            "id": "030",
+            "entries": [
+              "A human and an orc dressed in light armor huddle in an alcove in this area. On the west side of a passage leading north, a fast-moving stream flows south. One of them, the human and smaller of the two, is missing a boot and is avoiding putting weight on a bandaged foot."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Surprise",
+            "id": "031",
+            "entries": [
+              "If the bandits are caught unawares by the start of combat, they are {@status Surprised|XPHB}. This means they have Disadvantage on their {@variantrule Initiative|XPHB} roll: they roll the {@dice d20} twice and must use the lower roll."
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "title": "The Cavern"
+      },
+      {
+        "type": "entries",
+        "id": "032",
+        "entries": [
+          "If the characters hear the bandits' whispered conversation, they can learn the first bullet point below. They might also learn the rest by talking to the bandits.",
+          {
+            "type": "list",
+            "items": [
+              "Vonnet and Dilly are trying to summon the courage to peek around the corner and see what the goblins are up to. They are weighing the odds of being able to survive a fight if they are spotted.",
+              "Dilly is missing a boot and has a wound on her foot from a spider bite after their fight with the spiders earlier. They defeated the spiders by killing them with their crossbows. She is missing 4 Hit Points.",
+              "When they sold the bowl to the goblins for 50 GP, there were only three goblins, but there may be more now."
+            ]
+          },
+          {
+            "type": "inset",
+            "name": "Giving Clues when Roleplaying",
+            "id": "033",
+            "entries": [
+              "Dilly the bandit was injured by the giant wolf spiders. The players may have retrieved her boot. When you describe the scene to the players, be sure to emphasize Dilly's limp and injury. This may prompt the players to give her back her boot, and maybe even use magic to heal her. If they do this, she might be more inclined not to trick the characters and run away with the bowl later."
+            ]
+          },
+          {
+            "type": "entries",
+            "id": "034",
+            "entries": [
+              "Vonnet and Dilly do not attack unless the characters attack them. As soon as either bandit takes damage, they flee the caves.",
+              "If the characters talk instead, Vonnet and Dilly offer to join forces to retrieve the bowl. They offer to split the reward money. A character who succeeds on a {@dc 15} Wisdom ({@skill Insight|XPHB}) check realizes that the pair may seem sincere now, but they are less than trustworthy.",
+              "Treasure. If the characters fight and defeat the two bandits, they find 60 GP on each bandit.",
+              {
+                "type": "inset",
+                "name": "Roleplaying the Bandits",
+                "id": "035",
+                "entries": [
+                  "Vonnet and Dilly are a pair of thieves who care only for money. The decisions they make, or the decisions you make for them, should keep their goals in mind. But what about their physical characteristics and personalities?",
+                  "That is up to you! Are they similar or different? Is one the leader and the other a follower? Do they like each other, or is there some animosity brewing between them? You can add as much or as little of them to the story as you want.",
+                  "Earlier in the boxed text, Dilly is described as a human woman and the smaller of the two bandits, while Vonnet is an orc woman That's the only thing you should remember. Otherwise, you can differentiate them in any way you want.",
+                  "Sometimes waiting to see how the characters interact with them is the best option, because you can then adjust their personalities and actions to tell the best story. If a player asks the other players about potentially manipulating them, for example, you might decide there {@i is}animosity brewing between them to make them easier to manipulate. Or maybe one of the bandits is a long-lost acquaintance of one of the characters! If you're not short on time, getting into the storytelling of what the connection is to the character or characters can be a memorable tale!"
+                ]
+              }
+            ],
+            "title_fork": 2,
+            "title": "Attack or Talk?"
+          },
+          {
+            "type": "entries",
+            "id": "036",
+            "entries": [
+              "A trap set by the goblins protects their lair.",
+              {
+                "type": "inset",
+                "name": "Introducing a Trap",
+                "id": "037",
+                "entries": [
+                  "You must make decisions on how to present the information or allow for checks to find the trap. Should you give the characters a clue that the tripwire is there? Should you allow them to make a check before they set off the trap with the tripwire?",
+                  "This is more of an art than a science. If a player says that their character moves quickly through the area, or if they do so during combat while distracted, you can simply trigger the trap, since the character did not hesitate. If a player says they are carefully studying the door for anything strange, you can allow them to make the appropriate check to find clues to the trap."
+                ]
+              },
+              {
+                "type": "entries",
+                "id": "038",
+                "entries": [
+                  "A tripwire located in the mushroom patch near the stream is rigged to pull heavy stones down on anyone moving through the area.",
+                  {
+                    "type": "inset",
+                    "name": "Search and Study Actions",
+                    "id": "039",
+                    "entries": [
+                      "Two actions characters can take are {@action Search|XPHB} and {@action Study|XPHB}. Searching is trying to notice something, like looking for anything important in a cluttered room. Studying generally involves using knowledge or logic to recall or interpret information. Noticing a tripwire would be a Search action, while figuring out that the wire would pull down the stones is a Study action. In this instance, you don't want to require both actions to get the full picture, so it's usually best to allow either type of action to reveal the presence of the tripwire and the trap."
+                    ]
+                  },
+                  {
+                    "type": "list",
+                    "style": "list-hang-notitle",
+                    "items": [
+                      {
+                        "type": "item",
+                        "name": "Detecting the Trap",
+                        "entry": "If the characters take the Search or Study action to examine the rubble in this area and succeed on a {@dc 15} Wisdom ({@skill Perception|XPHB}) or Intelligence ({@skill Investigation|XPHB}) check, they notice a tripwire. A character who notices the trap can easily step over the tripwire."
+                      },
+                      {
+                        "type": "item",
+                        "name": "Triggering the Trap",
+                        "entries": [
+                          "If anyone triggers the tripwire, loose stones on the wall to the east of the mushroom patch fall, spilling rocks into the mushroom patch. Each character in that area when the trap is triggered makes a {@dc 12} Dexterity saving throw, taking {@damage 1d6} Bludgeoning damage on a failed save or half as much damage on a successful one from the barrage of rocks.",
+                          "If the trap is triggered, or if the characters are loud in some other way, the goblins in the room beyond are aware of the intrusion and can't be surprised.",
+                          "If the characters were quiet and avoided the trap, the goblins are surprised when the characters open the door."
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "inset",
+                    "name": "Saving Throws and Trap Damage",
+                    "id": "03a",
+                    "entries": [
+                      "If a character is in the area where the rocks fall, they make a saving throw. In the case of this trap, they roll a {@dice d20} and add the number next to Dexterity under Saving Throws. Compare the players' results to the DC of 12.",
+                      "Roll a {@damage d6}. Anyone who got a total of 11 or lower on their saving throw loses Hit Points equal to the roll of the die. Anyone who gets a 12 or higher takes half that number, rounded down. So if you roll a 5 on the {@damage d6}, the characters who failed the saving throw take 5 Bludgeoning damage, and the characters who succeeded on the saving throw take 2 Bludgeoning damage."
+                    ]
+                  }
+                ],
+                "title_fork": 3,
+                "title": "Rubble Trap"
+              }
+            ],
+            "title_fork": 2,
+            "title": "Trap"
+          },
+          {
+            "type": "entries",
+            "id": "03b",
+            "entries": [
+              "The secret door into the final goblin lair area on the eastern cavern wall leading into the room is designed to blend in with the wall. If a character takes the Study action to examine the walls, they find the secret door with a successful {@dc 10} Intelligence ({@skill Investigation|XPHB}) check.",
+              "If the trap was triggered, the chamber's shaking causes the secret door to open a bit, allowing the characters to notice it without needing to make any checks.",
+              "The secret door is neither trapped nor locked and is easily opened. On the other side of the door is the lair of the goblins, where they bask in the glory of their newly purchased prize: the Bowl of Plenty."
+            ],
+            "title_fork": 2,
+            "title": "Secret Door"
+          }
+        ],
+        "title_fork": 1,
+        "title": "Bandit Plans"
+      },
+      {
+        "type": "entries",
+        "id": "03c",
+        "entries": [
+          {
+            "type": "image",
+            "href": {
+              "type": "internal",
+              "path": "adventure/BQGT/005-00-005.goblins.webp"
+            },
+            "width": 1700,
+            "height": 1100,
+            "credit": "Taras Susak"
+          },
+          "When the characters enter the room, adjust this text depending on whether the goblins are surprised. If they're surprised, they are standing around the bowl and not looking at the entry, and you can read the box text below as it is. If they're not surprised, they are in a defensive formation with weapons drawn, and the centipede is at the front of the formation. You can adjust the last sentences of the first and second paragraphs so the goblins are ready to fight.",
+          {
+            "type": "insetReadaloud",
+            "id": "03d",
+            "entries": [
+              "These two connected rooms have an open door between them and a makeshift forge in the back of the second room. The forge is currently stoked to a white-hot state. A silver bowl, about a foot wide, sits in the fire. Four goblins stand around the room admiring the bowl.",
+              "One of the goblins wears topaz jewelry and holds a leash. The leash leads to a giant centipede. As you enter, the decorated goblin shouts, \"Kill the intruders!\" and lets go of the leash."
+            ]
+          },
+          "The five {@creature Goblin Warrior|XMM|Goblin Warriors} include one particularly tough and devious goblin called Sprika. She has tamed and trained a {@creature Giant Centipede|XMM} to act as bodyguards. She carries a gnarled staff that glows with a sickly green light, which she calls her \"magic stick.\" She's bluffed the others into believing she's a spellcaster, but the glowing staff just has a magical glow and functions as though it has the spell {@spell Continual Flame|XPHB} cast upon it. During the combat, Sprika continues to shout. She instructs the other goblins to keep the characters away from the bowl, for it is a gift for a powerful \"master\" in the Caves of Chaos.",
+          {
+            "type": "entries",
+            "id": "03e",
+            "entries": [
+              {
+                "type": "entries",
+                "id": "03f",
+                "entries": [
+                  "The goblins, except Sprika, fire arrows from their Shortbows on their first turn, then move to engage in melee combat. Sprika prefers to lead from the back of the group, stowing her \"magic stick\" and continuing to use her Shortbow unless threatened in melee. The giant centipede moves to the nearest character and attacks.",
+                  "Sprika refuses to surrender. If Sprika is killed, the rest of the goblins flee the caves. The centipede, however, fights to the death.",
+                  "{@b Vonnet and Dilly}. If the characters made a deal with the two bandits, they pretend to engage in combat, but they don't attack. Instead, they stay back until it looks like they can get to the bowl. Unfortunately for them, the bowl is too hot to pick up, so they simply try to escape once they realize this."
+                ],
+                "title_fork": 3,
+                "title": "Tactics"
+              },
+              {
+                "type": "entries",
+                "id": "040",
+                "entries": [
+                  "The makeshift forge in area 4a occupies the spot at the back of the second room. Whenever a creature is pushed into the forge or starts its turn there, it takes {@damage 2d6} Fire damage. The goblins and centipedes do not use this tactic."
+                ],
+                "title_fork": 3,
+                "title": "The Forge"
+              },
+              {
+                "type": "entries",
+                "id": "041",
+                "entries": [
+                  "Sprika's \"magic stick\" glows with sickly green Continual Flame. Sprika's topaz jewelry can be sold for 50 GP.",
+                  {
+                    "type": "inset",
+                    "name": "Adjusting Encounter Difficulty",
+                    "id": "042",
+                    "entries": [
+                      "This adventure should accommodate four to six players, each playing a character included with the adventure. If you have fewer than four players or more than six players, the content might be too difficult or too easy. For this encounter, make the following changes.",
+                      {
+                        "type": "list",
+                        "items": [
+                          "If there are fewer than four characters, remove one {@creature Goblin Warrior|XMM} and the {@creature Giant Centipede|XMM}.",
+                          "If there are more than six characters, add one {@creature Goblin Warrior|XMM} and one {@creature Giant Centipede|XMM}."
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "title_fork": 3,
+                "title": "Treasure"
+              }
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "title": "The Prize"
+      },
+      {
+        "type": "entries",
+        "id": "043",
+        "entries": [
+          "The characters can take possession of the Bowl of Plenty after defeating the goblins and their pet. But first, they must pull the bowl out of the fire and let it cool for a few minutes.",
+          "When the Bowl of Plenty cools, however, the characters are in for a final surprise.",
+          {
+            "type": "inset",
+            "name": "Cooling the Bowl",
+            "id": "044",
+            "entries": [
+              "If the characters ask about how to get the bowl out of the fire, tell them that they can check their equipment or search the room for options. Dumping water on it—from their {@item Waterskin|XPHB|waterskins} or the stream outside—would cool the bowl quickly. They might also ask to search the room; tell them that there is a long metal pole they can use to lift the silver bowl out of the forge. You can decide if any {@variantrule D20 Test|XPHB|D20 Tests} are needed to do this, but if there is no consequence for failure, then it's usually not necessary to force the players to make a check."
+            ]
+          }
+        ],
+        "title_fork": 1,
+        "title": "Conclusion"
+      }
+    ]
+  },
+  "translator": "机翻"
+}
